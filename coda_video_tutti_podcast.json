@@ -110401,6 +110401,3406 @@
       },
       "sourceGeneratedAt": "2026-11-28T14:24:23.595944+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804279642",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #124 [Émission du lundi 23 novembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I_AZjrU80zM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #124",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5359
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802013994",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #123 [Émission du lundi 9 novembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nOukR1HdGIM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #123",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6174
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800214137",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #122 [Émission du lundi 2 novembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eILPgh2y1Jg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #122",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5688
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798447209",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #121 [Émission du lundi 26 octobre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=D9HGFN3Qhu4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #121",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5349
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797640937",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #120 [Émission du lundi 19 octobre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lAne7oUoRc0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #120",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5493
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796967612",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #119 [Émission du lundi 12 octobre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vAxbhLfTaJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #119",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6253
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000795198599",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #118 [Émission du lundi 5 octobre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3T-kG5_7KP0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #118",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5320
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793146142",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #117 [Émission du lundi 28 septembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GC4ZAO5R0kg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #117",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4995
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791105693",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #116 [Émission du lundi 21 septembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mhjcKZjAg1M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in everyday life #116",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5510
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789778156",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #115 [Émission du lundi 14 septembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YpT3MfK6vVs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #115",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5188
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788953618",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #114 [Émission du lundi 7 septembre 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mHKTGmcxCCw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #114",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4620
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784138694",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #113 [Émission du lundi 17 août 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V8XVPshuL6k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #113",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6324
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000782735374",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #112 [Émission du lundi 10 août 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=caQWWvkP8OQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #112",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5962
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779798531",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #111 [Émission du lundi 3 août 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vbPQwRbqOco",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #111",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5685
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778664084",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #110 [Émission du lundi 27 juillet 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fWiy4SMOA6Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #110",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5487
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777671080",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #109 [Émission du lundi 20 juillet 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FoqnFSRE1Pg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #109",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5730
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776780328",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #108 [Émission du lundi 13 juillet 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bShCLC8o7OU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #108",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5637
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774783656",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #107 [Émission du lundi 29 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=34BQGxnMOJs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #107",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5225
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773891234",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #106 [Émission du lundi 22 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SI9c8nFtKR4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #106",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5684
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773514635",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #37 - ⁠Ce qui profite aux défunts [Émission du vendredi 19 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4G7wHZPw6P8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #37 - What Benefits the Deceased",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5912
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772895069",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #105 [Émission du lundi 15 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2sQUvsmquSE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #105",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5441
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772450074",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #36 - L’épreuve de la tombe [Émission du vendredi 12 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yNMZV2kMYp8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #36 - The Ordeal of the Grave",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4364
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772134785",
+      "score": 99,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] ⁠Définition du mauvais comportement",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RdSWjE-QsNo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Définition du mauvais comportement",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 3913
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771780182",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #104 [Émission du lundi 8 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jpsQjuKGJGQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #104",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5623
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771478675",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #35 - ⁠ Les rites funéraires [Émission du vendredi 5 juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hiDCcswEH8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #35 - Funeral Rites",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5673
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770789111",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #103 [Émission du lundi 1er juin 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pdAyRY76aK8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in everyday life #103",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5291
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770067276",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #102 [Émission du lundi 25 mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xoU-JXlBSEg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #102",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4321
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768557776",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #101 [Émission du lundi 18 mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rGY8-tfqCVg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #101",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5053
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768256320",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #32 - Les bienséances de l’Aïd al Adha [Émission du vendredi 15 mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8rc6WpvT4uE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #32 - Les bienséances de l’Aïd al Adha",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4659
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768116588",
+      "score": 102,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] ⁠Comment bien vivre les épreuves ici-bas ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TFP-FkKuzuI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Comment bien vivre les épreuves ici bas ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4345
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767307477",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #100 [Émission du lundi 11 mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lvUly2wjRgo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #100",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5468
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766977714",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #31 - Les 10 meilleurs jours de l’année [Émission du vendredi 8 mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MFkj4gSbs5w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #31 - Les 10 meilleurs jours de l’année",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4947
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766673960",
+      "score": 102,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] ⁠L’amour d’Allah basé sur Sa connaissance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oCmxWPVGeaY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L’amour d’Allah basé sur Sa connaissance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5114
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766286646",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #99 [Émission du lundi 4 mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qt-_fzvh3tU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #99",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5778
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000765919792",
+      "score": 110,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #30 - Ibrahim et la Kaaba : l'histoire d'un lieu unique au monde [Émission du vendredi 1er mai 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X2SyREHYJk4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Culture #30 - Ibrahim and the Kaaba: The Story of a Unique Place in the World",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5578
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764184371",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #98 [Émission du lundi 27 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4-3B9G1eyBs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #98",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6044
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762885857",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #97 [Émission du lundi 20 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=n6zvZy7bOhI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #97",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5354
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762165733",
+      "score": 110,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #28 - Le kit du pèlerin [Émission du vendredi 17 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NwpJxyUibSE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #28 - Le kit du pèlerin",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6111
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761705206",
+      "score": 99,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] ⁠Le facteur circonstanciel de la révélation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C3eK5AbrWBk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le facteur circonstanciel de la révélation",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4768
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761356563",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #96 [Émission du lundi 13 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LMwfAR0veYc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #96",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5680
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760829143",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #27 - Les mérites du Hajj et de la Omra [Émission du vendredi 10 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VMTsRARea80",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #27 - Les mérites du Hajj et de la Omra",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5060
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760057746",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #95 [Émission du lundi 6 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=meK_7PVzbdw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #95",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4943
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000759419908",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #26 - Hajj et Oumra : qui est concerné ? [Émission du vendredi 3 avril 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HHVxvLjUAmk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #26 - Hajj and Umrah: Who Is It For?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5110
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758894051",
+      "score": 103,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] ⁠Pour que la lecture du Coran soit profitable",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a0zOmdycTos",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pour que la lecture du Coran soit profitable",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4559
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758453458",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #94 [Émission du lundi 30 mars 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c3W-ycY0owk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #94",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4459
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757298517",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #93 [Émission du lundi 16 mars 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ennEOH-k1Uc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #93",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5835
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756845077",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #25 - Unité des musulmans : quel impact sur la communauté ? [Émission du vendredi 13 mars 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r6FKH7-r8uc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge, and Cultures #25 - Muslim Unity: What Impact on the Community?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5872
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755199649",
+      "score": 99,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[Les veillées de Ramadhan] La perfection de l’œuvre d’Allah",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gLAaoadfmY4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La perfection de l’œuvre d’Allah",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 3542
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754893331",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #92 [Émission du lundi 9 mars 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5RP69yRIGAQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #92",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5325
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754790496",
+      "score": 99,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[Les veillées de Ramadhan] Le Coran plein de sagesse",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tK1mEs7qs8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Coran plein de sagesse",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 3729
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754573472",
+      "score": 99,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[Les veillées de Ramadhan] Mérites de la nuit du destin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NoWxyLme2xA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mérites de la nuit du destin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 3555
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753056621",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #91 [Émission du lundi 2mars 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UP9KH6B7ayE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #91",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5620
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752092987",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #23 - Demandez le programme du Ramadhan ! [Émission du vendredi 27 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UeugYE6twSo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #23 - Check out the Ramadan Program!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4850
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751232378",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #90 [Émission du lundi 23 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fwp40ledXmg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #90",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5310
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750904404",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #22 - Mal bouffe et conséquences physiques, mentales et spirituelles [Émission du vendredi 20 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Rf6AmgqU3RM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #22 - Mal bouffe et conséquences physiques, mentales et spirituelles",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4578
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749480685",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #20 - La cohérence éthique du halal [Émission du mercredi 11 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SjdPga61tWs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #20 - The Ethical Consistency of Halal",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5298
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749456999",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #88 [Émission du lundi 9 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CNyZU4ArIGo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #88",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5623
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749446188",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #87 [Émission du lundi 2 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WGSjEjUHZhg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #87",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5863
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748687546",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #19 - Le gaspillage : un fléau sociétal [Émission du vendredi 6 février 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oakqj1AqtLU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #19 - Waste: A Societal Scourge",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5910
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748548803",
+      "score": 99,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] ⁠Être aimé d’Allah",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Y10v4o3FtjY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Être aimé d’Allah",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4496
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747598851",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[Conférence] Diriger avec foi : les atouts du dirigeant croyant",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZnFKmO3JNRw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Diriger avec foi : les atouts du dirigeant croyant",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5327
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746861461",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #86 [Émission du lundi 26 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RrdxBbN0oY8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #86",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5339
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746491407",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #17 - Conséquences de l’ignorance sur la cohésion sociale [Émission du vendredi 23 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7iFCT_nMbxk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #17 - Conséquences de l’ignorance sur la cohésion sociale",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5407
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745921488",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #85 [Émission du lundi 19 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=th3SGyFPrIo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #85",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5575
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745552046",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #16 - Talisman, amulettes et gris-gris [Émission du vendredi 16 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=T5g8iwmt0zg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #16 - Talismans, Amulets and Charms",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5245
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745427590",
+      "score": 102,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] Reconnaître ses péchés et revenir repentant",
+        "youtubeUrl": "https://www.youtube.com/watch?v=njI4YGpxSEA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reconnaître ses péchés et revenir repentant",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4384
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745054446",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #84 [Émission du lundi 12 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SELvZblBpRQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #84",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5352
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744617272",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #15 - La voyance sous toutes ses formes [Émission du vendredi 9 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4cjAb1OdlI8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #15 - Clairvoyance in all its forms",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5432
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743992305",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #83 [Émission du lundi 5 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ArCEKUoX-FU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #83",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5341
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743703213",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #14 - Le mauvais œil : sources et remèdes [Émission du vendredi 2 janvier 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KCIDVRhXlo4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #14 - The Evil Eye: Sources and Remedies",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5500
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743190653",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #82 [Émission du lundi 29 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8NR26WOCA6M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #82",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5229
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742890764",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #13 - La sorcellerie : réalités et remèdes [Émission du vendredi 26 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g7RmJWxNXLc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #13 - Witchcraft: Realities and Remedies",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5565
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742482685",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #81 [Émission du lundi 22 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hWeubApP36M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #81",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5341
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742306435",
+      "score": 110,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #12 - Les dangers de l’intelligence artificielle pour la foi [Émission du vendredi 19 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w4oXoYAJAwU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #12 - The Dangers of Artificial Intelligence for Faith",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4477
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741846784",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #80 [Émission du lundi 15 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yxOFtuTHO-c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #80",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5217
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741150857",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #11 - Adoration ou polythéisme ? [Émission du vendredi 12 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ktlo8S5cGaQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #11 - Worship or Polytheism?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5833
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740344482",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #79 [Émission du lundi 8 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0AJT9KwZvC4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #79",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5174
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740009689",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #10 - L’adoration : signification et formes [Émission du vendredi 5 décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jyN18L23rAk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge, and Cultures #10 - Worship: Meaning and Forms",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4502
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739516142",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #78 [Émission du lundi 1er décembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OchZFmnG8W4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #78",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5212
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737241677",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #77 [Émission du lundi 17 novembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_ADecIMYl58",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #77",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5458
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736966097",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #9 - Islam et iman : que sais-je ? [Émission du vendredi 14 novembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v1i_2KEwWpM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #9 - Islam et iman : que sais je ?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5029
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736869467",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #76 [Émission du lundi 10 novembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vHE_x6SbQLg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #76",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5554
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735541009",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'islam au quotidien #75 [Émission du lundi 3 novembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BJ8HglF5JdU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everyday Islam #75 [4K]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6162
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734260214",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'Islam au quotidien #74 [Émission du lundi 27 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=s61EzD4ytqw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam in Daily Life #74 [4K]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5709
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734042238",
+      "score": 108,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #6 - Conflits familiaux, causes et remèdes [Émission du samedi 25 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CTf-xaedj-k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Cultures #6 - Family Conflicts, Causes and Remedies",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5558
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732906191",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'Islam au quotidien #73 [Émission du lundi 20 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UkQTSI_iKE4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Islam #73 [4K]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5434
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732515848",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #5 - Sîra, savoir et transmission [Émission du samedi 18 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GN_Kb2AGzvk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #5 - Sîra, savoir et transmission [4K]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5111
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732189886",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'Islam au quotidien #72 [Émission du lundi 13 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nqRzKWbGNW8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #72 [4K]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6289
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731655615",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #4 - La réparation de la prière [Émission du samedi 11 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pW9hyIPyypY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #4 - La réparation de la prière [4K]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6208
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730800488",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'Islam au quotidien #71 [Émission du lundi 6 octobre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ko_spVcJwAs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #71",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6040
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730633317",
+      "score": 112,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #3 - Tout ce que vous avez toujours voulu savoir sur l’usure [Émission du samedi 27 septembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Sad_WGJdnso",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, savoir et cultures #3 - Tout ce que vous avez toujours voulu savoir sur l’usure (Riba)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6064
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729725183",
+      "score": 103,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "[La médecine des coeurs] Recommandation dans la lutte contre la corruption",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JPiABOeJ6Wg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Recommandation dans la lutte contre la corruption",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 4821
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729484658",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'Islam au quotidien #70 [Émission du lundi 29 septembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tQX2wayVm0U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #70",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6487
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728922396",
+      "score": 104,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "Islam, savoir et cultures #2 [Émission du samedi 27 septembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=de_6W2YtuaM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Islam, Knowledge and Culture #2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 5366
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728070489",
+      "score": 106,
+      "record": {
+        "podcast": "Mosquée Mirail Toulouse",
+        "episode": "L'Islam au quotidien #69 [Émission du lundi 22 septembre 2025]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rM0A_ScFcbo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'islam au quotidien #69",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1653002766",
+        "youtubeChannelId": "UCk-D0QSOhOi0Ia_HhR5ZivA",
+        "youtubeDurationSeconds": 6019
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804314670",
+      "score": 102,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "(Rediffusion) Les trésors d’Al Kahf : La douloureuse recette du matérialisme",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o31B76gKiEg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "[REDIFFUSION] La douloureuse recette du matérialisme",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 3781
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803057685",
+      "score": 106,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "(Rediffusion) Les trésors d’Al Kahf : Apprendre à se centrer sur l'essentiel",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FWKqBalER_A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "[REDIFFUSION] - Les trésors d’Al Kahf 3 : Apprendre à se centrer sur l'essentiel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 2639
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774641500",
+      "score": 106,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#102 - Une persévérance comme celle de Yusuf (as) se cultive",
+        "youtubeUrl": "https://www.youtube.com/watch?v=99FB5Sr0kH8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#102 - Perseverance like that of Yusuf (as) is cultivated",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 2496
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757648104",
+      "score": 112,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#100 - ALLAH est le seul Destinataire légitime de ta Istikharah (consultation), pas l'IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=P51h2cfp2aA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#100 - ALLAH est le seul Destinataire légitime de ta Istikharah (consultation)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 3267
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756274775",
+      "score": 104,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#99 - Sagesses d’Al Furqan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r6eINhF9yTY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#99 - Wisdoms of Al Furqan",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 2259
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755507002",
+      "score": 112,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#18 - Raconte-moi Al Furqan : Les ‘Ibad ar-Rahman, purifier le cœur, protéger la vie, sauver sa destinée [RAMADHAN Séries]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sfrwMZFsZac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#18 - Raconte-moi Al Furqan : Les ‘Ibad ar-Rahman, purifier le cœur, protéger la vie et...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 3609
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744758482",
+      "score": 108,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#58 - Prophète ﷺ de ton cœur : Et si tu assistais à la khutbah du Prophète ﷺ ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p5165JrZrmo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Prophète ﷺ de ton cœur #58 - Et si tu assistais à la khutbah du Prophète ﷺ ?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 1700
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744395640",
+      "score": 110,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#96 - Le sens des priorités dans l’éducation des enfants",
+        "youtubeUrl": "https://www.youtube.com/watch?v=emGF7QODMLA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#96 - Le sens des priorité dans l’éducation des enfants",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 3311
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739792053",
+      "score": 108,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#91 - Ces hommes ! Ayyoub (AS), la résilience par excellence",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1UQkfSPZcM8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#91 - These men! Ayyoub (AS), resilience par excellence",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 2384
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728502846",
+      "score": 108,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#81 - Notre mort, parlons-en",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E1RPHz5xNUI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#81 - Parlons de notre mort",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 4052
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000711775322",
+      "score": 110,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#10 - Le dernier Pilier (FINAL) : Une répétition… avant le vrai retour [Dhul Hijjah Séries]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KxAnWyB8S6c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#10 - The Last Pillar (FINAL): A rehearsal… before the real return [Dhul Hijjah Series]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 645
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000711108132",
+      "score": 112,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#8 - Le dernier Pilier : Le seul Hajj du Prophète ﷺ et un message éternel pour l'humanité [Dhul Hijjah Séries]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VUPeTJ-QUn0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#8 - Le dernier Pilier : Le seul Hajj du Prophète ﷺ un message éternel pour l'humanité [Dhul Hijjah]",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 741
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709531557",
+      "score": 104,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#74 - Quel accueil réservons-nous aux reconvertis à l’Islam ? Avec Mélissa et Océane",
+        "youtubeUrl": "https://www.youtube.com/watch?v=S0mHFeJ4M2c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#74 - How do we welcome new reverts to Islam?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 6762
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701014666",
+      "score": 112,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#18 - Raconte-moi An Nour : Encore du bon vivre ensemble, ménopause, ambiance dans les foyers et cie [RAMADHAN Séries]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vo3h6aOnY9Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#18 - Raconte-moi An Nour : Encore du bon vivre ensemble, ménopause, ambiance dans les foyers et cie",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 4078
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679436122",
+      "score": 112,
+      "record": {
+        "podcast": "Coran de Ton coeur",
+        "episode": "#61 - N’est-il pas venu le moment de redonner sa place Coran ? - Avec Oustadha Sohayla de Hafidhaat Institute",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4BN-vE4TSuY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#61 - N’est-il pas venu le moment de redonner sa place Coran ? Avec Oustadha Sohayla de Hafidhaat",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1609986281",
+        "youtubeChannelId": "UC2yMbk7tujxSTWh2HnSMMLg",
+        "youtubeDurationSeconds": 5977
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803643617",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Venus Returns To Scorpio ✨Venus Star Point Activated With Truth, Empowerment, Desires",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k6btnO-80SI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Venus Returns To Scorpio ✨Venus Star Point Activated With Truth, Empowerment, Desires ~ Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2135
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802332620",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Fated New Life Beginnings As A 19 Year Cycle Ends At 17 to 27 deg Leo Into July 2027",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AWEEas2rVsc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fated New Life Beginnings As A 19 Year Cycle Ends At 17 to 27 deg Leo Into July 2027 ~ Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2474
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800828278",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Closing The Mary Magdalene Suffering Cycle ~ Shifting From Age of Pisces to Age of Aquarius",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Rg4A4Z3H6qU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Age of Pisces to Age of Aquarius ~ Closing the Mary Magdalene Suffering Cycle",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2270
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799453064",
+      "score": 103,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Major Astrology of November 2026 ~ Strong Mars, Big South Node Themes, Mercury and Venus Direct, Fiery Sagittarius Expansion",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DNJCTt-NxEs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Major Astrology of November 2026 ~ Strong Mars, Big South Node Themes, Fiery Sagittarius Expansion",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2984
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798213941",
+      "score": 102,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Venus RX and Direct in Libra ~ Mystic Rectangle Guiding Rare Alignments of Justice, Energy Balance, Soul Mates, and Cosmic Developments",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rhKIGIh31E4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Venus Retrograde and Direct in Libra ✨Mystic Rectangle Guiding Rare Alignments, Justice, Soul Mates",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2771
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797127759",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Intense Mercury Retrograde In Scorpio Reveals Secrets, Truths, and Healing Potentials",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5hV2ZXDfvUo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Intense Mercury Retrograde In Scorpio Reveals Secrets, Truths, and Healing Potentials ~ Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2360
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780108611",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology of Aug 5 to 12 ~ Strong Solar Alchemy, World Point Energy, Powerful Venus and Mercury Transits",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dSyRpO9kmF4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology of Aug 5 to 12 ~ Strong Solar Alchemy, World Point Energy, Powerful Venus",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2608
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776635226",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "New Fated Developments! Life Changes with North Node in Aquarius, South Node in Leo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AYjd6tYaOvs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New Fated Developments! Life Changes with North Node in Aquarius, South Node in Leo ~ 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1887
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775537579",
+      "score": 102,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Privately Dissolving Former Self-Identities - Neptune stations retrograde",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6Gm974RhHWY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Growing Trust In New Choices, Privately Dissolving Old Self-Identities ~ Neptune Stations Retrograde",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1075
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772067675",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology of June 10 to 17 ~ Gemini New Moon and a Powerful Venusian Journey",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FAR73QmMOC4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology of June 10 to 17 ~ Wow! Powerful Venusian Energies and Gemini New Moon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2851
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766479514",
+      "score": 102,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology of May 6 to 13 ~ Pluto stations retrograde, Calmer Taurus and Cancer Aspects",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EJ_sZXeNsVg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology May 6 to 13 ~ Pluto Stations Retrograde, Harmonious Taurus-Cancer Energy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2178
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764547590",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology April 29 to May 6 ~ Scorpio Full Moon, Beltaine, Pluto stations retrograde in Aquarius",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w7gP9j6ira8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology April 29 to May 6~ Scorpio Full Moon, Beltaine, Pluto stations retrograde",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2341
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762429351",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Uranus In Gemini Interacting With All 12 Astrology Signs ~ Fast Moving Changes, Communications, Ideas, Life Endeavors",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4EjpZgJCz0k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Uranus In Gemini Interacting With All 12 Astrology Signs ~Fast Moving Changes, Ideas, Life Endeavors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2760
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000759883859",
+      "score": 102,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Transitional Disruptions As Uranus Moves From Taurus Into Gemini ~ Accelerated New Era of Change",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gGzyGbuKu2o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Transitional Disruptions As Uranus Moves From Taurus Into Gemini ~ From Venus to Mercury Themes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1753
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754047901",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Mundane Astrology: The Timeline Split, Global Ascension, and Humanity's Evolution",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cilqhvI3KZA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mundane Astrology: The Timeline Split, Global Ascension, and Humanity's Evolution ~ Outer Planets",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2147
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752663235",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Virgo Lunar Eclipse: Purifying Your Mind-Body-Soul Blueprint",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nFsR50KebT4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Virgo Lunar Eclipse: Purifying Your Mind-Body-Soul Blueprint ~ 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1599
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751559510",
+      "score": 106,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology Feb 25 to March 3 ~ Mercury Retro, Strong Mars, Virgo Lunar Eclipse",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m17Ha7JUIwQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology Feb 25 to March 4 ~ Mercury Retro, Strong Mars, Virgo Lunar Eclipse",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2031
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749625714",
+      "score": 106,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Veil Is Gone ~ End of Pisces Confusion As New Era of Self Empowerment Amplifies ~ 2026 Astrology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NaqM4JdTnEg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Veil Is Gone ~ End of Pisces Confusion As New Era of Self Empowerment Amplifies ~ 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2068
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748932831",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Profound Shifts This Week With Saturn At Critical Degree and Enters Aries",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O8OtdQ9azz4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Profound Shifts This Week With Saturn At Critical Degree and Enters Aries ~ February 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1294
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748562243",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "World Changes, Galactic Influences, Launching Into Your Next Life Chapter! ~ Aquarius Solar Eclipse",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QqulX_KBZm4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Launching Into Your Next Life Chapter With Galactic Influences ~ Aquarius Solar Eclipse",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1727
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747053383",
+      "score": 102,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology Jan 28 to Feb 4 ~ Triple Whammy Outer Planets, Leo Full Moon, Aquarius Stellium",
+        "youtubeUrl": "https://www.youtube.com/watch?v=klovl367XWQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology Jan 28 to Feb 4 Outer Planet Triple Whammy, Leo Full Moon, Aquarius Stell",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1938
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746374221",
+      "score": 101,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Get Ready For February 2026! 7 Themes and Energy Prep For Big Astrology Transit ~ 2026 Astrology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bb37_ZTQS98",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Big February Astrology!  7 Themes and Energy Prep For Powerful Transits ~ 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1555
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746105348",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology Jan 21 to 28 ~ Solar Activity, Aquarius Stellium, Strong Mars-Pluto Conjunction",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m91Yr4bBHl4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology Jan 21 to 28 ~ Solar Activity, Aquarius Stellium, Strong Mars-Pluto Conj",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2094
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745462589",
+      "score": 100,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "World Changing Developments Late January ~ 4 Powerful Pluto in Aquarius Conjunctions ~ 2026 Astrology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nGId7cjhSF4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wow! 2 Weeks of 4 Powerful Pluto in Aquarius Conjunctions ~2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1735
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744466223",
+      "score": 100,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Life Changing Themes As Neptune Enters Aries 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wXnvqYtJiMw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Life Changing Themes With Neptune in Aries in 2026 ~ Creativity, Psychic Gifts, Competition, Fire",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2360
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743523775",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Venus Star Point in Capricorn 2026 ~ Building A Powerful Life Dream With Mastery and Excellence",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Xz-f73XnbHY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Building A Powerful Life Dream With Mastery Excellence ~Venus Star Point in Capricorn 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1331
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743348552",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Happy New Year! Mercury in Cap, Chiron Stations Direct, Cancer Full Moon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xGlR7q8r6fU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Happy New Year! Mercury in Capricorn, Chiron Stations Direct, Cancer Full Moon ~ 2026 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1523
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742355552",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "The Winter Queen Returns, Venus Enters Capricorn, Capricorn Season Wisdom ~ December Astrology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UZQnJVkzm6E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Winter Queen Returns, Venus In Capricorn, Capricorn Season Wisdom ~ December Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1440
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742014781",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Sagittarius New Moon, Galactic Center Frequencies, Capricorn Solstice, BML in Sagittarius",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_mUIrHgY4NE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sagittarius New Moon, Galactic Center Frequencies, Capricorn Solstice, BML in Sagittarius ~Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1273
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741728593",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Sagittarius Evolutionary Fire, Love Consciousness, Determined Mars in Capricorn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gG1ZxIqXkRI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sagittarius Evolutionary Fire, Love Consciousness, Determined Mars in Capricorn ~ 2025 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1199
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741033639",
+      "score": 103,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Centaur Medicine with Sun in Sag trine Chiron RX, Mars enters Capricorn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=12BozW0cH6Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Centaur Medicine with Sun in Sag trine Chiron RX, Mars enters Capricorn ~ December 2025 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1252
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739172640",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Powerful Venus Relational Energies, 4 Planets in Sagittarius, Mars conjunct Juno",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I4wz4wM5Q0o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Powerful Venus Relational Energies, 4 Planets in Sagittarius, Mars conjunct Juno- December Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 1173
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737109999",
+      "score": 101,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Strong Enough To Soften - Jupiter Retro In Cancer ~ Nov 11 2025 to March 10, 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DQQr188Uruk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Strong Enough To Soften ~ Jupiter Retrograde in Cancer ~ 2025 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2021
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736123948",
+      "score": 101,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Final Uranus In Taurus Chapter ~ Transitioning To New Earth Values ~ November 7, 2025 to April 26, 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rEK6zodAqQk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Transitioning To New Earth Values With Final Uranus in Taurus Energies Into April 2026 ~ Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2013
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735053344",
+      "score": 104,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "A Memorable Mercury Retrograde In Sagittarius and Scorpio ~ November 2025 Astrology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2iTOe8fiygI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wow! A Memorable Mercury Retrograde in Sagittarius and Scorpio ~ Nov 2025 Astrology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2417
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733774998",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Major Astrology of November 2025 ~ Mercury retro, Uranus RX in Taurus, Jupiter retro, Saturn direct",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-cpIZm6-jcg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Major Astrology of Nov 2025 ~ Mercury Retro, Uranus RX in Taurus, Jupiter Retro, Saturn Direct",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2146
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730858966",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Weekly Intuitive Astrology of Oct 8 to 15 ~ Strong Venus, Pluto Direct, Venus in Libra, Chiron RX conj Eris",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FSAQKBT2gFk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Weekly Intuitive Astrology of Oct 8 to 15 ~ Strong Venus, Pluto Direct, Venus in Libra, Chiron Eris",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2591
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730462336",
+      "score": 100,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "2025 Astrology Leads to New Soul Mate and Soul Group Connections",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z-B7he58HZ8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New Soul Mate and Soul Group Connections Forming From Big 2025 Astrology ~ Venus, Mars, Zero Point",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2562
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729151577",
+      "score": 105,
+      "record": {
+        "podcast": "Intuitive Astrology with Molly McCord",
+        "episode": "Major Astrology of Oct 2025 ~ Strong Water Signs, Pluto Direct, Neptune RX enters Pisces",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Cg9rmkfe4wQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Major Astrology of Oct 2025 ~ Strong Water Signs, Pluto Direct, Neptune RX in Pisces",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "533465123",
+        "youtubeChannelId": "UCUJZYX2dpljq-VEEZIstTxA",
+        "youtubeDurationSeconds": 2331
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798827173",
+      "score": 112,
+      "record": {
+        "podcast": "THEO-Talk",
+        "episode": "Amoris laetitia: 10 anni dopo - La celebrazione e la casa: la liturgia alla prova della vita feriale (Ep. 3/5)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vCuVmdS8o4c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Amoris laetitia: 10 anni dopo - La liturgia alla prova della vita feriale (Ep. 3/5)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1892375701",
+        "youtubeChannelId": "UC-48hYpBNQDWIYaMWqyptkA",
+        "youtubeDurationSeconds": 2935
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796420951",
+      "score": 112,
+      "record": {
+        "podcast": "THEO-Talk",
+        "episode": "Amoris laetitia: 10 anni dopo - La Parola e la fragilità: cosa dicono le Scritture sulla famiglia? (Ep. 2/5)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8WIwT7i2fJw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Amoris laetitia: 10 anni dopo - Cosa dicono le Scritture sulla famiglia? (Ep. 2/5)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1892375701",
+        "youtubeChannelId": "UC-48hYpBNQDWIYaMWqyptkA",
+        "youtubeDurationSeconds": 3201
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755335707",
+      "score": 101,
+      "record": {
+        "podcast": "Les Lueurs",
+        "episode": "Tous des moutons ? Affronter la peur d'être soi-même, avec l’académicien François Sureau",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Wi7Y-Kck0dA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pourquoi a-t-on si peur d’être unique ? avec l'académicien François Sureau",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1677352708",
+        "youtubeChannelId": "UCbezlMhM9j9LUrqgfhENUyg",
+        "youtubeDurationSeconds": 2759
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709743671",
+      "score": 104,
+      "record": {
+        "podcast": "Les Lueurs",
+        "episode": "Corneille : À 17 ans, ma famille meurt fusillée sous mes yeux... J'ai choisi de vivre à tout prix !",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5BaEbG3XkUU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Corneille : À 17 ans, sa famille meurt fusillée sous ses yeux, il décide de vivre à tout prix",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1677352708",
+        "youtubeChannelId": "UCbezlMhM9j9LUrqgfhENUyg",
+        "youtubeDurationSeconds": 3200
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703314994",
+      "score": 102,
+      "record": {
+        "podcast": "Les Lueurs",
+        "episode": "Delphine Horvilleur : Comment rester nuancé dans un monde radicalisé ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vnCMtp2Qa2U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Comment être nuancé dans un monde radicalisé ? avec la rabbin Delphine Horvilleur",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1677352708",
+        "youtubeChannelId": "UCbezlMhM9j9LUrqgfhENUyg",
+        "youtubeDurationSeconds": 3911
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677194902",
+      "score": 104,
+      "record": {
+        "podcast": "Les Lueurs",
+        "episode": "J'adore le développement personnel, mais c'est tout ce que je déteste... Avec David Laroche",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E01QtuMwIvk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Laroche : J'adore le développement personnel mais c'est tout ce que je déteste",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1677352708",
+        "youtubeChannelId": "UCbezlMhM9j9LUrqgfhENUyg",
+        "youtubeDurationSeconds": 4212
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651651988",
+      "score": 106,
+      "record": {
+        "podcast": "Les Lueurs",
+        "episode": "Enfant trisomique, leur couple n'était pas prêt ! Avec Alice et Vincent Drisch",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zYyZvKG-Rto",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Enfant trisomique, leur couple n'était pas prêt avec Vincent & Alice Drisch",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1677352708",
+        "youtubeChannelId": "UCbezlMhM9j9LUrqgfhENUyg",
+        "youtubeDurationSeconds": 3786
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755695439",
+      "score": 100,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Is AI Making us Lonely?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L8gdLom-Kfw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is A.I. Making us Lonely?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 924
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726907080",
+      "score": 101,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Can Protestants and Orthodox Agree? (Fr. Josiah Trenham & Gavin Ortlund)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PB6P1sNPi6A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can Protestant and Orthodox Collaborate? (Josiah Trenham & Gavin Ortlund)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 2869
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725937576",
+      "score": 100,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Why Joe Rogan Is \"Sticking With Jesus\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i1ylggr0fyY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Joe Rogan Is \"Sticking With Jesus\" (And You Should, Too)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 924
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714186723",
+      "score": 106,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Best Evidence for Jesus OUTSIDE the Bible (With Tom Schmidt)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fLiGJVreGqM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New Evidence for Jesus OUTSIDE the Bible (With Tom Schmidt)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 3476
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710285976",
+      "score": 102,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Ortlund and Zoomer Have a Respectful Clash",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GX-Artpme3k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ortlund and Zoomer Face Off (Respectful Clash)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 7788
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708125185",
+      "score": 103,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Protestant vs. Mormon Dialogue on the Trinity (Jacob Hansen and Gavin Ortlund)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7Y9_unCe__M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Protestant and Mormon Discuss the Trinity (Jacob Hansen and Gavin Ortlund)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 5272
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701578590",
+      "score": 103,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "What Galileo Would Say to Catholics, Protestants, and Atheists in 2025",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wS4rjpaZKmA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Galileo Means For Atheists, Catholics, and Protestants",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 1675
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683190310",
+      "score": 104,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "The Calvinist Orthodox Patriarch: Introducing Cyril Lucaris",
+        "youtubeUrl": "https://www.youtube.com/watch?v=A7cE1IfHC2w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Calvinist Orthodox Patriarch? (Cyril Lucaris)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 1559
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681166139",
+      "score": 100,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Are Catholics Christians? Why Protestants Can Say YES",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0P2wnd8FGyU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can Protestants See Catholics as Fellow Christians?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 925
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678411920",
+      "score": 103,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "The Bonhoeffer Film Has One BIG Problem",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Bt4wejgaxrs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Bonhoeffer Film Has a Big Problem",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 1453
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677328618",
+      "score": 104,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "The Most Neglected Theologian From All Church History?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FYcIfZeXbe0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Most Neglected Theologian in All Church History?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 1229
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676501685",
+      "score": 102,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Protestant-Oriental Orthodox Dialogue: How It Began",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o1bOA0KV0ZE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Protestant vs. Oriental Orthodox: The FIRST Dialogue",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 1197
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672055149",
+      "score": 103,
+      "record": {
+        "podcast": "Truth Unites",
+        "episode": "Tyndale's Brutal Death is NOT What You've Been Told",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2DetuTE_XCo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "William Tyndale's Death is NOT What You've Been Told",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1700282740",
+        "youtubeChannelId": "UCtWDnUokOD--s2aFxLT5uVA",
+        "youtubeDurationSeconds": 3783
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000460958754",
+      "score": 103,
+      "record": {
+        "podcast": "Učenje Kur'ana",
+        "episode": "Surah Al-Baqarah   Sheikh Mishary Rashid Alafasy   ᴴᴰ Sura El- Bekara",
+        "youtubeUrl": "https://www.youtube.com/watch?v=piCV1qpVwkE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Surah Al-Baqarah | Sheikh Mishary Rashid Alafasy  | ᴴᴰ Sura El- Bekara | Prijevod na bosanski jezik",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-11-29T14:28:26.432879+00:00",
+        "appleCollectionId": "1492052443",
+        "youtubeChannelId": "UCsg2YinI-5J6oP4QhMtGmsg",
+        "youtubeDurationSeconds": 5585
+      },
+      "sourceGeneratedAt": "2026-11-29T14:28:25.980750+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
