@@ -241,7 +241,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-02T00:00:31.322322+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253526+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -17180,21 +17180,21 @@
     },
     "290783428": {
       "name": "Planet Money",
-      "lastAttempt": "2026-12-02T00:00:31.322242+00:00",
+      "lastAttempt": "2026-12-03T05:10:50.364119+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCwlvY6_2iza-QkE5CIWpIFA",
       "youtubeSourceUrl": "https://www.youtube.com/@planetmoney",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1320118593": {
       "name": "The Indicator from Planet Money",
-      "lastAttempt": "2026-12-02T00:00:31.322257+00:00",
+      "lastAttempt": "2026-12-03T05:10:59.589266+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCwlvY6_2iza-QkE5CIWpIFA",
       "youtubeSourceUrl": "https://www.youtube.com/@planetmoney",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1873599232": {
       "name": "Money Bits - La finanza resa semplice",
@@ -17226,12 +17226,12 @@
     },
     "1542785062": {
       "name": "OHNE AKTIEN WIRD SCHWER - Tägliche Börsen-News",
-      "lastAttempt": "2026-12-02T00:00:31.322266+00:00",
+      "lastAttempt": "2026-12-03T05:11:08.817499+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCMgHXMaWBphvL_9-s2RPh2g",
       "youtubeSourceUrl": "https://www.youtube.com/@scalable.capital",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1521551570": {
       "name": "The Memo by Howard Marks",
@@ -17249,21 +17249,21 @@
     },
     "1822020563": {
       "name": "Surplus Magazin",
-      "lastAttempt": "2026-12-02T00:00:31.322272+00:00",
+      "lastAttempt": "2026-12-03T05:11:16.014648+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCBqE2Yj4Zx0_LN1Y6otIBVg",
       "youtubeSourceUrl": "https://www.youtube.com/@surplusmagazin",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "863897795": {
       "name": "The Tim Ferriss Show",
-      "lastAttempt": "2026-12-02T00:00:31.322279+00:00",
+      "lastAttempt": "2026-12-03T05:11:19.616703+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCznv7Vf9nBdJYvBagFdAHWw",
       "youtubeSourceUrl": "https://www.youtube.com/@timferriss",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1056312052": {
       "name": "OMR Podcast",
@@ -17316,21 +17316,21 @@
     },
     "1501708408": {
       "name": "I podcast di Eurizon",
-      "lastAttempt": "2026-12-02T00:00:31.322286+00:00",
+      "lastAttempt": "2026-12-03T05:11:31.348861+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCvINiyz2dM9KKmzlksSyV0A",
       "youtubeSourceUrl": "https://www.youtube.com/@Eurizon",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1618961769": {
       "name": "Ciao Cicci",
-      "lastAttempt": "2026-12-02T00:00:31.322292+00:00",
+      "lastAttempt": "2026-12-03T05:11:33.925020+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCtpdt1HrvHEs2I-9Eq4TzvQ",
       "youtubeSourceUrl": "https://www.youtube.com/@hypercaststudio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1820664515": {
       "name": "La Verità Algoritmica: Intelligenza Artificiale, senza filtri",
@@ -17348,12 +17348,12 @@
     },
     "306106212": {
       "name": "Motley Fool Hidden Gems Investing",
-      "lastAttempt": "2026-12-02T00:00:31.322299+00:00",
+      "lastAttempt": "2026-12-03T05:11:43.044770+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCpRQuynBX9Qy9tPrcswpPag",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCpRQuynBX9Qy9tPrcswpPag",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1720020355": {
       "name": "Imprendinsieme!",
@@ -17364,12 +17364,12 @@
     },
     "1614211565": {
       "name": "In Good Company with Nicolai Tangen",
-      "lastAttempt": "2026-12-02T00:00:32.141837+00:00",
+      "lastAttempt": "2026-12-03T05:11:54.374944+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCRhQsN8AVIfZuBNeRV1A37w",
       "youtubeSourceUrl": "https://www.youtube.com/@norgesbankinvestmentmanagement",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6830579719": {
       "name": "Vizi Capitali",
@@ -17380,21 +17380,21 @@
     },
     "1254720112": {
       "name": "The Game with Alex Hormozi",
-      "lastAttempt": "2026-12-02T00:00:37.172895+00:00",
+      "lastAttempt": "2026-12-03T05:12:03.908355+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCUyDOdBWhC1MCxEjC46d-zw",
       "youtubeSourceUrl": "https://www.youtube.com/@AlexHormozi",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1403202032": {
       "name": "The Bitcoin Standard Podcast",
-      "lastAttempt": "2026-12-02T00:00:39.630197+00:00",
+      "lastAttempt": "2026-12-03T05:12:13.661915+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCPsCJ1j0G45FnRGqJhCHLiA",
       "youtubeSourceUrl": "https://www.youtube.com/@saifedean",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1584397047": {
       "name": "Ones and Tooze",
@@ -17405,12 +17405,12 @@
     },
     "1346314086": {
       "name": "Worklife with Molly Graham",
-      "lastAttempt": "2026-12-02T00:00:48.051626+00:00",
+      "lastAttempt": "2026-12-03T05:12:22.208005+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCy9b8cNJQmxX8Y2bdE6mQNw",
       "youtubeSourceUrl": "https://www.youtube.com/@TEDPods",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "458827716": {
       "name": "Coaching for Leaders",
@@ -17428,39 +17428,39 @@
     },
     "1137392281": {
       "name": "Soft Skills & Mindset | Max De Vergori",
-      "lastAttempt": "2026-12-02T00:01:03.013873+00:00",
+      "lastAttempt": "2026-12-03T05:12:32.029485+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UC2UXnV-80QiJ7I9gpMpRqvQ",
       "youtubeSourceUrl": "https://www.youtube.com/c/modellidisuccesso",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6805068234": {
       "name": "Designed in California",
-      "lastAttempt": "2026-12-02T00:01:11.282255+00:00",
+      "lastAttempt": "2026-12-03T05:12:34.785122+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCCQQmqSprzFgI99grDaRzjQ",
       "youtubeSourceUrl": "https://www.youtube.com/@designedinca",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1519234952": {
       "name": "Doppelgänger",
-      "lastAttempt": "2026-12-02T00:01:12.616692+00:00",
+      "lastAttempt": "2026-12-03T05:12:36.273896+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCZsFRBZ-5wNeFEqLFqnemcw",
       "youtubeSourceUrl": "https://www.youtube.com/@doppelgaengerio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1011668648": {
       "name": "Decoder with Nilay Patel",
-      "lastAttempt": "2026-12-02T00:01:15.799952+00:00",
+      "lastAttempt": "2026-12-03T05:12:46.842278+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "youtubeSourceUrl": "https://www.youtube.com/user/theverge",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1625292159": {
       "name": "In Trading Veritas Podcast",
@@ -17471,12 +17471,12 @@
     },
     "1577864998": {
       "name": "Money For Couples with Ramit Sethi",
-      "lastAttempt": "2026-12-02T00:01:21.644676+00:00",
+      "lastAttempt": "2026-12-03T05:12:57.385624+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UC7ZddA__ewP3AtDefjl_tWg",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UC7ZddA__ewP3AtDefjl_tWg",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1728516485": {
       "name": "L'agente Immobiliare | Audiocorso",
@@ -17487,12 +17487,12 @@
     },
     "77001367": {
       "name": "The Ramsey Show",
-      "lastAttempt": "2026-12-02T00:01:29.865570+00:00",
+      "lastAttempt": "2026-12-03T05:13:07.065093+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCzpwkXk_GlfmWntZ9v4l3Tg",
       "youtubeSourceUrl": "https://www.youtube.com/@TheRamseyShowEpisodes",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1480890290": {
       "name": "Squawk Pod",
@@ -17524,25 +17524,25 @@
     },
     "1638610446": {
       "name": "PUBLIC SPEAKING PRATICO",
-      "lastAttempt": "2026-12-02T00:01:43.521515+00:00",
+      "lastAttempt": "2026-12-03T05:13:18.160231+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCJu3m59c3yfxFS71DsWNgXw",
       "youtubeSourceUrl": "https://www.youtube.com/c/StefanoTodeschi",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6808593821": {
       "name": "Da Zero a Investitore Consapevole",
-      "lastAttempt": "2026-12-02T00:01:46.754251+00:00",
+      "lastAttempt": "2026-12-03T05:13:27.034726+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCZcCvQEsrnGkTQt4hc_CpSg",
       "youtubeSourceUrl": "https://www.youtube.com/@dazeroainvestitoreconsapevole",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1621556928": {
       "name": "Zero: The Climate Race",
-      "lastAttempt": "2026-12-02T00:01:50.385004+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253302+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
@@ -17572,7 +17572,7 @@
     },
     "1621757273": {
       "name": "Hot Money: Agent of Chaos",
-      "lastAttempt": "2026-12-02T00:02:03.278076+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253336+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
@@ -17581,7 +17581,7 @@
     },
     "1726376026": {
       "name": "Imparare a fare trading da zero - Trading, investimenti e mercati finanziari",
-      "lastAttempt": "2026-12-02T00:02:06.659595+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253356+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCK0AR2d2xICFO4pELpCTufw",
@@ -17611,7 +17611,7 @@
     },
     "1727693641": {
       "name": "Humanos con Recursos",
-      "lastAttempt": "2026-12-02T00:02:21.329466+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253373+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCqmDXFHDWTmsPO4pUd8FY7w",
@@ -17634,7 +17634,7 @@
     },
     "1377208237": {
       "name": "Deffner und Zschäpitz – Der Wirtschafts-Talk von WELT",
-      "lastAttempt": "2026-12-02T00:02:34.136971+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253391+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCZMsvbAhhRblVGXmEXW8TSA",
@@ -17692,7 +17692,7 @@
     },
     "1691058079": {
       "name": "Fuori Brief",
-      "lastAttempt": "2026-12-02T00:03:01.618974+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253407+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCIaySTo6o2We9g1blMehJ3g",
@@ -17708,7 +17708,7 @@
     },
     "1386234384": {
       "name": "The Best One Yet",
-      "lastAttempt": "2026-12-02T00:03:06.433273+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253423+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCly3md3CbnTFJP83lVUEcjw",
@@ -17759,7 +17759,7 @@
     },
     "1475494997": {
       "name": "Mettiti comoda che parliamo di soldi",
-      "lastAttempt": "2026-12-02T00:03:40.731913+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253441+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
@@ -17768,7 +17768,7 @@
     },
     "1154105909": {
       "name": "Invest Like the Best with Patrick O'Shaughnessy",
-      "lastAttempt": "2026-12-02T00:03:43.822304+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253456+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
@@ -17785,7 +17785,7 @@
     },
     "1801209563": {
       "name": "Christian Wolf & Eric Demuth",
-      "lastAttempt": "2026-12-02T00:03:49.620151+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253472+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
@@ -17885,7 +17885,7 @@
     },
     "1605377570": {
       "name": "CLICK - Sviluppa il tuo potenziale",
-      "lastAttempt": "2026-12-02T00:05:04.187639+00:00",
+      "lastAttempt": "2026-12-03T05:13:36.253488+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
@@ -17904,6 +17904,523 @@
       "lastAttempt": "2026-12-02T00:05:12.251230+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1065559535": {
+      "name": "Modern Love",
+      "lastAttempt": "2026-12-03T05:13:36.900575+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1710609544": {
+      "name": "What Now? with Trevor Noah",
+      "lastAttempt": "2026-12-03T05:13:41.045787+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "160879442": {
+      "name": "Les pieds sur terre",
+      "lastAttempt": "2026-12-03T05:13:42.338182+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1657875211": {
+      "name": "Torino Nera",
+      "lastAttempt": "2026-12-03T05:13:44.264028+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCtpdt1HrvHEs2I-9Eq4TzvQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@hypercaststudio",
+      "status": "DA_SCANSIONARE"
+    },
+    "339986758": {
+      "name": "Witness History",
+      "lastAttempt": "2026-12-03T05:13:49.653849+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1782884304": {
+      "name": "Rendez-vous da me",
+      "lastAttempt": "2026-12-03T05:13:50.491602+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1237931798": {
+      "name": "Where Should We Begin? with Esther Perel",
+      "lastAttempt": "2026-12-03T05:13:53.724564+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+      "youtubeSourceUrl": "https://www.youtube.com/@estherperel",
+      "status": "DA_SCANSIONARE"
+    },
+    "1352875216": {
+      "name": "Shameless",
+      "lastAttempt": "2026-12-03T05:13:57.730754+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1256399960": {
+      "name": "故事FM",
+      "lastAttempt": "2026-12-03T05:14:00.217910+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1563169500": {
+      "name": "maischberger. der podcast",
+      "lastAttempt": "2026-12-03T05:14:11.163097+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1571097011": {
+      "name": "L’Attimo Fuggente",
+      "lastAttempt": "2026-12-03T05:14:21.111442+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCPHyZHmnEspztQdiW1RroTQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@GiornaleRadio",
+      "status": "DA_SCANSIONARE"
+    },
+    "1500738236": {
+      "name": "Audible Original",
+      "lastAttempt": "2026-12-03T05:14:23.992768+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1407451189": {
+      "name": "How To Fail With Elizabeth Day",
+      "lastAttempt": "2026-12-03T05:14:27.817877+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x er",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1607735213": {
+      "name": "Città by Future4Cities",
+      "lastAttempt": "2026-12-03T05:14:28.994563+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1794074453": {
+      "name": "Tutte le Volte Che",
+      "lastAttempt": "2026-12-03T05:14:33.536873+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "587347784": {
+      "name": "The Audio Long Read",
+      "lastAttempt": "2026-12-03T05:14:34.172834+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/TheGuardian",
+      "status": "DA_SCANSIONARE"
+    },
+    "1883100329": {
+      "name": "Non morirò così",
+      "lastAttempt": "2026-12-03T05:14:39.739401+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1676099257": {
+      "name": "搞钱女孩",
+      "lastAttempt": "2026-12-03T05:14:40.427812+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1687253277": {
+      "name": "L’isola che non c’era - La favola nera del Forteto",
+      "lastAttempt": "2026-12-03T05:14:45.980902+00:00",
+      "discoveryRevision": 4,
+      "lastError": "HTTP Error 500: Internal Server Error",
+      "status": "ERRORE"
+    },
+    "1070642732": {
+      "name": "ChannelB پادکست فارسی",
+      "lastAttempt": "2026-12-03T05:14:46.525092+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC4Ub2ZqIHcFC0X9q-QZln9A",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC4Ub2ZqIHcFC0X9q-QZln9A",
+      "status": "DA_SCANSIONARE"
+    },
+    "1526808741": {
+      "name": "Pop Porno",
+      "lastAttempt": "2026-12-03T05:14:49.895268+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
+      "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
+      "status": "DA_SCANSIONARE"
+    },
+    "1373812661": {
+      "name": "Behind the Bastards",
+      "lastAttempt": "2026-12-03T05:14:55.332790+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
+      "status": "DA_SCANSIONARE"
+    },
+    "1632829896": {
+      "name": "MeddlCast",
+      "lastAttempt": "2026-12-03T05:14:56.984554+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1874882805": {
+      "name": "Almanacco di bellezza 2026 - Intesa Sanpaolo On Air",
+      "lastAttempt": "2026-12-03T05:15:01.041137+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1799350913": {
+      "name": "Sottosopra",
+      "lastAttempt": "2026-12-03T05:15:06.320835+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCk4GMBgnRCoW8z-WoL0W02Q",
+      "status": "DA_SCANSIONARE"
+    },
+    "1813782696": {
+      "name": "笨娜娜 • BenNaNa Podcast",
+      "lastAttempt": "2026-12-03T05:15:07.229749+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCrDi2SV9dGGzwuzRqSDVHJA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCrDi2SV9dGGzwuzRqSDVHJA",
+      "status": "DA_SCANSIONARE"
+    },
+    "1119389968": {
+      "name": "Revisionist History",
+      "lastAttempt": "2026-12-03T05:15:09.585685+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1630372322": {
+      "name": "ジェーン・スー　生活は踊る",
+      "lastAttempt": "2026-12-03T05:15:12.710524+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1748523150": {
+      "name": "Storie dell’Arte",
+      "lastAttempt": "2026-12-03T05:15:16.739144+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1534412600": {
+      "name": "Passages, le podcast d'histoires vraies de Louie Media",
+      "lastAttempt": "2026-12-03T05:15:19.311709+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+      "youtubeSourceUrl": "https://www.youtube.com/@LouieMedia",
+      "status": "DA_SCANSIONARE"
+    },
+    "1101180313": {
+      "name": "Barangay Love Stories",
+      "lastAttempt": "2026-12-03T05:15:22.887296+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1448210981": {
+      "name": "The Viall Files",
+      "lastAttempt": "2026-12-03T05:15:25.167501+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1843058765": {
+      "name": "XeXyXellula",
+      "lastAttempt": "2026-12-03T05:15:32.932854+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 429: Too Many Requests",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1789773776": {
+      "name": "Almanacco di bellezza 2025 - Intesa Sanpaolo On Air",
+      "lastAttempt": "2026-12-03T05:15:33.860200+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "527614348": {
+      "name": "Radio Ambulante",
+      "lastAttempt": "2026-12-03T05:15:40.243473+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
+      "status": "DA_SCANSIONARE"
+    },
+    "912451024": {
+      "name": "Affaires sensibles",
+      "lastAttempt": "2026-12-03T05:15:42.005209+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1785985876": {
+      "name": "Khloé in Wonder Land",
+      "lastAttempt": "2026-12-03T05:15:43.461440+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1894793102": {
+      "name": "Danni Irreversibili - Il Caso Michael Jackson",
+      "lastAttempt": "2026-12-03T05:15:47.447150+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1522773953": {
+      "name": "好味小姐開束縛我還你原形",
+      "lastAttempt": "2026-12-03T05:15:49.921573+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCOz7W0VH--2WlqAE_3jtL4w",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCOz7W0VH--2WlqAE_3jtL4w",
+      "status": "DA_SCANSIONARE"
+    },
+    "928350893": {
+      "name": "Mamamia Out Loud",
+      "lastAttempt": "2026-12-03T05:15:52.754469+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1615871995": {
+      "name": "L'Inspiegabile Podcast",
+      "lastAttempt": "2026-12-03T05:15:58.991884+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1811078242": {
+      "name": "Frate Mitra - L’uomo che si infiltrò nelle Brigate Rosse",
+      "lastAttempt": "2026-12-03T05:15:59.435222+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1751577362": {
+      "name": "Quei cattivi ragazzi",
+      "lastAttempt": "2026-12-03T05:16:02.567385+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1814608156": {
+      "name": "Die OpenAI Story",
+      "lastAttempt": "2026-12-03T05:16:15.345776+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1792397075": {
+      "name": "Viaggio a Tokyo",
+      "lastAttempt": "2026-12-03T05:16:24.859864+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCGe1EHmk2SHt9fnpIRchvqg",
+      "youtubeSourceUrl": "https://www.youtube.com/@IlPostVideo",
+      "status": "DA_SCANSIONARE"
+    },
+    "1569037986": {
+      "name": "Mirabilia - Il Podcast delle storie straordinarie",
+      "lastAttempt": "2026-12-03T05:16:27.126937+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1775869223": {
+      "name": "I Misteri di Mystère",
+      "lastAttempt": "2026-12-03T05:16:28.590244+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6820397974": {
+      "name": "Ciao, a domani",
+      "lastAttempt": "2026-12-03T05:16:31.594606+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1552865911": {
+      "name": "Il Mezzogiornale",
+      "lastAttempt": "2026-12-03T05:16:36.364800+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1789364267": {
+      "name": "In Fuga - Sulle tracce di Matteo Messina Denaro",
+      "lastAttempt": "2026-12-03T05:17:00.096133+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1580221548": {
+      "name": "Mark Narrations - Reddit Stories",
+      "lastAttempt": "2026-12-03T05:17:00.198266+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "354668519": {
+      "name": "Freakonomics Radio",
+      "lastAttempt": "2026-12-03T05:17:04.669801+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCXjf7anLJA4NqUv8kPFIJWA",
+      "youtubeSourceUrl": "https://www.youtube.com/@Freakonomics",
+      "status": "DA_SCANSIONARE"
+    },
+    "333469871": {
+      "name": "Lives Less Ordinary",
+      "lastAttempt": "2026-12-03T05:17:07.217058+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1589938734": {
+      "name": "Uncanny",
+      "lastAttempt": "2026-12-03T05:17:09.612703+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1648306196": {
+      "name": "Capital Records pt 1",
+      "lastAttempt": "2026-12-03T05:17:12.572574+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1753896976": {
+      "name": "Brutte Storie",
+      "lastAttempt": "2026-12-03T05:17:44.888558+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1464919521": {
+      "name": "Dateline NBC",
+      "lastAttempt": "2026-12-03T05:17:45.206627+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "lastError": "YouTube: ERROR: [youtube:tab] @NBCSelect/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n",
+      "status": "ERRORE"
+    },
+    "1374777077": {
+      "name": "Verbrechen",
+      "lastAttempt": "2026-12-03T05:17:49.682689+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: ",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1684598888": {
+      "name": "Ottocento oscuro",
+      "lastAttempt": "2026-12-03T05:17:51.572322+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 429: Too Many Requests",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1074507850": {
+      "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
+      "lastAttempt": "2026-12-03T05:17:55.097802+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCf9on_LU5ILGiUHQZiT9odA",
+      "youtubeSourceUrl": "https://www.youtube.com/@my_favorite_murder",
+      "status": "DA_SCANSIONARE"
+    },
+    "1825557190": {
+      "name": "Vite Private",
+      "lastAttempt": "2026-12-03T05:17:58.517644+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1564051059": {
+      "name": "Scary Monster - True-crime Podcast",
+      "lastAttempt": "2026-12-03T05:18:01.115234+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCScVaf3JUkzWJpGgBhnqOlA",
+      "youtubeSourceUrl": "https://www.youtube.com/c/ScaryMonsterTrueCrime",
+      "status": "DA_SCANSIONARE"
+    },
+    "1250599915": {
+      "name": "RedHanded",
+      "lastAttempt": "2026-12-03T05:18:04.438558+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC7dovjXDB69lhDjASbAgnwA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC7dovjXDB69lhDjASbAgnwA",
+      "status": "DA_SCANSIONARE"
+    },
+    "1685691481": {
+      "name": "Scamanda",
+      "lastAttempt": "2026-12-03T05:18:06.791645+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1878220033": {
+      "name": "Love Trapped",
+      "lastAttempt": "2026-12-03T05:18:09.865428+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
+      "status": "DA_SCANSIONARE"
+    },
+    "1644661277": {
+      "name": "Aktenzeichen XY… Unvergessene Verbrechen",
+      "lastAttempt": "2026-12-03T05:18:13.895201+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCynSg15i7kLO4egGAQD044w",
+      "youtubeSourceUrl": "https://www.youtube.com/@ZDFTrueCrime",
+      "status": "DA_SCANSIONARE"
+    },
+    "1608813794": {
+      "name": "MrBallen Podcast: Strange, Dark & Mysterious Stories",
+      "lastAttempt": "2026-12-03T05:18:17.969787+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCtPrkXdtCM5DACLufB9jbsA",
+      "youtubeSourceUrl": "https://www.youtube.com/c/MrBallen",
+      "status": "DA_SCANSIONARE"
+    },
+    "1616628119": {
+      "name": "OP - Omicidio Pecorelli",
+      "lastAttempt": "2026-12-03T05:18:19.701539+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     }
   },
