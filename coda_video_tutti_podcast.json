@@ -144041,6 +144041,1486 @@
       },
       "sourceGeneratedAt": "2026-12-03T05:18:22.830373+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642378533",
+      "score": 108,
+      "record": {
+        "podcast": "Imparare a fare trading da zero - Trading, investimenti e mercati finanziari",
+        "episode": "EP 08: Differenze tra SCALPING e INTRADAY e SWING trading | Imparare a fare trading da zero",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iKgMEZValAc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scalping o intraday? (Scegli con cura) | Corso Base di Trading online (Ep. 8)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1726376026",
+        "youtubeChannelId": "UCK0AR2d2xICFO4pELpCTufw",
+        "youtubeDurationSeconds": 679
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802684582",
+      "score": 103,
+      "record": {
+        "podcast": "Fuori Brief",
+        "episode": "Il SEGRETO delle TREND PREDICTION | MARY MARKETING GIRLIE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3qeAoM23CUc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The SECRET to TREND PREDICTION | MARY MARKETING GIRLIE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1691058079",
+        "youtubeChannelId": "UCIaySTo6o2We9g1blMehJ3g",
+        "youtubeDurationSeconds": 3607
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785963811",
+      "score": 104,
+      "record": {
+        "podcast": "The Best One Yet",
+        "episode": "👾 “Reddit vs AI” — REPLAY: Our Interview with Reddit CEO Steve Huffman",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QKzUokqicZY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "REPLAY: Interview with Steve Huffman, Reddit co-founder/CEO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1386234384",
+        "youtubeChannelId": "UCly3md3CbnTFJP83lVUEcjw",
+        "youtubeDurationSeconds": 4054
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779045758",
+      "score": 99,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "234: I tool che uso oggi nel mio business - Aggiornamento 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HKXP09atOOg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I tool che uso ogni giorno nel mio business (aggiornamento 2026)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1565
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733087823",
+      "score": 104,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "208: Quarto trimestre: 4 strategie per aumentare il fatturato e incrementare le entrate prima della fine dell’anno",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JPWzPukQwvg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "208: Quarto trimestre: 4 strategie per aumentare il fatturato e incrementare le entrate prima del...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1324
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700064109",
+      "score": 104,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "182: ChatGPT e manifestazione: Come l'intelligenza artificiale può aiutarti a realizzare i tuoi obiettivi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Hu5802jbka0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "182: ChatGPT e manifestazione: Come l'intelligenza artificiale può aiutarti a realizzare i tuoi o...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1551
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642870783",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "148: Come si fa a mettere da parte a fine mese | Gestione dei soldi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XlsvZ4nC7Aw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come si fa a mettere da parte a fine mese | Gestione dei soldi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 664
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000635764945",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "144: Perché ti serve un journal di manifestazione",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pdaN8piXnYo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché ti serve un journal di manifestazione",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1563
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631819651",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "135: Il mio primo retreat: ti racconto tutto quello che vuoi sapere",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ksg-Ps8tkOI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il mio primo retreat: ti racconto tutto quello che vuoi sapere",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1402
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000624001564",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "130: 4 anni di Mettiti comoda: rispondo ad alcune domande + un annuncio speciale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QT90m0UhSkQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "4 anni di \"Mettiti comoda\": rispondo ad alcune domande + un annuncio speciale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1485
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622478958",
+      "score": 99,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "129: Una pratica semplice per vendere di più",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JKQq6mdeS0w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mindset per imprenditrici | Una pratica semplice per vendere di più",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 636
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617928544",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "126: Come ridurre le spese fisse nel tuo business senza rinunciare a strumenti professionali",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MzbgZ8JmFGo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come ridurre le spese fisse nel tuo business senza rinunciare a strumenti professionali",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1106
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000614421906",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "122: Perfezionismo e sindrome dell’impostore sono parenti?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=W30UlLwzdpU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perfezionismo e sindrome dell’impostore sono parenti?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 653
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000612585035",
+      "score": 104,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "120: Fare marketing che funziona senza sentirti invadente? Si può fare!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Uue46FizlOs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il marketing che funziona senza essere invadente: scopri come",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 623
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606545099",
+      "score": 102,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "115: Ha senso investire nella propria newsletter nel 2023?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hCZ63XLFxNs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AVERE UN BUSINESS ONLINE | Ha ancora senso investire nella propria newsletter nel 2023?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1142
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000605502699",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "114: Anche il journaling è una forma di self-care - Ti presento una novità fighissima!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=flRYXU7BoCY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anche il journaling è una forma di self-care - Ti presento una novità fighissima!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 1096
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601217641",
+      "score": 103,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "110: Come si fa a cambiare il proprio mindset nei confronti del denaro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t9_I73YqQrw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Minset per imprenditrici | Come si fa a cambiare il proprio mindset nei confronti del denaro",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 658
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000584889932",
+      "score": 104,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "99: Mindset per imprenditrici | Guarda alla concorrenza in modo nuovo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=By4XPLPzLcM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MINDSET | Guarda alla concorrenza in modo nuovo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 653
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000569860331",
+      "score": 102,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "90: [IL MEGLIO DI METTITI COMODA] Piccole magie nel portafoglio per attirare la prosperità",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jSv2_BCkFAg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DENARO | Piccole magie nel portafoglio per attirare la prosperità",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 977
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000567459698",
+      "score": 103,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "87: Come smettere di procrastinare e di buttare via il proprio tempo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8xrCxxx3sA0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ORGANIZZAZIONE E PRODUTTIVITÀ | Come smettere di procrastinare e di buttare via il proprio tempo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 979
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000537073568",
+      "score": 104,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "59: Gestire una membership: rispondo a tutte le tue domande",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aYy2-Kb3WbY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MEMBERSHIP | Gestire una membership: rispondo alle tue domande",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 2048
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000535498961",
+      "score": 106,
+      "record": {
+        "podcast": "Mettiti comoda che parliamo di soldi",
+        "episode": "58: Gestire una membership: cosa ho imparato in questi 2 anni",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xv02f8jm97Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MEMBERSHIP | Gestire una membership: cosa ho imparato in questi 2 anni",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1475494997",
+        "youtubeChannelId": "UCoQbr9G_lUzP0GiFMpiU52Q",
+        "youtubeDurationSeconds": 987
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776727803",
+      "score": 100,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "John Kim - How to Raise a Few Billion Dollars",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zHvY9wzhjpA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Raise a Few Billion Dollars",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 3094
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768706800",
+      "score": 102,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Gavin Baker - Watts and Wafers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Mmj_G9RlW-I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Watts, Wafers, and the Future of AI Infra | Gavin Baker",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 4931
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763216172",
+      "score": 101,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Dylan Patel - The Infinite Demand for Tokens, Claude Mythos, and Supply Constraints",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LF3aUIM57uw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Supply and Demand of AI Tokens | Dylan Patel Interview",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 2734
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762546379",
+      "score": 101,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Alex Karnal - The Trillion-Dollar Health Revolution",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QVSP8bGm2KQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GLP-1s, Peptides, and The Trillion-Dollar Health Revolution",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 5897
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729311690",
+      "score": 104,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Dylan Patel - Inside the Trillion-Dollar AI Buildout",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kAIVualeQjM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside the Trillion-Dollar AI Buildout | Dylan Patel Interview",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 7342
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717306659",
+      "score": 100,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Alan Waxman - Building Sixth Street",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zPFor81KJx0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Investment Firm That Can 'Do Anything' | Sixth Street CEO Alan Waxman",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 4953
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716294219",
+      "score": 101,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Caryn Seidman-Becker: Rebuilding CLEAR",
+        "youtubeUrl": "https://www.youtube.com/watch?v=azX3WShmqKs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Clear's Turnaround from Bankruptcy to IPO with CEO Caryn Seidman Becker",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 5486
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712224752",
+      "score": 106,
+      "record": {
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "episode": "Bill Gurley - The Gift and The Curse of Staying Private",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o3rrGzTDH4k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Gift and The Curse of Staying Private with Bill Gurley",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1154105909",
+        "youtubeChannelId": "UCpQBb0fToph3jrDulwz1iUQ",
+        "youtubeDurationSeconds": 5199
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000795287190",
+      "score": 101,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Der geheime Investor bei Revolut, Isar Aerospace & mehr: Felix Haas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=n1hk6YkZRd4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secret Investor behind Revolut, Isar Aerospace & more: Felix Haas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 5925
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773615794",
+      "score": 101,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Er bewegte 1000 Milliarden: Goldman Sachs Partner & Ex Deutsche Bank Chef Paul Achleitner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MO56LQEeem0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "He Moved 1 Trillion: Goldman Sachs Partner & Former Deutsche Bank Chairman Paul Achleitner",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 6962
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749273813",
+      "score": 103,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Die Abgründe der Epstein Files, Claude & OpenClaw KI Revolution & Bitcoin Crash",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F0K1qtFsiHA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The depths of the Epstein Files, Claude & OpenClaw AI Revolution & Bitcoin Crash",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 3427
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712037912",
+      "score": 112,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Von Delivery Hero zu Luxus Garagen für Bugatti - Nikita Fahrenholz’ unglaubliche Gründerstory! #13",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HmumR30SdVU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Er baut Garagen für Supersportwägen! Die unglaubliche Gründerstory von Nikita Fahrenholz #13",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 4158
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710805329",
+      "score": 110,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Eric Demuth & Christian Wolf: Wie sie mit Druck, Vergleich & inneren Zweifeln umgehen! #12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z1x9w1XDqg0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eric Demuth & Christian Wolf: How they deal with pressure, comparison & inner doubts! #12",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 3861
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706297872",
+      "score": 108,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "ChatGPT, Agents & Automatisierung: AI Experte gibt Einblicke hinter den Hype! | #8",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4UEu7L61sS8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ChatGPT, Agents & Automation: AI Expert Gives Insights Behind the Hype! #8",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 3559
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703407980",
+      "score": 106,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Vom Einzelhandel zum Milliardenunternehmen! #5",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RUcM1q-ewRM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sven Voth: Vom Einzelhandel zum Milliardenunternehmen! #5",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 6020
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702435986",
+      "score": 110,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Christian Wolf zeigt: So baust du Social Media von 0 auf! | #4",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hHiqCBaO0AE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Christian Wolf shows: How to build your social media from scratch! | #4",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 3044
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700539368",
+      "score": 108,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "Bitpanda & More Nutrition Gründer: So würden wir heute gründen! #2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q7u5-f3xul8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bitpanda & More Nutrition founders: This is how we would start a business today! #2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 3436
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699445004",
+      "score": 112,
+      "record": {
+        "podcast": "Christian Wolf & Eric Demuth",
+        "episode": "#1 Von Start-Ups zu Milliarden Bewertungen: Eric Demuth & Christian Wolf ganz persönlich | Beyond Business Cast",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vZWqapFMfFc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#1 - From Start-ups to Billion-Dollar Valuations: Eric Demuth & Christian Wolf in a Personal Light",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1801209563",
+        "youtubeChannelId": "UCuVK1hlH2t52_I1AR75ZEeQ",
+        "youtubeDurationSeconds": 3246
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797832430",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Twice Married, To Each Other",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Kn2S6rS8oKA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Twice Married, To Each Other | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3117
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790025180",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Good Relationships Need Better Fights",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zLsWpE8qicM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Good Relationships Need Better Fights with Priya Parker | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3209
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775964805",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Is Using ChatGPT Hurting My Relationship?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iCKgeAqukLk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is Using ChatGPT Hurting My Relationship? | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3042
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772416029",
+      "score": 102,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "20 Years Later, Esther Revisits Mating in Captivity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nvWh-APvw8M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "20 Years Later, Esther Perel Revisits Mating in Captivity I Where Should We Begin?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2343
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764154529",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "My Parents Got Divorced, So Why Am I Still in the Middle?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=S_GGHuhlbG4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Parents Got Divorced, So Why Am I Still in the Middle? Where Should We Begin? With Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3266
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000759059893",
+      "score": 101,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Should I Have Another Baby?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SfpgVBBACc8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Should I Have Another Baby? | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2535
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755110749",
+      "score": 101,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "My AI Loves Me Better Than Anyone Ever Could",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VVcxfLFqe8I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My AI Loves Me Better Than Anyone Ever Could I Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3600
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744829166",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "I Told My Friend I Was in Love with Her, Then She Told Everyone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mOyaJwRslV4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Told My Friend I Was in Love with Her. She Told Everyone. Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2734
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731985434",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "I Accidentally Dated An OnlyFans Star",
+        "youtubeUrl": "https://www.youtube.com/watch?v=855I3mni8Bc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Accidentally Dated An OnlyFans Star: Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2755
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723615630",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "A Secret I Can't Even Tell My Therapist",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZgtC_lbGY6U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Secret I Can't Even Tell My Therapist Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2636
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715302094",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Can Our College Friendship Survive Adulthood?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RYby0qfExf8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can Our College Friendship Survive Adulthood? | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3509
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712444990",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Never Been In a Long Term Relationship, Scared I Don't Know How To Do This",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MSOGYgbEMtQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Never Been in a Long-Term Relationship & I Don't Know How: Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2575
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710875962",
+      "score": 101,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "First He Loved Bombed Me And Then It Was Over",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x9k4v2kFT1Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "First He Loved Bombed Me And Then It Was Over | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2975
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704745968",
+      "score": 99,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Stuck Between My Daughter and My Husband",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8gmNwXgqO7o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stuck Between My Daughter and My Husband: Family Conflict. Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2529
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700126445",
+      "score": 99,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "You are Vocal on the Criticism But Silent on the Compliments",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZlQyyBOf-PA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vocal Criticism & Silent Compliments: Family Dynamics | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3458
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699182398",
+      "score": 101,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Esther Perel Invites Us to Imagine Our Preferred Future",
+        "youtubeUrl": "https://www.youtube.com/watch?v=f00SAM_GAL4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Esther Perel Invites Us to Imagine Our Preferred Future: Where Should We Begin? Live from SXSW 2025",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 3206
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000695897399",
+      "score": 99,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "No Longer Daddy's Little Girl",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LbiuT7jdMoU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "No Longer Daddy's Little Girl: Family Cutoffs & Conflict | Where Should We Begin? with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2468
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000692278969",
+      "score": 100,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "I Can Break up with Him But I'm Still Stuck With Myself",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BsY7ZbPWE-0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Can Break up with Him but I'm Still Stuck With Myself - Where Should We Begin with Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 1997
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676991775",
+      "score": 102,
+      "record": {
+        "podcast": "Where Should We Begin? with Esther Perel",
+        "episode": "Say More - Esther Perel on Fantasy with Gillian Anderson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=35rucdsK5zY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Say More - Esther Perel on fantasy with Gillian Anderson | Where Should We Begin? With Esther Perel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1237931798",
+        "youtubeChannelId": "UC4eN7PS9mi8__4EYxy6VpFw",
+        "youtubeDurationSeconds": 2793
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801720553",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Il nostro Spettacolo Maledetto a Teatro! In giro per l'Italia con gli Oggetti Maledetti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4R0PuCDe1tw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Il nostro Spettacolo Maledetto a Teatro! In giro per l'Italia con gli Oggetti Maledetti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3733
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790830831",
+      "score": 103,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Abbiamo pensato di mollare tutto!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=R1b-T4EWv78",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Abbiamo pensato di mollare tutto!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 2996
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789334326",
+      "score": 103,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Quello che non abbiamo mai pubblicato ... ci hanno minacciato!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BGj-9JHDGTY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Quello che non abbiamo mai pubblicato ... ci hanno minacciato!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3285
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785298117",
+      "score": 103,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Mi sono fidanzato con Fantasma! Come è possibile ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BICRQxuwueA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Mi sono fidanzato con Fantasma! Come è possibile ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 2310
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777423163",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Ho usato il mio SANGUE per farlo innamorare... e ha funzionato!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RMT_oBw4284",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Ho usato il mio SANGUE per farlo innamorare... e ha funzionato!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 2638
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776464059",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Il mio anello di fidanzamento è maledetto: apparteneva a una strega! AIUTATEMI!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UwLmdNCiJow",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Il mio anello di fidanzamento è maledetto: apparteneva a una strega! AIUTATEMI!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3004
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775519485",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "La mia migliore amica è stata posseduta durante un pigiama party!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UvpXV8Uz77c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - La mia migliore amica è stata posseduta durante un pigiama party!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 2948
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773603396",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Ci siamo lasciati per un fantasma! ASSURDO !!!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JRZNgOHm6PY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Ci siamo lasciati per un fantasma! ASSURDO !!!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 2639
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771544202",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "ATTACCATO DA UN DEMONE : Intervista shock a Francesco del PIT!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qwW-FEDgSBU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - ATTACCATO DA UN DEMONE : Intervista shock a Francesco!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3739
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771199785",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Questo medium ti lascerà senza parole! Ascolta ...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MkVe-Lxw4nw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Questo medium ti lascerà senza parole! Ascolta ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3882
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771199254",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Adesso parlo io! Adam Kadmon : ecco la puntata mai andata in onda su Radio 105!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F8qQpfpF2p8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Adesso parlo io! Adam Kadmon : ecco la puntata mai andata in onda su Radio 105!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 4033
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768581432",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "NON ENTRARE NELLO SKINWALKER RANCH!!! Uno dei luoghi più spaventosi D'America",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7nZq2UP9OW8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - NON ENTRARE NELLO SKINWALKER RANCH!!! Uno dei luoghi più spaventosi D'America",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3666
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768580963",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Il Poltergeist di Enfield ! Nella casa che terrorizzò i coniugi Warren!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zndnK_tbqH0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Il Poltergeist di Enfield ! Nella casa che terrorizzò i coniugi Warren!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3452
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763676231",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Questa casa è piena di corpi! Il Mattatoio delle Anime!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m5Y3Wk4NDHY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV - Questa casa è piena di corpi! Il Mattatoio delle Anime!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3874
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763665752",
+      "score": 106,
+      "record": {
+        "podcast": "Sottosopra",
+        "episode": "Quando l'esorcismo non basta! Il demone di Anneliese Michel!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ux4uJOGByMI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ADV  - Quando l'esorcismo non basta! Il demone di Anneliese Michel!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-04T06:08:48.649358+00:00",
+        "appleCollectionId": "1799350913",
+        "youtubeChannelId": "UCk4GMBgnRCoW8z-WoL0W02Q",
+        "youtubeDurationSeconds": 3783
+      },
+      "sourceGeneratedAt": "2026-12-04T06:08:48.341911+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
