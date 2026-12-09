@@ -168461,6 +168461,2866 @@
       },
       "sourceGeneratedAt": "2026-12-08T16:56:44.420262+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797039056",
+      "score": 100,
+      "record": {
+        "podcast": "The Proof with Simon Hill",
+        "episode": "The Keto Study That Wasn't About Keto | Dr Nicola Guess",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kZzRMnpq5Is",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "It Wasn’t the Ketones: What Really Cut Liver Fat in the New Keto Study | Nicola Guess",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1367773989",
+        "youtubeChannelId": "UChRSPNKMRhZxBmbivC8L_FA",
+        "youtubeDurationSeconds": 3079
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769976626",
+      "score": 101,
+      "record": {
+        "podcast": "The Proof with Simon Hill",
+        "episode": "Has Optimisation Culture Gone Too Far? | Sarah Ann Macklin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0PzThbOgbUY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Has Optimization Culture Gone Too Far? Nutritionist Sarah Ann Macklin Says Yes | Sarah Ann Macklin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1367773989",
+        "youtubeChannelId": "UChRSPNKMRhZxBmbivC8L_FA",
+        "youtubeDurationSeconds": 4273
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755531838",
+      "score": 100,
+      "record": {
+        "podcast": "The Proof with Simon Hill",
+        "episode": "The dietary guidelines great debate | Dr Christoper Gardner and Dr Ty Beal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X63SYOT1uC0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The US Dietary Guidelines Debate: Science, Politics & Ultra-Processed Foods | Gardner & Beal",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1367773989",
+        "youtubeChannelId": "UChRSPNKMRhZxBmbivC8L_FA",
+        "youtubeDurationSeconds": 10357
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750979411",
+      "score": 101,
+      "record": {
+        "podcast": "The Proof with Simon Hill",
+        "episode": "Building muscle for longevity | Dr Brad Schoenfeld and Alan Aragon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YQagUsX6mcU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Muscle, Aging & Longevity: What the Science Actually Says | Brad Schoenfeld & Alan Aragon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1367773989",
+        "youtubeChannelId": "UChRSPNKMRhZxBmbivC8L_FA",
+        "youtubeDurationSeconds": 12610
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749058242",
+      "score": 99,
+      "record": {
+        "podcast": "The Proof with Simon Hill",
+        "episode": "Reversing atherosclerosis with diet | Simon Hill, Msc",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JjkgEF0PhnU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can You Reverse Atherosclerosis With Diet | What 6 Major Clinical Trials Reveal | Simon Hill",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1367773989",
+        "youtubeChannelId": "UChRSPNKMRhZxBmbivC8L_FA",
+        "youtubeDurationSeconds": 3286
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806573088",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "191. How to Create a Life That Feels Amazing | The 5 \"Ingredients\" You Need to Find Your Rhythm",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F3c5pSCM17o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Create a Life That Feels Amazing | The 5 \"Ingredients\" You Need to Find Your Rhythm",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2791
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805232872",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "190. How I Stay Disciplined When I Don't Feel Like It | 4 Ways To Become a More Disciplined Person",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tV3Uqqgox0E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Stay Disciplined When I Don't Feel Like It | 4 Ways To Become a More Disciplined Person",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2454
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803962082",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "189. My Gentle Winter Arc Era | Building Habits Across Your Mind, Body, Environment & Community",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8qWw-ya74gk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Gentle Winter Arc Era | Building Habits Across Your Mind, Body, Environment & Community",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2187
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802672007",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "188. How I’m Rethinking Where My Food Comes From | 6 Lessons From My Week in Ireland",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q8XUTgh11QM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I’m Rethinking Where My Food Comes From | 6 Lessons From My Week in Ireland",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3805
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801187957",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "187. How I Built a Life of Autonomy | The Real Pros & Cons of Self-Employment after 5 Years",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GE0qFroBQF4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Built a Life of Autonomy | The Real Pros & Cons of Self-Employment after 5 Years",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2962
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799784433",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "186. How To Stop Feeling Behind in Your Late 20s | Q&A on Money, Career & Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vp2fNv2plWA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Stop Feeling Behind in Your Late 20s | Q&A on Money, Career & Life",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3172
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797415159",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "184. The 4 Lifestyle Changes I Made This Year That Have Helped Me Feel My Best",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JBEbTtzVFGc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The 4 Lifestyle Changes I Made This Year That Have Helped Me Feel My Best",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3055
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796280232",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "183. How I Developed Healthy Phone Habits | Heal Your Social Media Addiction & Take Your Life Back",
+        "youtubeUrl": "https://www.youtube.com/watch?v=maALXMGN_fk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Developed Healthy Phone Habits | Heal Your Social Media Addiction & Take Your Life Back",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3496
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793627393",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "182. How to Structure the Perfect Fall Weekend | Intentional & Anti-Seasonal Overconsumption",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NVeGePaudV0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Structure the Perfect Fall Weekend | Intentional & Anti-Seasonal Overconsumption",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2720
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792352813",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "181. Micro Habits That Actually Work | 10 Tiny Changes That Made A Huge Difference",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GxUSEBYWKvQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Micro Habits That Actually Work | 10 Tiny Changes That Made A Huge Difference",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2118
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791255774",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "180. 6 Life-Changing Nonfiction Books | Habits, Focus, Money & More",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ne36piQQBsw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "6 Life-Changing Nonfiction Books | Habits, Focus, Money & More",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3268
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788645035",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "178. Your Morning Starts The Night Before | My 2026 Full Nighttime Routine as an Early Riser",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PcbYQ7hTrrY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Your Morning Starts The Night Before | My 2026 Full Nighttime Routine as an Early Riser",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2252
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787380554",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "177. How To Actually \"Adult\" | Master These 4 Life Skills You Weren't Taught in School",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pSWcnCNNP54",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Actually \"Adult\" | Master These 4 Life Skills You Weren't Taught in School",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3457
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785980240",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "176. 15 Things I Stopped Caring About in My 30s & Why I'm So Much Happier Now",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DlurqHFMya8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "15 Things I Stopped Caring About in My 30s & Why I'm So Much Happier Now",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2620
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784269339",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "175. How to Be More Confident Spending Time Alone | 5 Things That Changed How I Think About Loneliness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jSORRO2r-4w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Be More Confident Spending Time Alone | 5 Things That Changed How I Think About Loneliness",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2898
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780021174",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "173. The “Type A” Systems That Make My Life Run Smoothly | How I Stay EXTREMELY Organized",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F5GneZbvbrc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The “Type A” Systems That Make My Life Run Smoothly | How I Stay EXTREMELY Organized",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2209
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778869178",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "172. Your Job Is Not Your Identity: How to Separate Who You Are From What You Do",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gDqWkytF77o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Your Job Is Not Your Identity: How to Separate Who You Are From What You Do",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2650
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777853385",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "171. Why Your Life Feels Harder Than It Needs To | How to Remove Daily Friction and Live on ~Easy Mode~",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sUe55eBa0EA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Your Life Feels Harder Than It Needs To | How to Remove Daily Friction and Live on ~Easy Mode~",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2177
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776885553",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "170. How to Become a High-Performer in Your Own Life | Habits That Make Me Successful & What I'm Changing",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O_PuC6TeG68",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Become a High-Performer in Your Own Life | Habits That Make Me Successful & What I'm Changing",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2966
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775940262",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "169. 30 Life Lessons I Wish I Knew Sooner | Big Sister Chat on My 31st Birthday!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5GhonC9IMF4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "30 Life Lessons I Wish I Knew Sooner | Big Sister Chat on My 31st Birthday!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 3409
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774980655",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "168. Why You Can't Focus and the Framework to Actually Fix It (A Complete Guide to Deep Work)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z49IReLo4AU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why You Can't Focus and the Framework to Actually Fix It (A Complete Guide to Deep Work)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2155
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774035639",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "167. How To Evaluate a Purchase or Brand: The Questions You Should Be Asking Before You Buy Anything",
+        "youtubeUrl": "https://www.youtube.com/watch?v=J4nk7CF2kf8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Evaluate a Purchase or Brand: The Questions You Should Be Asking Before You Buy Anything",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2710
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773096064",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "166. The Cleaning System That Keeps My Apartment Spotless in 24/7 Without Constant Resets",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UTAW61va4Kc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Cleaning System That Keeps My Apartment Spotless in 24/7 Without Constant Resets",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2395
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772004641",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "165. The Anatomy of a Restful Weekend | How to Cure the Sunday Scaries and Design a Better Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QRUYl4yOb38",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Anatomy of a Restful Weekend | How to Cure the Sunday Scaries and Design a Better Weekend",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2214
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769799086",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "163. How to Figure Out What You *Actually* Want From Your Life and Stop Living for the Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tkDgr3aS1U0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Figure Out What You *Actually* Want From Your Life and Stop Living for the Weekend",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2403
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768714233",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "162. You're Not Lazy! 7 Reasons You Feel Behind Even When Nothing is Wrong (& How to Fix It)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SYNUI1q8Vu0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "You're Not Lazy! 7 Reasons You Feel Behind Even When Nothing is Wrong (& How to Fix It)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2848
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751362712",
+      "score": 103,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "150. How to Take Control of Your Time: The Systems I Use to Actually Get Things Done (productivity and time management tips)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tllWGaCPy4M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "150. How to Take Control of Your Time: The Systems I Use to Actually Get Things Done",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2445
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741662117",
+      "score": 105,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "140. Why I Stopped Using Fitness Trackers and Switched to the Oura Ring | How I Improved My Sleep, Stress, & Routines",
+        "youtubeUrl": "https://www.youtube.com/watch?v=epFtBNTTZq4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "140. Why I Stopped Using Fitness Trackers and Switched to the Oura Ring | Sleep, Stress, & Routines",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2244
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000693957251",
+      "score": 104,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "97. Systems to Improve Your Time Management and be More Productive | How I Balance Everything in Business and Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aJKRD1WGdfc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "97. Systems to Improve Your Time Management and be More Productive | How I Balance Everything",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2860
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000675900203",
+      "score": 103,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "83. The Top 5 Best Financial Decisions I’ve Made in my 20s",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2_DN0fumlQ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The 5 Best Financial Decisions I Made in My 20s",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 1031
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000665252030",
+      "score": 99,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "71. 5 Tips to Navigate a Looming Recession",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pAUSYfqr3m4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Navigate a (Looming) Recession with Confidence",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 884
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653448045",
+      "score": 106,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "55. How I Am Upgrading and Elevating my Life in my Late 20s",
+        "youtubeUrl": "https://www.youtube.com/watch?v=G0_cHHOsUYw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Am Upgrading and Elevating my Life in my Late 20s",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 2457
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000605336411",
+      "score": 100,
+      "record": {
+        "podcast": "Don't Depend On Daddy",
+        "episode": "8. Spring Clean Your Finances!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bEhCsapcVv0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Spring Clean Your Finances: Fix Your Budget, Systems, and Goals Before Summer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1473703898",
+        "youtubeChannelId": "UCk4LyxBy_LLhpgHL2ZyijzA",
+        "youtubeDurationSeconds": 812
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802257607",
+      "score": 103,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "The Hybrid Test: la gara nella gara. Una prima volta in Italia ai Winter Games 2027",
+        "youtubeUrl": "https://www.youtube.com/watch?v=grAcj0r0P4I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hybrid Test: la gara nella gara ai Winter Games 2027!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2410
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777531317",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "Nutrizione: “Come seguirò tre atleti ai CrossFit Games 2026”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bWwNLEHBWnM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nutrizione: \"Come seguirò 3 atleti ai CrossFit® Games 2026\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2561
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774994253",
+      "score": 102,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "L’incubo della Semifinals LatAm Master vissuto e raccontato da Antonio Bruno",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CzbXpoBPykg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Antonio Bruno: che incubo ai LATAM Master!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2818
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674999494",
+      "score": 102,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "83# Il successo di Hyrox descritto dalla numero 1 italiana Camilla Massa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ng3qkMUFdYI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il successo di Hyrox spiegato dalla n°1 italiana Camilla Massa",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2158
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000658164512",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "77#Lorenzo Pitruzzello: é lui il futuro del CrossFit® italiano?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KwVHscYe2Vo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lorenzo Pitruzzello: é lui il futuro del CrossFit® italiano?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1577
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000599331923",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#53 Ecco il segreto degli atleti di CrossFit® US! Emanuele Biviano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gQfw5-Bp1I8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#53 I segreti degli atleti di CrossFit® US con Emanuele Biviano",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2053
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000593454906",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#50 Campionato Italiano Sthenathlon al via: approfondiamo con Marina Novelli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jXY8_R8maJA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#50 Campionato Sthenathlon al via: approfondiamo con Marina Novelli",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1234
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000592363652",
+      "score": 108,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#49 Ho creato la mia azienda a 22 anni. Intervista al CEO di BLOR",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sU4uAS4X_Ss",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#49 Blor: ho creato la mia azienda a 22 anni",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2637
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000588818048",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#48 Da “allenamento funzionale” a “sport” adatto anche ai bambini con A. Barbotti e G. Formichella",
+        "youtubeUrl": "https://www.youtube.com/watch?v=73LVqWEwvJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#48 Da allenamento funzionale a sport adatto ai bambini con Andrea Barbotti e Guglielmo Formichella",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1890
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000586952519",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#46 Tre mesi a Miami nel Box di Noah Ohlsen: Emanuele Biviano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ncp88e7XTFU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#46 Emanuele Biviano - Tre mesi a Miami nel box di Noah Ohlsen",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1792
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000580815133",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#42 Come abbiamo portato Rich Froning in Italia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ElmpWVSpldc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#42 Francesco Giardina: come abbiamo portato Froning in Italia",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2826
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000576920237",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#40 Il Judging dei CrossFit® Games 2022 con Luca Morassutto – Commenti e retroscena",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q0RzvjeH72E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#40 Il Judging dei CrossFit® Games 2022 - Commenti e retroscena",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 3835
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000575618895",
+      "score": 110,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#39 Southern Warriors 22 – Follow up con Giuseppe Di Carlo. Possibili novità in vista?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OoJIIni8MRk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#39 Follow up Southern Warriors: conclusa l'edizione 2022.Cambiamenti in vista nel 2023?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1964
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000567806240",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#35 Elisa Fuliano ai CrossFit® Games: sorpresa o conferma? L’intervista!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tNvz_KRFlaI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#35 VideoPodcast - Elisa Fuliano ai CrossFit® Games: Sorpresa o Conferma? L'intervista!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2075
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000567364073",
+      "score": 110,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#34 Essere Atleti di CrossFit® con le classi o con un programmazione a parte: parliamone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aZ5wDlGM7OY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#34 VideoPodcast - Essere Atleti di CrossFit® con le classi o con un programmazione a parte",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2152
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000566777797",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#33 – Tutto sui Southern Warriors 2022 con Giuseppe Di Carlo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bF67-9D4ieg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#33 VideoPodcast - Tutto sui Southern Warriors 2022 con Giuseppe Di Carlo",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2121
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000553989068",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#26 Video Podcast con Chiara Salandra – i suoi consigli per il 22.3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4de_Vk81w8c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#26 VideoPodcast - Analisi del 22.3 con Chiara Salandra",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1320
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000553073934",
+      "score": 108,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#25 Video Podcast con Antea Longo – Analisi wod 22.2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5CwFSeOTJVU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#25 VideoPodcast - Analisi del 22.2 con Antea Longo - #roadto22.3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1915
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000552723423",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#24 VideoPodcast – Analisi 22.1 con Giulio Silvino – 4xGames Athlete",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0lRf22wjjIk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#24 VideoPodcast - Analisi del 22.1 con Giulio Silvino 4x Games Athlete",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1556
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000552299576",
+      "score": 110,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#23 Video Podcast CrossFit® Adaptive – “Noi non scaliamo ma adattiamo”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lmiEEKde1ls",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#23 VideoPodcast - CrossFit® Adaptive - Noi non scaliamo ma adattiamo!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 2140
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324575",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "18# Analisi WOD Fall Series – Roberto Allievi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FPq1IYlu6K8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Analisi dei WOD Fall Series 2021 - Roberto Allievi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1780
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324656",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "17# Analisi WOD Fall Series – Giulio Perpetuo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ixu5nPg0hGM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Analisi dei WOD Fall Series 2021 - Giulio Perpetuo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1755
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324577",
+      "score": 110,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#12 Video Podacast – Alessandra Calzolaio adaptive crossfitter",
+        "youtubeUrl": "https://www.youtube.com/watch?v=49vOJkSVDm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#12 Video Podcast - Alessandra Calzolaio adaptive crossfitter",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 3288
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324802",
+      "score": 110,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#9 Video Podcast – CrossFit Egadi: dove lo trovi un box così?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LpT30eeP1kw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#9 Video Podcast - CF Egadi: dove lo trovi un box così?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 1611
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324828",
+      "score": 104,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#6 Video Podcast – Roberta vince la malattia grazie anche allo sport",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SZZRdUPl5JA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#6 Video Podcast -Roberta Mirata: #cancersurvivor",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 4405
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324658",
+      "score": 108,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#5 Video Podcast – dalla danza al Weightlifintg passando dal CrossFit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v9ej5ycbBdQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#5 Dalla danza al Weightlifting passando per il CrossFit!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 3614
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548324827",
+      "score": 104,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#3 Video Podcast – da 160 a 81kg: si può fare",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z7NHDf9wQJk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#3 Video Podcast - da 160kg a 81kg: si può fare!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 3980
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000549684012",
+      "score": 112,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#2 Video Podcast – Nicola Bonura: positività al Covid e ripresa degli allenamenti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GoCYSsQyVw4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#2 Video Podcast - Nicola Bonura: gestione positività Covid e ripresa degli allenamenti.",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 4636
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000549684068",
+      "score": 106,
+      "record": {
+        "podcast": "Dummies at the Box - Talking with Friends",
+        "episode": "#1 Podcast – Jacqueline e CrossFit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WE7muU4edEQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#1 Video Podcast - Jacqueline: emozioni e CrossFit",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1605932104",
+        "youtubeChannelId": "UCO_71wpWMjpffK5_mQttvzw",
+        "youtubeDurationSeconds": 3195
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800259737",
+      "score": 106,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "Why Everyone Got HYROX Hamburg Wrong | HFR #51",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cQ8ozaPcgm4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sean Noble and Joanna Wietrzyk Win HYROX Hamburg | HFR #51",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 2464
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793646072",
+      "score": 106,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "Jon Wynn: Addiction, Sobriety and Finding Purpose in HYROX #47",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wcsut2aJUMA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Australian Special Forces to the HYROX Elite 15 | Jon Wynn #47",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 2926
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791303043",
+      "score": 110,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "Why Jack Driscoll Left Firefighting to Chase the HYROX Elite 15 | HFR #45",
+        "youtubeUrl": "https://www.youtube.com/watch?v=od6WNgZ7enk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can Jack Driscoll Reach the HYROX Elite 15 in Hong Kong? | HFR #45",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 2540
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788887684",
+      "score": 110,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "Chris Bayens, The HYROX Coach \"Collecting Elite 15 Athletes Like Infinity Stones\" | Hybrid Fitness Report #43",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fm0fTdN5-Qs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chris Bayens on the Training Mistakes Holding HYROX Athletes Back #43",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 3888
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784611720",
+      "score": 112,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "Louis Osselaer: “I’m Going to Win in Hong Kong” Ep.40",
+        "youtubeUrl": "https://www.youtube.com/watch?v=payR91ekVGs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Louis Osselaer: “I’m Going to Win in Hong Kong” | HFR #40",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 3796
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783340176",
+      "score": 101,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "39: Ryan Douglas, Hyrox AG World Champion on Worlds, training, off-season and targets",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LLyFSxNnmLw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ryan Douglas: HYROX World Champion Chasing the Elite 15 | HFR",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 2935
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779912308",
+      "score": 101,
+      "record": {
+        "podcast": "Hybrid Fitness Report",
+        "episode": "38: Hyrox Istanbul & Chengdu; Nike hybrid shoes; deload weeks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mPIyPONKN3k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HYROX Chengdu and Istanbul, and new shoes | Hybrid Fitness Report",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1832500331",
+        "youtubeChannelId": "UC16S8UIW13nx7pVPD9PbCFw",
+        "youtubeDurationSeconds": 1785
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064109",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Realitätscheck: Das Leben nimmt uns nichts weg | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XDz72wgMmKg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Realitätscheck: Das Leben nimmt uns nichts weg",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2159
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783138928",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Zusammenreißen funktioniert (endlich) nicht mehr — und das ist keine Schwäche mit Tim & Elisabeth | #285",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2uxyHyUFLsk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Zusammenreißen funktioniert nicht mehr — und das ist keine Schwäche | #285",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4356
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064294",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Blindes Vertrauen in DIE Vision (du bist größer, als du denkst!) | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lVYS4Tfo9cY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Blindes Vertrauen in DIE Vision (du bist größer, als du denkst!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2038
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064248",
+      "score": 100,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Von Entweder-Oder zu UND (...extrabinär!) | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=12i7aMx24rk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Von Entweder-Oder zu UND (...extrabinär!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2261
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064130",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "In-Between: Du bist deine Referenz und Validierung | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1IAmD_7rwPc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "In-Between: Du bist deine Referenz und Validierung",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2060
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064111",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Let's Play (& erinnere deine eigenen Regeln) | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RbG4dTUlpkA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Let’s Play (& erinnere deine eigenen Regeln)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1889
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064212",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Clarity grows AFTER Emotion flows | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6ypaDMLOISg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Clarity grows AFTER Emotion flows",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1910
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790064322",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Strange Days Ahead (aber wir sind nicht die Ver-rückten!) | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=76S-HII0PlE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Strange Days Ahead (aber wir sind nicht die Ver-rückten!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1651
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790061974",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Vertraue dem Impuls aus der Stille (und verteidige ihn liebevoll) | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7CY84Dvi0R8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vertraue dem Impuls aus der Stille (und verteidige ihn liebevoll)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1432
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774275395",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Return to Magic: Die Zukunft ist menschlich – mit Tobi & Tim| #280",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hAHiB360yeo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Return to Magic: Die Zukunft ist menschlich | #280",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4257
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790062025",
+      "score": 104,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die Vision will gelebt werden (und das Alte endlich losgelassen!) | Puls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ssNZLEHs9R8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Die Vision will gelebt werden (und das Alte endlich losgelassen!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1162
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758767648",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Von Breakdown zu Breakthrough: Medizin, Ägypten, King’s Chamber und die Kraft der Intuition mit Larissa Neumann | #274",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1q_tmXFK5f4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Burnout als Wendepunkt: von der Ärztin zur Intuition – Dr. Larissa Neumann | Der Puls #274",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5020
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756266507",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Vom Einzelkampf zur Gemeinschaft: Verkörperung als neuer Weg des Embodied New Human | #272",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c1YZ9Jhpd2E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vom Einzelkampf zur Gemeinschaft: Verkörperung als neuer Weg mit Larissa, Tobias & Tim | #272",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3093
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753051876",
+      "score": 106,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Aktiviere die Frequenz des „New Human“ in dir - Live Webinar vom 03.03.2026 mit Larissa Neumann & Tobi Kriehuber",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rb_MF51DtBQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Aktiviere die Frequenz des „New Human“ in dir - Live Webinar mit Larissa Neumann & Tobi Kriehuber",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 7044
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749374145",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "SPIRITBODY ARCHITECT Stefan Saxinger: Das Bewusstsein der neuen Zeit verkörpern | #266",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a613RxrsKi0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Authentisch leben im Wandel – Stefan Saxinger, The Spiritbody Architect | Der Puls #266",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6032
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748518381",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Embodied New Human: Unlock Your Essence Webinar | #265",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Y0QwfGKRrwg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Embodied New Human: Verkörpere ein neues Bewusstsein [Webinar] | #265",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5779
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740786779",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Begeisterung, was JETZT wichtig ist & das neue Menschsein mit Tobias Kriehuber | #260",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eyhkaZUM-yQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Begeisterung, das neue Menschsein & was JETZT wichtig ist mit Tobias Kriehuber | #260",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5414
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739653576",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die Zukunft der Gesundheit: Wie EVER Klarheit in Laborwerte, Supplements & Longevity bringt mit Dr. Reiner Kraft | #259",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CpUI8puJ84Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wie EVER Health Klarheit in Laborwerte, Supplements & Longevity bringt mit Dr. Reiner Kraft | #259",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3586
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734155195",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Gene Keys: Unlock Your Genius mit Darius Freund (Teil 1) | #254",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7qRlQRGC2lI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gene Keys mit Darius Freund: Entfalte deinen unerschütterlichen Kern | #254",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 7803
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732082126",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "EZ-Wasser, Lichtwassergel und Ordnung: Die Geheimnisse des Wassers mit Heike Aurora Richter #252",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-pwrdtprVBo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Strukturiertes Wasser & EZ-Wasser verstehen – Heike Aurora Richter | Der Puls #252",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4533
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729629867",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "In dir Raum halten: Space Holding mit Carolin Mündemann | #250",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OuMWNeU5PnI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Space Holding: In dir Raum für dich und andere halten mit Carolin Mündemann | #250",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4632
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728325532",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Heilung zwischen den Welten und die Magie schamanischer Prozessarbeit mit Alexander von Hausen | #249",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RKBeR7x6-JA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Die Magie schmanischer Prozesse: Heilung zwischen den Welten mit Alexander von Hausen | #249​",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6398
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723820858",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Authentisch leben: Alte Muster, neue Wege, Elternschaft und Männlichkeit mit Florian Müller | #244",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cuy8yRtxpuk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alte Muster, neue Wege, Elternschaft und Männlichkeit mit Florian Müller & Tim Böttner | #244",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4862
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721486354",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Ton der Woche: Es muss nicht kompliziert sein - aber präsent | Stillpunkt Live | #240",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lAnakFMxPsk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Es muss nicht kompliziert sein - aber präsent | Stillpunkt Live | #240",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3042
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720984889",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die Brücke – Rolf Duda über Körper, Geist, Seele und wie AI uns zu uns selbst zurückspiegelt mit Rolf Duda | #239",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x-Q23X9Ebr0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rolf Duda über Körper, Geist, Seele und wie AI uns zu uns selbst zurückspiegelt mit Rolf Duda | #239",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6158
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720564087",
+      "score": 106,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Ton der Woche: Den Körper wieder als Kompass finden | Stillpunkt Live | #238",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x0zLrGewE7Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Im Körper Halt finden | August Thema | #238",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2408
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717744403",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Biofilm-Kur & Darm-Reset mit Jana Baltscheit von Lykaia | #235",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YyGDO_PwHJI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Removing Intestinal Biofilm and Restoring Gut Health – Jana Baltscheit | The Pulse #235",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3364
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716476281",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die Meditationspraxis, die mich seit 15 Jahren begleitet: Innere Navigation statt Reizüberflutung | #234",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VMEWniHfxOo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Die Meditationspraxis, die mich seit 15 Jahren begleitet | #234",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4565
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000713561804",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Der große Shift: Was passiert und wie du das neue Bewusstsein verkörperst | #232",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-Ko2deBTwCM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Der große Shift: Was passiert mit dir? Das neue Bewusstsein verkörpern | #232",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3830
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703818332",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Was dein Verstand nie verstehen wird, Intelligenz vs. Intellekt und wie du mit dem Körper hörst | #226",
+        "youtubeUrl": "https://www.youtube.com/watch?v=axxFzp450p8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Was der Verstand nie verstehen wird, Intelligenz vs. Intellek und Sprache als Frequenz  | #226",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1868
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698983001",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Lebendiges Wasser: Alles, was du über Wasser wissen musst mit David Kölbach (Teil 1/2) | #221",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c4T0VRydxrE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Leitungswasser filtern & lebendiges Wasser – David Kölbach | Der Puls #221 & #222",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6439
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698014772",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Beyond Human Design: Wie du dich entwickelst, ohne dich zu limitieren – mit Savina Tilmann #220",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RXnq-FQq6F4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Beyond Human Design: How to grow without limiting yourself with Savina Tilmann #220",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5667
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000696441987",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Krankheit neu denken: Schul- und Alternative Medizin als Synergie mit Verena Garcia | #219",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eQP7N94fJP0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Krankheit neu denken mit Verena Garcia | #219",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3912
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000691699387",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "The Spirit Body Architect Stefan Saxinger: Gesundheit von innen nach außen leben Teil 1/2  | #217",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PaAWkjn8w2A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Spiritbody Architect: Körper, Spirit & freie Bewegung – Stefan Saxinger | Der Puls #217 & #218",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6816
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000687367557",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Know Thyself: Authentizität zu Gesundheit und Heilung mit Boris Nicolaus | #215",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m5H82KZL_MI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Authentizität und Selbsterkenntnis als Schlüssel zu Gesundheit und Heilung mit Boris Nicolaus | #215",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4377
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684182799",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Sound als Medizin: Die transformative Kraft von Frequenzen mit Daniel Knebel  | #213",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5_huydyq3F0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Understanding Frequencies, Sound & Microcurrent – Daniel Knebel | The Pulse #213",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5407
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674238434",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Trauma und Beziehungen: Wie alte Wunden unsere Bindungen formen mit Verena König | #205",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BHcFZRldH2s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Understanding Attachment Trauma: Trauma and Relationships – Verena König | The Pulse #205",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3992
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000671624324",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Zungenposition und Nackenstabilität: Warum deine Zunge wichtig ist | #202",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZUVuJTHGlr0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Zunge: Das fehlende Bindeglied? Warum die Zunge wichtig ist | #202",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 1744
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670734217",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Sensory Wisdom and the Illusion of Separation with Mattew Zoltan | #201",
+        "youtubeUrl": "https://www.youtube.com/watch?v=piJkme5WBRY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sensory Wisdom and the Illusion of Separation with Mathew Zoltan | #201",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6063
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668418774",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Der unsichtbare Feind: Die Auswirkungen von elektromagnetischen Feldern mit Jochen Seipel l #198",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zI05WDLjmc4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Der unsichtbare Feind: elektromagnetische Feldern (EMF) und was du tun kannst | #198",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2981
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666196073",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Augengesundheit und Sehfähigkeit verbessern: Was du über Augengesundheit wissen solltest | #195",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i0zfTsSszAE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Augengesundheit und Sehfähigkeit verbessern: Was du wissen solltest | #195",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2116
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000660390740",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Erfolgreich und glücklich - geht das? Bewusstsein entwickeln mit Patrick Reiser | #190",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w-ehJMu2AxQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Erfolgreich und Glücklich? Bewusstsein entwickeln mit Patrick Reiser #190",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3252
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000658867031",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die perfekte Körperhaltung, die Grenzen der Wissenschaft und integrative Perspektiven mit Manolo & Tim | #189",
+        "youtubeUrl": "https://www.youtube.com/watch?v=80Zt73d-GC8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Perfekte\" Körperhaltung und eine integrale Perspektiven mit Manolo und Tim | #189",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4277
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655749743",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Elternjahr Eins: Realitäten und Reflexionen mit Lisbeth und Tim Teil 1/2 #186",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a6_Lan08Zho",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Elternjahr Eins: Realitäten und Reflexionen mit Lisbeth und Tim #186 & #187",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 6835
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655008618",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "So begeisterst du Familie und Kinder für Gesundheit und Biohacking: inspirieren und kommunizieren statt missionieren mit Tine Stierle | #185",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8c7mCFRc6IU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "So begeisterst du Familie und Kinder für Gesundheit und Biohacking mit Tine Stierle | #185",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3182
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653640318",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Qi Gong: Die Geheimnisse von Harmonie und Anstrengungslosigkeit in Bewegung mit Dorje Wulf | #184",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t3taUnULfIw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Qi Gong: Harmonie durch Bewegung mit Dorje Wulf | #184",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5490
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652102177",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Holistische Zahngesundheit und die Sprache der Zähne mit Dr. Karin Bender-Gonser | #183",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lsx-_Ogt0aU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Teeth and Organs: The Language of Teeth – Dr. Karin Bender-Gonser | The Pulse #183",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4474
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650688093",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "(Um-)Wege zur Heilung, wie du Adrenalindominanz beendest & die Gefahr von Ernährungsdogmen mit Saskia Johanna | #182",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nZa3JlFO4AI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "(Um-)Wege zur Heilung, Adrenalindominanz beenden & Ernährungsdogmen mit Saskia Johanna | #182",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5307
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649147226",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Hormone in Balance durch Vitalpilze mit Max Endter | #180",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DOJJJKZB1JI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hormone in Balance durch Vitalpilze mit Max Ender | #180",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4890
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648302295",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Das Potenzial der Quantenenergie mit Philipp Samor von Holtzendorff-Fehling | #179",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5J_n_ondNiw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Leela Quantum Tech & Quantenenergie – Philipp Samor von Holtzendorff-Fehling | Der Puls #179",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4286
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647513247",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Q&A: Schmerzen wegmeditieren, Gewohnheiten ändern, Gamechanger Mundatmung und Zungenposition, den Körper ausrichten, Beckenboden und Atlasblockaden [Unlock Your Body] mit Tim | #179",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eyPShdB_PN0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Q&A: Schmerzen \"wegmeditieren\", Mundatmung und Atlasblockaden uvm. | #179",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3086
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000646352068",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Nackenschmerzen, gute Haltung?!, Darmgesundheit und gesunde Pancakes mit Dominik Barkow | #178",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5_PGKF6VgtY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hilfe bei Nackenschmerzen, gute Haltung!?, Darmgesundheit und Pancakes mit Dominik Barkow | #178",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3629
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642889141",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Sind wir beziehungsunfähig? Den Schlüssel zu wahrer Verbundenheit und Gesundheit verstehen und lernen mit Georg Reyes | #175",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cLXy2p0UtXk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sind wir beziehungsunfähig? DIE Fähigkeit entwickeln mit Gerog Reyes | #175",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5832
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000635755903",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Feel to Heal, How Thinking can Harm, and the Natural Meditation Process with Matthew Zoltan [1/2] | #169",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CCatwwn3ROg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Harmful Thinking, Feel to Heal and the Natural Meditation Process with Matthew Zoltan | #169",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 8204
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633688624",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die Zukunft der personalisierten Nahrungsergänzung ist hier! Mit Robin Sorg von Bioniq | #166",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PXluIvtvy0w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Personalisierte Nahrungsergänzung mit Robin Sorg von Bioniq | #166",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3642
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631812506",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Wie Mineralien uns und die Welt retten: Die Mineralienwende mit Dr. Stefan Hügel | #164",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tiPYaL5xfdM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Silizium, Lithium, Jod: was Mineralien bewirken – Dr. Stefan Hügel | Der Puls #164",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3889
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631039051",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "New Work, New Living, New We und den Bewusstseinswandel, den du erlebst mit Tobi Kriehuber | #163",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MeOBLt6wjzM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Der aktuelle Bewusstseinswandel, den wir erleben mit Tobi Kriehuber | #163",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3988
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000627809130",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die Kunst des Nichtstuns: Bewältigung von Stress & Burnout mit Vivi Barfuss | #161",
+        "youtubeUrl": "https://www.youtube.com/watch?v=55qKKYxZGmA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Die Kunst des Nichtstuns: Bewältigung von Stress & Burnout mit Vivian Gläsel aka Vivi Barfuss | #161",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4736
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626278137",
+      "score": 108,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Naturrituale, Schamanismus und Psycho-Neuro-Immunologie als Wege zum Selbst und einem rhythmischen Leben mit Chantal Amend [1/2] | #159",
+        "youtubeUrl": "https://www.youtube.com/watch?v=717hSNzOMSE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Naturrituale im Jahreskreis und Medizinrad als Schlüssel zu Verbindung mit Chantal Amend | #159-160",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 5654
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622471765",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Die neue traditionelle Ernährung mit Esma Storck und Heidi Beeck [1/2] #154",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ArOUZhyusK4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Traditionelle Ernährung: Brühe, Leber & Sauerteig – Heidi Beeck & Esma Storck | Der Puls #154",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 8196
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621711534",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "Jill Miller: Body by Breath und mit Rollen zurück zum Körpergefühl #153",
+        "youtubeUrl": "https://www.youtube.com/watch?v=41VXzcMLU2E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Body by Breath and Rolling into Consciousness with Jill Miller |  #153",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 2589
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000618854360",
+      "score": 110,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "#150 Jason Prall: Beyond Longevity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Iwac6VvMsEg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Beyond Longevity with Jason Prall #150",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 4846
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617090857",
+      "score": 112,
+      "record": {
+        "podcast": "Der Puls mit Tim Boettner",
+        "episode": "#148 Mischa Janiec: Die fünf Säulen der Freiheit und die Intelligenz der Zukunft",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pLyX3F7cxNU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mischa Janiec: Die 5 Säulen der Freiheit und Intelligenz der Zukunft #148",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1515990506",
+        "youtubeChannelId": "UCzZodS2NPUkmdbiV6KxwBcw",
+        "youtubeDurationSeconds": 3400
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758977164",
+      "score": 104,
+      "record": {
+        "podcast": "The Fuelled Runner",
+        "episode": "10/12- How to Snack during Marathon Training- How to Fuel a Marathon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a2sFmP-o-DE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Snack During Marathon Training",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1772209726",
+        "youtubeChannelId": "UCE8wpxb7B1skqKQukGuaoWA",
+        "youtubeDurationSeconds": 1172
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751857345",
+      "score": 100,
+      "record": {
+        "podcast": "The Fuelled Runner",
+        "episode": "5/12- Ask a Nutritionist - First Time Marathon Q&A",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JJxFkJBhOVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ask a Nutritionist - First Time Marathon Q&A- How to Fuel a Marathon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1772209726",
+        "youtubeChannelId": "UCE8wpxb7B1skqKQukGuaoWA",
+        "youtubeDurationSeconds": 3035
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732244438",
+      "score": 101,
+      "record": {
+        "podcast": "The Fuelled Runner",
+        "episode": "REDs, Bone Stress Injury and Marathon running- my research!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q7JZJ0VO9Ac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "REDs, Bone Stress Injuries and Marathon Runners- My Research Explained",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1772209726",
+        "youtubeChannelId": "UCE8wpxb7B1skqKQukGuaoWA",
+        "youtubeDurationSeconds": 1343
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788305132",
+      "score": 106,
+      "record": {
+        "podcast": "Trainer Talk: A Fitness Blender Podcast",
+        "episode": "Trainer Talk: Episode 12 - Master Your Movement: The Expert Strategy for Mobility, Prehab, and Longevity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TZlgmV5Txa0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trainer Talk [Episode 12] Master Your Movement: The Expert Strategy for Mobility, Prehab & Longevity",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1842913709",
+        "youtubeChannelId": "UCiP6wD_tYlYLYh3agzbByWQ",
+        "youtubeDurationSeconds": 3299
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752614017",
+      "score": 104,
+      "record": {
+        "podcast": "Trainer Talk: A Fitness Blender Podcast",
+        "episode": "Trainer Talk: Episode 6 - Let's Talk About Body Image: The Science, Influences, and What Actually Helps",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xk7F7pRvIt4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trainer Talk [Episode 6] -- Let's Talk About Body Image: The Science, Influences, and What  Helps",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1842913709",
+        "youtubeChannelId": "UCiP6wD_tYlYLYh3agzbByWQ",
+        "youtubeDurationSeconds": 2120
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747878480",
+      "score": 100,
+      "record": {
+        "podcast": "Trainer Talk: A Fitness Blender Podcast",
+        "episode": "Trainer Talk: Episode 5 - Turning Setbacks into Success: Overcoming Injuries, Illness, and Obstacles with Flexibility and Confidence",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x9ubgloq4zk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trainer Talk [Episode 5] — Turning Setbacks into Success",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-09T19:09:35.589549+00:00",
+        "appleCollectionId": "1842913709",
+        "youtubeChannelId": "UCiP6wD_tYlYLYh3agzbByWQ",
+        "youtubeDurationSeconds": 1744
+      },
+      "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
