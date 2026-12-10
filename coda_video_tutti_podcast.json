@@ -171321,6 +171321,2426 @@
       },
       "sourceGeneratedAt": "2026-12-09T19:09:35.242018+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804004906",
+      "score": 99,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "Le Metamorfosi di Ovidio: 12 miti completi (3 ore)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=A1GdUsTVg0I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Metamorfosi di Ovidio: 12 Miti di Dèi e Trasformazioni (3 Ore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 11228
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803465914",
+      "score": 101,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "Il castello dei Carpazi | Jules Verne",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CzRiJz1VNfI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Castello dei Carpazi di Jules Verne: Storia Completa del Romanzo Gotico",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 2009
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801794190",
+      "score": 101,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "Fetonte e il carro del Sole | Ovidio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1ydhSsXqFFE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rubò il Carro del Sole a Suo Padre: La Caduta di Fetonte (Ovidio)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 916
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800629403",
+      "score": 104,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "Il pozzo e il pendolo | Edgar Allan Poe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QT7eQ-KMqpA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Pozzo e il Pendolo e 3 Racconti da Brivido di Edgar Allan Poe",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 5923
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800629530",
+      "score": 101,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "Dorian Gray | Oscar Wilde: quattro racconti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rvtOK94sreI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Ritratto di Dorian Gray: Il Patto Segreto di Oscar Wilde (54m)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 3287
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800625533",
+      "score": 101,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "I Promessi Sposi | Alessandro Manzoni",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gfU1_3PFnKw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Promessi Sposi di Alessandro Manzoni Senza Noia: Tutta la Vera Storia in 22 Minuti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 1386
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800420347",
+      "score": 101,
+      "record": {
+        "podcast": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
+        "episode": "Apollo e Dafne | Ovidio, Metamorfosi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j229tzvvdVQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Apollo e Dafne: il Mito Greco dalle Metamorfosi di Ovidio (Storia Completa)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "6831334081",
+        "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
+        "youtubeDurationSeconds": 815
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796145371",
+      "score": 102,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "133. Syrah/Shiraz Grape Guide - Same Grape, Different Names: Styles, Regions and Winemaking for WSET Level 2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=guEZENy-_q4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "WSET Level 2 Syrah/Shiraz Grape Guide: Same Grape, Different Names | Wine Educate Episode 133",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 634
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770020102",
+      "score": 103,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "113. True Wine Crime - The Rudy Kurniawan Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NTS0XncMkNw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Rudy Kurniawan Wine Fraud Story | True Wine Crime | Wine Educate Podcast Episode 113",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 799
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766631565",
+      "score": 105,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "110. True Wine Crime - Counterfeit Yellow Tail and the Global Fake Wine Trade",
+        "youtubeUrl": "https://www.youtube.com/watch?v=H7CVKOKQZw8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Counterfeit Yellow Tail - True Wine Crime and the Global Fake Wine Trade | Wine Educate Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 791
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764789220",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "109. Cork Taint Explained - What Corked Wine Actually Means and How to Identify It",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Pfm5NVp5AHs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cork Taint Explained - What Corked Wine Actually Means and How to Identify It",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 787
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763254868",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "108. Gewurztraminer - The One Wine You Will Always Identify in a Blind Tasting | WSET Level 2 and Level 3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vwxqWVHQ6Bk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gewurztraminer - The One Wine You Will Always Identify in a Blind Tasting | WSET Level 2 and Level 3",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 665
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758865944",
+      "score": 102,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "105. Pinot Grigio / Pinot Gris - A Level 2 Wine Student's Guide to Why the Same Grape Tastes So Different",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fAx6ZI1K3MY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pinot Grigio vs Pinot Gris - Why the Same Grape Tastes So Different | Level 2 Students",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 662
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757508400",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "104. Wine Tracking Apps - Which One Is Right for You?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V_3_rwgRQ7s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wine Tracking Apps: Which One Is Right for You?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 694
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756201084",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "103. German Wine Regions for WSET Level 2 - Mosel, Rheingau, and Pfalz",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kCSAtQnuyGY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "German Wine Regions for WSET Level 2: Mosel, Rheingau, Pfalz",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 698
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749446394",
+      "score": 99,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "98. Prosecco: Tank Method Bubbles, Confusing Sweetness Levels, and Italy's Most Unpronounceable Wine Region",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wow891cOHdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Prosecco Explained: Tank Method, Sweetness Levels & DOCG",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 681
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748395718",
+      "score": 101,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "97. Cava: History, Grapes, and the Quality Revolution in Spanish Sparkling Wine",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tQWUfOq0K1M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cava Explained: Spanish Sparkling Wine Guide | Grapes, Quality Levels & How It's Made",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 751
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746226919",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "95. Champagne Overview: Grapes, Climate, Blending, and Style",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NI-WR95bTfo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Champagne Overview: Grapes, Climate, Blending, and Style",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 802
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744304853",
+      "score": 103,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "93. The Traditional Method: The Bottle Fermentation Process Behind the Magic of Champagne and Other Sparkling Wines",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_PBVxE6twtY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Traditional Method: The Bottle Fermentation Process Behind the Magic of Champagne",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 673
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739686258",
+      "score": 104,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "88. What Is the WSET Diploma? Your Complete Guide to Level 4 Wine Certification",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZJMFJEJYMZI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "WSET Diploma Explained: Your Complete Guide to Level 4 Wine Certification for 2026",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 696
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737601842",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "86. What Is Beaujolais Nouveau? History, Release Day Rules, and Carbonic Maceration",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LljKGgpNOlY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Is Beaujolais Nouveau? History, Release Day Rules, and Carbonic Maceration",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 612
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736615471",
+      "score": 105,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "85. Exploring Five Key Southern Rhône Crus: Châteauneuf-du-Pape, Gigondas, Vacqueyras, Lirac, and Tavel",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EfmHhlJjC9Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "85. Five Key Southern Rhône Crus: Châteauneuf-du-Pape, Gigondas, Vacqueyras, Lirac, and Tavel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 733
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735574438",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "84. The Southern Rhône: Climate, Grapes, and Winemaking",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MWi662LLPbM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Southern Rhône: Climate, Grapes, and Winemaking",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 616
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734218718",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "83. The Northern Rhône, Part 2: Saint-Joseph, Hermitage, Crozes-Hermitage & Cornas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gGv4bjQbWqw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Northern Rhône, Part 2: Saint-Joseph, Hermitage, Crozes-Hermitage & Cornas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 694
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732155669",
+      "score": 102,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "81. Rhône Overview and the Mistral Wind Explained",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ijhuG1smEPw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rhône Valley Overview and the Mistral Wind Explained | WSET Level 3",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 651
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724602021",
+      "score": 101,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "72. Italian Wine Laws at the WSET Level 2 Level",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Td-bgZoiUqI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chianti vs Chianti Classico - WSET Level 3 Wine Laws",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 605
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708321656",
+      "score": 102,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "40. WSET Wine Tasting Kits—Are They Worth It?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=39JoTQw4Duw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wine Tasting Sample Kits Review - Are They Worth It?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 966
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706517382",
+      "score": 101,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "38.The Do's and Don'ts: 24 Hours Before Your WSET Level 3 Exam",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kn2zszYDLGs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "24 Hours Before WSET Level 3 Exam - Final Preparation Checklist",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 965
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704471821",
+      "score": 101,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "35. Top 5 Mistakes Students Make in the WSET Level 3 Theory Exam",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vTGDm6zj5rQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Top 5 Theory Exam Mistakes - WSET Level 3 Essay Errors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 683
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703020881",
+      "score": 102,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "32. The Long Runway – Why Early Preparation Leads to Level 3 Success",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jzzy9UqEfrY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Long Runway - Why Early Prep Leads to WSET Level 3 Success",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 606
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701726046",
+      "score": 106,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "29. How to Prepare for WSET Level 3 (Without Overwhelm)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EyzpZwKDVwI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Prepare for WSET Level 3 Without Overwhelm",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 747
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700762348",
+      "score": 103,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "27. The Big Jump – Why WSET Level 3 Feels So Much Harder Than Level 2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MlY75hiDLz4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Big Jump - Why WSET Level 3 is Harder Than Level 2",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 637
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000693508295",
+      "score": 101,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "17. Tasting a Tokaji Aszu Using the SAT at Levels 1–3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=D0tWKi7bDkA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tasting Tokaji Aszú - Sweet Wine Practice (SAT Levels 1-3)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 960
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000686241115",
+      "score": 104,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "13. Tasting a New Zealand Sauvignon Blanc Using the SAT Levels 1–3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KXzAYM8hscs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tasting New Zealand Sauvignon Blanc - SAT Levels 1, 2, and 3",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 881
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683940000",
+      "score": 100,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "11. What is BLIC and How to Use It to Assess Wine Quality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ipfmmMVhBbM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What is BLIC? - WSET Wine Quality Assessment Framework Explained",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 1106
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680717472",
+      "score": 101,
+      "record": {
+        "podcast": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
+        "episode": "7. Meet Your WSET Spirits Educator Matt Ray!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rvBpx-KQOoc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "WSET Spirits with Matt Ray - Interview with Spirits Educator",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1781687341",
+        "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
+        "youtubeDurationSeconds": 1747
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741621854",
+      "score": 106,
+      "record": {
+        "podcast": "Arte essenziale - Una diversa storia dell'arte per il complicato mestiere di vivere",
+        "episode": "Leonardo: come scrivere un curriculum efficace",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LfU0zHpZ-gA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scrivere un curriculum efficace con Leonardo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1837363083",
+        "youtubeChannelId": "UCjtYiT_LzBjhKndbRtverag",
+        "youtubeDurationSeconds": 1439
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799055610",
+      "score": 104,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "El Costo Invisible de Complacer Siempre a los Demás | El Gran Yo Interior de Christian D. Larson (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JEE32reUXVs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "El Costo Invisible de Complacer Siempre a los Demás | Christian D. Larson (Audiolibro)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 6998
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000794033792",
+      "score": 104,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "El Autocontrol, Su Soberanía y Majestad de William George Jordan (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Lu5NC3tlWbE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "El Autocontrol: Su Soberanía Y Majestad | William G. Jordan (Audiolibro)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 5521
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792555557",
+      "score": 101,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Por Qué Vives En La \"Sala De Espera\" De Tu Propia Vida | Cómo vivir con 24 horas al día de Arnold Bennett (Audiobook)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vv57Dggqi5U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cómo Vivir Con 24 Horas Al Día de Arnold Bennett | Audiobook",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 5431
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790922288",
+      "score": 102,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Trabajar Duro No Es Producir: El Ritual Del Fracaso | PRINCIPIOS DE LA ADMINISTRACIÓN CIENTÍFICA (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0g3o1J3W0Hs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trabajar Duro No Es Producir: El Ritual Del Fracaso (Audiolibro)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7287
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785014055",
+      "score": 104,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "NO ERES POBRE POR MALA SUERTE, ERES POBRE POR TU MENTE | EL ARTE DE HACER DINERO (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gEgBEv86gbw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NO ERES POBRE POR MALA SUERTE, ERES POBRE POR TU MENTE | EL ARTE DE HACER DINERO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7112
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784500992",
+      "score": 105,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Cómo Atraer Riqueza (Mentalidad Correcta) | La Ciencia de Hacerse Rico (Wallace D. Wattles) | Audiolibro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OmBUNaeBPeY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cómo Atraer Riqueza (Mentalidad Correcta) | La Ciencia de Hacerse Rico (Wallace D. Wattles)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7745
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784003080",
+      "score": 105,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Deja de Buscar un Testigo para Cada Decisión que Tomas | UN MENSAJE A GARCÍA de Elbert Hubbard (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l2awab_FsZQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Deja de Buscar un Testigo para Cada Decisión que Tomas | UN MENSAJE A GARCÍA de Elbert Hubbard",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7470
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783265070",
+      "score": 105,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Miras el reloj a las 11:20 PM y vuelves a fallarte | MENTE CREATIVA Y ÉXITO de Ernest Holmes (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1kEohNaMlL4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Miras el reloj a las 11:20 PM y vuelves a fallarte | MENTE CREATIVA Y ÉXITO de Ernest Holmes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7308
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000781716774",
+      "score": 104,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Si Sigues Con El Celular A Las 11:47 PM, Escucha Esto | EN ARMONÍA CON EL INFINITO (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ik8WjlusS9A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Si Sigues Con El Celular A Las 11:47 PM, Escucha Esto | EN ARMONÍA CON EL INFINITO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 8477
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778503817",
+      "score": 100,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Por Qué Sigues Pidiendo Con la Mano en la Puerta de Salida | El Juego de la Vida de Florence Scovel Shinn (Audiolibro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=P8HSOLr7JXw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "El Juego de la Vida y Cómo Jugarlo de Florence Scovel Shinn | Audiolibro",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 8167
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768824486",
+      "score": 103,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Reevalúa Tus Certezas | El Poder de Actualizar Tu Propio Pensamiento | Adam Grant · Audiolibro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bGHRApQ0iCE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EL PODER DE ACTUALIZAR TU PROPIO PENSAMIENTO | ADAM GRANT · AUDIOLIBRO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7586
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768655745",
+      "score": 104,
+      "record": {
+        "podcast": "Top Audiolibros",
+        "episode": "Tu Vida No Es Un Accidente. Es El Resultado Exacto De Lo Que Creíste Posible Para Ti | Audiolibro (Brian Tracy)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LUQ1ARiULw0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TU VIDA NO ES UN ACCIDENTE. ES EL RESULTADO EXACTO DE LO QUE CREÍSTE POSIBLE PARA TI | AUDIOLIBRO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1637143282",
+        "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
+        "youtubeDurationSeconds": 7615
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800443017",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "It just keeps getting WORSE for Ethan Klein.. Hila files for divorce",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a_cXlHJlBu8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "It just keeps getting WORSE for Ethan Klein.. Hila files for divorce/ employees speak out",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3256
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798975180",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Trisha breaks her silence about Ethan & H3 cheating scandal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p1ylwd9HnMw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trisha Paytas FINALLY breaks her silence about Ethan Klein & H3 cheating scandal",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5916
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796653136",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Nicole Guerrero: The OG Beauty Guru Tells All",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eVX9dDLZQFc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nicole Guerriero: The OG Beauty Guru Tells All",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5662
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789204979",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "A Karen ruined Kevin Kodra's engagement… people are INSANE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=glzQkf-nghE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Karen ruined Kevin Kodras engagement… people are INSANE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4279
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786550316",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Neutragena FINALLY addresses Hayden Panettiere's death… we have thoughts",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X7397DSH_dQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Neutrogena FINALLY addresses Hayden Panettiers death… we have thoughts",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3898
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783305042",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Spencer Hedges The Truth About Plastic Surgery & Surrogacy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m--UeazOK5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Truth About Plastic Surgery & Surrogacy ft. Spencer Hedges (PaintedbySpencer)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4259
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779269355",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Tana Mongeau vs Morgan Adams… the girls are battling",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CAlWs9U3TuY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tana Mongeau vs Morgan Adams… the girls are fighting",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3036
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772362044",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Asking Manny's Mormon brother what he thinks of gay marriage",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9_w9rEr9Stk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "asking Mannys Mormon brother what he thinks of gay marriage",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5124
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771314406",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Did Jesse and Marciano Just Confirm the Rumors?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GYefR69nj-w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Did Jesse and Marciano Just Confirm the Dating Rumors?!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3864
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000765503961",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "NEW STUDIO REVEALED + OC Mormon wives aren’t Mormon?!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3e-pse9ptWA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NEW STUDIO REVEAL + OC Mormon wives aren’t Mormon?!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4610
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763416105",
+      "score": 106,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "STORIES WE PROBABLY SHOULDN'T TELL",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EvzUsWMUI1c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "STORIES WE PROBABLY SHOULDN'T TELL YOU",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3728
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757706063",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "SO many makeup brands are closing… here’s why",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1qXHuIsbsJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SO many makeup brands are closing... this is why",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3382
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750658703",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "You Sent us Your Problems… Here’s the Truth (calling in)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=T2anJbwSVGk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "You Sent us Your Problems... Heres the Truth (calling in)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 2962
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749593622",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Luscious Massacr: Hates Drama Channels + Dragvestigations",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uU9t2pYPnZM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lushious Massacr: Hates Drama  Channels + Dragvestigations",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4243
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738821992",
+      "score": 106,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Single & Restarting her life in LA Tatyana Layfata",
+        "youtubeUrl": "https://www.youtube.com/watch?v=y2Jb4oX1TQc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Single & Restarting her life n LA Tatyana Layfata",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3750
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731196273",
+      "score": 101,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Cathrine Piaz and Austin McBroom WERE NEVER REALLY MARRIED?!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MiBcsunsWxc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Catherine Paiz and Austin Mcbroom WERE NEVER MARRIED?!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3738
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729984341",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "We're playing SMASH or PASS... It gets JUICY!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7MOrLbkRgKA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "were playing SMASH or PASS... it gets JUICY",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3475
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717954480",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Brooke Schofield Speaks Out + Shocking LOVE ISLAND Breakdown",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oyskMnL9Z7E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brooke Schofield speaks out about Fiance + Shocking Love Island breakdown!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4014
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716843646",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Matt & Abby called out!! + P. Diddy the GUILTY verdict",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TZWy-f4SSJw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Matt & Abby Called Out!! + P. Diddy is found GUILTY",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3714
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700301420",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Did Mikayla Nogueira steal from a small business? Are New York influencers boring?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qTI7UDVAIMQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "did Mikayla Nogueira steal POV from a small business? Are NYC influencers boring?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5552
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000696849887",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Reacting to our CRINGE 2018 pics (exposing each other)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TXno2yjvoys",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reacting to our CRINGE 2018 instagram pics (exposing each other)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5109
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000687488762",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Blake and Justin leaked footage breaks the internet.. Tarte did it again…..",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FpcbPlJhHyk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Justin Baldoni's and Blake Lively's leaked footage breaks the internet.. Tarte did it again..",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5178
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685352353",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Is TikTok going to stay!? Influencers exposed their lies...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-J5B7Jb79LY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is Tik Tok going to stay? Influencers exposed their lies!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5375
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680286456",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "United healthcare shooter takes over social media cause he’s..hot?!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=e-Ge75I98Ho",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "United Healthcare Shooter Luigi Mangione takes over social media cause hes... hot?!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4089
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678634030",
+      "score": 101,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Mr. Beast's DRAMA Continues... Cecily Pajama Drama Explained",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IlNptkAMqT8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mr. Beast FINALLY Addresses Drama... Cecily Tik Tok Pajama Disaster Explained",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5287
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000675372581",
+      "score": 106,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Mr Beast in huge trouble.. Rosanna Pansino reports 1,000+ messages to the FBI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8E8MmdINZFk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mr Beast in HUGE trouble.. Rosanna Pansino reports 1,000+ messages to FBI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3538
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674479425",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Bretman Rock reveals why he left the beauty community",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4GRm4H9ldbU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bretman Rocks reveals why he left the beauty community + his NEW Relationship",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 5020
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673602896",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Liam Payne?! at 31?! How is this real",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ULC9CnLqo5U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Liam Payne gone at 31?! How is this real...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4067
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672704624",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Selling Sunset's Chelsea Lazkani TELLS ALL (exposing what really happened)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=f9ajslKR6lU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Selling Sunsets Chelsea Lazkani TELLS ALL (exposing what really happened)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3932
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670942118",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "F**k Marry Kill Beauty Guru Edition!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sFS19fvVPpA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "F***, Mary, Kill... beauty guru edition",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4005
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670189380",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Matt and Abby Cruise Controversy + Diddy Arrested",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WEr3reNf0qQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "P Diddy got arrested and it got WEIRD + Matt and Abby cruise controversy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4359
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669072927",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Tana Mongeau exposes EVERYONE on tour",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dQzcBIExiaM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tana Mongeau exposes EVERYONE on tour (it got MESSY)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3087
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669072895",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "TOP 5 HOLLYWOOD CONSPIRACIES (secrets they don't want you to know)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vGyBNVpqnOc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TOP 5 HOLLYWOOD CONTROVERSAL CONSPIRACIES (secrets they don’t want you to know)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3622
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073041",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "exposing each others DEEPEST secrets!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t-aBCfkTt2Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "exposing each others DEEPEST secrets! (did we take it too far)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3945
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073042",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "brutal TRUTH or DARE (+ we actually race)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZW3YzYNBF48",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "brutal TRUTH or DARE (+ we actually raced)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3837
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073080",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "FORMA/MORPHE FIRES ENTIRE SOCIAL MEDIA TEAM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YjxFH9MhLVg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FORMA/ Morphe Fires ENTIRE Social Media Team | Fool Coverage Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3738
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073010",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Who's more likely to..... (yall are gonna scream)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eYV9wQ-aDUg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Who’s more likely to….. (yall are gonna scream) | Fool Coverage",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4423
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073059",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Love is blind breakdown + Britney Spears exposes Justin Timberlake",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cZrH5TgjhJI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Love is Blind breakdown + Britney Spears EXPOSES Justin Timerblake! Fool Coverage",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3633
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073081",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Tyler Cameron spills the tea on what REALLY happens on the bachelor",
+        "youtubeUrl": "https://www.youtube.com/watch?v=n3qXtqGjFfs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tyler Cameron spills the tea on what REALLY happens on The Bachelor | Fool Coverage",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4082
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073082",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "kim & kourtneys HEATED ARGUMENT (is travis in love with kim?)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RWnQ3ij04xI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kim & Kourtneys HEATED ARGUMENT (is Travis in love with Kim?) | Fool Coverage Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4229
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669072947",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Best Friends play The Newlywed Game!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uROM1QAm6Fc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Best Friends play The Newlywed Game! | Fool Coverage",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4246
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073011",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Is Ariana Grande a home wrecker? Lizzo major lawsuit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3EsGF1EuFH8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "is Ariana Grande a home wrecker? Lizzo major lawsuit gets worse…",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3075
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073061",
+      "score": 104,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Arianna Grande getting divorced?! Kylie Jenner & Jordyn Woods Friends again?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gBrf1kPK3hw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ariana Grande getting divorced?! Kylie Jenner & Jordyn Woods Friends again?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3079
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669072929",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Laura got STRANDED and Manny's hook up trauma...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zzTVN48_lqo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Laura got STRANDED and Mannys hook up trauma...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3038
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669072949",
+      "score": 103,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Eryn's traumatic college experience...this is WILD",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HojQGUNAExI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eryns traumatic college experience… this is WILD",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4410
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073013",
+      "score": 102,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "The Vanderpump Rules Scandal that broke the internet... Scandoval",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WNgk48fPy2I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Vander Pump Rules Scandal that broke the internet... Scandoval",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4354
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073049",
+      "score": 106,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Amber Scholl  On What It's Like Dating Celebrites and Hollywood Parties!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gNBH_vS7n5M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Amber Scholl what its like dating celebrites and Hollywood parties!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 3898
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073019",
+      "score": 106,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Morphe Owes Influencers Millions...It's Really Bad",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3QZ0DIjrexY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Morphe owes Influencers MILLIONS... its really bad",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4093
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669073170",
+      "score": 106,
+      "record": {
+        "podcast": "Fool Coverage with Manny MUA and Laura Lee",
+        "episode": "Exposing what really happened on the Surreal Life for C.J. Perry",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fpGjy_uc9LA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Exposing what REALLY happened on the surreal life ft. CJ Perry",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1573299076",
+        "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
+        "youtubeDurationSeconds": 4399
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806352149",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "The Night Watchman by Louise Erdrich",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1QBJpKWb5Os",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Night Watchman by Louise Erdrich: A Pulitzer Prize-Winning Masterpiece",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4727
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800971640",
+      "score": 100,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "The Hunger Games by Suzanne Collins",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q--A4-3vNDI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hunger Games by Suzanne Collins: Why It Still Matters | Book Review & Analysis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5255
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793410441",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Sense and Sensibility by Jane Austen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FNsGRpob42g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sense and Sensibility Explained: Jane Austen’s Battle of Reason vs. Romance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4990
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792163753",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "East of Eden by John Steinbeck",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vpELk9i8Jmw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "East of Eden by John Steinbeck: Free Will, Family & “Timshel”",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 6559
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785715037",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Rosencrantz and Guildenstern Are Dead by Tom Stoppard",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2s-bcQNdjLk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rosencrantz and Guildenstern Are Dead Explained: Tom Stoppard’s Brilliant Hamlet Retelling",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4481
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779850715",
+      "score": 100,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Gone Girl by Gillian Flynn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZX90GPVbp90",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Gone Girl Changed Thriller Books Forever | Gillian Flynn Book Analysis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5604
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776733819",
+      "score": 100,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "How to Get More Out of Your Reading, and More From the Mailbag",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DY_TfpwJRyY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Get More Out of Your Reading | Zero to Well-Read Summer Mailbag",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4405
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773859883",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Kitchen Confidential by Anthony Bourdain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4Xoh5Z3VKck",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kitchen Confidential Changed Food Writing Forever | Anthony Bourdain at 70",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5359
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772939214",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "My Brilliant Friend by Elena Ferrante",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jhoCoBb61v8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Brilliant Friend Explained: Elena Ferrante, Female Friendship, and Ferrante Fever",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5418
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770750518",
+      "score": 102,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "I Know Why the Caged Bird Sings by Maya Angelou",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3TnNuaq4XdU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Maya Angelou’s I Know Why the Caged Bird Sings | Book Review & Literary Analysis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5526
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768892872",
+      "score": 104,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "How to Read Toni Morrison and Where to Start, with Namwali Serpell",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cuRqs7MH9qo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Read Toni Morrison | Namwali Serpell on Where To Start | Reading Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 3104
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758390427",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Much Ado About Nothing by William Shakespeare",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0tzFQLO1Afs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Much Ado About Nothing Explained: Shakespeare’s Original Rom-Com",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4513
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747840579",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Go Tell It on the Mountain by James Baldwin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SfnZNyE3bz8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Go Tell It on the Mountain Explained | James Baldwin’s Powerful Debut Novel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4986
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746832207",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "\"Bartleby, the Scrivener\" by Herman Melville",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fer57FaSSJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bartleby, the Scrivener by Herman Melville | The Original Let Them Theory?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 4418
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743949626",
+      "score": 101,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "Little Women by Louisa May Alcott",
+        "youtubeUrl": "https://www.youtube.com/watch?v=60gywvnZ0xs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Louisa May Alcott's Little Women: A Complete Literary Analysis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5275
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737229950",
+      "score": 100,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "The Parable of the Sower by Octavia Butler",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2yWbSJMwfOE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Parable of the Sower Feels More Relevant Than Ever | Octavia Butler Explained",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 5595
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736247869",
+      "score": 100,
+      "record": {
+        "podcast": "Zero to Well-Read",
+        "episode": "The Secret History by Donna Tartt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PSifw106OkA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secret History by Donna Tartt: The OG Novel That Defined Dark Academia",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1834477502",
+        "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
+        "youtubeDurationSeconds": 6152
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805146363",
+      "score": 103,
+      "record": {
+        "podcast": "Reddit On Wiki",
+        "episode": "My Husband Will Disown Our Son if He Doesn't Play Sports!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-kHMtbdQfWU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Husband Will Disown Our Son if He Doesn't Play Sports! | Tuesday Live Show",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1574270511",
+        "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
+        "youtubeDurationSeconds": 7123
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790053801",
+      "score": 103,
+      "record": {
+        "podcast": "Reddit On Wiki",
+        "episode": "Our Landlord Asked Us to Be in Their Wedding?! | Tuesday Live Show",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WKiHKYpvE_g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Our Landlord Asked Us to Be in Their Wedding?! | Wednesday Live Show",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1574270511",
+        "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
+        "youtubeDurationSeconds": 6571
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774060502",
+      "score": 102,
+      "record": {
+        "podcast": "Reddit On Wiki",
+        "episode": "What My Orthodontist Told Me Made Me Cry!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JX5hhkthYIo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What My Orthodontist Told Me Made Me Cry! | Wednesday Live Show",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1574270511",
+        "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
+        "youtubeDurationSeconds": 3646
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773141492",
+      "score": 99,
+      "record": {
+        "podcast": "Reddit On Wiki",
+        "episode": "My 19-Year-Old Is Having My Ex's Baby!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BpCzr8XwX20",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My 19-Year-Old Is Having My Ex's Baby! | Wednesday Live Show",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1574270511",
+        "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
+        "youtubeDurationSeconds": 3569
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743081011",
+      "score": 102,
+      "record": {
+        "podcast": "Reddit On Wiki",
+        "episode": "My Boyfriend LOVES To Have Lunch With My GRANDMOTHER?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MoAYsDRhbHE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Boyfriend LOVES To Have Lunch With My GRANDMOTHER? | Reading Reddit Stories",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1574270511",
+        "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
+        "youtubeDurationSeconds": 2301
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741750040",
+      "score": 103,
+      "record": {
+        "podcast": "Reddit On Wiki",
+        "episode": "My BOYFRIEND Wants To Go To Thailand For A \"BOYS TRIP\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mSVKWURPEz8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Boyfriend WANTS To Go To Thailand For A \"BOYS TRIP\" | Wednesday Live Show",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-10T21:04:35.406511+00:00",
+        "appleCollectionId": "1574270511",
+        "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
+        "youtubeDurationSeconds": 7585
+      },
+      "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }

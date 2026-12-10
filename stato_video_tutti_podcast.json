@@ -241,7 +241,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-09T19:05:49.284254+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564249+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -21066,21 +21066,21 @@
     },
     "6783515241": {
       "name": "Orme Nascoste: Viaggio tra Miti, Arte e Codici Segreti",
-      "lastAttempt": "2026-12-09T19:05:49.284172+00:00",
+      "lastAttempt": "2026-12-10T20:58:27.932518+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCyTzG8dNiWXQ9ondAPTE3qw",
       "youtubeSourceUrl": "https://www.youtube.com/@IlariaPozzi25",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1662904626": {
       "name": "Audiolibro Le avventure di Tom Sawyer - Mark Twain",
-      "lastAttempt": "2026-12-09T19:05:49.284185+00:00",
+      "lastAttempt": "2026-12-10T20:58:29.276207+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
       "youtubeSourceUrl": "https://www.youtube.com/@lalocandadellatormenta",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1550962032": {
       "name": "Il Ghirigoro",
@@ -21091,21 +21091,21 @@
     },
     "1585413971": {
       "name": "Ruthie's Table 4",
-      "lastAttempt": "2026-12-09T19:05:49.284193+00:00",
+      "lastAttempt": "2026-12-10T20:58:35.005145+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
       "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1661400729": {
       "name": "Audiolibro Il ritratto di Dorian Gray - Oscar Wilde",
-      "lastAttempt": "2026-12-09T19:05:49.284199+00:00",
+      "lastAttempt": "2026-12-10T20:58:42.407036+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
       "youtubeSourceUrl": "https://www.youtube.com/@lalocandadellatormenta",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1502946114": {
       "name": "Audiolibro Viaggio al Centro della Terra - Jules Verne",
@@ -21130,12 +21130,12 @@
     },
     "1579296134": {
       "name": "بیوگرافی",
-      "lastAttempt": "2026-12-09T19:05:49.284205+00:00",
+      "lastAttempt": "2026-12-10T20:58:47.725662+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCJrxPnLkbi-6V3DLlmxhAYw",
       "youtubeSourceUrl": "https://www.youtube.com/@RedCarpet-PopCulture",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1678758174": {
       "name": "Storie e curiosità notturne sull'architettura",
@@ -21146,30 +21146,30 @@
     },
     "1757394506": {
       "name": "Pop Corner",
-      "lastAttempt": "2026-12-09T19:05:49.284211+00:00",
+      "lastAttempt": "2026-12-10T20:58:53.622405+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCx7EWheHmjCW3vX8K2d09vg",
       "youtubeSourceUrl": "https://www.youtube.com/c/geopop",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6831334081": {
       "name": "I Racconti del Gran Maestro Tures — Miti e grandi classici",
-      "lastAttempt": "2026-12-09T19:05:49.284216+00:00",
+      "lastAttempt": "2026-12-10T20:58:57.971503+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCzhf9sQW97GSDZhT3ylsnBw",
       "youtubeSourceUrl": "https://www.youtube.com/@IraccontidelGranMaestroTures",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1781687341": {
       "name": "Wine Educate: Wine Lessons, Travel & WSET Study Prep",
-      "lastAttempt": "2026-12-09T19:05:49.284222+00:00",
+      "lastAttempt": "2026-12-10T20:59:00.953098+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC_4ti6Q8824pKfcF0ZyyEfQ",
       "youtubeSourceUrl": "https://www.youtube.com/@wineeducate",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1310805889": {
       "name": "Met Groenteman in de kast",
@@ -21187,12 +21187,12 @@
     },
     "1837363083": {
       "name": "Arte essenziale - Una diversa storia dell'arte per il complicato mestiere di vivere",
-      "lastAttempt": "2026-12-09T19:05:49.284228+00:00",
+      "lastAttempt": "2026-12-10T20:59:05.563543+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCjtYiT_LzBjhKndbRtverag",
       "youtubeSourceUrl": "https://www.youtube.com/@RaffaellaArpiani",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1490461997": {
       "name": "DialogueBox",
@@ -21266,12 +21266,12 @@
     },
     "1637143282": {
       "name": "Top Audiolibros",
-      "lastAttempt": "2026-12-09T19:06:14.696132+00:00",
+      "lastAttempt": "2026-12-10T20:59:10.270004+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCLYYpJgszcpw0x5IPP9fm9w",
       "youtubeSourceUrl": "https://www.youtube.com/@topaudiolibros",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1846388345": {
       "name": "Il giovane Holden",
@@ -21289,12 +21289,12 @@
     },
     "1573299076": {
       "name": "Fool Coverage with Manny MUA and Laura Lee",
-      "lastAttempt": "2026-12-09T19:06:25.419385+00:00",
+      "lastAttempt": "2026-12-10T20:59:14.479940+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCKlJLwZV472zWlO9eQv4RGg",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCKlJLwZV472zWlO9eQv4RGg",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1822721279": {
       "name": "QueeringBO - Cose mai viste nei Musei Civici di Bologna",
@@ -21326,12 +21326,12 @@
     },
     "1834477502": {
       "name": "Zero to Well-Read",
-      "lastAttempt": "2026-12-09T19:06:40.523305+00:00",
+      "lastAttempt": "2026-12-10T20:59:21.141482+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCgBo0irb-LusFQGBBbrXMOw",
       "youtubeSourceUrl": "https://www.youtube.com/@zerotowellreadpodcast",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1789828132": {
       "name": "Foodminds - Il sapore del Successo",
@@ -21343,12 +21343,12 @@
     },
     "734373360": {
       "name": "London Review Bookshop Podcast",
-      "lastAttempt": "2026-12-09T19:06:49.788392+00:00",
+      "lastAttempt": "2026-12-10T20:59:23.596459+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCijL0QabX7aYvGfSSj5WjGA",
       "youtubeSourceUrl": "https://www.youtube.com/user/LRBshop",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1624329226": {
       "name": "پادکست جعبه // Jabe Persian Podcast (Mansour Zabetian)",
@@ -21366,12 +21366,12 @@
     },
     "1402579687": {
       "name": "Simon Mayo's Books of the Year",
-      "lastAttempt": "2026-12-09T19:06:57.104324+00:00",
+      "lastAttempt": "2026-12-10T20:59:28.432451+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCaREjud1ILYcnSGetuaTHcg",
       "youtubeSourceUrl": "https://www.youtube.com/@booksoftheyear",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1863379238": {
       "name": "On AIS: storie e cultura del vino",
@@ -21389,12 +21389,12 @@
     },
     "1887861136": {
       "name": "Allegramente pessimista",
-      "lastAttempt": "2026-12-09T19:07:05.591859+00:00",
+      "lastAttempt": "2026-12-10T20:59:31.258545+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCGe1EHmk2SHt9fnpIRchvqg",
       "youtubeSourceUrl": "https://www.youtube.com/@IlPostVideo",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1404496403": {
       "name": "Second Date Update On The :10s Podcasts",
@@ -21447,12 +21447,12 @@
     },
     "1574270511": {
       "name": "Reddit On Wiki",
-      "lastAttempt": "2026-12-09T19:07:35.162599+00:00",
+      "lastAttempt": "2026-12-10T20:59:35.423899+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCOzxm6gtNWnoazoSScCp3Yg",
       "youtubeSourceUrl": "https://www.youtube.com/@RedditOnWiki",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1451489585": {
       "name": "Sh**ged Married Annoyed",
@@ -21463,12 +21463,12 @@
     },
     "1678559416": {
       "name": "Wiser Than Me with Julia Louis-Dreyfus",
-      "lastAttempt": "2026-12-09T19:07:42.781538+00:00",
+      "lastAttempt": "2026-12-10T20:59:43.333540+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCrfBlTIRSCBVVUznDNAIUig",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCrfBlTIRSCBVVUznDNAIUig",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1741939350": {
       "name": "Comici Che Consigliano Cose",
@@ -21486,12 +21486,12 @@
     },
     "1588687062": {
       "name": "アンガールズのジャンピン[オールナイトニッポンPODCAST]",
-      "lastAttempt": "2026-12-09T19:07:50.870755+00:00",
+      "lastAttempt": "2026-12-10T20:59:46.400044+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCYAyn8wOO_JIsIDtnnqgvGw",
       "youtubeSourceUrl": "https://www.youtube.com/@nippon_podcast_station",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1356142765": {
       "name": "Evil Genius with Russell Kane",
@@ -21502,21 +21502,21 @@
     },
     "1496744822": {
       "name": "Ma la notte no",
-      "lastAttempt": "2026-12-09T19:07:56.802848+00:00",
+      "lastAttempt": "2026-12-10T20:59:52.923077+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCdRQAy9c5cJ4oQG_US3qq-g",
       "youtubeSourceUrl": "https://www.youtube.com/@RTL1025",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1465290044": {
       "name": "Elis James and John Robins",
-      "lastAttempt": "2026-12-09T19:08:04.586153+00:00",
+      "lastAttempt": "2026-12-10T20:59:59.194373+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCllKC3DdfuRaZR8OSFoB8yQ",
       "youtubeSourceUrl": "https://www.youtube.com/@elisandjohn",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1585884963": {
       "name": "Chooty Malli Podi Malli - OntheGo",
@@ -21527,7 +21527,7 @@
     },
     "1357127065": {
       "name": "Help I Sexted My Boss",
-      "lastAttempt": "2026-12-09T19:08:08.168871+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564157+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCOQlNuCozMukYsabyIDgwRA",
@@ -21571,7 +21571,7 @@
     },
     "1799838790": {
       "name": "Somos Un Chingo  con Grecia y Ando",
-      "lastAttempt": "2026-12-09T19:08:28.617790+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564175+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCL77wBJaCEeEe2gdcEqY6nQ",
@@ -21594,7 +21594,7 @@
     },
     "1715686912": {
       "name": "Sastre y Maldonado",
-      "lastAttempt": "2026-12-09T19:08:35.985400+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564185+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCQ2Fej5pr1ipVeBWTX8Sc_Q",
@@ -21624,7 +21624,7 @@
     },
     "1552687312": {
       "name": "The Gargle",
-      "lastAttempt": "2026-12-09T19:08:49.121058+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564195+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCY9DZKa4SilQC4k9rhS3-5g",
@@ -21668,7 +21668,7 @@
     },
     "848436823": {
       "name": "Pretinho Básico",
-      "lastAttempt": "2026-12-09T19:09:07.958182+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564204+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCXWOg5HNDYANCSkNeDw9iYg",
@@ -21677,7 +21677,7 @@
     },
     "1718588987": {
       "name": "I Never Liked You",
-      "lastAttempt": "2026-12-09T19:09:11.422669+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564212+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
@@ -21714,7 +21714,7 @@
     },
     "1560965008": {
       "name": "Chatabix",
-      "lastAttempt": "2026-12-09T19:09:27.210391+00:00",
+      "lastAttempt": "2026-12-10T21:00:03.564220+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCAUEnjqG-lm0siHc_1ZJKxA",
@@ -21727,6 +21727,548 @@
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1862188921": {
+      "name": "L'Educazione Responsabile",
+      "lastAttempt": "2026-12-10T21:00:04.288402+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC5A3W-4wF93OWvGLdll7GmQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC5A3W-4wF93OWvGLdll7GmQ",
+      "status": "DA_SCANSIONARE"
+    },
+    "1846874735": {
+      "name": "La Perspective Stoïcienne",
+      "lastAttempt": "2026-12-10T21:00:07.872035+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1833511934": {
+      "name": "Parliamo francese insieme (Parlons français ensemble)",
+      "lastAttempt": "2026-12-10T21:00:09.786343+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1671490972": {
+      "name": "纵横四海",
+      "lastAttempt": "2026-12-10T21:00:12.613930+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1184022695": {
+      "name": "The Jordan B. Peterson Podcast",
+      "lastAttempt": "2026-12-10T21:00:16.745528+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCL_f53ZEJxp8TtlOkHwMV9Q",
+      "youtubeSourceUrl": "https://www.youtube.com/c/jordanpetersonvideos",
+      "status": "DA_SCANSIONARE"
+    },
+    "1726135306": {
+      "name": "自习室 STUDY ROOM",
+      "lastAttempt": "2026-12-10T21:00:18.412976+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1707318499": {
+      "name": "Acceleratore di apprendimento del portoghese brasiliano",
+      "lastAttempt": "2026-12-10T21:00:32.896376+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1712062853": {
+      "name": "Slow German listening experience",
+      "lastAttempt": "2026-12-10T21:00:35.566942+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1787433740": {
+      "name": "Finanza Ignorante",
+      "lastAttempt": "2026-12-10T21:00:40.116886+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1412327378": {
+      "name": "Learn Italian with LearnAmo - Impariamo l'italiano insieme!",
+      "lastAttempt": "2026-12-10T21:00:42.478238+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "273450951": {
+      "name": "Learn Italian | ItalianPod101.com",
+      "lastAttempt": "2026-12-10T21:00:47.747017+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1515008420": {
+      "name": "Deutsch Podcast - Deutsch lernen",
+      "lastAttempt": "2026-12-10T21:00:49.771470+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCaEQgflXffpVnZeg7i1dkdw",
+      "status": "DA_SCANSIONARE"
+    },
+    "1496665566": {
+      "name": "Charlas Hispanas: Aprende Español | Learn Spanish",
+      "lastAttempt": "2026-12-10T21:00:57.167776+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1752435702": {
+      "name": "Escargot - News & Culture in Simple French",
+      "lastAttempt": "2026-12-10T21:01:03.544859+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1612961874": {
+      "name": "Italian Stories In Italian",
+      "lastAttempt": "2026-12-10T21:01:05.230531+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "938215076": {
+      "name": "Il treno va",
+      "lastAttempt": "2026-12-10T21:01:09.705281+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1853958555": {
+      "name": "The Florence Given Show",
+      "lastAttempt": "2026-12-10T21:01:10.457089+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCleWTyiVjNlDMyFHsoLlRHQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCleWTyiVjNlDMyFHsoLlRHQ",
+      "status": "DA_SCANSIONARE"
+    },
+    "1699151013": {
+      "name": "Acceleratore di apprendimento del francese",
+      "lastAttempt": "2026-12-10T21:01:14.600993+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1652064244": {
+      "name": "Psicologia e Meditazione, uno spazio per ritrovarsi...di GOFFREDO BORDESE",
+      "lastAttempt": "2026-12-10T21:01:18.243564+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UClyQZrwbicEVGVDRAQpR_Ug",
+      "youtubeSourceUrl": "https://www.youtube.com/@goffredobordesepsicologo",
+      "status": "DA_SCANSIONARE"
+    },
+    "1844498690": {
+      "name": "Prof Jiang’s Predictive History and other lectures",
+      "lastAttempt": "2026-12-10T21:01:20.518962+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1641951588": {
+      "name": "English Like A Native Podcast",
+      "lastAttempt": "2026-12-10T21:01:25.012002+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UC0Hg2Ks00kCekyjZG_LxOmg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC0Hg2Ks00kCekyjZG_LxOmg",
+      "status": "DA_SCANSIONARE"
+    },
+    "6827304081": {
+      "name": "English Podcast B1-B2: Learn English with Easy Conversations",
+      "lastAttempt": "2026-12-10T21:01:29.550047+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1796817461": {
+      "name": "Easy English Stories - English Listening & Vocabulary",
+      "lastAttempt": "2026-12-10T21:01:31.826466+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1526306992": {
+      "name": "MySecretCase",
+      "lastAttempt": "2026-12-10T21:01:34.188322+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1529800549": {
+      "name": "Real Exam English - B2, C1, C2",
+      "lastAttempt": "2026-12-10T21:01:38.154427+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1683093772": {
+      "name": "Dati alla Mano",
+      "lastAttempt": "2026-12-10T21:01:40.827946+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1776743104": {
+      "name": "Dreaming Spanish Podcast – Chats in Beginner Spanish",
+      "lastAttempt": "2026-12-10T21:01:45.059942+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1580594077": {
+      "name": "LanguaTalk Slow French: Learn French With Gaëlle | French podcast for A2-B1",
+      "lastAttempt": "2026-12-10T21:01:46.348548+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1622000957": {
+      "name": "14 Minuten - Deine tägliche Portion Deutsch - Deutsch lernen für Fortgeschrittene",
+      "lastAttempt": "2026-12-10T21:01:49.145511+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1504698698": {
+      "name": "Ulli's Geschichten",
+      "lastAttempt": "2026-12-10T21:01:51.546890+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1447312619": {
+      "name": "Geschichten für Kinder",
+      "lastAttempt": "2026-12-10T21:01:57.476818+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "185744724": {
+      "name": "Audiofiabe per bambini",
+      "lastAttempt": "2026-12-10T21:02:03.399412+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "393313455": {
+      "name": "Figarinos Fahrradladen - Der MDR Tweens Hörspiel-Podcast für Kinder",
+      "lastAttempt": "2026-12-10T21:02:14.304197+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCvwE_EBBDWM552Vd9v8m9Gg",
+      "youtubeSourceUrl": "https://www.youtube.com/c/mdr",
+      "status": "DA_SCANSIONARE"
+    },
+    "1770310205": {
+      "name": "Genitori dalla A alla Z",
+      "lastAttempt": "2026-12-10T21:02:19.080281+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1714672018": {
+      "name": "Snuggle: Kids bedtime stories",
+      "lastAttempt": "2026-12-10T21:02:21.206155+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+      "youtubeSourceUrl": "https://www.youtube.com/@Snugglekids",
+      "status": "DA_SCANSIONARE"
+    },
+    "1742787739": {
+      "name": "Tigerenten Club – Die Hör-Spiel-Show",
+      "lastAttempt": "2026-12-10T21:02:23.502189+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6835376290": {
+      "name": "Famous People for Kids / People Are Not Boring: The Kids Biographies Podcast",
+      "lastAttempt": "2026-12-10T21:02:31.491745+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC5K902S_zBZQdQ4ALCqJPFg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC5K902S_zBZQdQ4ALCqJPFg",
+      "status": "DA_SCANSIONARE"
+    },
+    "1701287435": {
+      "name": "Cráneo: Ciencia para niños curiosos",
+      "lastAttempt": "2026-12-10T21:02:32.388002+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCy97oec5iRssLwITC9wY8LQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCy97oec5iRssLwITC9wY8LQ",
+      "status": "DA_SCANSIONARE"
+    },
+    "1697865705": {
+      "name": "Makes Milk with Emma Pickett: breastfeeding from the beginning to the end",
+      "lastAttempt": "2026-12-10T21:02:34.921779+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1521514886": {
+      "name": "Tumble en Español",
+      "lastAttempt": "2026-12-10T21:02:44.221291+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1562827200": {
+      "name": "Веснушка и Кипятоша. Новые приключения",
+      "lastAttempt": "2026-12-10T21:02:45.521384+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1679583585": {
+      "name": "Watizzut",
+      "lastAttempt": "2026-12-10T21:02:47.617054+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1422391009": {
+      "name": "Давай по чесноку",
+      "lastAttempt": "2026-12-10T21:02:52.027184+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCu7j7rFcFYkFSZWc7T7uFgA",
+      "youtubeSourceUrl": "https://www.youtube.com/c/JuliaBandak",
+      "status": "DA_SCANSIONARE"
+    },
+    "1504895463": {
+      "name": "Terrestrials",
+      "lastAttempt": "2026-12-10T21:02:54.639480+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCaum_fMDGgFQCmKHUBPq_xg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCaum_fMDGgFQCmKHUBPq_xg",
+      "status": "DA_SCANSIONARE"
+    },
+    "1586378518": {
+      "name": "Who, When, Wow!",
+      "lastAttempt": "2026-12-10T21:02:57.258286+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1705550937": {
+      "name": "Genitori Empatici",
+      "lastAttempt": "2026-12-10T21:03:02.303923+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1382789861": {
+      "name": "Smash Boom Best: A funny, smart debate show for kids and family",
+      "lastAttempt": "2026-12-10T21:03:05.524807+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1779235323": {
+      "name": "Alle gegen Nico - Zockt um die Quizkrone!",
+      "lastAttempt": "2026-12-10T21:03:06.383276+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1740153107": {
+      "name": "Once Upon a Beat",
+      "lastAttempt": "2026-12-10T21:03:13.020420+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCGJZvBaUj7HSIN2vTIBFtFw",
+      "youtubeSourceUrl": "https://www.youtube.com/@tinkercast",
+      "status": "DA_SCANSIONARE"
+    },
+    "1509044313": {
+      "name": "Dork Diaries: Tales From a Not-So Fabulous Life",
+      "lastAttempt": "2026-12-10T21:03:14.608275+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1082244480": {
+      "name": "Dr Justin Coulson's Happy Families",
+      "lastAttempt": "2026-12-10T21:03:17.049956+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
+      "status": "DA_SCANSIONARE"
+    },
+    "1525260191": {
+      "name": "قصه های شبانه روز",
+      "lastAttempt": "2026-12-10T21:03:21.606831+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCByifUiHnN_FcD_Lf7fuYzw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCByifUiHnN_FcD_Lf7fuYzw",
+      "status": "DA_SCANSIONARE"
+    },
+    "1799175425": {
+      "name": "Chiara Motterlini - l’educazione emozionale come stile di vita",
+      "lastAttempt": "2026-12-10T21:03:22.670103+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCQFzz_pQ_qXvrB648v1-PzA",
+      "youtubeSourceUrl": "https://www.youtube.com/@chiaramotterlini",
+      "status": "DA_SCANSIONARE"
+    },
+    "1820398890": {
+      "name": "TOGGO GG - der Podcast",
+      "lastAttempt": "2026-12-10T21:03:29.431836+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1794218115": {
+      "name": "PAW Patrol: Eye-Spy a Rescue",
+      "lastAttempt": "2026-12-10T21:03:31.956956+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1710579277": {
+      "name": "Historinhas do Ninho do Periquito",
+      "lastAttempt": "2026-12-10T21:03:32.982990+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1525689066": {
+      "name": "Ask Lisa: Untangling Family Life",
+      "lastAttempt": "2026-12-10T21:03:35.975043+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:101",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1730306592": {
+      "name": "Delightful Riding by OsteoDressage - Reiten, wie es Pferde lieben",
+      "lastAttempt": "2026-12-10T21:03:39.192013+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1791710714": {
+      "name": "Alla ricerca di un figlio: fertilità e fecondazione assistita",
+      "lastAttempt": "2026-12-10T21:03:44.492928+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1700937356": {
+      "name": "Близкие люди",
+      "lastAttempt": "2026-12-10T21:03:49.874016+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1619988355": {
+      "name": "Наши имена",
+      "lastAttempt": "2026-12-10T21:03:52.730574+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1653400901": {
+      "name": "Piccoli Passi di Educazione Positiva | Parent Smile and Grow",
+      "lastAttempt": "2026-12-10T21:03:53.132186+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1019727905": {
+      "name": "Der Mama Podcast - Kindererziehung und Familie/ Persönlichkeitsentwicklung für dich und deine Kinder",
+      "lastAttempt": "2026-12-10T21:04:03.613393+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCABNhNVyvkIDD6hL89I7jyw",
+      "youtubeSourceUrl": "https://www.youtube.com/@DeinMamaUniversum",
+      "status": "DA_SCANSIONARE"
+    },
+    "1896886760": {
+      "name": "Leadership Materna",
+      "lastAttempt": "2026-12-10T21:04:05.795090+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1441879608": {
+      "name": "Bleib entspannt! Der Familien-Podcast für magische Traumreisen & Geschichten zum Einschlafen",
+      "lastAttempt": "2026-12-10T21:04:09.397696+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1488905669": {
+      "name": "Mama Leisa – der ehrliche Elternpodcast über Familie & Mental Load",
+      "lastAttempt": "2026-12-10T21:04:11.376020+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1678095715": {
+      "name": "Maman Lucie lit ! - Des histoires pour petits et grands",
+      "lastAttempt": "2026-12-10T21:04:17.099616+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1597620394": {
+      "name": "Bedtime Stories by Koala Moon",
+      "lastAttempt": "2026-12-10T21:04:18.084105+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCdohmjLi5ZOVVV3EWCEOqSg",
+      "youtubeSourceUrl": "https://www.youtube.com/@koalamoonfm",
+      "status": "DA_SCANSIONARE"
+    },
+    "1781667547": {
+      "name": "Ein Kopf voll Gold (Der Podcast) - Neurodivergente Kinder begleiten",
+      "lastAttempt": "2026-12-10T21:04:21.375945+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "817756935": {
+      "name": "The Children's Book Podcast",
+      "lastAttempt": "2026-12-10T21:04:28.269874+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1527057155": {
+      "name": "Favole per tutti - Adulti e Bambini",
+      "lastAttempt": "2026-12-10T21:04:30.308097+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1540119032": {
+      "name": "English Kids Story with Katrina",
+      "lastAttempt": "2026-12-10T21:04:32.583600+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC8MGiB42RXUYPX5JHJJauyw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC8MGiB42RXUYPX5JHJJauyw",
+      "status": "DA_SCANSIONARE"
     }
   },
   "chartShows": {
