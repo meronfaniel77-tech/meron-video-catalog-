@@ -173741,6 +173741,1166 @@
       },
       "sourceGeneratedAt": "2026-12-10T21:04:35.099944+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750339733",
+      "score": 104,
+      "record": {
+        "podcast": "Help I Sexted My Boss",
+        "episode": "Jordan FAINTS | And Sushi With Half Pints",
+        "youtubeUrl": "https://www.youtube.com/watch?v=--_-RO_MTDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jordan North FAINTS | And Sushi With Half Pints",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1357127065",
+        "youtubeChannelId": "UCOQlNuCozMukYsabyIDgwRA",
+        "youtubeDurationSeconds": 1720
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731185483",
+      "score": 102,
+      "record": {
+        "podcast": "Help I Sexted My Boss",
+        "episode": "Strange Turn-Ons, Fanny Hoare and Bottom Badges",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q2wZNfS5YYQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "These Are Some REALLY STRANGE Turn-Ons... | Strange Turn Ons, Fanny Hoare and Bottom Badges",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1357127065",
+        "youtubeChannelId": "UCOQlNuCozMukYsabyIDgwRA",
+        "youtubeDurationSeconds": 1715
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731184588",
+      "score": 99,
+      "record": {
+        "podcast": "Help I Sexted My Boss",
+        "episode": "Help I Gave Myself A Colonic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BpkZ7bEWhcs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jordan Interviewed TAYLOR SWIFT and William's Had A House Party | Help I Gave Myself A Colonic",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1357127065",
+        "youtubeChannelId": "UCOQlNuCozMukYsabyIDgwRA",
+        "youtubeDurationSeconds": 3024
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729833345",
+      "score": 100,
+      "record": {
+        "podcast": "Help I Sexted My Boss",
+        "episode": "Sincere Words, Takeaways and Horse Beans",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jqc74x6s5ok",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jordan Forces William To Give Him Compliments And FAILS | Sincere Words, Takeaways and Horse Beans",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1357127065",
+        "youtubeChannelId": "UCOQlNuCozMukYsabyIDgwRA",
+        "youtubeDurationSeconds": 1667
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760358018",
+      "score": 104,
+      "record": {
+        "podcast": "The Gargle",
+        "episode": "194-year-old tortoise scam, AI learning to swear, and more on Meta!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=anUNuQdaQfc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Gargle: 194-year-old tortoise scam, AI learning to swear, and more on Meta!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1552687312",
+        "youtubeChannelId": "UCY9DZKa4SilQC4k9rhS3-5g",
+        "youtubeDurationSeconds": 1869
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757102905",
+      "score": 104,
+      "record": {
+        "podcast": "The Gargle",
+        "episode": "The Fall of the Metaverse and the Rise of the Run-fluencer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2vby-GQ5kKc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Gargle: The Fall of the Metaverse and the Rise of the Run-fluencer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1552687312",
+        "youtubeChannelId": "UCY9DZKa4SilQC4k9rhS3-5g",
+        "youtubeDurationSeconds": 1860
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754732358",
+      "score": 106,
+      "record": {
+        "podcast": "The Gargle",
+        "episode": "Gambling on real-life events, a Pyro-Arachnid murderer and a James Patterson and Mr Beast book collab!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JTL4nsS0pTw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gambling real-life events, a Pyro-Arachnid murderer and a James Patterson and Mr Beast book collab!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1552687312",
+        "youtubeChannelId": "UCY9DZKa4SilQC4k9rhS3-5g",
+        "youtubeDurationSeconds": 1993
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000662007085",
+      "score": 99,
+      "record": {
+        "podcast": "The Gargle",
+        "episode": "Romance Novels | Emotional AI | Porridge",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z2-pYCEpWLs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Romance Novels | EmotionAIl | Porridge",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1552687312",
+        "youtubeChannelId": "UCY9DZKa4SilQC4k9rhS3-5g",
+        "youtubeDurationSeconds": 2040
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806777268",
+      "score": 99,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "149. We HATED These Classic Holiday Movies",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9-AcswR7auQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "We HATED These Holiday Movies - Matteo Lane & Nick Smith - I Never Liked You 149",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 3101
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800009350",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "145. Nick Finally Goes To Italy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-aIEWAAsa6U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nick Finally Goes To Italy - Matteo Lane & Nick Smith - I Never Liked You 145",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 2468
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784505281",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "134. What if Chipotle & Dunkin Disappeared?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LyV7f1koM2c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What if Chipotle & Dunkin Disappeared? Matteo Lane & Nick Smith - I Never Liked You 134",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 2400
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778000006",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "130. Callers Leave Insane Voicemails",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1yRqAb47ZH8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Callers Leave Insane Voicemails - Matteo Lane & Nick Smith - I Never Liked You 130",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 2632
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746161090",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "104. Gossiping with Marie Faustin & Sydnee Washington",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jU4M3d4c6kk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gossiping with Marie Faustin & Sydnee Washington - Matteo Lane & Nick Smith - I Never Liked You 104",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 3174
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716603667",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "79. We Hated the New Jurassic Park Movie",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Lp-Xr0IN54s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "We Hated the New Jurassic Park Movie - Matteo Lane & Nick Smith - I Never Liked You 79",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 1363
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715539051",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "78. What’s Happening to the Movie Star?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-aawwLKw9wY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What’s Happening to the Movie Star? - Matteo Lane & Nick Smith - I Never Liked You 78",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 1101
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703817538",
+      "score": 100,
+      "record": {
+        "podcast": "I Never Liked You",
+        "episode": "67. Katy Perry & Gayle King Go To Space",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vvxAunBVmFw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Katy Perry & Gayle King Go to Space - Matteo Lane & Nick Smith - I Never Liked You 67",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1718588987",
+        "youtubeChannelId": "UCHtaXqDklDTydmwgLj5siMg",
+        "youtubeDurationSeconds": 1280
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805513017",
+      "score": 101,
+      "record": {
+        "podcast": "L'Educazione Responsabile",
+        "episode": "ST3-EP23_Sport da piccoli:  risorsa o  pressione?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QP0oQZL5umE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sport da piccoli risorsa o pressione? #educazione #sports #genitorialità",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1862188921",
+        "youtubeChannelId": "UC5A3W-4wF93OWvGLdll7GmQ",
+        "youtubeDurationSeconds": 685
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801732656",
+      "score": 104,
+      "record": {
+        "podcast": "L'Educazione Responsabile",
+        "episode": "Allarme bomba. Come parlarne con figli e studenti.  Con la dott.ssa Eva Ragnoli.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V8Q4u_JfICc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Allarme bomba: come parlarne con figli e studenti. Con la dott.ssa Eva Ragnoli. Versione video.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1862188921",
+        "youtubeChannelId": "UC5A3W-4wF93OWvGLdll7GmQ",
+        "youtubeDurationSeconds": 2334
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789858684",
+      "score": 104,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#234 Diese Podcasts hören wir.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PXJoPD2bAMY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#234 The podcasts we listen to.",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 1290
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775874300",
+      "score": 104,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#229 Verstehst du Schweizerdeutsch? Podcast-Classic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wQzuIQCnQdc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#229 Podcast Classic: Swiss German",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 1200
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755858041",
+      "score": 106,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#221 Für wen müssen wir Social Media verbieten?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1m4ASZ_LqcE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#221 For whom do we need to ban social media?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 805
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743239355",
+      "score": 104,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#215 New York, New York",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IsN1ijyW-qU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#215 New York, New York",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 985
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739398031",
+      "score": 108,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#212 Wie lernt man mit KI? Interview mit Steffi von lernedeutsch",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CfwH8LJo4QI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#212 How to learn with AI? Interview with Steffi from lernedeutsch",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 1327
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000636841072",
+      "score": 108,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#154 Wie klangvoll ist die deutsche Sprache? Interview mit Bodo Wartke",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EHToZCsQHrc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#154 How melodic is the German language? Interview with Bodo Wartke",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 2235
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631660227",
+      "score": 108,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#151 Hessisch - Sympathisch - Interview mit Dominik Artefex",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AVNKaBi1Oec",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#151 Hessian - Likeable - Interview with Dominik Artefex",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 2356
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000612399866",
+      "score": 110,
+      "record": {
+        "podcast": "Deutsch Podcast - Deutsch lernen",
+        "episode": "#139 Was fasziniert dich an der deutschen Sprache?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eg1yJ30WawQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#139 Was fasziniert dich an der deutschen Sprache? Interview mit Eszter Anzik",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1515008420",
+        "youtubeChannelId": "UCaEQgflXffpVnZeg7i1dkdw",
+        "youtubeDurationSeconds": 1363
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722666972",
+      "score": 104,
+      "record": {
+        "podcast": "Psicologia e Meditazione, uno spazio per ritrovarsi...di GOFFREDO BORDESE",
+        "episode": "AUDIO per CAMBIARE - Perchè fai quello che fai?#6",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vXEw-4c9Yno",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AUDIO for CHANGE #6 - Why do you DO what you DO?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1652064244",
+        "youtubeChannelId": "UClyQZrwbicEVGVDRAQpR_Ug",
+        "youtubeDurationSeconds": 804
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721524868",
+      "score": 104,
+      "record": {
+        "podcast": "Psicologia e Meditazione, uno spazio per ritrovarsi...di GOFFREDO BORDESE",
+        "episode": "AUDIO per CAMBIARE - Che ci faccio qua? #1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ulxu281ezZY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AUDIO for CHANGE #1 - \"Change by LISTENING\"",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1652064244",
+        "youtubeChannelId": "UClyQZrwbicEVGVDRAQpR_Ug",
+        "youtubeDurationSeconds": 805
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721653028",
+      "score": 104,
+      "record": {
+        "podcast": "Psicologia e Meditazione, uno spazio per ritrovarsi...di GOFFREDO BORDESE",
+        "episode": "AUDIO per CAMBIARE - Chi sono DAVVERO io? #2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NdEvTZVKG9g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AUDIO for GROWTH - Who am I REALLY? #2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1652064244",
+        "youtubeChannelId": "UClyQZrwbicEVGVDRAQpR_Ug",
+        "youtubeDurationSeconds": 801
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721805320",
+      "score": 104,
+      "record": {
+        "podcast": "Psicologia e Meditazione, uno spazio per ritrovarsi...di GOFFREDO BORDESE",
+        "episode": "AUDIO per CAMBIARE:   I PRIMI RICORDI #3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IXDP7vDyAUA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AUDIO for CHANGE #3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1652064244",
+        "youtubeChannelId": "UClyQZrwbicEVGVDRAQpR_Ug",
+        "youtubeDurationSeconds": 799
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723993819",
+      "score": 101,
+      "record": {
+        "podcast": "English Like A Native Podcast",
+        "episode": "Attention Everyone - Useful English Phrases",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZOr3Hj7y-Ao",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Useful English Phrases: Asking for Attention - British English Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1641951588",
+        "youtubeChannelId": "UC0Hg2Ks00kCekyjZG_LxOmg",
+        "youtubeDurationSeconds": 1148
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780133475",
+      "score": 102,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "A Very Sleepy Birthday 🍄 Relaxing Kids Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=J8hXFGp0_I8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Very Sleepy Birthday | Non-Stimulating Cozy Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 2103
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763456119",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Teddy Bear’s Nighttime Adventures 🧸 Cozy Children's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tIKpyVN08lI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🧸Teddy Bear’s Nighttime Adventures🧸The Coziest Bedtime Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1311
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763454746",
+      "score": 102,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "An Animal Town Summer Camp-Out 🏕️ Kid's Story for Bedtime",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EU0o14xYvqg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "✨A Magical Sleepy Story✨An Animal Town Summer Camp-Out",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1315
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763448692",
+      "score": 102,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "The Little Tortoise and the Happy Lizard 🐢🦎 Kid's Bedtime Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Iq7b0QEhscw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kids Story for Sleep: The Little Tortoise and the Happy Lizard 🐢 🦎",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1357
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763444106",
+      "score": 103,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "A Magical Sleep for the Ladybird Queen 🐞 Relaxing Kids Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=R997CI7_pIk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Magical Sleep for the Ladybird Queen - Cozy Sleep Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1018
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744341717",
+      "score": 103,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Sleep Like a Black Bear 🐻 Cozy Story for Kids",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VwGIva7NBJM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐻 Sleep Like a Black Bear 🐻 Cozy Story for Kids - Cute Sleepy Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1177
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733397675",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "The Penguin Who Didn’t Like the Cold 🐧❄️ Cozy Children's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RheB79Rezyo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐧 The Penguin Who Didn’t Like the Cold 🐧 The CUTEST Story for Sleep 💤💤💤",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 2101
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733396996",
+      "score": 102,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Father Christmas is Coming for French Toast 🍞🎄 Cozy Kid's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8RAb8EfStVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Calming Christmas Bedtime Story | Father Christmas is Coming for French Toast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1439
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733395923",
+      "score": 100,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Sleep Like a Hummingbird 🪶 Children's Cozy Bedtime Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=00Eir1q4V30",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐦 The CUTEST Bedtime Story EVER 🐦 Sleep Like a Hummingbird: Non-Stimulating Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1200
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723511584",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Goodnight, Outer Space 🪐🌌 Kid's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZMa5e4lGmAE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bedtime Story Read-along - Goodnight, Outer Space",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1351
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718014532",
+      "score": 100,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Goldilocks & the Bed That Was Just Right 🐻 Children's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PrtCim4w3ig",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐻 Goldilocks & the Bed That Was Just Right 🐻 The COZIEST Story for Kids - DEEP SLEEP for Toddlers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 2100
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717558575",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Oscar the Explorer Goes to the Frog Pond 🐸👦 Children's Story for Sleep",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M0k_cj_pg9I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐸 Oscar the Explorer Goes to the Frog Pond 💤A Cozy Sleepy Story💤 Non-Stimulating Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1458
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717556281",
+      "score": 103,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "The First Day of School in Animal Town 🐰🐿️ Kid's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eobdo9ZmJpc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🦒 The First Day of School in Animal Town ✨The CUTEST Animal Story for Sleep",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1316
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712601373",
+      "score": 102,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "The Tale of Benjamin Bunny 🐰 Classic Story for Kids",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qtdrkKBsorU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐰 The Tale of Benjamin Bunny 🐰 Non Stimulating Story for Kids - Bedtime Story for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 720
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712590839",
+      "score": 102,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "The Giants are Coming for Jelly 🍇 Kid's Bedtime Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hZZ7VHCR85U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🍓The Giants are Coming for Jelly 🍓😴 Kids Story for Bedtime | Bedtime Story for DEEP SLEEP",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 3600
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702738420",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "The Boy Who Could Fly on Clouds ⛅️🧒 Children's Bedtime Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Qm-jFrToTcE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "💤The CUTEST Story for Sleep 💤 The Boy Who Could Fly on Clouds | MAGICAL Bedtime Story",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1950
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681006002",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "How the Fox & the Crocodile Became Best Friends 🦊 🐊 Cozy Kids Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r08sd3ETy5g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🦊 🐊How the Fox & the Crocodile Became Best Friends💤BEDTIME STORY | Non Stimulating Content for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1802
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000659963461",
+      "score": 100,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "🐰 The Tale of Peter Rabbit 🐇 Kids Story by Beatrix Potter",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XIVJFxq9cOs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐰 The Tale of Peter Rabbit 🐰 Bedtime Story Picture Book - Story for Kids with Relaxing Music",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 752
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654589935",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Alice Returns to Dreamland 👧🐇 Magical Family-Friendly Bedtime Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ccztnPRnhuU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "✨The Most MAGICAL Bedtime Story | Alice Returns to Dreamland | Fast to Sleep",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 3600
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670693452",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "A Train Town Holiday 🎅🎄 Kids Christmas Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m3y07DMMlRc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "❄️ A Train Town Holiday ❄️ COZY Winter Story for Kids - Story for Kids with Relaxing Music",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 3601
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670693371",
+      "score": 100,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "Sally the Snail Explores the Garden 🐌 Kids Anytime Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wsBn9EYOXDc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🐌 Sally Explores the Garden 🐌 Peaceful Bedtime Story for Kids with Relaxing Music and Rain",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1091
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634545592",
+      "score": 101,
+      "record": {
+        "podcast": "Snuggle: Kids bedtime stories",
+        "episode": "How the Mermaid Found Her Tail 🧜‍♀️ Magical Story for Kids",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sE0OeZq7X3c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Calming Bedtime Story🧜‍♀️How the Mermaid Found Her Tail🧜‍♀️ Non-Stimulating Content for Kids",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1714672018",
+        "youtubeChannelId": "UCwhpLTRxhrr0pR2eCV-t53Q",
+        "youtubeDurationSeconds": 1217
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777047495",
+      "score": 100,
+      "record": {
+        "podcast": "Cráneo: Ciencia para niños curiosos",
+        "episode": "Araña Patona: La vecina del jardín que no es lo que parece",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HtorV2uCXTw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "¿La araña patona es PELIGROSA? La verdad sobre la vecina más famosa del jardín",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1701287435",
+        "youtubeChannelId": "UCy97oec5iRssLwITC9wY8LQ",
+        "youtubeDurationSeconds": 1685
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723582031",
+      "score": 101,
+      "record": {
+        "podcast": "Cráneo: Ciencia para niños curiosos",
+        "episode": "Caballos: ¿cómo duermen sin caerse? (podcast Camaleón)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x-qPev0ZOw0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Caballos: cómo duermen sin caerse y otras curiosidades 🤯🐴",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1701287435",
+        "youtubeChannelId": "UCy97oec5iRssLwITC9wY8LQ",
+        "youtubeDurationSeconds": 1886
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745167260",
+      "score": 104,
+      "record": {
+        "podcast": "Terrestrials",
+        "episode": "The Spellbook: Ancient Recipes for Animals",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HeKHrMcSeRo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Spellbook: Ancient Recipes for Animals | Terrestrials Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1504895463",
+        "youtubeChannelId": "UCaum_fMDGgFQCmKHUBPq_xg",
+        "youtubeDurationSeconds": 1493
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704486998",
+      "score": 104,
+      "record": {
+        "podcast": "Terrestrials",
+        "episode": "The Windbreaker: Why Farts Make the World Go Round",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-tGnLa_B5aA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Windbreaker: Why Farts Make the World Go Round | Terrestrials Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1504895463",
+        "youtubeChannelId": "UCaum_fMDGgFQCmKHUBPq_xg",
+        "youtubeDurationSeconds": 1545
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677161916",
+      "score": 102,
+      "record": {
+        "podcast": "Terrestrials",
+        "episode": "Why Do I Love the Fly That’s Eating My Brain?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uxMTxYrmITs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Do I Love the Fly That’s Eating My Brain? | Radiolab for Kids Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-11T22:11:53.460968+00:00",
+        "appleCollectionId": "1504895463",
+        "youtubeChannelId": "UCaum_fMDGgFQCmKHUBPq_xg",
+        "youtubeDurationSeconds": 1108
+      },
+      "sourceGeneratedAt": "2026-12-11T22:11:53.064158+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
