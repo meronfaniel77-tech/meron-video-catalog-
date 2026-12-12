@@ -241,7 +241,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-11T22:07:33.471377+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697739+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -22106,30 +22106,30 @@
     },
     "1082244480": {
       "name": "Dr Justin Coulson's Happy Families",
-      "lastAttempt": "2026-12-11T22:07:33.471184+00:00",
+      "lastAttempt": "2026-12-12T20:51:41.727452+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
       "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1525260191": {
       "name": "قصه های شبانه روز",
-      "lastAttempt": "2026-12-11T22:07:33.471223+00:00",
+      "lastAttempt": "2026-12-12T20:51:50.006116+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCByifUiHnN_FcD_Lf7fuYzw",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCByifUiHnN_FcD_Lf7fuYzw",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1799175425": {
       "name": "Chiara Motterlini - l’educazione emozionale come stile di vita",
-      "lastAttempt": "2026-12-11T22:07:33.471249+00:00",
+      "lastAttempt": "2026-12-12T20:51:56.520809+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCQFzz_pQ_qXvrB648v1-PzA",
       "youtubeSourceUrl": "https://www.youtube.com/@chiaramotterlini",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1820398890": {
       "name": "TOGGO GG - der Podcast",
@@ -22196,12 +22196,12 @@
     },
     "1019727905": {
       "name": "Der Mama Podcast - Kindererziehung und Familie/ Persönlichkeitsentwicklung für dich und deine Kinder",
-      "lastAttempt": "2026-12-11T22:07:33.471275+00:00",
+      "lastAttempt": "2026-12-12T20:51:58.674786+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCABNhNVyvkIDD6hL89I7jyw",
       "youtubeSourceUrl": "https://www.youtube.com/@DeinMamaUniversum",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1896886760": {
       "name": "Leadership Materna",
@@ -22233,12 +22233,12 @@
     },
     "1597620394": {
       "name": "Bedtime Stories by Koala Moon",
-      "lastAttempt": "2026-12-11T22:07:33.471300+00:00",
+      "lastAttempt": "2026-12-12T20:52:01.099740+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCdohmjLi5ZOVVV3EWCEOqSg",
       "youtubeSourceUrl": "https://www.youtube.com/@koalamoonfm",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1781667547": {
       "name": "Ein Kopf voll Gold (Der Podcast) - Neurodivergente Kinder begleiten",
@@ -22263,12 +22263,13 @@
     },
     "1540119032": {
       "name": "English Kids Story with Katrina",
-      "lastAttempt": "2026-12-11T22:07:33.471329+00:00",
+      "lastAttempt": "2026-12-12T20:52:08.666512+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC8MGiB42RXUYPX5JHJJauyw",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UC8MGiB42RXUYPX5JHJJauyw",
-      "status": "DA_SCANSIONARE"
+      "status": "ERRORE",
+      "lastError": "Scansione YouTube/Apple incompleta: [{'podcast': 'English Kids Story with Katrina', 'phase': 'YouTube', 'error': 'Nessun video ufficiale leggibile. videos: YouTube: ERROR: [youtube:tab] UC8MGiB42RXUYPX5JHJJauyw: YouTube said: "
     },
     "1874747452": {
       "name": "Alles auf einmal",
@@ -22293,12 +22294,12 @@
     },
     "1612028989": {
       "name": "Mamafürsorge - Dein Podcast für alle Seiten der Mutterschaft",
-      "lastAttempt": "2026-12-11T22:07:42.566806+00:00",
+      "lastAttempt": "2026-12-12T20:52:10.149510+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCh45O05SeE2PUWGesZrTOyA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCh45O05SeE2PUWGesZrTOyA",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1552949322": {
       "name": "Logopädie kompakt! Der Podcast von Sprachtherapie Online.",
@@ -22316,12 +22317,12 @@
     },
     "1389814425": {
       "name": "ELTERNgespräch",
-      "lastAttempt": "2026-12-11T22:07:54.673488+00:00",
+      "lastAttempt": "2026-12-12T20:52:14.865850+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCRk0n_OL18Pt4zJC6CMxzGQ",
       "youtubeSourceUrl": "https://www.youtube.com/@elternDEvideos",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1516895644": {
       "name": "A Mary Conta - Hora de Dormir",
@@ -22361,12 +22362,12 @@
     },
     "1784946892": {
       "name": "Are You A Charlotte?",
-      "lastAttempt": "2026-12-11T22:08:14.782131+00:00",
+      "lastAttempt": "2026-12-12T20:52:17.467006+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
       "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1128362990": {
       "name": "Kack & Sachgeschichten",
@@ -22391,12 +22392,12 @@
     },
     "1777420767": {
       "name": "That's Not How It Went Down",
-      "lastAttempt": "2026-12-11T22:08:27.479341+00:00",
+      "lastAttempt": "2026-12-12T20:52:25.084499+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UC8We2IKQo4lbongz7uOn2vA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UC8We2IKQo4lbongz7uOn2vA",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1372879808": {
       "name": "Deck The Hallmark",
@@ -22407,12 +22408,12 @@
     },
     "1885681327": {
       "name": "Critical Darlings",
-      "lastAttempt": "2026-12-11T22:08:32.764055+00:00",
+      "lastAttempt": "2026-12-12T20:52:27.304875+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuGGMrdDSGTEbAhAW41jwfw",
       "youtubeSourceUrl": "https://www.youtube.com/@CRpTAC",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6820610602": {
       "name": "Fish On! With Jeremy Wade",
@@ -22423,30 +22424,30 @@
     },
     "1558211702": {
       "name": "The Ringer-Verse",
-      "lastAttempt": "2026-12-11T22:08:38.972576+00:00",
+      "lastAttempt": "2026-12-12T20:52:29.418986+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCxJBjLmrObPRVdiFTnxL4Fg",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCxJBjLmrObPRVdiFTnxL4Fg",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1813160272": {
       "name": "Murder She Watched: True Crime Documentaries & Docuseries Recaps",
-      "lastAttempt": "2026-12-11T22:08:42.702005+00:00",
+      "lastAttempt": "2026-12-12T20:52:36.747226+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCY-6SM_wQRSXam7B8XhV-8Q",
       "youtubeSourceUrl": "https://www.youtube.com/@MurderSheWatchedPod",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1313915711": {
       "name": "Guide to the Unknown",
-      "lastAttempt": "2026-12-11T22:08:45.653310+00:00",
+      "lastAttempt": "2026-12-12T20:52:40.287475+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCqbiotEOaa4P83DKTybCU5A",
       "youtubeSourceUrl": "https://www.youtube.com/@gttupod",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1107637427": {
       "name": "Critically Acclaimed Network",
@@ -22471,12 +22472,12 @@
     },
     "1571792783": {
       "name": "Drama Queens",
-      "lastAttempt": "2026-12-11T22:08:59.755381+00:00",
+      "lastAttempt": "2026-12-12T20:52:48.854982+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
       "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1451100189": {
       "name": "甲板日誌",
@@ -22494,30 +22495,30 @@
     },
     "1853454335": {
       "name": "라플위클리 TALK",
-      "lastAttempt": "2026-12-11T22:09:07.086742+00:00",
+      "lastAttempt": "2026-12-12T20:52:55.958309+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuHUaZo43N9PgOCjs3Hg2Uw",
       "youtubeSourceUrl": "https://www.youtube.com/@plus_tv_official",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1739638693": {
       "name": "Split Screen: There Goes My Childhood",
-      "lastAttempt": "2026-12-11T22:09:11.578837+00:00",
+      "lastAttempt": "2026-12-12T20:52:59.467956+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC5ujvySyX2svDmsle_--dpA",
       "youtubeSourceUrl": "https://www.youtube.com/user/CBCtv",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1818142815": {
       "name": "Cinema Selvaggio",
-      "lastAttempt": "2026-12-11T22:09:13.903663+00:00",
+      "lastAttempt": "2026-12-12T20:53:05.764045+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCaPqdm3cZYuhZWvcjfNYW3g",
       "youtubeSourceUrl": "https://www.youtube.com/@guitarzen82",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1809606618": {
       "name": "Informed Attraction",
@@ -22528,21 +22529,21 @@
     },
     "598146807": {
       "name": "RHAP: We Know Survivor",
-      "lastAttempt": "2026-12-11T22:09:19.186912+00:00",
+      "lastAttempt": "2026-12-12T20:53:09.205678+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCo-cYYMN4rUc5zk2Kr5GTTg",
       "youtubeSourceUrl": "https://www.youtube.com/@rhap",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "205222801": {
       "name": "Being James Bond",
-      "lastAttempt": "2026-12-11T22:09:23.093820+00:00",
+      "lastAttempt": "2026-12-12T20:53:17.423240+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCGle0BzvjnDlOkOvL8xog_A",
       "youtubeSourceUrl": "https://www.youtube.com/@reviewswithoutremorse168",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1866603114": {
       "name": "Supporting Actresses",
@@ -22560,7 +22561,7 @@
     },
     "281400220": {
       "name": "The Filmcast",
-      "lastAttempt": "2026-12-11T22:09:31.379529+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697643+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCJl5n38N5-QQjPHJ7t4uHMw",
@@ -22576,7 +22577,7 @@
     },
     "1896893509": {
       "name": "SOLVING: Twin Peaks",
-      "lastAttempt": "2026-12-11T22:09:40.082590+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697671+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCP5GzU9lxjbaASuhqzJmAGw",
@@ -22585,7 +22586,7 @@
     },
     "1589296858": {
       "name": "The New Plaza Cinema Podcast",
-      "lastAttempt": "2026-12-11T22:09:41.598038+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697681+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCVfbd_M4gND2GDdPNHaUqQQ",
@@ -22671,7 +22672,7 @@
     },
     "6785644465": {
       "name": "The Outside View - A Silo Podcast - Apple TV",
-      "lastAttempt": "2026-12-11T22:10:49.649271+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697690+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCKYrmD0KFNyPBCuWB-k28xw",
@@ -22701,7 +22702,7 @@
     },
     "1884910061": {
       "name": "Horror Sandbox",
-      "lastAttempt": "2026-12-11T22:10:59.343852+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697699+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC5C_t-zavWQ4PBfcbV8IsLQ",
@@ -22780,7 +22781,7 @@
     },
     "1470364473": {
       "name": "FG CHIC",
-      "lastAttempt": "2026-12-11T22:11:34.885348+00:00",
+      "lastAttempt": "2026-12-12T20:53:23.697709+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCEl84YJYwI2JnxK7tSkX6NA",
@@ -22818,6 +22819,540 @@
     "1508635387": {
       "name": "Dance Anthems",
       "lastAttempt": "2026-12-11T22:11:49.102349+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "380278390": {
+      "name": "Deep Sunset House and Progressive Podcast - The Melodic Sessions by Prototype 202",
+      "lastAttempt": "2026-12-12T20:53:25.674184+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1517453881": {
+      "name": "BIZ - Il podcast di Max Brigante",
+      "lastAttempt": "2026-12-12T20:53:25.878621+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "291494030": {
+      "name": "Stereo Productions Podcast",
+      "lastAttempt": "2026-12-12T20:53:29.857405+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCtTApDzlXJnAyyJFB5gPfcQ",
+      "youtubeSourceUrl": "https://www.youtube.com/user/inStereoTv",
+      "status": "DA_SCANSIONARE"
+    },
+    "338813576": {
+      "name": "DJ Isaac - Hardstyle Sessions",
+      "lastAttempt": "2026-12-12T20:53:34.886135+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "306904611": {
+      "name": "The Dub Step Zone",
+      "lastAttempt": "2026-12-12T20:53:36.562211+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1495515313": {
+      "name": "El Hotel Jazz Club",
+      "lastAttempt": "2026-12-12T20:53:47.790828+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1589602593": {
+      "name": "STORIE DI ROCK",
+      "lastAttempt": "2026-12-12T20:53:50.715325+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "291175714": {
+      "name": "180 grados",
+      "lastAttempt": "2026-12-12T20:53:51.445863+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "662093445": {
+      "name": "CYB3RPVNK Radio",
+      "lastAttempt": "2026-12-12T20:53:54.113229+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1143845868": {
+      "name": "Dissect",
+      "lastAttempt": "2026-12-12T20:53:57.456827+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "120315823": {
+      "name": "Popcast",
+      "lastAttempt": "2026-12-12T20:54:01.042112+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCMp5veUa0Hgons3zsgCgXHw",
+      "youtubeSourceUrl": "https://www.youtube.com/@kaimind3",
+      "status": "DA_SCANSIONARE"
+    },
+    "1194449470": {
+      "name": "From Genesis To Revelation",
+      "lastAttempt": "2026-12-12T20:54:05.606184+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6816173433": {
+      "name": "MASONGS",
+      "lastAttempt": "2026-12-12T20:54:12.916195+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1621352294": {
+      "name": "HardLore",
+      "lastAttempt": "2026-12-12T20:54:14.781121+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+      "youtubeSourceUrl": "https://www.youtube.com/@hardlorepod",
+      "status": "DA_SCANSIONARE"
+    },
+    "1164459413": {
+      "name": "Pretty Pink - Deep Woods (Radio Show)",
+      "lastAttempt": "2026-12-12T20:54:17.090633+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1845527919": {
+      "name": "Lilly Palmer pres. Spannung Radio Show",
+      "lastAttempt": "2026-12-12T20:54:20.708698+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1201968027": {
+      "name": "Ongoing History of New Music",
+      "lastAttempt": "2026-12-12T20:54:22.357631+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1580240316": {
+      "name": "深度睡眠|解压|冥想|疗愈养生|艺术疗愈|白噪音|助眠音乐|轻音乐|苏阳阳频道",
+      "lastAttempt": "2026-12-12T20:54:25.800441+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1195509568": {
+      "name": "La sacca del diavolo",
+      "lastAttempt": "2026-12-12T20:54:28.573013+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "395713233": {
+      "name": "Crash & Smile In Dada Land",
+      "lastAttempt": "2026-12-12T20:54:35.827865+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1249586110": {
+      "name": "Soul Cafe",
+      "lastAttempt": "2026-12-12T20:54:37.453741+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1543370925": {
+      "name": "Smooth Jazz Top 100",
+      "lastAttempt": "2026-12-12T20:54:40.527855+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "lastError": "YouTube: ERROR: [youtube:tab] ivooxaudiokiosko/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n",
+      "status": "ERRORE"
+    },
+    "1667675505": {
+      "name": "Dj Shinski New Mixes",
+      "lastAttempt": "2026-12-12T20:54:47.275304+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1740954514": {
+      "name": "Over The Pop - Der Popstars Podcast",
+      "lastAttempt": "2026-12-12T20:54:48.154845+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1448895856": {
+      "name": "Afrobeats Dancehall & Hip Hop Mixes",
+      "lastAttempt": "2026-12-12T20:54:51.096214+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1455736130": {
+      "name": "What is sound ?",
+      "lastAttempt": "2026-12-12T20:54:54.593489+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1442046563": {
+      "name": "The Truth About Vintage Amps with Skip Simmons",
+      "lastAttempt": "2026-12-12T20:54:59.310130+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1249834293": {
+      "name": "Tape Notes",
+      "lastAttempt": "2026-12-12T20:55:00.313138+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UClKXK5yDY4Yx02TrXya-KWw",
+      "youtubeSourceUrl": "https://www.youtube.com/c/TapeNotesPodcast",
+      "status": "DA_SCANSIONARE"
+    },
+    "709487891": {
+      "name": "I AM HARDSTYLE Radio by Brennan Heart",
+      "lastAttempt": "2026-12-12T20:55:03.639762+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1541601911": {
+      "name": "Sessooesse",
+      "lastAttempt": "2026-12-12T20:55:07.314095+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1362121796": {
+      "name": "la radio uabab",
+      "lastAttempt": "2026-12-12T20:55:12.348195+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1311004083": {
+      "name": "Broken Record with Rick Rubin, Malcolm Gladwell, Bruce Headlam and Justin Richmond",
+      "lastAttempt": "2026-12-12T20:55:18.046806+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1589676268": {
+      "name": "STORIE DI JAZZ",
+      "lastAttempt": "2026-12-12T20:55:19.248229+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1874605251": {
+      "name": "HYPERSIMPOSIO",
+      "lastAttempt": "2026-12-12T20:55:21.623760+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1896846246": {
+      "name": "Eden Relaxing Piano",
+      "lastAttempt": "2026-12-12T20:55:27.246840+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC-3DdDWwW7GxNXJe_aVcbNg",
+      "youtubeSourceUrl": "https://www.youtube.com/@matthew_c_wright",
+      "status": "DA_SCANSIONARE"
+    },
+    "301721131": {
+      "name": "El sótano",
+      "lastAttempt": "2026-12-12T20:55:28.452158+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1730713351": {
+      "name": "Beethoven 250 – Il pianoforte",
+      "lastAttempt": "2026-12-12T20:55:30.629976+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1340299588": {
+      "name": "SUNANDBASS Podcast",
+      "lastAttempt": "2026-12-12T20:55:47.942814+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1459753586": {
+      "name": "Suonare la Batteria",
+      "lastAttempt": "2026-12-12T20:55:49.016585+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1496387316": {
+      "name": "Sac à Pop",
+      "lastAttempt": "2026-12-12T20:55:53.677355+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1659614183": {
+      "name": "Sliding Rock",
+      "lastAttempt": "2026-12-12T20:55:54.753131+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCB3e_9sPf7whZA4PfGXrIMQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@quotidianonet",
+      "status": "DA_SCANSIONARE"
+    },
+    "185803769": {
+      "name": "In the Groove, Jazz and Beyond",
+      "lastAttempt": "2026-12-12T20:55:59.035841+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1076108557": {
+      "name": "The Buttnaked Soulful House Sessions",
+      "lastAttempt": "2026-12-12T20:56:01.670125+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1571796147": {
+      "name": "Громкий гость",
+      "lastAttempt": "2026-12-12T20:56:05.980590+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1874002265": {
+      "name": "Mellow Night Music, Quiet Storm. Blueprint, Velvet Series & Tribute By Roby Bellini",
+      "lastAttempt": "2026-12-12T20:56:08.550778+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1614644456": {
+      "name": "Berühmte Komponisten - Biografien zum Hören",
+      "lastAttempt": "2026-12-12T20:56:10.051644+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1706628481": {
+      "name": "CineScore - Le Musiche nel Cinema",
+      "lastAttempt": "2026-12-12T20:56:17.026606+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: <urlopen error timed out>",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1449000632": {
+      "name": "Album | آلبوم",
+      "lastAttempt": "2026-12-12T20:56:31.306911+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCrudxoAbwwT04F5NU8AcnRg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCrudxoAbwwT04F5NU8AcnRg",
+      "status": "DA_SCANSIONARE"
+    },
+    "1770787182": {
+      "name": "Cheikh Mouhidine Samba Diallo",
+      "lastAttempt": "2026-12-12T20:56:31.819324+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1389891606": {
+      "name": "Prières inspirées EMCI TV",
+      "lastAttempt": "2026-12-12T20:56:36.992412+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1747570543": {
+      "name": "Czytamy Pismo Święte - Nowy Testament",
+      "lastAttempt": "2026-12-12T20:56:43.569763+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1218400764": {
+      "name": "Bishop Isaac Oti-Boateng Audio Podcast",
+      "lastAttempt": "2026-12-12T20:56:46.669237+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_INACCESSIBILE: HTTP Error 401: Unauthorized",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6833001741": {
+      "name": "Dragon Lady - Osho, l'ultima testimone",
+      "lastAttempt": "2026-12-12T20:56:47.930193+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1830681034": {
+      "name": "Atlas Biblic",
+      "lastAttempt": "2026-12-12T20:56:50.162763+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1679809553": {
+      "name": "La spiritualità di Don Divo Barsotti",
+      "lastAttempt": "2026-12-12T20:56:54.653250+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6829666466": {
+      "name": "Trame di cura. Ascolto che cura, comunità che ricostruisce",
+      "lastAttempt": "2026-12-12T20:56:58.950941+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1734514658": {
+      "name": "برنامج ونلقي الأحبة - عمرو خالد",
+      "lastAttempt": "2026-12-12T20:57:01.455841+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: The read operation timed out",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1557695453": {
+      "name": "Viaggio alla scoperta della spiritualità",
+      "lastAttempt": "2026-12-12T20:57:16.223494+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1041591911": {
+      "name": "Palavra Amiga do Bispo Macedo",
+      "lastAttempt": "2026-12-12T20:57:20.081801+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC2JF7IhMmIz2N-FpwTkQo0w",
+      "youtubeSourceUrl": "https://www.youtube.com/user/TvUniversalorg",
+      "status": "DA_SCANSIONARE"
+    },
+    "1799530504": {
+      "name": "Diario Vaticano",
+      "lastAttempt": "2026-12-12T20:57:23.424127+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1097862282": {
+      "name": "Pints With Aquinas",
+      "lastAttempt": "2026-12-12T20:57:24.139374+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1392955526": {
+      "name": "ISIDE, MARIA VERGINE, SOFIA",
+      "lastAttempt": "2026-12-12T20:57:26.980072+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCNlMuwsOON2oyJXXkdbHKKw",
+      "youtubeSourceUrl": "https://www.youtube.com/@LiberaConoscenzaYT",
+      "status": "DA_SCANSIONARE"
+    },
+    "1798786806": {
+      "name": "Omam  - أُمم مع ميرنا الزيني",
+      "lastAttempt": "2026-12-12T20:57:33.713622+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1818583775": {
+      "name": "Preghiamo insieme",
+      "lastAttempt": "2026-12-12T20:57:34.687004+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1849856085": {
+      "name": "Mishary Al-Afasy - مشاري العفاسي",
+      "lastAttempt": "2026-12-12T20:57:37.236032+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1439611058": {
+      "name": "Consciousness Anywhere",
+      "lastAttempt": "2026-12-12T20:57:40.371328+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1675414781": {
+      "name": "Bora ler a Bíblia!",
+      "lastAttempt": "2026-12-12T20:57:43.778669+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC6iS4j0DYl48McU4Z_-GjIg",
+      "youtubeSourceUrl": "https://www.youtube.com/@datropik",
+      "status": "DA_SCANSIONARE"
+    },
+    "494964859": {
+      "name": "Warren Wiersbe Sermons",
+      "lastAttempt": "2026-12-12T20:57:48.788778+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1814935686": {
+      "name": "قصص الأنبياء",
+      "lastAttempt": "2026-12-12T20:57:49.485698+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1832009702": {
+      "name": "Footnote Famous",
+      "lastAttempt": "2026-12-12T20:57:56.039796+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCBEFxgMsltqWS9bF6OUT6dA",
+      "youtubeSourceUrl": "https://www.youtube.com/@cjcornthwaite",
+      "status": "DA_SCANSIONARE"
+    },
+    "1803630865": {
+      "name": "SERIGNE AHMADOU MBACKE",
+      "lastAttempt": "2026-12-12T20:57:57.185495+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1087835183": {
+      "name": "Le Saint Coran traduit en francais",
+      "lastAttempt": "2026-12-12T20:58:01.502040+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1677524424": {
+      "name": "Quran Bangla",
+      "lastAttempt": "2026-12-12T20:58:02.717690+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
