@@ -179641,6 +179641,2766 @@
       },
       "sourceGeneratedAt": "2026-12-12T20:58:06.935387+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669440561",
+      "score": 100,
+      "record": {
+        "podcast": "The Filmcast",
+        "episode": "After Dark: Rebel Ridge (feat. Alex Winter)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BN5J95GS8go",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "'Rebel Ridge' Is a Masterclass in Tension | Movie Review (feat. Alex Winter)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "281400220",
+        "youtubeChannelId": "UCJl5n38N5-QQjPHJ7t4uHMw",
+        "youtubeDurationSeconds": 2415
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801377844",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "BLOOD INCANTATION: The Journey to Absolute Elsewhere",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TohhWD8EO_c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "BLOOD INCANTATION: The Journey to Absolute Elsewhere (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 14679
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799965396",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "KENNY HICKEY: The Life & Death of TYPE O NEGATIVE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GzEtAm20Z9E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "KENNY HICKEY: The Life & Death of TYPE O NEGATIVE (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 12448
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798642105",
+      "score": 99,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Keith Morris Part 2: CIRCLE JERKS, Repo Man, Decline of Western Civilzation, Grand Theft Auto V",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZxlH_rzxTls",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Keith Morris Part 2: CIRCLE JERKS (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7969
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797555412",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Keith Morris Part 1: BLACK FLAG",
+        "youtubeUrl": "https://www.youtube.com/watch?v=H9UxYRNww6Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Keith Morris Part 1: BLACK FLAG (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7149
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796429642",
+      "score": 102,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "STRIFE: Andrew Kline on In This Defiance, Edge Breaks & Breaking the Rules of Hardcore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fgDo7ZROKu0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "STRIFE: In This Defiance, Breaking Edge & Breaking the Rules of Hardcore (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 12049
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790307131",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "SAMMY SIEGLER: JUDGE, Youth of Today, Side By Side & ...Limp Bizkit?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iOGdvFoonIo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SAMMY SIEGLER: JUDGE, Youth of Today, Side By Side & ...Limp Bizkit? (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 11214
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788234497",
+      "score": 103,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "ANDY WILLIAMS: Every Time I Die, AEW, & The Parallels Between Music & Wrestling (4K Re-Upload)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gl0YeBfZH6s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ANDY WILLIAMS: Every Time I Die, AEW, & The Parallels Between Music & Wrestling (4K RE-RELEASE)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5086
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787572822",
+      "score": 101,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "ARTHUR RIZK: Master of Extreme Music Production (War Hungry, Sumerlands, Eternal Champion)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tczVKIgLuGA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ARTHUR RIZK: Master of Extreme Music Production (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9028
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786181657",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Bill Kelliher: MASTODON, Losing Brent Hinds & The “Rebirth” of The Band",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bgOIjq_hmyc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MASTODON: Bill Kelliher on Losing Brent Hinds & The “Rebirth” of The Band (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8441
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784477698",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "GOD'S HATE: Won't Be Disgraced Deep Dive W/ Anna Zanes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-41Sjt0gJCQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GOD'S HATE: Won't Be Disgraced Deep Dive W/ Anna Zanes (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6829
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780178774",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "CARRY ON: Ryan George & Todd Jones on A Life Less Plagued, Breaking Edge & Reuniting",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kZid4tJTVtA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CARRY ON: Ryan George & Todd Jones on A Life Less Plagued, Breaking Edge & Reuniting (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8779
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777011689",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Brooke Smith: Silence of the Lambs, Grey’s Anatomy & The Infamous WARZONE WOMEN",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t2h1bpwK3L0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brooke Smith: Silence of the Lambs, Grey’s Anatomy & The Infamous WARZONE WOMEN (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6514
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776068604",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Chris Conley: Saves The Day, New Jersey Hardcore & Overcoming Hitting Rock Bottom",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lXTXc_Pl73U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chris Conley: Saves The Day, New Jersey Hardcore & Overcoming Hitting Rock Bottom (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 12202
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775105264",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jade Puget: AFI, Creating Their Signature Sound & Surviving Mainstream Success",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8sWugTxZGD4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jade Puget: AFI, Creating Their Signature Sound & Surviving Mainstream Success (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10595
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774140852",
+      "score": 103,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Patrick Walker of WARNING & 40 Watt Sun’s First Ever Podcast Interview",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UjoG-scUsqM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Patrick Walker of WARNING & 40 Watt Sun’s First Ever On-Screen Interview (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5276
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773214940",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Pete Morcey: 100 Demons, Blood For Blood & The Evolution of Connecticut Hardcore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Wm0amNB8vl4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pete Morcey: 100 Demons, Blood For Blood & The Evolution of Connecticut Hardcore (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8689
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772162650",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Ray Cappo: Youth of Today, Shelter, Straight Edge & The Search for Spirituality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=07kYDv3wz6E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ray Cappo: Youth of Today, Shelter, Straight Edge & The Search for Spirituality (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 12845
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761725215",
+      "score": 106,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "DRAIN & HardLore Behind The Scenes: \"...Is Your Friend\" Tour 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IqVhdrK93fs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DRAIN & HardLore Behind The Scenes: The \"...Is Your Friend\" Tour 2026",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5935
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756074241",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Q&A Special: Top 4 Albums of 2025, Crowbar's Sudden Popularity & Favorite HardLore Moments Ever",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CbZB9I8U7Vc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore Q&A Special: Top 4 Albums of 2025, Crowbar's Sudden Popularity & Favorite HardLore Moments",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6252
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754781503",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Nick Hexum: 311, Opening for Fugazi, Bad Brains Influence & Selling 10+ Million Albums",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w15i-LXsK84",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nick Hexum: 311, Opening for Fugazi, Bad Brains Influence & Selling 10+ Million Albums (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7267
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753166362",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jeremy Bolm: Touché Amoré, Grief, Growth, & 10 Years of STAGE FOUR",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O08VoKl6Wfk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jeremy Bolm: Touché Amoré, Grief, Growth, & 10 Years of STAGE FOUR (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9861
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751691210",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Brett Gurewitz: Bad Religion, Founding Epitaph Records, Early Punk/Hardcore & The Shift to Spotify",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JLmd9OMJdd8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brett Gurewitz: Bad Religion, Founding Epitaph Records, Early Punk & The Shift to Spotify (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9242
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750431268",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jorge Rosado: Merauder, Making Master Killer, Remembering \"Sob\" & The Sepultura Audition",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XoimeVtGoYc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jorge Rosado: Merauder, Making Master Killer, Remembering \"Sob\" & The Sepultura Audition (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6597
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749378352",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Randy Blythe: Lamb of God, Sobriety, Punk Over Metal & Czech Prison",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QhozKZxJwHc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Randy Blythe: Lamb of God, Sobriety, Punk Over Metal & Czech Prison (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8991
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748314476",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Frank \"Florida Frank\" Novinec: Hatebreed, Ringworm, Integrity, Terror (& The Kiss Army)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NmJ6wcKZx1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Frank \"3 Gun\" Novinec: Hatebreed, Ringworm, Integrity, Terror & The KISS Army (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6206
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747128913",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Walter Schreifels: Gorilla Biscuits, Quicksand, Youth of Today & Producing Title Fight",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0litBslV_iY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Walter Schreifels: Gorilla Biscuits, Quicksand, Youth of Today & Producing Title Fight (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5795
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745239303",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Anthony DiDio: From VEIN to FLESHWATER",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wJ2viMj6AHg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anthony DiDio: From VEIN to FLESHWATER (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6659
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743383545",
+      "score": 103,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Craig Ahead: Straight Ahead Reunion, Sick of it All Hiatus, Quitting Youth of Today, Agnostic Front",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5QEOsoUOFts",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Craig Ahead: Straight Ahead Reunion, Sick of it All Hiatus, Quitting Youth of Today, A.F. (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 11128
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740790132",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Mark Porter: FLOORPUNCH, 90’s Hardcore, Straight Edge, Death Metal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uBpREo_LTIE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mark Porter: FLOORPUNCH, 90’s Hardcore, Straight Edge, Death Metal (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9755
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739624953",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Anthony Green: Circa Survive's Break Up, Leaving Saosin, L.S. Dunes & Addiction",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LoLTd3CFvlA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anthony Green: Circa Survive’s Break Up, Leaving Saosin, L.S. Dunes, Addiction (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7568
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738468812",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Claudio Sanchez (Coheed & Cambria)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6y-OUVZlgzs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CLAUDIO SANCHEZ: Coheed & Cambria, 20 Years of Good Apollo, The Amory Wars (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7840
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737543241",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "S.S. Neverender: HardLore Recaps the Coheed & Cambria Cruise",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z72oAdOdKVA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S.S. Neverender: HardLore on the Coheed & Cambria Cruise",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8097
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735507614",
+      "score": 105,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Nancy Barile: The Godmother of Straight Edge, Award-Winning Author, Remembering Al Barile",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-CWG6btyHMo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nancy Barile: The Godmother of Straight Edge, Award-Winning Author, Remembering Al Barile (HardLore)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7088
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734152566",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Ranking Every MISFITS Song From Best to Worst (Halloween Special)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9hFTaapCCfo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ranking Every MISFITS Song From Best to Worst (HardLore Halloween Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4374
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724920943",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Greg Falchetto (The Mongoloids, Hold My Own)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ricvEIKYvW0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Greg Falchetto (The Mongoloids, Hold My Own)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7601
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723824123",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Skull from SKINHEAD",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uSffeHGcMHY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Skull from SKINHEAD",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9119
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722896918",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Damonteal Harris (PeelingFlesh)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nVVplv-Wmlc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Damonteal Harris (PeelingFlesh)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5786
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000719949109",
+      "score": 106,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "HardLore's Day in Chicago with HARMS WAY, THE KILLER & HOLD MY OWN",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C8HDs-MTgqM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: A Day in Chicago with HARMS WAY, THE KILLER and HOLD MY OWN",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6086
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718766358",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Zuma From KRUELTY Tries to Eat 200 Nuggets",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mwWxxhobvdQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Zuma From KRUELTY Tries to Eat 200 Nuggets",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6819
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717617290",
+      "score": 103,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "WHISPERS: Bangkok Evilcore w/ Mike Law and Ole Suwan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c7BqMG9RdkA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore | WHISPERS: Bangkok Evilcore with Mike Chaiburi and Ole Suwan",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4784
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000711247474",
+      "score": 102,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "HardLore Presents: WHEEL OF LORE-TUNE w/ Mongrel, Cosmic Joke and Cyadine",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DpdTVhYkkMA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore Wheel of Fortune: Mongrel vs. Cosmic Joke vs. Cyadine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5500
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710379723",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "COMBUST: Andrew Vacante, King of Staten Island Hardcore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Sn8ZnAw2oA4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: COMBUST with Andrew Vacante, King of Staten Island Hardcore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6908
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709370145",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "PITY SEX with Dr. Britty Drake",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZBDvvMQrcz8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: PITY SEX with Dr. Britty Drake",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9539
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708539022",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "SHAPEL LACEY: Comedy, Cheerleading, Hardcore Punk",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lvt83IRl8eM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SHAPEL LACEY: Comedy, Cheerleading, Hardcore Punk (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6433
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705649517",
+      "score": 102,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "SPEED: From Sydney to Coachella",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b-0HOwB8VAc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SPEED: From Sydney to Coachella (A HardLore Movie)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6943
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701008882",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Dwid Hellion (Integrity)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EV5zfR4KJy0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Dwid Hellion (Integrity)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10774
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700050307",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Todd Jones (NAILS)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RZZSPaJwUEs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Todd Jones (NAILS)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9511
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698982088",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Karl Buechner (Earth Crisis)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sS5pK1dHZTY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Karl Buechner (EARTH CRISIS)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9946
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000689536589",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jamie Pushbutton (Hatebreed, Death Threat)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rdQWB7XiOZY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Jamie Pushbutton (Hatebreed, Death Threat)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5396
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000687001810",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "MISSING LINK (Mike Ryan & Paul Dove)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pCioa7pJRSw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: MISSING LINK (Mike Ryan & Paul Dove)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6460
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683266862",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "The Best (AND WORST) Band Names of All time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HqBBNZKQUyE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: The Best (AND WORST) Band Names of All Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4955
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680922778",
+      "score": 99,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "HardLore & The Downbeat (Craig Reynolds): Live at Blissmas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7__25vZswl4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore & The Downbeat: Live at Blissmas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7369
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679301590",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Best Guest Vocal Features of All Time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iX3DWdQiaGY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Best Guest Vocal Features of All Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4991
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678359869",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Leah Massey (Pest Control)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=D3HrsdRpESI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Leah Massey (Pest Control)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7135
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676906042",
+      "score": 102,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "12 Hits From Hell: Inside The Lost MISFITS Album",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oepJlvGI87M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "12 Hits From Hell: Inside the Lost MISFITS Albums (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6921
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676014513",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jonah Jenkins (Only Living Witness)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EqjuwsWs1jY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Jonah Jenkins (Only Living Witness)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5753
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674242492",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "The Queen Mary: The World's Most Haunted Ship",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4mXyA7XTxK8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HauntLore VI: The Queen Mary (The World's Most Haunted Ship)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3424
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672455138",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Scott Vogel (Terror)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Qhz-SdVdQK8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Scott Vogel (TERROR)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10555
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000671629538",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Best Cold Weather Albums of All Time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bDx7uZXFaYA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: The Best Cold Weather Albums of All Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5585
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670738387",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Sam Trapkin (Trapped Under Ice)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MOuT6RCW8YY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Sam Trapkin (Trapped Under Ice)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8496
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668423876",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Thomas Pearson (Foundation)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8hu3zsy36Qo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Thomas Pearson (Foundation)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10716
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666199975",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Alec Faber (Holy Blade, Gods Hate, Twitching Tongues)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xk-fevBvDl8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Alec Faber (Holy Blade, Gods Hate, Twitching Tongues)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9930
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000665408247",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Braxton Marcellous (ZULU)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oZuQ_Z3pntU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Braxton Marcellous (ZULU)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8055
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000664684009",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "The Hardest Hardcore Band of All Time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GCV569pusus",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: The Hardest Hardcore Band of All Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7309
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663995700",
+      "score": 101,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "...And we're back! Harms Way Euro Tour Recap + Q&A",
+        "youtubeUrl": "https://www.youtube.com/watch?v=n0BW7BuOELU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: ...And we're back! Harms Way European Tour Recap + Q&A",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8885
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663280272",
+      "score": 102,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jeremy Saulnier (Writer & Director of Green Room)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gWBFAptOiPw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: GREEN ROOM - Hardcore Meets Horror (With Writer/Director Jeremy Saulnier)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 2535
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661106483",
+      "score": 101,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Vinnie Stigma (Agnostic Front)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YaFHqr1gC74",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vinnie Stigma of Agnostic Front: The Godfather of Hardcore (A HardLore Film)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6152
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000660389338",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "New York HardLore II: Tom Sheehan (Indecision)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0YNWIdgOihs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New York HardLore: Tom Sheehan of Indecision (Brooklyn, NY)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3242
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000659591806",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Touring With Kublai Khan & Drain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jq2Vgm-tWO4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Touring With Kublai Khan & Drain",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7430
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000658003287",
+      "score": 101,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Mike Dijan (Crown of Thornz & Breakdown)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lczZxIJJU3c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New York HardLore: Mike Dijan of Crown of Thornz & Breakdown (ASTORIA/QUEENS)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6361
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000657242661",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Asking People to Name The Hardcore Band in One Second",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z65087msJ_s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Asking People to Name The Hardcore Band In One Second",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 1259
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654244612",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Connie Sgarbossa (SeeYouSpaceCowboy...)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MaN9-yga01c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Connie Sgarbossa (SeeYouSpaceCowboy)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7035
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653524964",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Spencer Hazard (Full of Hell)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KfCz8aIjvt4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Spencer Hazard (Full of Hell)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6278
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652099605",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Madison Watkins (Year of the Knife)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BO1ZvTdR6W8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Madison Watkins (Year of the Knife)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7010
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651381083",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Lettermoshd: Asking Hardcore Musicians Their Four Favorite Albums",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8l7uzikGiHE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Asking Hardcore Musicians Their Four Favorite Albums (LETTERMOSHD)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 1108
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649951620",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Texas Tour Recap",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sCBtJN8RV9E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Texas Tour Recap",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5998
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648305127",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Colin's Journey in Japan (With Q&A)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YYgs_xSOUEs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Colin's Journey in Japan (With Q&A!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10188
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000645407356",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Brendan Garrone (Incendiary)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NcPyC5NlmF0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Brendan Garrone (Incendiary)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4860
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000644586428",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Trey Williams (Dying Fetus)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GdCInMgXdgs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Trey Williams (Dying Fetus)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3825
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642866602",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Parris Mayhew (Cro-Mags)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ujJIlCuPqsk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Parris Mayhew (Cro-Mags)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 9666
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641259577",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Marisa Shirar (Fleshwater)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KRUonGtU_Hs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Marisa Shirar (Fleshwater)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7951
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640501155",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Will Putney (Fit For an Autopsy, END, Better Lovers)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VLslRiye__o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Will Putney (Fit For An Autopsy, Better Lovers, END)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6730
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000637003789",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Zuma From KRUELTY Ranks American Fast Food",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ilqS2BA5vSA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Zuma from KRUELTY Ranks American Fast Food",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6847
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634999355",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "GRIDIRON (Will Kaelin & Matt Karll)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wfmrbgeZmA0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: GRIDIRON (Will Kaelin & Matt Karll)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 2008
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634222109",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Nate Newton (Converge)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h-9VrJd4uK0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Nate Newton (CONVERGE)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3275
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633428472",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Isaac Hale (Knocked Loose)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-058Y773S2w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Isaac Hale (Knocked Loose)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 2861
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632651059",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "The Hardcore Album Draft",
+        "youtubeUrl": "https://www.youtube.com/watch?v=83NprvayC0M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: The Hardcore Album Draft",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3418
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631040694",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Colin Tries to Eat 200 McNuggets",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ArgGCbak3ks",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Colin Tries to Eat 200 McNuggets (A HardLore Special)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5160
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000630259299",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "HardLore's Day in Manchester (With Jimmy from Higher Power)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ocBKkbY26Hg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore's Day In Manchester (Featuring Jimmy from Higher Power)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4254
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000629466835",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Weekend Nachos (John Caution & Drew Brown)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ErsrDTNY1gc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Weekend Nachos (John Caution & Drew Brown)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10368
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000628653157",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Militarie Gun - \"Life Under the Gun\" Deep Dive (With Ian Shelton & Taylor Young)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3Zinmn15i84",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Militarie Gun - \"Life Under The Gun\" Deep Dive (With Ian Shelton & Taylor Young)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7723
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626281090",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jeff Gunnells (Cold As Life)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NCwa0avd-y4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Jeff Gunnells (Cold As Life)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5330
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000625556522",
+      "score": 99,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "A Day in London with Chubby (The Chisel)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CA84as0MwNk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: A Day in London With Chubby (The Chisel / Chubby and the Gang)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3582
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000624719264",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Touring Has Changed (And Why It's Better)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vVfsngcEX44",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Touring Has Changed (And Why It's Better)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7694
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622489698",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Sound & Fury 2023 Kickoff with Martín Stewart (Live at Brain Dead)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_d9O0XiCF0o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Sound & Fury 2023 Kickoff w/ Martín Stewart (Live at Brain Dead)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7307
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000620976040",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Live at Outbreak Fest (Manchester, UK)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=f9sH7zBpAC0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: LIVE at Outbreak Fest (Manchester, UK)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4386
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617094439",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Mikey Petroski (Never Ending Game)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=knd13hs5HVo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Mikey Petroski (Never Ending Game)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7836
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000614414508",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Underrated Hardcore Bands",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EuCMyKTIUvA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Underrated Hardcore Bands",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7248
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000613473609",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Aaron Heard (Jesus Piece)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mE3Hkw3TOgQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Aaron Heard (Jesus Piece)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5909
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000611681587",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Lars Frederiksen (Rancid)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YCQMERGTidE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Lars Frederiksen (Rancid)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7871
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000610810553",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "The Origin of Twitching Tongues (With Taylor Young)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wJ2ob02MtJE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: The Origin of Twitching Tongues (With Taylor Young)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 6514
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000608721175",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Devin Swank (Sanguisugabogg)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sEOXmwl4CuA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Devin Swank (Sanguisugabogg)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7900
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000604472006",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jamey Jasta (Hatebreed)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PGcOpis9Thk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Jamey Jasta (Hatebreed)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 10384
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000603437660",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "\"Bad\" Albums by Great Bands",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YcedoFg5DlM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: \"Bad\" Albums by Great Bands",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 8419
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601255709",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Perfect Albums (The Master Killer Tier)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kvyXv8qlntI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Perfect Albums (The Master Killer Tier)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7810
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000599954483",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Jake Collinson (Judiciary)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BEA2ZrXoSkQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Jake Collinson (Judiciary)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7642
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000597711708",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Trapped Under Ice IS BACK",
+        "youtubeUrl": "https://www.youtube.com/watch?v=01LKrwLLo2E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Trapped Under Ice IS BACK",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 5785
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000595422233",
+      "score": 106,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "HauntLore: Salem Witch Hunt (With Kurt Ballou)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zaqMNEvxhCE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HauntLore II: Salem Witch Hunt (With Kurt Ballou)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 2251
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000592622483",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Dan Seely (King Nine)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RXZ1Q2t4Ky0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Dan Seely (King Nine)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 4503
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000589403377",
+      "score": 104,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Mark Whelan (Fuming Mouth)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rIqw3IGRaR8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Mark Whelan (Fuming Mouth)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 3391
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000588318741",
+      "score": 100,
+      "record": {
+        "podcast": "HardLore",
+        "episode": "Sam Yarmuth (Triple B Records)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GfdJIbtqYYw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HardLore: Sam Yarmuth (Triple B Records)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1621352294",
+        "youtubeChannelId": "UCx7xh8FbOV-RScKoHsDcOJA",
+        "youtubeDurationSeconds": 7958
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762968832",
+      "score": 101,
+      "record": {
+        "podcast": "Tape Notes",
+        "episode": "TN:179 TOMORA (Tom Rowlands of Chemical Brothers &  AURORA)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aySVEAc86PM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tom Rowlands (Chemical Brothers) + AURORA = TOMORA | \"Somewhere Else\" Ableton Session Breakdown",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1249834293",
+        "youtubeChannelId": "UClKXK5yDY4Yx02TrXya-KWw",
+        "youtubeDurationSeconds": 666
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000694539642",
+      "score": 101,
+      "record": {
+        "podcast": "Tape Notes",
+        "episode": "TN:152 Olly Alexander & Danny L Harle",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E60MMOv8-8o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Polari\" Logic Pro Session Breakdown | Olly Alexander & Danny L Harle",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1249834293",
+        "youtubeChannelId": "UClKXK5yDY4Yx02TrXya-KWw",
+        "youtubeDurationSeconds": 627
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726655578",
+      "score": 101,
+      "record": {
+        "podcast": "Footnote Famous",
+        "episode": "1.3 James McGrath - John the Baptist and Jesus' Origins",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GSIjCRLUqew",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Was Jesus' Birth Story originally about John the Baptist? - James McGrath",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1832009702",
+        "youtubeChannelId": "UCBEFxgMsltqWS9bF6OUT6dA",
+        "youtubeDurationSeconds": 3636
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721540070",
+      "score": 101,
+      "record": {
+        "podcast": "Footnote Famous",
+        "episode": "1.1 Helen Bond - Mark, First Biography of Jesus",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oVYkM5tqB_Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The TRUTH About Mark's Gospel 🤯 (Jesus's First Biography) w/ Prof. Helen Bond #gospelofmark",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1832009702",
+        "youtubeChannelId": "UCBEFxgMsltqWS9bF6OUT6dA",
+        "youtubeDurationSeconds": 3902
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802182382",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN201 - Rockies Legend Kris Bryant Had No Idea Who Was Pitching to Him, but He Figured It Out Eventually",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1BS30OcXnEk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN201 - Rockies Legend Kris Bryant Had No Idea Who Was Pitching to Him, but He Figured It Out E...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 772
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801667622",
+      "score": 102,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN200 - There May Not Have Been a Horn of Plenty on Your Underwear, but You Remember Correctly That the Bible Speaks of God’s Overflowing Abundance Again and Again",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3EQwLgUA9-I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN200 - There May Not Have Been a Horn of Plenty on Your Underwear, but You Remember Correctly ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 665
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800933365",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN197 - She Missed the Part about Eternal Life Because She Was So Excited about Not Hauling Water Anymore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cy0nBz0zsuQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN197 - She Missed the Part about Eternal Life Because She Was So Excited about Not Hauling Wat...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 719
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799325379",
+      "score": 102,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN191 - She Didn’t Know What She Was Looking for and She Didn’t Know Who She Was Talking To, but That’s All about to Change",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a9gqimDFmrE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN191 - She Didn’t Know What She Was Looking for and She Didn’t Know Who She Was Talking To, bu...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 880
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796427047",
+      "score": 105,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN179 - These Man-Eating Lions Are Ruining Our Resettlement and Replacement Policies! What Are We Going to Do?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o-awVzSD-9Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN179 - These Man-Eating Lions Are Ruining Our Resettlement and Replacement Policies! What Are ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 701
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792128689",
+      "score": 105,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN167 -  When the Stakes Were Highest and the Pressure Was On, John the Baptist Came through Perfectly",
+        "youtubeUrl": "https://www.youtube.com/watch?v=44K-aAKkHWo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN167 -  When the Stakes Were Highest and the Pressure Was On, John the Baptist Came through Pe...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 756
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790446406",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN160 - Through Three Chapters, This Book Is Air-Tight with the Theme Of, “Behold, Believe, Have Life”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MMVY-rTYDYA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN160 - Through Three Chapters, This Book Is Air-Tight with the Theme Of, “Behold, Believe, Hav...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 677
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787570073",
+      "score": 106,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN149 - Me: Thank You for Those Two Comments, Jesus, but Could You Be a Little More Specific? Jesus: Yes.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Hl1Ftn6TMio",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN149 - Me: Thank You for Those Two Comments, Jesus, but Could You Be a Little More Specific? J...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 653
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784475220",
+      "score": 105,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN139 - If Jesus Cleansed the Temple Every Time He Came to Town, Those Vendors Had to Be Very Sick of Him",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NyqZ7lbe2jM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN139 - If Jesus Cleansed the Temple Every Time He Came to Town, Those Vendors Had to Be Very S...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 815
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783980875",
+      "score": 101,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN137 - If You Took a Commercial from the 2020s, Traveled Back in Time and Played It in the 1960s, I Don’t Think It Would Work Very Well",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1KYVxnXxj3M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN137 - If You Took a Commercial from the 2020s, Traveled Back in Time and Played It in the 196...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 1021
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780175933",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN 129 - The Maccabees Purified the Temple and Everybody Liked Them; Now Jesus is Purifying the Temple, Will Everybody Like Him?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bsKLu-TGMic",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN 129 - The Maccabees Purified the Temple and Everybody Liked Them; Now Jesus is Purifying the...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 666
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779039334",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN124 - The Temple Was Supposed to Be a House of Prayer for All Nations, and at This Point in History, It Wasn’t",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dP_U1NXVyfU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN124 - The Temple Was Supposed to Be a House of Prayer for All Nations, and at This Point in H...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 859
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770704789",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN082 - In Real Life, it's Not All Unicorns and Royal Balls When People Start Declaring Someone the True King",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pPZ_eTcjEKs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN082 - In Real Life, it's Not All Unicorns and Royal Balls When People Start Declaring Someone...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 705
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770511038",
+      "score": 103,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN081 - I Have No Idea What the Fig Tree Thing Was About, But It’s Exactly What Nathanael Needed to Hear",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Itxk5MpYOuQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN081 - I Have No Idea What the Fig Tree Thing Was About, But It’s Exactly What Nathanael Neede...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 708
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766172695",
+      "score": 103,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN062 - We Don’t Know What the First Salute Looked Like, but We Do Know What the First Christian Baptism Looked Like",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v6bFD89xtWU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN062 - We Don’t Know What the First Salute Looked Like, but We Do Know What the First Christia...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 623
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761728217",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN049 - Tony Romo Uses Pattern Recognition to Predict Things, but Isaiah Just Gets Told What’s Going to Happen by God",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TmsHwFFtWN4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN049 - Tony Romo Uses Pattern Recognition to Predict Things, but Isaiah Just Gets Told What’s ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 622
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758981140",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN040 - We’re Not Guessing Here; Moses and Jesus Hung Out and Moses Was Clearly on Board with the Jesus Thing",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XA8CdHcRE4g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN040 - We’re Not Guessing Here; Moses and Jesus Hung Out and Moses Was Clearly on Board with t...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 802
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758350884",
+      "score": 104,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN037 - It's Good to Like Moses and the Law and to be Against Idolatry, and All That Should Point You to Jesus",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5p4crbDQ6Bc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN037 - It's Good to Like Moses and the Law and to be Against Idolatry, and All That Should Poi...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 1140
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757640766",
+      "score": 105,
+      "record": {
+        "podcast": "The Ten Minute Bible Hour Podcast",
+        "episode": "JOHN035 - Nemo's Dad Overcorrected and it Cost Him, John's Trying to Help the Jews Avoid the Same Mistake",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fj2wsDGRzBU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOHN035 - Nemo's Dad Overcorrected and it Cost Him, John's Trying to Help the Jews Avoid the Same...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1031363405",
+        "youtubeChannelId": "UCaxAnjdU0EfausRUCG7iO0g",
+        "youtubeDurationSeconds": 865
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807049728",
+      "score": 112,
+      "record": {
+        "podcast": "BibleThinker",
+        "episode": "Jesus Broke the Sabbath and That's OK: 10 Qs with Mike Winger (Ep 87)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MQJr2xre5G8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jesus Broke the Sabbath Without Sinning: 10 Qs with Mike Winger (Ep 87)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1358056327",
+        "youtubeChannelId": "UC7u2HaYBKDaLPcWmldxgGEA",
+        "youtubeDurationSeconds": 5681
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647613128",
+      "score": 104,
+      "record": {
+        "podcast": "BibleThinker",
+        "episode": "Pt. 13: Everything Women Can and Can't Do According to the Bible: Women in Ministry Series",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v9ZQC5g977k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Everything Women Can and Can't Do According to the Bible: Women in Ministry part 13",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1358056327",
+        "youtubeChannelId": "UC7u2HaYBKDaLPcWmldxgGEA",
+        "youtubeDurationSeconds": 15670
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000635701751",
+      "score": 104,
+      "record": {
+        "podcast": "BibleThinker",
+        "episode": "Pt. 12: ALL The Debates Over 1 Tim 2:11-15: Women in Ministry Series (it took me a year to make this)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GvLqRpGCayA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ALL The Debates Over 1 Tim 2:11-15: Women in Ministry part 12 (it took me a year to make this)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-13T20:08:32.348606+00:00",
+        "appleCollectionId": "1358056327",
+        "youtubeChannelId": "UC7u2HaYBKDaLPcWmldxgGEA",
+        "youtubeDurationSeconds": 41087
+      },
+      "sourceGeneratedAt": "2026-12-13T20:08:31.827034+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
