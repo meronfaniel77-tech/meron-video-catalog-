@@ -241,7 +241,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-13T20:02:59.325883+00:00",
+      "lastAttempt": "2026-12-14T22:55:03.530815+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -23512,12 +23512,12 @@
     },
     "1194636676": {
       "name": "עושים תנ\"ך עם יותם שטיינמן Osim Tanach",
-      "lastAttempt": "2026-12-13T20:04:31.038888+00:00",
+      "lastAttempt": "2026-12-14T22:52:39.653754+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCOcY4XChwkRarNb8sXCFmIA",
       "youtubeSourceUrl": "https://www.youtube.com/@osimhistorianetwork",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1560959545": {
       "name": "The C.S. Lewis podcast",
@@ -23528,12 +23528,12 @@
     },
     "1588957704": {
       "name": "Ministero internazionale uomo di pace",
-      "lastAttempt": "2026-12-13T20:04:37.783098+00:00",
+      "lastAttempt": "2026-12-14T22:52:48.771644+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCMKi4B_3ZpqcA09iWL_yjrA",
       "youtubeSourceUrl": "https://www.youtube.com/@fmartinkadi",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1447548149": {
       "name": "Spirit Gym with Paul Chek",
@@ -23558,12 +23558,12 @@
     },
     "1482455669": {
       "name": "What Bitcoin Did",
-      "lastAttempt": "2026-12-13T20:04:56.706174+00:00",
+      "lastAttempt": "2026-12-14T22:52:57.373144+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCtvg5cXLY_tHDJeBoRySBtg",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCtvg5cXLY_tHDJeBoRySBtg",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1834069371": {
       "name": "罗永浩的十字路口",
@@ -23644,12 +23644,12 @@
     },
     "1065445951": {
       "name": "linkmeup",
-      "lastAttempt": "2026-12-13T20:05:33.784151+00:00",
+      "lastAttempt": "2026-12-14T22:53:04.816389+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCi8Dw_Kc5hKyK83xCW0jVfQ",
       "youtubeSourceUrl": "https://www.youtube.com/c/linkmeup-podcast",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "341623264": {
       "name": "The Changelog: Software Development, Open Source",
@@ -23674,12 +23674,12 @@
     },
     "282795787": {
       "name": "TechStuff",
-      "lastAttempt": "2026-12-13T20:06:14.433669+00:00",
+      "lastAttempt": "2026-12-14T22:53:13.838770+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCoBMK97ZfZmRCqIwMQYdicA",
       "youtubeSourceUrl": "https://www.youtube.com/user/iHeartRadio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1526914048": {
       "name": "This Machine Kills",
@@ -23697,12 +23697,12 @@
     },
     "1575887598": {
       "name": "Costruire SMART",
-      "lastAttempt": "2026-12-13T20:06:24.048239+00:00",
+      "lastAttempt": "2026-12-14T22:53:22.443506+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCdgp2EKRcPvbKoMpFV8mhxA",
       "youtubeSourceUrl": "https://www.youtube.com/c/Harpaceas-Srl",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1655714032": {
       "name": "Geni invisibili",
@@ -23713,30 +23713,30 @@
     },
     "1517210732": {
       "name": "LibrePodcast - Open Source e pensieri digitali in libertà",
-      "lastAttempt": "2026-12-13T20:06:33.137780+00:00",
+      "lastAttempt": "2026-12-14T22:53:27.983522+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCTErwy8jTCG65TDHa9w6kVw",
       "youtubeSourceUrl": "https://www.youtube.com/@produttividigitali",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "835717958": {
       "name": "c’t uplink - der IT-Podcast aus Nerdistan",
-      "lastAttempt": "2026-12-13T20:06:34.676788+00:00",
+      "lastAttempt": "2026-12-14T22:53:33.477493+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCT2gF-XYP9zFVGr5qmR5EDg",
       "youtubeSourceUrl": "https://www.youtube.com/@ct.uplink",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1492761030": {
       "name": "INSiDER - Dentro la Tecnologia",
-      "lastAttempt": "2026-12-13T20:06:40.747451+00:00",
+      "lastAttempt": "2026-12-14T22:53:42.152099+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCZIZ6SBbZp_RLzqKxEXdd8w",
       "youtubeSourceUrl": "https://www.youtube.com/@dentrolatecnologia",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1552627235": {
       "name": "The Tech Policy Press Podcast",
@@ -23768,12 +23768,12 @@
     },
     "1575216453": {
       "name": "100 secondi con Daniele Doesn't Matter",
-      "lastAttempt": "2026-12-13T20:06:58.954481+00:00",
+      "lastAttempt": "2026-12-14T22:53:49.773598+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC_AAZ5xh5OOpGTpFFN9pXCw",
       "youtubeSourceUrl": "https://www.youtube.com/c/radiords",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1502782720": {
       "name": "Last Week in AI",
@@ -23784,30 +23784,30 @@
     },
     "1520715907": {
       "name": "There Are No Girls on the Internet",
-      "lastAttempt": "2026-12-13T20:07:05.930332+00:00",
+      "lastAttempt": "2026-12-14T22:53:57.913663+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC2kiDA0Vi2u1B3RIpfBMiwg",
       "youtubeSourceUrl": "https://www.youtube.com/@ThereAreNoGirlsOnTheInternet",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1483485062": {
       "name": "Learning Bayesian Statistics",
-      "lastAttempt": "2026-12-13T20:07:08.097337+00:00",
+      "lastAttempt": "2026-12-14T22:54:01.522320+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCAwVseuhVrpJFfik_cMHrhQ",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCAwVseuhVrpJFfik_cMHrhQ",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1683401861": {
       "name": "Everyday AI Podcast – An AI and ChatGPT Podcast",
-      "lastAttempt": "2026-12-13T20:07:12.865260+00:00",
+      "lastAttempt": "2026-12-14T22:54:09.783110+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCujMOyMfjf4hvYn7aRe1JEQ",
       "youtubeSourceUrl": "https://www.youtube.com/@EverydayAI_",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1186480811": {
       "name": "NVIDIA AI Podcast",
@@ -23818,12 +23818,12 @@
     },
     "1556250107": {
       "name": "Underscore_",
-      "lastAttempt": "2026-12-13T20:07:17.633392+00:00",
+      "lastAttempt": "2026-12-14T22:54:21.105372+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCWedHS9qKebauVIK2J7383g",
       "youtubeSourceUrl": "https://www.youtube.com/@Underscore_",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1634356920": {
       "name": "张小珺Jùn｜商业访谈录",
@@ -23841,12 +23841,12 @@
     },
     "1509561572": {
       "name": "2.5 Admins",
-      "lastAttempt": "2026-12-13T20:07:27.022754+00:00",
+      "lastAttempt": "2026-12-14T22:54:28.311287+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCJWAqA9DzA1bHwCd0TOUWsw",
       "youtubeSourceUrl": "https://www.youtube.com/@LateNightLinux",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1350377042": {
       "name": "Cryptocast | BNR",
@@ -23864,12 +23864,12 @@
     },
     "1684415169": {
       "name": "AI Unraveled: Enterprise Strategy, Agentic Systems, Daily AI News, ChatGPT, Gemini, Claude, DeepSeek",
-      "lastAttempt": "2026-12-13T20:07:35.677643+00:00",
+      "lastAttempt": "2026-12-14T22:54:35.153428+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCtBN-GUOfwcvDXz26GhxvRw",
       "youtubeSourceUrl": "https://www.youtube.com/@enoumen",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1586689622": {
       "name": "Linux After Dark",
@@ -23880,21 +23880,21 @@
     },
     "1491582246": {
       "name": "Launched by RevenueCat",
-      "lastAttempt": "2026-12-13T20:07:44.826635+00:00",
+      "lastAttempt": "2026-12-14T22:54:44.364121+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCHBZvDkQfz4A_fi-QbsY_lw",
       "youtubeSourceUrl": "https://www.youtube.com/@LaunchedFM",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1581807590": {
       "name": "The Haskell Interlude",
-      "lastAttempt": "2026-12-13T20:07:46.543081+00:00",
+      "lastAttempt": "2026-12-14T22:54:47.408486+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCTsh-JSrteY8hMJyit9h-9A",
       "youtubeSourceUrl": "https://www.youtube.com/@HaskellFoundation",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1805614123": {
       "name": "Out Of Beta - tech podcast",
@@ -23905,12 +23905,12 @@
     },
     "1173690032": {
       "name": "Python Bytes",
-      "lastAttempt": "2026-12-13T20:07:52.726552+00:00",
+      "lastAttempt": "2026-12-14T22:54:52.196098+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCK_eZkV9CYCxhdf9f0dEukA",
       "youtubeSourceUrl": "https://www.youtube.com/c/PythonBytesPodcast",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6782343409": {
       "name": "The Voyager Podcast",
@@ -23949,12 +23949,12 @@
     },
     "1561566952": {
       "name": "Intervista Pythonista",
-      "lastAttempt": "2026-12-13T20:08:20.517007+00:00",
+      "lastAttempt": "2026-12-14T22:54:58.331356+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCPlpwLjib1qOvtYp8_RtZ_A",
       "youtubeSourceUrl": "https://www.youtube.com/@pythonmilano",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1751792830": {
       "name": "Energia90",
@@ -23972,12 +23972,594 @@
     },
     "1458210370": {
       "name": "Office of Cards di Davide Cervellin",
-      "lastAttempt": "2026-12-13T20:08:28.939593+00:00",
+      "lastAttempt": "2026-12-14T22:55:03.530789+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCyidya9fsxI-j1FG5_nZPXg",
       "youtubeSourceUrl": "https://www.youtube.com/c/OfficeofCards",
       "status": "DA_SCANSIONARE"
+    },
+    "1679577342": {
+      "name": "Il podcast di Algebris",
+      "lastAttempt": "2026-12-14T22:55:04.048271+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1441762611": {
+      "name": "Il Potere Del Cambiamento",
+      "lastAttempt": "2026-12-14T22:55:06.020732+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1818671690": {
+      "name": "The Real Eisman Playbook",
+      "lastAttempt": "2026-12-14T22:55:09.109537+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCzQ2FFVe7m8yIgzXMZtlSjg",
+      "youtubeSourceUrl": "https://www.youtube.com/@RealEismanPlaybook",
+      "status": "DA_SCANSIONARE"
+    },
+    "928933489": {
+      "name": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+      "lastAttempt": "2026-12-14T22:55:11.759188+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: The read operation timed out",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1562312876": {
+      "name": "Die SWZ trifft",
+      "lastAttempt": "2026-12-14T22:55:26.803585+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1209142994": {
+      "name": "Génération Do It Yourself",
+      "lastAttempt": "2026-12-14T22:55:37.465922+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1452117075": {
+      "name": "Tecniche Di Vendita",
+      "lastAttempt": "2026-12-14T22:55:38.910574+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1746360591": {
+      "name": "Reuters Econ World",
+      "lastAttempt": "2026-12-14T22:55:41.245782+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 401: HTTP Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1672784592": {
+      "name": "développement personnel",
+      "lastAttempt": "2026-12-14T22:55:44.174309+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1462407807": {
+      "name": "Segreti Bancari Podcast",
+      "lastAttempt": "2026-12-14T22:55:48.393227+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is n",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "870239631": {
+      "name": "The Life Coach School Podcast",
+      "lastAttempt": "2026-12-14T22:55:52.996292+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1113811165": {
+      "name": "Vendere Valore",
+      "lastAttempt": "2026-12-14T22:55:53.870763+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1610760757": {
+      "name": "FAST & CURIOUS",
+      "lastAttempt": "2026-12-14T22:55:56.430552+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1713134987": {
+      "name": "A&F - Il podcast di Affari&Finanza",
+      "lastAttempt": "2026-12-14T22:56:02.563163+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1780382816": {
+      "name": "Make Economy Great Again",
+      "lastAttempt": "2026-12-14T22:56:03.382939+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1666678354": {
+      "name": "The Economics of Everyday Things",
+      "lastAttempt": "2026-12-14T22:56:09.221100+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 429: Too Many Requests",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1449849401": {
+      "name": "ImpactGirl | Marketing e Mindset per Imprenditrici Digitali",
+      "lastAttempt": "2026-12-14T22:56:09.701301+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "460334660": {
+      "name": "Professione Startup | Il podcast di Giulio Gaudiano",
+      "lastAttempt": "2026-12-14T22:56:15.053132+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1489037467": {
+      "name": "Finanzfluss Podcast",
+      "lastAttempt": "2026-12-14T22:56:15.697953+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCeARcCUiZg79SQQ-2_XNlXQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCeARcCUiZg79SQQ-2_XNlXQ",
+      "status": "DA_SCANSIONARE"
+    },
+    "989839706": {
+      "name": "Massimiliano Cavallo Public Speaking Top",
+      "lastAttempt": "2026-12-14T22:56:19.273894+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1882309969": {
+      "name": "Non a caso",
+      "lastAttempt": "2026-12-14T22:56:22.199984+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1665903589": {
+      "name": "G.Talks - The Podcast for Dreamers",
+      "lastAttempt": "2026-12-14T22:56:26.222867+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6813547050": {
+      "name": "Marchio Italiano",
+      "lastAttempt": "2026-12-14T22:56:28.355801+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1191775648": {
+      "name": "Tom Bilyeu's Impact Theory",
+      "lastAttempt": "2026-12-14T22:56:31.291801+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCnYMOamNKLGVlJgRUbamveA",
+      "youtubeSourceUrl": "https://www.youtube.com/@TomBilyeu",
+      "status": "DA_SCANSIONARE"
+    },
+    "1816911231": {
+      "name": "Ti do la mia parola",
+      "lastAttempt": "2026-12-14T22:56:36.148390+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1557878313": {
+      "name": "Conoscere la contabilità",
+      "lastAttempt": "2026-12-14T22:56:39.413838+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1873975088": {
+      "name": "LEADER IN TAVOLA",
+      "lastAttempt": "2026-12-14T22:56:40.903198+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCDxNdL5NKwYZ0Pd1oGLQJUg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCDxNdL5NKwYZ0Pd1oGLQJUg",
+      "status": "DA_SCANSIONARE"
+    },
+    "1647611444": {
+      "name": "Otherworld",
+      "lastAttempt": "2026-12-14T22:56:52.249098+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1843162283": {
+      "name": "Spiritualità Moderna - Il Podcast",
+      "lastAttempt": "2026-12-14T22:56:53.172110+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1482270860": {
+      "name": "Hacking Creativity",
+      "lastAttempt": "2026-12-14T22:56:56.063527+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1775872829": {
+      "name": "LUPI MANNARI di Via Massena",
+      "lastAttempt": "2026-12-14T22:56:59.487064+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
+      "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
+      "status": "DA_SCANSIONARE"
+    },
+    "1510554676": {
+      "name": "台灣通勤第一品牌",
+      "lastAttempt": "2026-12-14T22:57:03.754703+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1446864507": {
+      "name": "Cronache dall'altro mondo",
+      "lastAttempt": "2026-12-14T22:57:06.814770+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC7U_xqbbrYYeyAufOBd3Rhg",
+      "youtubeSourceUrl": "https://www.youtube.com/c/ParanormaleCom",
+      "status": "DA_SCANSIONARE"
+    },
+    "1626476091": {
+      "name": "M. Il figlio del Secolo - Marco Paolini legge Antonio Scurati",
+      "lastAttempt": "2026-12-14T22:57:10.170998+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1481557940": {
+      "name": "Doppio Click",
+      "lastAttempt": "2026-12-14T22:57:12.002324+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1783495323": {
+      "name": "Persone - Un Podcast Comune",
+      "lastAttempt": "2026-12-14T22:57:19.656686+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC9hQznxkVB-CeztGZuTxsMA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC9hQznxkVB-CeztGZuTxsMA",
+      "status": "DA_SCANSIONARE"
+    },
+    "1822756536": {
+      "name": "AMO, NON HAI CAPITO",
+      "lastAttempt": "2026-12-14T22:57:19.927988+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1704480561": {
+      "name": "World of Secrets",
+      "lastAttempt": "2026-12-14T22:57:24.827236+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1678260783": {
+      "name": "Comprami",
+      "lastAttempt": "2026-12-14T22:57:26.855330+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1612131897": {
+      "name": "The Town with Matthew Belloni",
+      "lastAttempt": "2026-12-14T22:57:29.318398+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCnnIvsEv9cSQxp8LWyVhcew",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCnnIvsEv9cSQxp8LWyVhcew",
+      "status": "DA_SCANSIONARE"
+    },
+    "1738229736": {
+      "name": "ROCA PROJECT",
+      "lastAttempt": "2026-12-14T22:57:32.768745+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1704806594": {
+      "name": "Rosebud with Gyles Brandreth",
+      "lastAttempt": "2026-12-14T22:57:36.134964+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCoZLtkZi4v5b2WzerOf0ACA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCoZLtkZi4v5b2WzerOf0ACA",
+      "status": "DA_SCANSIONARE"
+    },
+    "1792177085": {
+      "name": "Papa Dudut Stories",
+      "lastAttempt": "2026-12-14T22:57:39.063150+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1150800298": {
+      "name": "Heavyweight",
+      "lastAttempt": "2026-12-14T22:57:43.865901+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCyw1w33TPfPcYqLvUbdIo0w",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCyw1w33TPfPcYqLvUbdIo0w",
+      "status": "DA_SCANSIONARE"
+    },
+    "1558045481": {
+      "name": "Dialoghi di Pistoia | Lezioni e conferenze",
+      "lastAttempt": "2026-12-14T22:57:45.339105+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCK_dqn9YUHGs8I6y530_coA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCK_dqn9YUHGs8I6y530_coA",
+      "status": "DA_SCANSIONARE"
+    },
+    "1590561275": {
+      "name": "Spiral | Tortoise Investigates",
+      "lastAttempt": "2026-12-14T22:58:01.876415+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 500: Internal Server Error",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1740268773": {
+      "name": "BESTIE",
+      "lastAttempt": "2026-12-14T22:58:04.459561+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "130950322": {
+      "name": "Woman's Hour",
+      "lastAttempt": "2026-12-14T22:58:11.493007+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1453198702": {
+      "name": "L'Eterno Assente",
+      "lastAttempt": "2026-12-14T22:58:12.319805+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCDJs5BE23RUZkt0a1qhMF8A",
+      "youtubeSourceUrl": "https://www.youtube.com/c/LEternoAssente",
+      "status": "DA_SCANSIONARE"
+    },
+    "1798176513": {
+      "name": "CIACOETTE",
+      "lastAttempt": "2026-12-14T22:58:16.049281+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1468690415": {
+      "name": "La Storia - Ottocento",
+      "lastAttempt": "2026-12-14T22:58:19.861662+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCsjsoyoxpyVboTvIgV2bg1Q",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCsjsoyoxpyVboTvIgV2bg1Q",
+      "status": "DA_SCANSIONARE"
+    },
+    "1605377490": {
+      "name": "The Italian Job",
+      "lastAttempt": "2026-12-14T22:58:21.041162+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
+      "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
+      "status": "DA_SCANSIONARE"
+    },
+    "1631738803": {
+      "name": "The Why Files: Operation Podcast",
+      "lastAttempt": "2026-12-14T22:58:26.373411+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "971325128": {
+      "name": "Les Nuits de France Culture",
+      "lastAttempt": "2026-12-14T22:58:27.629267+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1567870398": {
+      "name": "Transfert",
+      "lastAttempt": "2026-12-14T22:58:30.358240+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6790428162": {
+      "name": "Wahre Familiengeschichten",
+      "lastAttempt": "2026-12-14T22:58:33.867223+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1765126946": {
+      "name": "We Need To Talk with Paul C. Brunson",
+      "lastAttempt": "2026-12-14T22:58:38.178504+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCPI3TK8asGa2BfBTykknXcg",
+      "youtubeSourceUrl": "https://www.youtube.com/@RavenAndMiranda",
+      "status": "DA_SCANSIONARE"
+    },
+    "1808612176": {
+      "name": "M - La fine di Mussolini, il principio della libertà",
+      "lastAttempt": "2026-12-14T22:58:41.627267+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1713149275": {
+      "name": "Delirios de España. Las frivolidades que cambiaron un país",
+      "lastAttempt": "2026-12-14T22:58:43.164662+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: Redirect non pubblico/non HTTPS",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "510327102": {
+      "name": "The LRB Podcast",
+      "lastAttempt": "2026-12-14T22:58:46.264458+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCW6A6OF_WihiIVM_GmqR3Dw",
+      "youtubeSourceUrl": "https://www.youtube.com/user/LondonReviewofBooks",
+      "status": "DA_SCANSIONARE"
+    },
+    "1586164931": {
+      "name": "Il giusto clima",
+      "lastAttempt": "2026-12-14T22:58:51.220278+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1416903369": {
+      "name": "Se Regalan Dudas",
+      "lastAttempt": "2026-12-14T22:58:56.853325+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCq2otJm7A6jGGcGFEks0HVw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCq2otJm7A6jGGcGFEks0HVw",
+      "status": "DA_SCANSIONARE"
+    },
+    "1709740516": {
+      "name": "The Empty Grave of Comrade Bishop",
+      "lastAttempt": "2026-12-14T22:58:57.248327+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1495349562": {
+      "name": "Podcast di Palazzo Ducale di Genova",
+      "lastAttempt": "2026-12-14T22:59:01.471413+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCjjPRqVANhsfBhfxrMS0Ejw",
+      "youtubeSourceUrl": "https://www.youtube.com/user/PDucaleGenova",
+      "status": "DA_SCANSIONARE"
+    },
+    "6812280737": {
+      "name": "Il Mostro di Firenze",
+      "lastAttempt": "2026-12-14T22:59:10.298573+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1353728357": {
+      "name": "Let's Go To Court!",
+      "lastAttempt": "2026-12-14T22:59:13.118387+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1512453641": {
+      "name": "Schwarze Akte - True Crime",
+      "lastAttempt": "2026-12-14T22:59:13.726196+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1616146073": {
+      "name": "L’heure du crime : les archives de Jacques Pradel",
+      "lastAttempt": "2026-12-14T22:59:19.367633+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1777764991": {
+      "name": "L'impero dei figli impossibili",
+      "lastAttempt": "2026-12-14T22:59:20.616636+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1866982143": {
+      "name": "100% HONDELATTE",
+      "lastAttempt": "2026-12-14T22:59:23.258871+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1744545000": {
+      "name": "Crime Next Door",
+      "lastAttempt": "2026-12-14T22:59:27.016042+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1712461242": {
+      "name": "Доступ разрешён",
+      "lastAttempt": "2026-12-14T22:59:29.911048+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1838774573": {
+      "name": "DOMINO Di uniformi e vite tolte",
+      "lastAttempt": "2026-12-14T22:59:34.216085+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1803355993": {
+      "name": "Quarto Grado - Il Podcast",
+      "lastAttempt": "2026-12-14T22:59:36.962413+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1567916939": {
+      "name": "Rotlichttherapie",
+      "lastAttempt": "2026-12-14T22:59:38.427156+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1449500734": {
+      "name": "The Dropout",
+      "lastAttempt": "2026-12-14T22:59:47.618971+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1597948413": {
+      "name": "Tracce",
+      "lastAttempt": "2026-12-14T22:59:53.498385+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1461762141": {
+      "name": "stern Crime - Spurensuche",
+      "lastAttempt": "2026-12-14T22:59:53.919874+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
     }
   },
   "chartShows": {
