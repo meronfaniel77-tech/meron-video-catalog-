@@ -196821,6 +196821,2406 @@
       },
       "sourceGeneratedAt": "2026-12-16T01:26:43.971383+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807193975",
+      "score": 106,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.115 - DAMIJAN PODVERSIC e i suoi VINI raccontati da DAMIJAN PODVERSIC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RaiWp3zyTNI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP. 115 - DAMIJAN PODVERSIC and his WINES as told by DAMIJAN PODVERSIC",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4883
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777369644",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.105 - SANNAS e i suoi VINI raccontati da PIERGRAZIANO SANNA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hTzXPe_weiI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.105 - SANNAS e i suoi VINI raccontatri da PIERGRAZIANO SANNA",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4451
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771486639",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.102 - LE FRAGHE e i suoi VINI raccontati da MATILDE POGGI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KZD9JYtBt8Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.102 - LE FRAGHE e i vuoi VINI raccontati da MATILDE POGGI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4451
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766989060",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.100 - TRÖPFLTALHOF e i suoi VINI raccontati di ANDREAS DICHRISTIN",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pqtcw7rsu5o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.100 - TRÖPFLTALHOF e i suoi VINI raccontati da ANDREAS DICHRISTIN",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4480
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755326152",
+      "score": 110,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.96 - PROPRIETÀ SPERINO e i vuoi VINI racontati da LUCA DE MARCHI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sCLkrmxmtxw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.96 - PROPRIETÀ SPERINO e i suoi VINI raccontati da LUCA DE MARCHI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 6338
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747506989",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.93 - BOSSANOVA e i suooi VINI raccontati da ANDREA QUAGLIA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fmaCf_1-1KU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.93 - BOSSANOVA e i suoi VINI raccontati da ANDREA QUAGLIA",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4104
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745575153",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.91 - NOVAIA e i suoi VINI raccontati da MARCELO VAONA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r7pN0k408so",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.91 - NOVAIA e i suoi VINI raccontati da MARCELLO VAONA",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4231
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738929746",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.87 - L'AZIENDA VINICOLA ALBERIA e i suoi VINI raccontati da ALBERTO CIRAFICI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2LnHzLQnTec",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.87 - AZIENDA VINICOLA ALBERIA e i suoi VINI raccontati da ALBERTO CIRAFICI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4145
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737939819",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.86 - Ep.86 - SEBASTIAN VAN DE SYPE/TENUTA LA FIAMINGA e i suoi VINI raccontati da SEBASTIAN VAN DE SYPE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CKptg3tSe4U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.86 - SEBASTIAN VAN DE SYPE/TENUTA LA FIAMINGA e i suoi VINI raccontati da SEBASTIAN VAN DE SYPE",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4191
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735902022",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.84 - ANTONIOLO e i suoi VINI raccontati da LORELLA ANTONIOLO ZOPPIS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MgL0Wkzh8-Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.84 - ANTONIOLO e i suoi VINI raccontati da LORELLA ZOPPIS ANTONIOLO",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4181
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734655321",
+      "score": 110,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "Ep.83 - ALMA RAMINGA e i suoi VINI raccontati da ANDREA PESARESI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mryiSAgsfPg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 83 - ALMA RAMINGA and its WINES recounted by ANDREA PESARESI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4046
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730128092",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.54 - CASCINA DEGLI ULIVI e i suoi VINI raccontati da ILARIA BELLOTTI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rPsL2A_PQNk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.54 - CARLO NORO e i suoi VINI raccontati da VALERIO NORO",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 5237
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728740697",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.53 - LAPO BERTI e i suoi VINI raccontati da LAPO BERTI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k16OhEMwxIo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.53 - MUSELLA e i suoi VINI raccontati da MADDALENA PASQUA DI BISCEGLIE",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4225
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727671092",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.52 - FERDINANDO PRINCIPIANO e i suoi VINI raccontati da FERDINANDO PRINCIPIANO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YjJ95BD3Ei0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.52 - PORTA DEL VENTO e i suoi VINI raccontati da MARCO SFERLAZZO",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4394
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726689001",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.51 - ILARIA ADDIS e i suoi VINI raccontati da ILARIA ADDIS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_wEGJ6sLOBg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.51 - HILBERG PASQUERO e i suoi VINI raccontati da NICOLA PASQUERO",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4094
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725318274",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.50 - LA GRANITICA e i suoi VINI raccontati da ANDREA ADDIS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YqimE-X21Z0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.50 - FRANCESCA CASTALDI e i suoi VINI raccontati da FRANCESCA CASTALDI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4227
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724197023",
+      "score": 104,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.49 - MAMETE PREVOSTINI racconta i VINI della MAMETE PREVOSTINI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mNqAV3aZAUg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.49 - SALCHETO e i suoi VINI raccontati da MICHELE MANELLI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4517
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723249764",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.48 - FALKENSTEIN e i suoi VINI raccontati da MAGDALENA PRATZNER",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QatErkmaX3g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.48 - GIUSEPPE CORTESE e i suoi VINI raccontati da GABRIELE OCCHETTI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4203
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720441783",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.45 - L'AZIENDA AGRICOLA FRANK CORNELISSEN e i suoi VINI raccontati da FRANK CORNELISSEN",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XPklkbDLTG0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.45 - TERRE DI GNIREGA e i suoi VINI raccontati da FRANCESCO ALDRIGHETTI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4320
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000719218796",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.44 - FRANCHINO e i suoi VINI raccontati da ALBERTO RAVICIOTI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3_-WfLF-FAE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.44 - PERSEVERANZA e i suoi VINI raccontati da MATTEO VERRI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4208
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718096214",
+      "score": 106,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.43 - TERRA DELLA LUNA e i suoi VINI raccontanti da ALESSANDRO VIGNALI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=og3cSOfucWM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.43 - LE MACCHIOLE e i suoi VINI raccontati da ELIA CAMPOLMI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4226
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716986092",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.42 - LA VIGNA DI SAN MARTINO IN ARGIANO e i suoi VINI raccontati da GIAMPAOLO CHIETTINI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FPUn1DabEag",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.42 - I MANDORLI e i suoi VINI raccontati da MADDALENA PASQUETTI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4275
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715891376",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.41 - MONTE MALETTO e i suoi VINI raccontati da GIAN MARCO VIANO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BAWwCA4IhzY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.41 - SKERLJ e i suoi VINI raccontati da METEIJ SKERLJ",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4394
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714953975",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.40 - I CLIVI e i suoi VINI raccontati da MARIO ZANUSSO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WhTBvpgGeKU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.40 - LE PIANE e i suoi vini raccontati da CRISTOPH KÜNZL",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4377
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000713990436",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.39 - TERRE DI PIETRA e i suoi VINI raccontati da CRISTIANO SALETTI e la figlia ALICE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OibLzQ0fX4w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.39 - MASCIARELLI e i suoi VINI raccontati da MARINA CVETIC e ATTILIO ALFINO",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4296
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000711983041",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.37 - TERPIN e i suoi VINI raccontati da FRANCO TERPIN",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aRTVBDOYM8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.37 - I GARAGISTI DI SORGONO e i suoi VINI raccontati da PIETRO URAS",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4209
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709775950",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.35 - MARIA ERNESTA BERUCCI e i suoi VINI raccontati da MARIA ERNESTA BERUCCI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=T0lq67rA1tQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.35 - CASCINA LA BERCHIALLA e i suoi VINI raccontati da OLEK BONDONIO",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4302
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708880350",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.34 - QUARTOMORO e i suoi VINI raccontati da ALBERTO CELLA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ffXI9NpYSCk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.34 - INCONTRI e i suoi VINI raccontati da ALESSANDRO MARTELLI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 3985
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706207022",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.32 - ARPEPE e i suoi VINI raccontati da ISABELLA PELIZZATTI PEREGO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yNuEh7E06ss",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.32 - LUIGI TECCE e i suoi VINI raccontati da LUIGI TECCE",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4324
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706206881",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.31 - PODERE SANTA MARIA e i suoi VINI raccontati da MARINO COLLEONI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B10qL1JP1Z0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.31 - IL SIGNOR KURTZ e i suoi VINI raccontati da MARCO DURANTE",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4379
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703340140",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.30 - FORADORI e i suoi VINI raccontati da ELISABETTA FORADORI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LkfM1MfOWGE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.30 - LINO MAGA e i suoi VINI raccontati da GIUSEPPE MAGA",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4407
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702390964",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.29 - CARLO NORO e i suoi VINI raccontati da VALERIO NORO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xw1e-CTlZ94",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.29 - HARTMANN DONÀ e i suoi VINI raccontati da HARTMANN DONÀ",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4392
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701432968",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.28 - MUSELLA e i suoi VINI raccontati da MADDALENA PASQUA DI BISCEGLIE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VBdnSGKKaWQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.28 - LES CRÊTES e i suoi VINI raccontati da GIULIO CORTI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4230
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700465666",
+      "score": 106,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.27 - PORTA DEL VENTO e i suoi VINI raccontati da MARCO SFERLAZZO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wffNmgC-UrY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.27 - GRAWÜ e i sui VINI raccontati da DOMINIC WÜRTH",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4412
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699366302",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.2 Ep.26 - HILBERG PASQUERO e i suoi VINI raccontati da NICOLA PASQUERO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7NL0qw0Ww_I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.26 - IL MONTE CARO e i suoi VINI raccontati da EMANUELA e GIORGIO MARCOLINI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4318
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661554065",
+      "score": 112,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.1 Ep.21 - CORTE BRAVI e i suoi VINI raccontati da ANDREA BRUNELLI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SvFMN0F0y0E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.21 - CORTE BRAVI e i suoi VINI raccontati da ANDREA BRUNELLI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4302
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654690502",
+      "score": 108,
+      "record": {
+        "podcast": "Storie di Vino e Viticoltori",
+        "episode": "S.1 Ep.12 - L'OPIFICIO DEL PINOT NERO e i suoi VINI raccontati da MARCO BUVOLI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ozr1_VjFpuY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 12 - THE PINOT NOIR WORKSHOP and its WINES as told by MARCO BUVOLI",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1732318562",
+        "youtubeChannelId": "UCuGI0RN7H9KQAeMCqOH5yxQ",
+        "youtubeDurationSeconds": 4276
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733042875",
+      "score": 100,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Reset Your Rhythm - Help with the Winter Months & the Clock Change (Sleep Hypnosis)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CM2tuTGdadM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sleep Better Tonight with Winter Clock Change (SLEEP HYPNOSIS)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 1218
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796393569",
+      "score": 105,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Cool Down and Sleep - Reduce Menopause Anxiety and Hot Flashes (Hot Flushes) ~ Guided Sleep Hypnosis / Meditation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rpB9ZQ1n0YY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cool Down & Sleep - Reduce Menopause Anxiety & Hot Flashes (Hot Flushes) Sleep Hypnosis / Meditation",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 7201
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789638078",
+      "score": 103,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "The Rainy Beach Tent - Sleep Story with cozy Rain Sounds",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eCJgHrEQcAY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Rainy Beach Tent - A Cozy Sleep Story",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 12121
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000713508097",
+      "score": 101,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Feel Cool on Hot Nights - with Ocean Waves Music",
+        "youtubeUrl": "https://www.youtube.com/watch?v=T0Dvgic8QHQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sleep Meditation to Feel Cool on Hot Nights (with Ocean Wave Music)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 2161
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000759927735",
+      "score": 101,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Deeply Relaxing BreathWork Meditation - World Breathing Day Bonus Episode",
+        "youtubeUrl": "https://www.youtube.com/watch?v=865nGaOgiDQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Breathing for Sleep - A Relaxing Breathwork Meditation",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 1522
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751575012",
+      "score": 101,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Deep Sleep Hypnosis for Building Confidence & Clearing the Imposter Syndrome",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j29QTuzHv3o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Deep Sleep Hypnosis to Release Imposter Syndrome & Unlock Inner Confidence",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 11821
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746271906",
+      "score": 101,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Sleep Hypnosis for Peaceful and Serene Dreams (Premium)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sRyHCvYUaKs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Have Peaceful Dreams - SLEEP HYPNOSIS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 2701
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683839340",
+      "score": 101,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Sleep Meditation for Intention Setting (Gain your Goals and Dreams)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mxImNO7mj4g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sleep Meditation to Achieve Your Goals and Dreams",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 1752
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729177615",
+      "score": 104,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Sleep in 10 Minutes - Healing Color Meditation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QP3xDvNcBDo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sleep in 10 Minutes - Healing Color Guided Sleep Meditation",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 10243
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726807135",
+      "score": 102,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Guided Lucid Dreaming - Sleep Hypnosis (Premium)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=58lK-YMx7Uc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guided Lucid Dreaming - Deeply Relaxing Sleep Hypnosis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 9641
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724847984",
+      "score": 102,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Explore Hawaii's Most Peaceful Place - A Relaxing Sleep Story of The Pololu Valley",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i6w5ALap-zI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Most Relaxing Sleep Story - Explore Hawaii",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 9000
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710362425",
+      "score": 104,
+      "record": {
+        "podcast": "Guided Sleep Meditation & Sleep Hypnosis from Sleep Cove",
+        "episode": "Intense Sleep Meditation - Relieving Anxiety (Sleep Fast Tonight)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lxF8XNFL0eo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sleep in 15 Minutes - Intense Sleep Meditation - Relieving Anxiety (Sleep Fast Tonight)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1473626965",
+        "youtubeChannelId": "UClE6WJgPYRBtwVQ1qDBrbqw",
+        "youtubeDurationSeconds": 1936
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752864559",
+      "score": 100,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Can Ozempic Make You Happier?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L2dd6So6zw8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can Ozempic Make People Happier?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 2502
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733135622",
+      "score": 104,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Baby Steps: My Journey To Having Two Babies, Twelve Days Apart || Season 3, Episode 9",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rPrmf4f-SBc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Baby Steps: Having Two Babies, Twelve Days Apart",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 3828
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727273778",
+      "score": 101,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Advocating For Your Body ft. Lauren Speed Hamilton",
+        "youtubeUrl": "https://www.youtube.com/watch?v=twHvVz1zqKY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Baby Steps: Advocating For Your Body ft. Lauren Speed Hill",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 2487
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725411008",
+      "score": 104,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "How To Be Honest With Your Parents About Your Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I5mGqhimGtE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Being Honest with Your Parents About Your Life",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 2161
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000656543320",
+      "score": 105,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Baby Steps: Navigating The Emotional And Financial Toll Of Recurrent Pregnancy Loss Ft. Lori Vogt Rosone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8wPEiIWU0kw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Baby Steps: Navigating The Emotional Toll Of Recurrent Pregnancy Loss ft. Lori Vogt Rosone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 3896
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655176002",
+      "score": 102,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Baby Steps: The Ins and Outs of Surrogacy Straight From a Mom and Her Gestational Carrier Ft. Amber Nipper and Jessie Jaskulsky",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u0pgwpNJOfU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Baby Steps: The Ins and Outs of Surrogacy ft. Jessie Jaskulsky & Amber Nipper",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 3476
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653612908",
+      "score": 104,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Baby Steps: Finding Happiness When Your Infertility Journey Sucks Ft. Tara Lipinski",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fL6razgcehQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Finding Happiness When Your Infertility Journey Sucks Ft. Tara Lipinski",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 3845
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652869609",
+      "score": 103,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Baby Steps: How Do I Know When It’s Time To Seek Fertility Help? Ft. Dr. Bana Kashani",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gcOcQVano4A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Do I Know When It’s Time To Seek Fertility Help? Ft. Dr. Bana Kashani",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 3479
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632474935",
+      "score": 104,
+      "record": {
+        "podcast": "Oversharing",
+        "episode": "Baby Steps: How Long Does IVF Really Take? Ft. Jessel Taank (RHONY)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dgCUCs8K-Fs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Baby Steps: How Long Does IVF Really Take? Ft. Jessel Taank",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1620971837",
+        "youtubeChannelId": "UCT2MEEwbfD8WWhKkW1LWH8g",
+        "youtubeDurationSeconds": 2447
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798949896",
+      "score": 100,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Evan’s Battle With Alcohol Addiction and Liver Failure to Sobriety",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eIjcmuhIdhY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "1.75 Liters of Vodka Every 2 Days: Alcohol Addiction, Liver Failure & Sobriety",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 4454
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785665658",
+      "score": 101,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "From Daily Vodka to Sobriety: How Shelby Quit Drinking",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JOI9kR9rCYo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From DUI to Sobriety: How I Finally Quit Drinking",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 4729
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784661743",
+      "score": 101,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "10 Years of Trying to Quit Drinking: Andy’s Sobriety Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Hy--BE76GOQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Quit Drinking After Years of Hiding It | Real Sobriety Story",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3668
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776661688",
+      "score": 101,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Alcohol Addiction, Blackouts and Relapse: How Jess Finally Got Sober",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O5Z2rJoKn-c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Secret Drinking, Blackouts & Alcohol Addiction: How He Finally Got Sober",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 4737
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774092629",
+      "score": 101,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "She Drank 4 Liters of Vodka a Day | Mailinn’s Sobriety Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ChNOroWJak0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Drank 4 Liters of Vodka a Day Until My Body Shut Down | Sobriety Story",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 2785
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762250032",
+      "score": 101,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Quitting Drinking After So Many Day Ones: Bri's Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sx28QvLRwZo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quitting Drinking After So Many Day Ones: What Finally Stuck",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3558
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674209277",
+      "score": 104,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "After a three-day alcohol bender, Megan had an experience that would kick-start her sobriety journey.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B6BWwfbA8r4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "After a three-day alcohol bender, Megan had an experience that would kick-start her sobriety jour...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3135
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000657333682",
+      "score": 105,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Garrett struggled for years attempting to moderate his alcohol intake. True freedom was found in sobriety.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b2NbQnqzFEc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Garrett struggled for years attempting to moderate his alcohol intake. True freedom was found in ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3258
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655958906",
+      "score": 104,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Jen's journey began with teenage drinking to fit in, transitioned into the mommy wine culture, and ultimately led her to sobriety.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=554sz9jFdDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jen's journey began with teenage drinking to fit in, transitioned into the mommy wine culture, an...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3539
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653484948",
+      "score": 103,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Alcohol had become such a part of Leigh's identity, but she knew drinking was no longer an option, and it was her responsibility to make the changes.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GGBHy2B7CDc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alcohol had become such a part of Leigh's identity, but she knew drinking was no longer an option...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3154
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652655623",
+      "score": 105,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Anne got stuck on the moderation hamster wheel with alcohol until she quit drinking alcohol for good.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jAPMRqngw3k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anne got stuck on the moderation hamster wheel with alcohol until she quit drinking alcohol for g...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3232
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651931664",
+      "score": 103,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Jenna, a mother of six, knew alcohol was a problem since she started at 14 years old; she could never have just one.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5p-NroYsPsM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jenna, a mother of six, knew alcohol was a problem since she started at 14 years old; she could n...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 2867
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651227589",
+      "score": 104,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Chris was sober for 8.5 years before having \"Just a few drinks\" - 17 years sober -  Chris shares the story.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3aesXl5emjM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chris was sober for 8.5 years before having \"Just a few drinks\" - 17 years sober -  Chris shares ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 2810
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650872732",
+      "score": 101,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Alcohol helped Suze cope with the emotions resulting from several traumatic experiences in her life, but it came at a very high cost. Getting sober changed everything.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=COLjAoMaPHY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alcohol helped Suze cope with the emotions resulting from several traumatic experiences in her li...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3181
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649890551",
+      "score": 102,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Brantt Myhres, a former NHL player who received a lifetime ban from the league, shares his struggle with alcohol and cocaine.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fkiw7I2mcz4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brantt Myhres, a former NHL player who received a lifetime ban from the league, shares his strugg...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 2564
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647444746",
+      "score": 103,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "Hadley experienced relief from her first drink of alcohol at 14 and went from binge drinking in college to mommy wine culture.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wiJ3xuzfKvM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hadley experienced relief from her first drink of alcohol at 14 and went from binge drinking in c...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 3310
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647177701",
+      "score": 103,
+      "record": {
+        "podcast": "Sober Motivation: Sharing Sobriety Stories",
+        "episode": "After losing his father in a drunk driving accident, Gregg felt different. Alcohol and drugs covered up the pain.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lcF1WnZUXLk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "After losing his father in a drunk driving accident, Gregg felt different. Alcohol and drugs cove...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1650658049",
+        "youtubeChannelId": "UCJXUn6-RvsdEMt1gSCkRg4g",
+        "youtubeDurationSeconds": 2915
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745697893",
+      "score": 104,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "The seed oil debate: are they uniquely harmful relative to other dietary fats? | Layne Norton, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iB49uq-t1UM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "380 ‒ The seed oil debate: are they uniquely harmful relative to other dietary fats?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8759
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743770594",
+      "score": 103,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Women's health and performance: how training, nutrition, and hormones interact across life stages | Abbie Smith-Ryan, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CDsH60jt34o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "378 ‒ Women’s health & performance: how training, nutrition, & hormones interact across life stages",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8661
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740165359",
+      "score": 102,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Ketogenic diet, ketosis & hyperbaric oxygen: metabolic therapies for weight loss, cognition, Alzheimer's & more | Dom D'Agostino, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jW0cVEgW9YY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "375 - The ketogenic diet, ketosis, and hyperbaric oxygen: weight loss, cognition, cancer, and more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8727
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739075672",
+      "score": 103,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "The evolutionary biology of testosterone: how it shapes male development and sex-based behavioral differences, | Carole Hooven, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rQ-LTW3c5vc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "374 - The evolutionary biology of testosterone: male development & sex-based behavioral differences",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8742
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734988521",
+      "score": 102,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Women's sexual health: desire, arousal, and orgasms, navigating perimenopause, and enhancing satisfaction | Sally Greenwald, M.D., M.P.H.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_SZUHFA8KyM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "371 – Women’s sexual health: desire, arousal, and orgasms, navigating perimenopause, and more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 7242
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732596605",
+      "score": 101,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Rethinking protein needs for performance, muscle preservation, and longevity, and the mental and physical benefits of creatine supplementation and sauna use | Rhonda Patrick, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VhbpSc6pKRQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "369 ‒ Rethinking protein needs for muscle and longevity, and the benefits of creatine & sauna use",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 7275
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731535773",
+      "score": 101,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "The protein debate: optimal intake, limitations of the RDA, whether high-protein intake is harmful, and how to think about processed foods | David Allison, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k2qZT8OQRjc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "368 ‒ The protein debate: optimal intake, limitations of the RDA, & whether high-protein is harmful",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 7271
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730352312",
+      "score": 106,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Tylenol, pregnancy, and autism: What recent studies show and how to interpret the data",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GWVM_5knTXg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "367 - Tylenol, pregnancy, and autism: What recent studies show and how to interpret the data",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 5457
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728977532",
+      "score": 104,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Transforming education with AI and an individualized, mastery-based education model | Joe Liemandt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2g2n_CkAolg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "366 ‒ Transforming education with AI and an individualized, mastery-based education model",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 7403
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725463341",
+      "score": 100,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "A new frontier in neurosurgery: restoring brain function with brain-computer interfaces, advancing glioblastoma care, and new hope for devastating brain diseases | Edward Chang, M.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=y7LXTyUhSVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "363 ‒ A new frontier in neurosurgery: brain-computer interfaces, new hope for brain diseases, & more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 7754
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721454257",
+      "score": 104,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "How to change your habits: why they form and how to build or break them | Charles Duhigg, M.B.A",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yhLHfPZEKgU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "360 ‒ How to change your habits: why they form and how to build or break them",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8854
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720548857",
+      "score": 102,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "How metabolic and immune system dysfunction drive the aging process, the role of NAD, promising interventions, aging clocks, and more | Eric Verdin, M.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=818-8vS5JpA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "359 ‒ How metabolic and immune system dysfunction drive the aging process, NAD, aging clocks, & more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 9107
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718225243",
+      "score": 101,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "A new era of longevity science: models of aging, human trials of rapamycin, biological clocks, promising compounds, and lifestyle interventions | Brian Kennedy, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7yNvz_0Q1eQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "357 ‒ A new era of longevity science: models of aging, rapamycin trials, biological clocks, & more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 7952
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715083015",
+      "score": 102,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Skincare strategies, the science of facial aging, and cosmetic-intervention guidance | Tanuj Nakra, M.D. & Suzan Obagi, M.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9iHxTvG1_3k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "355 – Skincare strategies, the science of facial aging, and cosmetic-intervention guidance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 11434
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709857251",
+      "score": 103,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Injury prevention, recovery, and performance optimization for every decade | Kyler Brown, D.C.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CFXe36Bh4dQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "350 ‒ Injury prevention, recovery, and performance optimization for every decade",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 6656
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705210357",
+      "score": 103,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Scaling biotech and improving global health: lessons from an extraordinary career in medicine | Susan Desmond-Hellmann, M.D., M.P.H.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ib88qkNY3LQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "346 - Scaling biotech and improving global health: lessons from an extraordinary career in medicine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8898
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704261791",
+      "score": 104,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Chronic pain: pathways, treatment, and the path to physical and psychological recovery | Sean Mackey, M.D., Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SsHdjDFNbp4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "345 ‒ Chronic pain: pathways, treatment, and the path to physical and psychological recovery",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 11736
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701529649",
+      "score": 105,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Aging well: Peter shares strategies for improving longevity with residents at a senior living center",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rRZs9xJ0ulo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "342 ‒ Aging well: Peter shares strategies for improving longevity with residents at senior living",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 2716
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700542507",
+      "score": 101,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Overcoming insomnia: improving sleep hygiene and treating disordered sleep with cognitive behavioral therapy for insomnia | Ashley Mason, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NneZHMv7VBU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "341 - Overcoming insomnia: improving sleep hygiene and treating disordered sleep with CBT-I",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8478
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698533525",
+      "score": 104,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Unpacking trauma: How early wounds shape behavior and the path toward healing | Jeff English",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mE5vd98mohY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "339 - Unpacking trauma: How early wounds shape behavior and the path toward healing",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8987
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000695437562",
+      "score": 102,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Insulin resistance masterclass: The full body impact of metabolic dysfunction and prevention, diagnosis, and treatment | Ralph DeFronzo, M.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vYQaLV3Fm00",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "337- Insulin resistance masterclass: The full body impact of metabolic dysfunction, treatment & more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 9738
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000690745156",
+      "score": 104,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "The science of resistance training, building muscle, and anabolic steroid use in bodybuilding | Mike Israetel, Ph.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VhkxTq-fxJc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "335 ‒ The science of resistance training, building muscle, and anabolic steroid use in bodybuilding",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 11214
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000688421241",
+      "score": 102,
+      "record": {
+        "podcast": "The Peter Attia Drive",
+        "episode": "Cardiovascular disease, the number one killer: development, biomarkers, apoB, cholesterol, brain health, and more | Tom Dayspring, M.D.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5hiLY5oFprY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "334 - Cardiovascular disease, the number one killer: development, biomarkers, apoB, and more",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1400828889",
+        "youtubeChannelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+        "youtubeDurationSeconds": 8642
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763715703",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "À qui les people pleaser font-ils vraiment plaisir ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fa6w0ZnXfKY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "À qui les people pleaser font-il vraiment plaisir ? | ÉMOTIONS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2769
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744828097",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Pourquoi les jeunes hommes ne supportent-ils pas leur fragilité ? (1/3)｜Des mecs solides",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CeGCMO7GJuI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pourquoi les jeunes hommes ne supportent-ils pas leur fragilité ? | Des mecs solides (1/3) ÉMOTIONS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 1876
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739044077",
+      "score": 100,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Héritage : est-ce que ça compte entre ami·e·s ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pn7FELUKuME",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Héritage : est-ce que ça compte entre ami·e·s ? | ÉMOTIONS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2020
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738038987",
+      "score": 100,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Héritage : qu’est-ce qu’on se doit en famille ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=G9vXORS3Zhk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Héritage : qu'est-ce qu'on se doit en famille ? | ÉMOTIONS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2488
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728939261",
+      "score": 100,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "À quoi sert l’admiration ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Li-IkD5RZuA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "À quoi sert l’admiration ? | ÉMOTIONS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 1948
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722328384",
+      "score": 99,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Peut-on ne rien ressentir ? [COUP DE ♥️]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eLlcQj7QMAY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Peut-on ne rien ressentir ? [Rediffusion]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2644
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699423701",
+      "score": 100,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Comment sortir de l'emprise ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lH3OdTQX3Hs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Comment sortir de l'emprise - Émotions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2615
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697248346",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Peut-on sauver les autres sans s’oublier ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k-KKyOxcAuA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Peut-on sauver les autres sans s'oublier ? - Émotions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2119
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000688341826",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Et si on vous aimait plus que vous ne le pensez ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EQUffQNqDQo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Et si on vous aimait plus que vous ne le pensez ? - Émotions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 1713
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684615995",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Pourquoi prend-on du plaisir à détester des gens ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_-tlVEAx4tY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pourquoi prend-on du plaisir à détester des gens ? - Émotions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2026
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677258159",
+      "score": 100,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Comment savoir si c'est moi le c*nnard ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zeod5AWE1wo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Comment savoir si c'est moi le c*nnard ? - Émotions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2015
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000675542458",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Faut-il vraiment sortir de sa zone de confort ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7Vk32RT87Rw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Faut-il vraiment sortir de sa zone de confort ? - Émotions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2321
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000636581324",
+      "score": 106,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "Obsession amoureuse : comment en sortir ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9PtKnG8jYWE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Obsession amoureuse : comment s'en sortir ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 1934
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000623545867",
+      "score": 103,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "[SEMAINE DE VOS 🥺😏😍😨] Pourquoi la gratitude nous fait-elle du bien ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5u81zQiqoY4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La gratitude : pourquoi nous fait-elle du bien ? [Rediffusion]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2805
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000623363475",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "[SEMAINE DE VOS 🥺😏😍😨] Le monde n'est-il pas fait pour les introverti·e·s ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j-uYVmNEQsA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le monde n'est-il pas fait pour les introverti·e·s ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2045
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000623105636",
+      "score": 103,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "[SEMAINE DE VOS 🥺😏😍😨] La colère est-elle vraiment mauvaise conseillère ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cqk75q8XD2c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "[Rediffusion] : La colère est-elle vraiment mauvaise conseillère ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 2759
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622979993",
+      "score": 100,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "[SEMAINE DE VOS 🥺😏😍😨] Pourquoi les hommes ne pleurent pas ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rPTWB4oAnSg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pourquoi les hommes ne pleurent pas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 3225
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622074578",
+      "score": 104,
+      "record": {
+        "podcast": "Émotions, un podcast pour mettre des mots sur vos émotions, présenté par Marie Misset",
+        "episode": "[COUP DE ♥️] D'où vient notre besoin de plaire aux autres ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rR-7jb3Il08",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "D'où vient notre besoin de plaire aux autres ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1447653027",
+        "youtubeChannelId": "UCwJNx4ppGcWABZJZc2rMvdw",
+        "youtubeDurationSeconds": 3067
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700970415",
+      "score": 103,
+      "record": {
+        "podcast": "Psicologia del Tradimento: Conoscerlo, Affrontarlo, Superarlo",
+        "episode": "I desideri proibiti nel tradimento: sesso, tradimenti e parafilie con Davide Algeri",
+        "youtubeUrl": "https://www.youtube.com/watch?v=omr8ypW7Nbc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I desideri proibiti nel tradimento: sessualità, tradimenti e parafilie con Davide Algeri",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1777790577",
+        "youtubeChannelId": "UCsV7Gg10MfIVlB9moBsZhgQ",
+        "youtubeDurationSeconds": 3799
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632253084",
+      "score": 110,
+      "record": {
+        "podcast": "The Jeremy Miller Podcast",
+        "episode": "#031: How to Recover Faster After Running (The 4 R's)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E_LO5Rt_q1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Recover FASTER After Running (The 4 R's) - Jeremy Miller Podcast #031",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1679692526",
+        "youtubeChannelId": "UCWf22vfOkDc7FTOrkdKI2rw",
+        "youtubeDurationSeconds": 2131
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631449131",
+      "score": 104,
+      "record": {
+        "podcast": "The Jeremy Miller Podcast",
+        "episode": "#030 - My Strategy for Running a 2:44 Marathon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2FevfWbbc_M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Ran a 2:44 Marathon | Jeremy Miller Podcast #030",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1679692526",
+        "youtubeChannelId": "UCWf22vfOkDc7FTOrkdKI2rw",
+        "youtubeDurationSeconds": 4263
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000615687076",
+      "score": 112,
+      "record": {
+        "podcast": "The Jeremy Miller Podcast",
+        "episode": "#011: Andrew Glaze - Master Your Mindset with Running",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KQIyUnBN4Ms",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Master Your Mindset with Running - Andrew Glaze | Jeremy Miller Podcast #011",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-16T16:11:25.660360+00:00",
+        "appleCollectionId": "1679692526",
+        "youtubeChannelId": "UCWf22vfOkDc7FTOrkdKI2rw",
+        "youtubeDurationSeconds": 4974
+      },
+      "sourceGeneratedAt": "2026-12-16T16:11:25.155066+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
