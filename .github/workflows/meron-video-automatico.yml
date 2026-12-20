@@ -2,8 +2,8 @@ name: MerON - Video automatici giornalieri
 
 on:
   schedule:
-    # GitHub Actions usa UTC: 05:23 UTC = 06:23 in inverno / 07:23 in estate (Italia).
-    - cron: '23 5 * * *'
+    # MerON - 3 scansioni automatiche al giorno, ogni 8 ore
+    - cron: '23 5,13,21 * * *'
   workflow_dispatch:
 
 permissions:
