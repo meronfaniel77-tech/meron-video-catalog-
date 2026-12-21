@@ -233621,6 +233621,3326 @@
       },
       "sourceGeneratedAt": "2026-12-20T11:01:09.086576+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740712818",
+      "score": 104,
+      "record": {
+        "podcast": "Dai dati alla Business Intelligence",
+        "episode": "[WEBINAR]Excel e Power BI non bastano più: cosa serve davvero oggi ai CFO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=S0RunX52Td4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Excel e Power BI non bastano più: cosa serve davvero oggi ai CFO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1588422355",
+        "youtubeChannelId": "UCcVM9bJBw1mX2LNwL29NE4Q",
+        "youtubeDurationSeconds": 1114
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736400287",
+      "score": 102,
+      "record": {
+        "podcast": "Dai dati alla Business Intelligence",
+        "episode": "AI: 5 modi per accelerare l’adoption in azienda",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4-HYazICF-A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Intelligenza Artificiale: 5 modi per accelerare l’adoption in azienda",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1588422355",
+        "youtubeChannelId": "UCcVM9bJBw1mX2LNwL29NE4Q",
+        "youtubeDurationSeconds": 1246
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701015987",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "Staff Edition #4: Entrare nella ristorazione con Masterchef - con Lavinia Scotto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EZf2DWMn6ys",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Staff Edition #4: entrare nella ristorazione con Masterchef - Lavinia Scotto",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1319
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700067985",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#45 Antica Osteria Nonna Rosa - Peppe Guida - L'eccellenza della semplicità",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Zi2wekBGnt4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#45 Osteria Nonna Rosa - Peppe Guida - L'eccellenza della semplicità",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 3293
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000682369540",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "FoodTech Stories #9 - Bestie Bite - Il marketing accessibile a tutti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ESyoR7DbmRE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FoodTech Stories #9 - BestieBite - il marketing accessibile a tutti",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1389
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680100091",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "FoodTech Stories #8 - Ristobox - L'esperienza da ristorante ovunque",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FjFRPeCFzAg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FoodTech Stories #8 - RistoBox: l'esperienza dei ristoranti a casa ovunque",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1576
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676032253",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#37 Pit'sa - Giovanni Nicolussi - Coniugare inclusività, impatto sociale e pizza vegetale ed essere profittevoli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fdLCpX3jmDA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#37 Pit'sa | Giovanni Nicolussi | Inclusività, impatto sociale, pizza vegetale restando profittevoli",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2504
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674244561",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#36 Pizzium, Crocca, Gelsomina, Carmelina, Felicetta | Nanni Arbellini | Fondare tanti brand restando umani",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RxbbirHxryE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#36 Pizzium, Crocca, Gelsomina, Carmelina, Felicetta | Nanni Arbellini |Fondare brand restando umani",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 4201
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669307613",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#33 Barittico - Vittorio Zigarelli - Dai panini di mare ai piatti gourmet",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ECvIvTm61CE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#33 Barittico | Vittorio Zigarelli | Il pesce dal panino di mare al piatto gourmet",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2352
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655808223",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "FoodTech Stories #5 - Nutribees - Riposizionare il brand di piatti pronti a domicilio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oRl0ft2y1J8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FoodTech Stories #5 - Nutribees: come riposizionare il brand di piatti pronti a domicilio",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1650
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655072740",
+      "score": 110,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#26 Löwengrube e Tosca - Pietro Nicastro - Ricreare un'esperienza autentica",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PdF_HOvE7nM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#26 Löwengrube e Tosca | Pietro Nicastro",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2232
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653596017",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#25 Tina - Edoardo Notizia - Un classico come non te lo aspetti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mCBAhQ3Ivzk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#25 Tina | Edoardo Notizia",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1756
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652155950",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#24 Myke Burger & Bowl - Fabio Pallaro - Il lato healthy del fast food",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GoUt3N7DFp8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#24 Myke Burger & Bowl | Fabio Pallaro",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2044
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650750764",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#23 Macha - Tunde Pecsvari - Il coraggio di sperimentare",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zjxMF8K2Q9g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#23 Macha | Tunde Pecsvari",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 3035
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650016415",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "FoodTech Stories #3 - Dreamfarm - Costruire un'alternativa plant-based ai latticini",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IgwLZiyfZ8U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FoodTech Stories #3 - Dreamfarm: le alternative plant-based ai latticini",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1547
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649213374",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#22 Capatoast - Paolo Castaldo - Il toast straordinario",
+        "youtubeUrl": "https://www.youtube.com/watch?v=52uOpgXgu_E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#22 Capatoast | Paolo Castaldo",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1883
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647554251",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#21 Meat Crew - Mocho - Da Youtube lo smash burger devastante",
+        "youtubeUrl": "https://www.youtube.com/watch?v=y_V8pAEcquo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#21 Meat Crew | Mocho",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2357
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000646419513",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "FoodTech Stories #2 - Qodeup - Superare la coda in cassa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=09a1HSR7EQs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FoodTech Stories #2 - Qodeup: come superare la coda in cassa",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1578
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000645470090",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#20 Bu:r - Eugenio e Carlotta Boer - Parte 2 - Una coppia tra sala e cucina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DNGDwQFhnxE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#20 Bu:r | Eugenio e Carlotta Boer - Parte 2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2230
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000643827796",
+      "score": 106,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#19 Bu:r - Eugenio Boer - Parte 1 - Attraverso l'Europa nella storia dell'alta cucina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jWuzG7Z4q10",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#19 Bu:r | Eugenio Boer - Parte 1",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2196
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642928424",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "FoodTech Stories #1 - Olivia - Prevedere la domanda dei clienti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5T3fQ-OhS3U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FoodTech Stories #1 - Olivia: come prevedere la domanda dei clienti",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1647
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642114614",
+      "score": 106,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#18 Chinese Box Group - Luca Hu - Un viaggio nella mixology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1DRLxWNh5n0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#18 Chinese Box Group | Luca Hu",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 3564
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640555432",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#17 Pescaria - Domingo Iudice - Il marketing incontra il food",
+        "youtubeUrl": "https://www.youtube.com/watch?v=igZNeRBHfs0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#17 Pescaria | Domingo Iudice",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2618
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000639352116",
+      "score": 110,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#16 Panino Giusto - Antonio Civita - L'iconicità del made in Italy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UvovD3gmw9w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#16 Panino Giusto | Antonio Civita",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2009
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000637824090",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#15 La Prosciutteria - Dario Leoncini - La convivialità della fiaschetteria fiorentina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sDBY31cAoZA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#15 La Prosciutteria | Dario Leoncini",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1841
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000635891947",
+      "score": 106,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#14 Poormanger - Daniele Regoli - La jacked potato che veste italiano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LgorAvYI07I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#14 Poormanger | Daniele Regoli",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1692
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634272247",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#13 Fradiavolo - Mauro D'Errico - La ricetta per l'innovazione",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uvrqNPH7Q0A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#13 Fradiavolo | Mauro D'Errico",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2301
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632706198",
+      "score": 104,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#12 Gud - Ugo Fava - Ospitalità ed esperienza a tutto tondo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z1j-pI2SyHg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#12 Gud | Ugo Fava",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1541
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631106446",
+      "score": 110,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#11 Bowls and More - Marta Volpi - L'all-day dining internazionale a Milano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K67AeOuNF8Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#11 Bowls and More | Marta Volpi",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1659
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000629536309",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#10 Porcobrado - Lino Nastri - Il sapore toscano dello street food",
+        "youtubeUrl": "https://www.youtube.com/watch?v=biy1pjRki7Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#10 Porcobrado | Lino Nastri",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1359
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000627883885",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#9 Sapemare - Giuliano Salvi - Mare e cocktail in città",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bNH8hP65iI4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#9 Sapemare | Giuliano Salvi",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1272
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000623334401",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#8 Muu Mozzarella - Salvatore Maresca - Mozzarella oltre la forma",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ldqpv9CjngI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#8 Muu Mozzarella | Salvatore Maresca",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1558
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621775954",
+      "score": 106,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#7 Ghe Sem - Gianmarco Senna - Il cuore italiano dei dim sum",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VYSZrHyYgOg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#7 Ghe Sem | Gianmarco Senna",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1581
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000619569979",
+      "score": 112,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#6 Gioia Group (Cioccolatitaliani-Bun-Fradiavolo) - Vincenzo Ferrieri - Il food che dà gioia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DwFY1ls5Utg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#6 Gioia Group (Cioccolatitaliani-Bun-Fradiavolo) | Vincenzo Ferrieri",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 2450
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617985593",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#5 U Barba - Marco Bruni - L'emozione della cucina ligure",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HuZE1qzCOfs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#5 U Barba | Marco Bruni",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1555
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000616154476",
+      "score": 110,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#4 Mater Bistrot - Alex Leone - Mangiare fuori dagli schemi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yKcPLaZv9vk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#4 Mater Bistrot | Alex Leone",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1312
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000614289009",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#3 Materia - Vincenzo Marottoli - Sapori e colori della Lucania sulla pizza",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MuIcijkZKNM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#3 Materia | Vincenzo Marottoli",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1603
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000612464476",
+      "score": 106,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#2 Armonico - Teo Re Fraschini - L'esperienza del sushi di qualità",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_pKO5xY8IEc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#2 Armonico | Teo Re Fraschini",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1444
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000610636790",
+      "score": 108,
+      "record": {
+        "podcast": "The Ristoratori",
+        "episode": "#1 Il Mannarino - Filippo Sironi - La macelleria della Val d'Itria in ogni città",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wYcKJ69xSuI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#1 Il Mannarino | Filippo Sironi",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1684612419",
+        "youtubeChannelId": "UCUpmR07nZjURLx477zq9SuQ",
+        "youtubeDurationSeconds": 1260
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808643903",
+      "score": 103,
+      "record": {
+        "podcast": "Les experts",
+        "episode": "Les Experts : Budget 2027, 27 milliards d'euros de hausses d'impôts - 21/12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HYm9AF1l0Xk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Budget 2027 : 27 milliards d'euros de hausses d'impôts, c'est trop ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "218848415",
+        "youtubeChannelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+        "youtubeDurationSeconds": 1796
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808200568",
+      "score": 101,
+      "record": {
+        "podcast": "Les experts",
+        "episode": "Les Experts : Christine Lagarde voit de l'inflation partout ! - 18/12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-lY_2dDGGuI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Ça parait assez maladroit\" : Christine Lagarde voit de l'inflation partout",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "218848415",
+        "youtubeChannelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+        "youtubeDurationSeconds": 1611
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807609823",
+      "score": 101,
+      "record": {
+        "podcast": "Les experts",
+        "episode": "Les Experts : David Lisnard, les Français convertis au libéralisme ? - 15/12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jPe2O3Noxh0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Ça revient à la mode\" : Avec David Lisnard, les Français convertis au libéralisme ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "218848415",
+        "youtubeChannelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+        "youtubeDurationSeconds": 1616
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807399262",
+      "score": 102,
+      "record": {
+        "podcast": "Les experts",
+        "episode": "Les Experts : Contrat unique, David Lisnard veut remplacer le CDI - 14/12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ean1wd5od3c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Lisnard veut remplacer le CDI : Un contrat unique est-il possible en France ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "218848415",
+        "youtubeChannelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+        "youtubeDurationSeconds": 1636
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752665242",
+      "score": 101,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "Why Creating Content Feels So Hard (And What To Do About It)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p0Z_7ylKRAg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Creating Content Feels So Hard (And How to Fix It Fast)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 1578
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751054519",
+      "score": 101,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "👉🏽 My Abuser Emailed Me. Here’s How I Handled It (When Trauma Resurfaces)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QcgNDbFg0bs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Abuser Emailed Me Out of Nowhere — Here's How I Handled It (Trauma & Healing)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 1718
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746844776",
+      "score": 103,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "Caring What People Think Is Ruining Your Personal Brand",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AHWeTSsZ8a4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stop Caring What People Think: It's Destroying Your Personal Brand",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 1117
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743854525",
+      "score": 104,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "How We Plan Our Entire Year in Just a Few Hours (2026 edition)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4q4RX9zyRLQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Plan Your Entire Year in Just a Few Hours (2026 edition)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 1802
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731678538",
+      "score": 102,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "4 Secrets That Built Today's Biggest Personal Brands With Caleb Ralston",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sMfwoVfixwM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "4 Personal Branding Secrets Behind Today's Biggest Brands With Caleb Ralston",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 4556
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725584633",
+      "score": 100,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "Money Mindset with Denise Duffield-Thomas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bNX4LpPhkQM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Money Mindset Blocks That Keep You Broke (And How to Clear Them) with Denise Duffield-Thomas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 3436
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771404378",
+      "score": 101,
+      "record": {
+        "podcast": "The Confidence Chronicles",
+        "episode": "How to Stop Playing the Victim and Reclaim Your Power",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q8mSvig0Mug",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Stop Victim Mentality and Reclaim Your Personal Power",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1439434022",
+        "youtubeChannelId": "UCzgN7oWfbMJVj41xfJLA5Yg",
+        "youtubeDurationSeconds": 1524
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802515619",
+      "score": 106,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "The A.I. Trade \"Is In It's Final Inning\" - Next Comes A Recession | Porter Stansberry",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-uZ99nUcWbA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The A.I. Trade \"Is In Its Final Inning\" - Next Comes A Recession | Porter Stansberry",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 3937
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799241654",
+      "score": 103,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Jeff Clark's Top Mining Stock Picks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vh3BkfVxmyw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jeff Clark's Top Gold & Silver Mining Stock Picks",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 2301
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797454618",
+      "score": 106,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "The Big Squeeze: High Bond Yields Now Becoming A Problem For Stocks | Jan van Eck",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OORGfvXzITQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Big Squeeze: High Bond Yields Becoming A Problem For Stocks | Jan van Eck",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 5084
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791774792",
+      "score": 103,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Market Starting To Crack Under High Bond Yields? | WMR 9 24 26",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6StWMU3ziq0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Market Starting To Crack Under High Bond Yields? | Michael Lebowitz",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 3855
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791479457",
+      "score": 103,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Ready For A Bear Market? Most Investors Aren't | Ted Oakley",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GDjhP3VAr4o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ready For A Bear Market? Most Investors Aren't | Ted Oakley @Oxbow Advisors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 3768
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789344985",
+      "score": 101,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Luke Gromen & Darius Dale: How Close To The End Are We?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0-Bw776zKNg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luke Gromen & Darius Dale: Which Inning Are We In?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 6612
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775189741",
+      "score": 104,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Longtime Bull Sees \"High\" Risk Of Market Correction Soon | Darius Dale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pcW8anxj0TE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Longtime Bull Warns \"High\" Risk Of Market Correction Soon | Darius Dale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 5225
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774478188",
+      "score": 102,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Record Margin Debt: \"The Blow-up Is Going To Be Spectacular\" | Lance Roberts",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NDBNP47BX8s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"The Blow-up Is Going To Be Spectacular\" | Lance Roberts",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 6247
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774203462",
+      "score": 106,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "The Market Is Dangerously Expensive Now | Kevin Muir",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-f0SCMsdKs4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is The Market Dangerously Expensive Now? | Kevin Muir",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 7329
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773312165",
+      "score": 101,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "SPECIAL REPORT: Kevin Warsh Announces New Hawkish Era At The Fed | Axel Merk",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r9rYx3D_AZ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SPECIAL REPORT: Was Kevin Warsh's Fed Debut A Hit? Or A Flop? | Axel Merk",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 4807
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772979812",
+      "score": 100,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Iran \"Peace Deal\" To Change The World For The Better...Or Worse? | Michael Every",
+        "youtubeUrl": "https://www.youtube.com/watch?v=STHlabYnxqs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can We Trust This US-Iran \"Peace Deal\"? | Michael Every",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 4123
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772543530",
+      "score": 104,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Colliding Market Headwinds & Tailwinds Make This A Time For Caution | Michael Lebowitz",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AorGCJcj9cw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Market Headwinds vs Tailwinds Make This A Time For Caution | Michael Lebowitz",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 6448
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771176945",
+      "score": 103,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Has A.I. Mania Created Twin Bubbles In Both Stock Prices AND Earnings? | New Harbor Financial",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8__0jwt-Lqg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A.I. Mania Creating Twin Bubbles In Stock Prices AND Earnings | New Harbor Financial",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 3539
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768938095",
+      "score": 103,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Ed Dowd: Big Downturn Coming -- \"I've Never Seen Anything Like This\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LRpFmG_A5Ro",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ed Dowd: \"I've Never Seen Anything Like This\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 4297
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767421444",
+      "score": 103,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "\"There Will Be Hell To Pay\" When The Bond Market Breaks | Bill Fleckenstein",
+        "youtubeUrl": "https://www.youtube.com/watch?v=s5P8DXNefhY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When The Bond Market Breaks, The Fed Will Be Powerless To Stop It | Bill Fleckenstein",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 3800
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762901352",
+      "score": 102,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Stagflation Dead Ahead From Global Oil Price Shock | Chance Finucane, @OxbowAdvisors ​",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gmS95ky6RK4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stagflation Dead Ahead! | Chance Finucane, @OxbowAdvisors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 4294
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760944801",
+      "score": 104,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Van Eck's Q2 2026 Market Outlook: Time To Bargain Hunt | Jan van Eck",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b_YaHQjkfr8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "VanEck's Q2 2026 Market Outlook: Time To Bargain Hunt | Jan van Eck",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 6391
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758874290",
+      "score": 106,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "Oil To Collapse To $25/Barrel After Iran War Ends? | Doomberg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ouWPpSlCbdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oil To Collapse To $30/Barrel After Iran War Ends? | Doomberg",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 5220
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753394209",
+      "score": 104,
+      "record": {
+        "podcast": "Thoughtful Money with Adam Taggart",
+        "episode": "\"Significant Strain\" Ahead For The Economy | David Rosenberg bnhgyhu.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v2Eto5I9qRQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Significant Strain\" Ahead For The Economy | David Rosenberg",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1715910847",
+        "youtubeChannelId": "UCjqe6xtZYTfvA4pHs0HgJsQ",
+        "youtubeDurationSeconds": 3713
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700599840",
+      "score": 112,
+      "record": {
+        "podcast": "La Bottega degli Orrori",
+        "episode": "I Vampiri. Attraversare gli oceani del tempo per raccontarli - Ep. 4",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rJjl22JaU0E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 4 - I vampiri. Attraversare gli oceani del tempo per raccontarli",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1792605955",
+        "youtubeChannelId": "UCsmnqu66HOdcL-jC3rhSvaA",
+        "youtubeDurationSeconds": 2663
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000690284901",
+      "score": 112,
+      "record": {
+        "podcast": "La Bottega degli Orrori",
+        "episode": "L'uomo invisibile. Quale superpotere scegliereste: leggere la mente o invisibilità? - Ep.2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GiMjC73OUqo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 2 - L'uomo Invisibile. Quale superpotere scegliereste: telecinesi o invisibilità?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1792605955",
+        "youtubeChannelId": "UCsmnqu66HOdcL-jC3rhSvaA",
+        "youtubeDurationSeconds": 2709
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685419858",
+      "score": 112,
+      "record": {
+        "podcast": "La Bottega degli Orrori",
+        "episode": "Le case infestate. Vivresti mai in un posto abitato dai fantasmi? - Ep. 1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZmZ0rwjDfwc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.1 - Le case infestate. Vivresti mai in un posto abitato dai fantasmi?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1792605955",
+        "youtubeChannelId": "UCsmnqu66HOdcL-jC3rhSvaA",
+        "youtubeDurationSeconds": 3408
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744278152",
+      "score": 102,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "How I Overcame My Disorganized Attachment Style (And How to Heal Yours)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dIuo1qanPPw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Overcame My Disorganized Attachment Style",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 1459
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729508333",
+      "score": 101,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "The Truth About Confidence: Surrender, Emotions & Building Real Resilience with Andrea Owen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=n9ZQK6p8MkE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Confidence, Resilience & the Truth About Self-Sabotage With Andrea Owen",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 2846
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000713422809",
+      "score": 100,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "Critique of 'And Just Like That': How They Lost Their Way",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qZvXovx4NG8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Scathing Review of And Just Like That: They Fully Lost the Plot",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 2339
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710254893",
+      "score": 103,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "Unveiling Trauma, Love & Your Nervous System with Lauren Zoeller",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bIMaSBIx5kY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Truth About Trauma, Love & Your Nervous System With Lauren Zoeller",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 2508
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709311942",
+      "score": 106,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "Escaping the Gray Zone of Dating: When They Like You, But Not Enough",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I67_QsidRiI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When They Like You… But Not Enough: Escaping the Gray Zone of Dating",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 1119
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703737142",
+      "score": 99,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "How to Make Him Fear Losing You Without Manipulation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iMK26IqM-N4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Make Him Fear Losing You 😱😨",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 631
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000695555752",
+      "score": 99,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "Stop Trying to Convince Someone Who Isn't Choosing You!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ajBQX65D6ro",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "If He's Not Choosing You...Stop Trying to Convince Him Otherwise!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 1412
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000690871325",
+      "score": 104,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "Manifest True Love and Your Dream Life with Ayelet Polonsky",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M1cbOoOA3oY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Manifest the Love of Your Life (and Your Dream Life) Ft. Ayelet Polonsky",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 3008
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000688547087",
+      "score": 105,
+      "record": {
+        "podcast": "You Will Be OK",
+        "episode": "Journey from Rock Bottom to Relationship Coach: Embracing Self-Worth & Love",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JAgc5dyLjnI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Rock Bottom to Relationship Coach: My Journey to Self-Worth & Love",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1790223499",
+        "youtubeChannelId": "UCdDFpfSrCOnzfCIBSCvMA0w",
+        "youtubeDurationSeconds": 1775
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796264220",
+      "score": 103,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "When Reincarnation Leaves a Paper Trail | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z70EpjGJVhY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When Reincarnation Leaves a Paper Trail | S3E02",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2889
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797396199",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Past Lives: Inside UVA's 60-Year Investigation | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZQ0jFP7m0hU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Past Lives: Inside UVA's 60-Year Investigation | S3E03",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2625
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798477948",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Do Birthmarks Carry Evidence of a Past Life? | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EGTU8l7TmoM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Do Birthmarks Carry Evidence of a Past Life? | S3E04",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3102
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799813828",
+      "score": 101,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Mysterious Map to a Toddler’s Past Life | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PJyqVkJhXRQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Mysterious Map to a Toddler’s Past Life | S3E05",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3267
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801219308",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Could a Baseball Prodigy Be Lou Gehrig Reborn? | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=49JUoKcjmG0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Could a Baseball Prodigy Be Lou Gehrig Reborn? | S3E06",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2937
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802714468",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Does Hypnosis Reveal a Past Life or Invent One? | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XuMTesAzgk8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Does Hypnosis Reveal a Past Life or Invent One? | S3E07",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2755
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803996295",
+      "score": 101,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Haunted by a Past Life as a Nazi | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vrLnAmX-_nE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Haunted by a Past Life as a Nazi | S3E08",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3206
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805267875",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Was Reincarnation Once a Christian Belief? | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MkNPtpnIoTA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Was Reincarnation Once a Christian Belief? | S3E09",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2334
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806572131",
+      "score": 101,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "What Happens Between Lives? | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4aH3rTtBuNA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Happens Between Lives? | S3E10",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2343
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807813296",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Mapping the Afterlife Through Hypnosis with Michael Newton | The Reincarnation Records",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5mku0QZuQBc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mapping the Afterlife Through Hypnosis with Michael Newton | S3E11",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2580
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732917797",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Mediumship Under The Microscope",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1uTToqNk6fs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mediumship Under the Microscope | S2E02",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3401
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733978227",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Consciousness of Creativity: Are Ideas Alive And Do They Choose Us?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BCNL3lKOCac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Consciousness of Creativity: Are ideas alive and do they choose us? | S2E03",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3209
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735334413",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Savants: When Brilliance Drops In",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UF4jUkDuhq0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Savants: When brilliance drops in | S2E04",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3600
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736372384",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Animal Telepathy & Consciousness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XeX6md776Fo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Animal Telepathy & Consciousness | S2E05",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3052
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737357130",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Plant Intelligence and Ancestral Wisdom",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0_DaLANHJ5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Plant Intelligence and Ancestral Wisdom | S2E06",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3060
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738468430",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Psychedelics and Accessing Consciousness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Cr7sFOX_sTM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Psychedelics and Accessing Consciousness | S2E07",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2689
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739441520",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Energy Healing Part 1: Consciousness at Work in the Body",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X0t14vRTMGg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Energy Healing Pt 1: Consciousness at Work in the Body | S2E08",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2660
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740539779",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Energy Healing Part 2: Consciousness at Work in the Body",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hRGjhHC8jJM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Energy Healing Pt 2: Consciousness at Work in the Body | S2E09",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2791
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742290227",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Cognitive Decline and Higher Consciousness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wAd-ZHWm_BI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cognitive Decline and Higher Consciousness | S2E10",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3683
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743011773",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Mindsight: Seeing Without Eyes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jr4ZlpMqsOg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mindsight: Seeing Without Eyes | S2E11",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 4505
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749206628",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Dr. Neil Theise on The Afterlife | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Al-hrHY9E4A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dr. Neil Theise on The Afterlife",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2184
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753013065",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "A Non-Speaker and A Family Secret | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FuKg3Zs9REA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Non-Speaker and A Family Secret",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2106
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755910797",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Elizabeth Gilbert on Letters from Love: Is love conscious and what does it want us to know? | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EbUAbOfRsog",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Elizabeth Gilbert on Letters from Love",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2548
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757214229",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Signs from the Other Side | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C0XDUW60xbU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Signs from the Other Side",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2709
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760201786",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Inventor of the Microprocessor Questions Reality | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AWCbTp4IoWA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Inventor of the Microprocessor Questions Reality",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2004
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763021854",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Rewired through Neuroplasticity: The Brain's Ability to Heal | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4RBCK5548Do",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rewired through Neuroplasticity: The Brain's Ability to Heal",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2860
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766396129",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Dr. Mayim Bialik: Science, Skepticism and the Boundaries of Proof | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-omdXcnZN8g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dr. Mayim Bialik: Science, Skepticism and the Boundaries of Proof",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 4161
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768700083",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Story That Chose Her | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vq2LkJKCBJ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Story That Chose Her",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2752
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769781536",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Peter and Laura Kane: A nonspeaker answers your questions | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kKFBzb0ZaMo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Peter and Laura Kane: A nonspeaker answers your questions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2352
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770905646",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "\"Nice Mind Reading!\" | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t9QZl9sbfT8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Nice Mind Reading!\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2840
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771991528",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Trapped Inside a Brilliant Mind | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=y3HO3R_EMck",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trapped Inside a Brilliant Mind",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2389
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772398718",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "We Are Here to Learn From | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UssDm1zrolU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "We Are Here to Learn From",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 1967
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775919394",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Dr. Jill Bolte Taylor: What a Stroke Revealed About Consciousness | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wnu5IEvIZEM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dr. Jill Bolte Taylor:  What a Stroke Revealed About Consciousness",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2765
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776867467",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "From Skeptic to Advocate: Becca Cramer Returns | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8PHDoI_7rkY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Skeptic to Advocate: Becca Cramer Returns",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3636
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000782897790",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Casey Carter: The Teacher Who Started Hearing Her Student’s Thoughts | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QBiB4t8FluU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Casey Carter: The Teacher Who Started Hearing Her Student’s Thoughts",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3146
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785960229",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Chani Nicholas: Astrology Beyond the Horoscope | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=61FtMD3XUuc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chani Nicholas: Astrology Beyond the Horoscope",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3083
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787328287",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Shared Death Experiences | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MJpy5Nk0oYs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Shared Death Experiences",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2520
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788616135",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Dr. Jeffrey Mishlove: The World's only Parapsychology PhD | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=APG4KGwuLeo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dr. Jeffrey Mishlove: The World's Only Parapsychology PhD",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 1679
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789984583",
+      "score": 103,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "When Frontier Science Enters Mainstream Journals: Energy Healing Cancer Study Update | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PwvmwYkMcjw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When Frontier Science Enters Mainstream Journals: Cancer Study Update",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2334
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791238089",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Willow Smith on Creativity, Consciousness, and Music | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4GuIXG9skMk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Willow Smith on Creativity, Consciousness, and Music",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3357
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668870828",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Unveiling the Hidden World of Telepathic Communication in a Silenced Community",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mxLpiSuvOJk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Unveiling the Hidden World of Telepathic Communication in a Silenced Community | S1E01",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2820
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669689513",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Telepathy or the merging of consciousness?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wqbsSjfeBEQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Telepathy or The Merging of Consciousness? | S1E02",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2795
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670394906",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Telepathic Communication between friends and groups",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CWXQKFMN46I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Telepathic Communication Between Friends and Groups | S1E03",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2613
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000671270435",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Teen Love with a Twist of Telepathy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Im0mwzbJeIk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Teen Love with a Twist of Telepathy | S1E04",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2689
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672033413",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Teachers Break the Silence about Telepathy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SE1PyUpRSdI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Teachers Break the Silence about Telepathy | S1E05",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2475
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672943214",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Scientific Evidence for ESP that Shatters the Materialist Paradigm",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QunpD8a2yUc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scientific Evidence for ESP that Shatters the Materialist Paradigm | S1E06",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2420
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676469812",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Gatekeepers of Truth - Telepathy and the Spelling Controversy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QWs3-vDQHrU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gatekeepers of Truth - Telepathy and the Spelling Controversy | S1E08",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3053
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678127823",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Telepathy Across Dimensions, Death, and Beyond",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nVnkcusfKeg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Telepathy Across Dimensions, Death, and Beyond | S1E09",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3642
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681380845",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "In Their Words: Messages from the Non-Speakers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BGCzjiS0bgg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "In Their Words: Messages from the Non-Speakers | S1E10",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2308
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127466",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "A Volunteer’s Passage to the Hill | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mpFQB8EVdFI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Volunteer's Passage to the Hill",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 1214
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127495",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Exploring Animal Telepathy with Ditte Young | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fPx1LrbgqiY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Exploring Animal Telepathy with Ditte Young",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2225
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127406",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Q&A with Parents, Scientists & Educators from Season One | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yz5KWpVMX1U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Q&A with Parents, Scientists & Educators from Season One",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2836
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127405",
+      "score": 102,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Awakening the Mind-Body Connection ft. Suzy Miller | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jz-w-FN_Iac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Awakening the Mind-Body Connection: Suzy Miller on Regulation & Wisdom",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2133
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127464",
+      "score": 99,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "BONUS - LIVE TALK TRACKS EPISODE - Love Beyond Words",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lZ0RPwXHAzM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Love Beyond Words",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2998
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127300",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Telepathy Between Species | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ot1GDBs8UW4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Telepathy Between Species",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3516
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127301",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Skeptic Who Couldn’t Debunk The Telepathy Tapes | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SD681DSSnSY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Skeptic Who Couldn’t Debunk The Telepathy Tapes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2257
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127352",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Science of Intuition: Consciousness, Intention, and the Edge of Reality | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6CG6251ppS4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Science of Intuition: Consciousness, Intention, & the Edge of Reality",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2283
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127325",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Healing Through Telepathy | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l0XpfdtLIJg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Healing Through Telepathy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 1569
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127493",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "What Lucid Dreaming Reveals About Reality | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vp9kUUAMKWs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Lucid Dreaming Reveals About Reality",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3057
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127404",
+      "score": 99,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Telepathy and Eastern Wisdom with Anu Gupta | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ijB_bsXZFE0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eastern Wisdom with Anu Gupta",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2481
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127432",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Testing Telepathy: Trevor’s Story and a New Scientific Tool | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m5K8TI1bUVg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Testing Telepathy: Trevor’s Story and a New Scientific Tool",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 1637
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127431",
+      "score": 104,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "The Healing Power of Consciousness with Dr. Shamini Jain | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dl1P88VAHcg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Healing Power of Consciousness with Dr. Shamini Jain",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3549
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728127463",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Transcendental Meditation and Consciousness | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=itlmrnPfJzw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Transcendental Meditation and Consciousness",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 2033
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728763461",
+      "score": 100,
+      "record": {
+        "podcast": "The Telepathy Tapes",
+        "episode": "Guided Meditations for Telepathy | Talk Tracks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kJqdK07-VVs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guided Meditations for Telepathy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1766382649",
+        "youtubeChannelId": "UCPA5cHDlwkvTM7akXINZo9w",
+        "youtubeDurationSeconds": 3095
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734548619",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast del Disagio",
+        "episode": "\"Cum Laude\" - Miniserie Disagio Cerimonie - Episodio #6",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qp8zoiJkZ7A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Citofonare Disagio #6",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1555851930",
+        "youtubeChannelId": "UCdpYNyHhWt4wK39gGo1nGFQ",
+        "youtubeDurationSeconds": 4371
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730014735",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast del Disagio",
+        "episode": "\"Candeline spente\" - Miniserie Disagio Cerimonie - Episodio #5",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C1THnM1wWbI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Citofonare Disagio #5",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1555851930",
+        "youtubeChannelId": "UCdpYNyHhWt4wK39gGo1nGFQ",
+        "youtubeDurationSeconds": 5563
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726578457",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast del Disagio",
+        "episode": "\"Comunesima\" - Miniserie Disagio Cerimonie - Episodio #4",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q6ixMk13V1s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Citofonare Disagio #4",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1555851930",
+        "youtubeChannelId": "UCdpYNyHhWt4wK39gGo1nGFQ",
+        "youtubeDurationSeconds": 4915
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725216198",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast del Disagio",
+        "episode": "\"Acqua naturale\" - Miniserie Disagio Cerimonie - Episodio #3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vyCz8gMHOXQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Citofonare Disagio #3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1555851930",
+        "youtubeChannelId": "UCdpYNyHhWt4wK39gGo1nGFQ",
+        "youtubeDurationSeconds": 4101
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723203282",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast del Disagio",
+        "episode": "\"Creature\" - Miniserie Disagio Cerimonie - Episodio #2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FeT6kTlWYYQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Citofonare Disagio #2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1555851930",
+        "youtubeChannelId": "UCdpYNyHhWt4wK39gGo1nGFQ",
+        "youtubeDurationSeconds": 3859
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721242651",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast del Disagio",
+        "episode": "\"Si, lo voglio. Finchè dura.\" - Miniserie Disagio Cerimonie - Episodio #1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M1JpBKP6SHc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Citofonare Disagio #1",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1555851930",
+        "youtubeChannelId": "UCdpYNyHhWt4wK39gGo1nGFQ",
+        "youtubeDurationSeconds": 3761
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799963154",
+      "score": 104,
+      "record": {
+        "podcast": "Criminopatía",
+        "episode": "166. Keli Lane, todas sus mentiras - Parte 2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bHCTuxbxPoQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "166. Keli Lane, todas sus mentiras (Parte 2) | Criminopatía",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1549358657",
+        "youtubeChannelId": "UClWT3UtfAEQ8VSrEjqlEI-g",
+        "youtubeDurationSeconds": 2633
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808303075",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Jon Favreau: Are They the Epstein Files or the Trump Files?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aTI_I-81QU0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jon Favreau: Are They the Epstein Files or the Trump Files? | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 4487
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807906252",
+      "score": 101,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Pretti Killer Charged, JD Courts White Nationalists, Mike Johnson Gets the Boot (w/ Will Sommer & Troy Carter)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bW0j2JEwQsE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JD Courts White Nationalists, Mike Johnson Gets Booted (Will Sommer & Troy Carter) | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3688
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807031350",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Bob Kagan: Was Kash Patel Running an Errand for Trump?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7fM22f_dZf4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bob Kagan: Was Kash Patel Running an Errand for Trump? | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3502
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806850661",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Jane Coaston: Whatever, Major Loser",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u26sAwX8zBY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jane Coaston: Whatever, Major Loser | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 4018
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806446293",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "AOC for Senate and Dario for MachineGodKing (w/ Kevin Roose)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Zb-w_mhNOsk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AOC for Senate and Dario for MachineGodKing (w/ Kevin Roose) | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 4826
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805762637",
+      "score": 102,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Guy Cecil: Rejecting a Theology of Hate",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Rz1ciGIWWyI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guy Cecil: Rejecting a Theology of Hate | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3848
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805562294",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Adam Kinzinger LIVE: Looks Like a Criminal Conspiracy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VY5NEQc9yj0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Adam Kinzinger: Looks Like a Criminal Conspiracy | Bulwark Daily LIVE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3581
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805329294",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Ro Applewhaite and Tracy Alloway: Accountability and AI Dystopia Panic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xqViCvJ7AtE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ro Applewhaite and Tracy Alloway: Accountability and AI Dystopia Panic | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 4119
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805125233",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Sam Stein and Chuck Klosterman: Cover-Ups and the Counterculture",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9au3WQ14NPc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sam Stein and Chuck Klosterman: Cover-Ups and the Counterculture | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 6138
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804436826",
+      "score": 99,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Jon Lovett: We Beat Their Ass",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1o9I7h_wgiw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jon Lovett: We Beat Their Ass | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3925
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804068730",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Saagar Enjeti: Trump Has Doomed the MAGA Movement",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4s7eoTd1dHc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Saagar Enjeti: Trump Has Doomed the MAGA Movement | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3814
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803857272",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Sarah McBride and Nicholas Kristof: Americans Are Tired of the Cruelty",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lMj9LxpXaAw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sarah McBride and Nicholas Kristof: Americans Are Tired of the Cruelty | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 4454
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803667356",
+      "score": 103,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Bill Kristol: A Crony Capitalist Oligarchic Sham",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-Xwj_nFKap8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bill Kristol: A Crony Capitalist Oligarchic Sham | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3421
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803192365",
+      "score": 99,
+      "record": {
+        "podcast": "The Bulwark Daily",
+        "episode": "Anne Applebaum: All the Corruption, All the Time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ylM5p4c3jZk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anne Applebaum: All the Corruption, All the Time | Bulwark Daily",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-21T13:27:39.409409+00:00",
+        "appleCollectionId": "1447684472",
+        "youtubeChannelId": "UCG4Hp1KbGw4e02N7FpPXDgQ",
+        "youtubeDurationSeconds": 3244
+      },
+      "sourceGeneratedAt": "2026-12-21T13:27:38.966842+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
