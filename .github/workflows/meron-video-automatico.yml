@@ -2,9 +2,10 @@ name: MerON - Video automatici giornalieri
 
 on:
   schedule:
-    # MerON - 3 scansioni automatiche al giorno, ogni 8 ore
+    # UTC. Tre fasce, con un tentativo di recupero due ore dopo.
     - cron: '23 5,13,21 * * *'
-  workflow_dispatch:
+    - cron: '23 7,15,23 * * *'
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -15,56 +16,109 @@ concurrency:
 
 jobs:
   ricerca-verifica-pubblicazione:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - name: Scarica repository
+      - name: Leggi lo stato più recente dopo avere ottenuto il turno
         uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          ref: main
+          persist-credentials: false
+
+      - name: Verifica la fascia UTC effettiva
+        id: fascia
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+          import os, json
+          now = datetime.now(timezone.utc)
+          start = now.replace(hour=5,minute=23,second=0,microsecond=0)
+          slot = (start + ((now-start)//timedelta(hours=8))*timedelta(hours=8)).isoformat()
+          marker = Path('meron_ultima_fascia.json')
+          last = json.loads(marker.read_text())['utc'] if marker.is_file() else ''
+          preview = os.environ['GITHUB_EVENT_NAME'] == 'workflow_dispatch'
+          run = preview or last != slot
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('run='+str(run).lower(),file=f)
+              print('utc='+slot,file=f)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              print('Fascia UTC', slot, '·', 'Anteprima senza push' if preview else 'Scansione' if run else 'Già pubblicata, nessuna nuova ricerca',file=f)
+          PY
 
       - name: Prepara Python
+        if: steps.fascia.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Installa dipendenza YouTube
-        run: python -m pip install --upgrade yt-dlp
-
-      - name: Verifica sintassi programmi
+      - name: Prepara e verifica una copia temporanea per 30 canali
+        if: steps.fascia.outputs.run == 'true'
         run: |
+          set -euo pipefail
+          python -m pip install --upgrade yt-dlp
           python -m py_compile scopri_video_tutti_podcast.py gestisci_video_tutti_podcast.py verifica_meron_automatica.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path('scopri_video_tutti_podcast.py')
+          src = p.read_text(encoding='utf-8-sig')
+          conf = json.loads(Path('config_video_tutti_podcast.json').read_text(encoding='utf-8-sig'))
+          if conf.get('maxYoutubeChannelsPerRun') != 20 or conf.get('maxShowsPerRun') != 100:
+              raise SystemExit('Configurazione cambiata, verificare i limiti.')
+          for old, new in [
+              ("('maxYoutubeChannelsPerRun', 1, 20)", "('maxYoutubeChannelsPerRun', 1, 30)"),
+              ("CONFIG_FILE = BASE / 'config_video_tutti_podcast.json'", "CONFIG_FILE = BASE / '_meron30.json'")]:
+              if src.count(old) != 1:
+                  raise SystemExit('Scanner diverso da quello previsto. Nessuna pubblicazione.')
+              src = src.replace(old,new)
+          conf['maxYoutubeChannelsPerRun'] = 30
+          compile(src,'_meron30.py','exec')
+          with open('_meron30.py','x',encoding='utf-8') as f: f.write(src)
+          with open('_meron30.json','x',encoding='utf-8') as f: json.dump(conf,f)
+          PY
 
-      - name: Salva stato iniziale per controllo di sicurezza
-        run: python verifica_meron_automatica.py prima
+      - name: Scopri, filtra e verifica il catalogo locale
+        if: steps.fascia.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          python verifica_meron_automatica.py prima
+          cp videos.json "$RUNNER_TEMP/meron-prima.json"
+          python _meron30.py
+          MERON_MODALITA=SIMULAZIONE MERON_LEGGI_LOTTO=1 python gestisci_video_tutti_podcast.py
+          MERON_MODALITA=PUBBLICAZIONE MERON_LEGGI_LOTTO=0 python gestisci_video_tutti_podcast.py
+          python verifica_meron_automatica.py dopo
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          def read(f): return json.loads(Path(f).read_text(encoding='utf-8-sig'))
+          a=read(Path(os.environ['RUNNER_TEMP'])/'meron-prima.json')['videos']
+          b=read('videos.json')['videos']
+          if any(k not in b or b[k]!=v for k,v in a.items()):
+              raise SystemExit('Voce esistente cambiata o rimossa')
+          def links(d): return {x['youtubeUrl'] for x in d.values() if isinstance(x,dict) and x.get('youtubeUrl')}
+          s=read('rapporto_video_tutti_podcast.json')['summary']
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              print('\nNuove associazioni',len(b)-len(a),'· Nuovi URL YouTube',len(links(b)-links(a)),'· Totale associazioni',len(b),file=f)
+              for k in ('podcastControllatiInQuestoLotto','canaliYoutubeControllatiInQuestoLotto','canaliYoutubeScansionatiConSuccesso','erroriInQuestoLotto','lottoFermatoPerTempo'):
+                  print('-',k,s.get(k,'n.d.'),file=f)
+          if s.get('canaliYoutubeControllatiInQuestoLotto',0)>0 and s.get('canaliYoutubeScansionatiConSuccesso')==0:
+              raise SystemExit('Nessuna scansione YouTube riuscita, fascia aperta per il recupero')
+          PY
 
-      - name: Scopri i video del lotto successivo
-        run: python scopri_video_tutti_podcast.py
-
-      - name: Importa i candidati e applica filtri prudenti
+      - name: Pubblica solo le esecuzioni automatiche verificate
+        if: steps.fascia.outputs.run == 'true' && github.event_name == 'schedule'
         env:
-          MERON_MODALITA: SIMULAZIONE
-          MERON_LEGGI_LOTTO: '1'
-        run: python gestisci_video_tutti_podcast.py
-
-      - name: Pubblica soltanto i candidati approvati automaticamente
-        env:
-          MERON_MODALITA: PUBBLICAZIONE
-          MERON_LEGGI_LOTTO: '0'
-        run: python gestisci_video_tutti_podcast.py
-
-      - name: Blocca qualsiasi modifica non sicura
-        run: python verifica_meron_automatica.py dopo
-
-      - name: Salva catalogo, coda e avanzamento su GitHub
+          SLOT: ${{ steps.fascia.outputs.utc }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- videos.json coda_video_tutti_podcast.json stato_video_tutti_podcast.json
-          if git diff --cached --quiet; then
-            echo 'Nessuna modifica persistente da salvare.'
-          else
-            git commit -m 'MerON: scopri, valida e pubblica automaticamente video sicuri'
-            git push origin HEAD:main
-          fi
+          printf '{"utc":"%s"}\n' "$SLOT" > meron_ultima_fascia.json
+          git add -- videos.json coda_video_tutti_podcast.json stato_video_tutti_podcast.json meron_ultima_fascia.json
+          git commit -m "MerON: lotto verificato $SLOT" -- videos.json coda_video_tutti_podcast.json stato_video_tutti_podcast.json meron_ultima_fascia.json
+          gh auth setup-git
+          git push origin HEAD:main
