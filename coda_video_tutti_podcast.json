@@ -253501,6 +253501,1806 @@
       },
       "sourceGeneratedAt": "2026-12-22T20:05:22.297942+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808066347",
+      "score": 103,
+      "record": {
+        "podcast": "Safe In Sound",
+        "episode": "John Nolan: Taking Back Sunday - Deconstructing Christianity and a changing perspective on anxiety and depression.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zOMkpYJFTts",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "John Nolan: Taking Back Sunday - Deconstructing Christianity and a changing perspective on anxiet...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1853272872",
+        "youtubeChannelId": "UCzmQ2KreIWpFL0lwXbdJtcw",
+        "youtubeDurationSeconds": 5260
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736884267",
+      "score": 101,
+      "record": {
+        "podcast": "Safe In Sound",
+        "episode": "Stacy Hilt: Coalesce, The Casket Lottery and coming to terms with a Bi-Polar diagnosis",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9-8eEcFDv7U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stacy Hilt: Coalesce, The Casket Lottery and dealing with Bi-Polar II disorder",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1853272872",
+        "youtubeChannelId": "UCzmQ2KreIWpFL0lwXbdJtcw",
+        "youtubeDurationSeconds": 6637
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736884484",
+      "score": 101,
+      "record": {
+        "podcast": "Safe In Sound",
+        "episode": "Damon Atkinson: Braid & Hey Mercedes: The toll of alcohol ad the triumph of sobriety",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_KQ6M5LIU4g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Damon Atkinson: Braid. Hey Mercedes Sobriety and Anxiety",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1853272872",
+        "youtubeChannelId": "UCzmQ2KreIWpFL0lwXbdJtcw",
+        "youtubeDurationSeconds": 7585
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736884402",
+      "score": 103,
+      "record": {
+        "podcast": "Safe In Sound",
+        "episode": "Jason Trabue: Hopesfall, The Casket Lottery and Tour and Production Manager for Jimmy Eat World, Garbage and A Perfect Circle",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hDX8_HI70XU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jason Trabue: Hopesfall, The Casket Lottery and Tour and Production Manager for Jimmy Eat World, ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1853272872",
+        "youtubeChannelId": "UCzmQ2KreIWpFL0lwXbdJtcw",
+        "youtubeDurationSeconds": 6835
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803405693",
+      "score": 101,
+      "record": {
+        "podcast": "Der Animus Podcast",
+        "episode": "GOREX BRINGT MARIO WINANS (FAST) UM UVM.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZkZZ04sKaIo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ANIMUS' GYM ERÖFFNUNG! 💪 GOREX BRINGT MARIO WINANS INS KOMA UVM.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1636274001",
+        "youtubeChannelId": "UCIqVNBkG46izZQgoT8CqSJg",
+        "youtubeDurationSeconds": 4646
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802725763",
+      "score": 100,
+      "record": {
+        "podcast": "Der Animus Podcast",
+        "episode": "BARELLO IST ZURÜCK, NEUE ROLLE ABER ALTE FITNA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kV7wXKw7Dec",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "BARELLO: NEUE ROLLE, ALTE FITNA! 😳 ANIMUS KÜNDIGT BARS-COMEBACK AN!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1636274001",
+        "youtubeChannelId": "UCIqVNBkG46izZQgoT8CqSJg",
+        "youtubeDurationSeconds": 5742
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797444134",
+      "score": 99,
+      "record": {
+        "podcast": "Der Animus Podcast",
+        "episode": "SHINDYS NEUES ALBUM, DARDANS INDISCHE GOLD STORY UVM.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LlP_UDIoTrk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DRIBBLA SAGT SORRY! SUMMER CEMS Cola Werbung, SHINDYS neues Album, DARDANS indisches Gold uvm.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1636274001",
+        "youtubeChannelId": "UCIqVNBkG46izZQgoT8CqSJg",
+        "youtubeDurationSeconds": 6773
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796318585",
+      "score": 100,
+      "record": {
+        "podcast": "Der Animus Podcast",
+        "episode": "ALPA GUN DISST SIDO & SAMRA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m4G6ZbRtOig",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "HAFTI IM KOMA! BOOBA'S KI RASIERT FRANKREICH! ALPA GUN disst SIDO & SAMRA uvm.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1636274001",
+        "youtubeChannelId": "UCIqVNBkG46izZQgoT8CqSJg",
+        "youtubeDurationSeconds": 5866
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793651040",
+      "score": 101,
+      "record": {
+        "podcast": "Der Animus Podcast",
+        "episode": "FLER PLATZT AUF SAAD, SCHWERE VORWÜRFE GEGEN XATARS WITWE UVM.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=R_DxnaAqfYs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FLER eskaliert gegen SAAD! XATARS Witwe im Visier uvm.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1636274001",
+        "youtubeChannelId": "UCIqVNBkG46izZQgoT8CqSJg",
+        "youtubeDurationSeconds": 5242
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788125307",
+      "score": 100,
+      "record": {
+        "podcast": "Der Animus Podcast",
+        "episode": "ANIMUS NIMMT DEN BOXKAMPF GEGEN MANUELLSEN AN!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HdtCJ7R7z3c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ANIMUS NIMMT DEN KAMPF GEGEN MANUELLSEN AN UND DECKT SEINE LÜGEN AUF!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1636274001",
+        "youtubeChannelId": "UCIqVNBkG46izZQgoT8CqSJg",
+        "youtubeDurationSeconds": 4356
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772075332",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 42: La VITA NUOVA nello SPIRITO!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AS8HmXNTEE0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 42: La VITA NUOVA nello SPIRITO!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1823
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738213135",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 38: La TUA STORIA è BENEDIZIONE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EYEfB-ei7K8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 38: La TUA STORIA è BENEDIZIONE",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 3408
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727681594",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 33: DIO o MAMMONA?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=juWplq5EKFo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 33: DIO o MAMMONA?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 3305
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683207228",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 28: Con l’AMORE nel CUORE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uELH5DHuNYI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 28: Con l’AMORE nel CUORE",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1791
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672385473",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 26: Qual è la TUA RISPOSTA?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rytDVHbV5oo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 26: Qual è la TUA RISPOSTA?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1741
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669178575",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 25: C’è una PROMESSA d’AMORE?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EFfPFqZcMlw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 25: C’è una PROMESSA d’AMORE?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1791
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649095010",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 20: Nella TUA MORTE è la SUA VITA!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t1LKXDT6siA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 20: Nella TUA MORTE è la SUA VITA!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1757
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000611081741",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 23: Sul MARE la tua VIA!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aSw_cYv-01U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 23 👉 Sul MARE la tua VIA! 🌊",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 2995
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000608649210",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 10: Un PRESENTE che NON E’ ANCORA!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=toAsct19jVc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 10 👉 Un PRESENTE che NON è ANCORA!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1945
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000597010411",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 15: CRISTOCENTRICI!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PyqU1O8Puqw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 15 👉 CRISTOCENTRICI!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 2919
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000579485532",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 4: Una VITA in GESU’",
+        "youtubeUrl": "https://www.youtube.com/watch?v=utt6BrEoUoo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 4 👉 Una VITA in GESÙ",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1613
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000567382771",
+      "score": 100,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Alla STATURA di CRISTO!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2ILGDmU1518",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "10. Alla STATURA di CRISTO!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 2803
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000565673150",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 1: I nostri TRE “Sì”!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jZ-c97ZfvPk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 1 👉 I nostri TRE “Sì”!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 1776
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000558145234",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 11: Occhio al TUO occhio!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dKNK91vEd4E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 11 👉 Occhio al TUO occhio!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 2760
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000556741268",
+      "score": 104,
+      "record": {
+        "podcast": "Un CORPO mi hai dato - Il PODCAST",
+        "episode": "Ep. 2: L’inizio…non è il VERO inizio!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=D_pipxXr8mc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 2 👉 L’inizio…non è il VERO inizio!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1608380856",
+        "youtubeChannelId": "UC1l5PfLcyIGWqSj7RVOexwg",
+        "youtubeDurationSeconds": 3176
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793694212",
+      "score": 104,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Software That Never Breaks: OutSystems CEO Woodson Martin on Building Enterprise-Grade Apps at ...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Y2qs-BKoMb4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Software That Never Breaks: OutSystems CEO Woodson on Building Enterprise-Grade Apps at AI Speed",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 4212
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748759982",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "AGI-Pilled Cyber Defense: Automating Digital Forensics w/ Asymmetric Security CEO Alexis Carlier",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MwXVLZK0fU4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AGI-Pilled Cyber Defense: Automating Digital Forensics w/ Asymmetric Security Founder Alexis Carlier",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 4729
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745153593",
+      "score": 106,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Bringing AI to Data: Agent Design, Text-2-SQL, RAG, & more, w- Snowflake VP of AI Baris Gultekin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=txYahwrTEZA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Snowflake VP of AI Baris Gultekin on Bringing AI to Data, Agent Design, Text-2-SQL, RAG & More",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 6051
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738978721",
+      "score": 102,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Underwriting Superintelligence: How AIUC is using Insurance, Standards, and Audits to Accelerate Adoption while Minimizing Risks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QigrUVuOD7Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Underwriting Superintelligence: AIUC's Insurance, Standards & Audits to Accelerate AI Adoption",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 4404
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732971869",
+      "score": 103,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Always Bet on the Models: How Tasklet Puts the Agency in Agents, with CEO Andrew Lee",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ILMVUSJDF40",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Tasklet Puts the Agency in Agents, with CEO Andrew Lee",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 8100
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729687119",
+      "score": 101,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Training an AI Scientist with Feedback from Reality, w- Liam Fedus & Ekin Dogus Cubuk (from a16z)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HsDx8pjvnco",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Periodic Labs: Training AI Scientists, with Liam Fedus & Ekin Dogus Cubuk (from a16z)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 3710
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712161832",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "a16z on Protecting Little Tech: The Techno-Optimist AI Policy Agenda with Matt Perault, Head of AI Policy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=krvJyOzW1iA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "a16z on Protecting Little Tech: The Techno-Optimist AI Policy Agenda with Matt Perault",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 3649
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710482788",
+      "score": 102,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Mechanistic Interpretability: Philosophy, Practice & Progress with Goodfire's Dan Balsam & Tom McGrath",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ap8YSyUdafM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mechanistic Interpretability: Philosophy, Practice & Progress with Goodfire's Daniel & Tom",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 6848
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706240600",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "AI Control: Using Untrusted Systems Safely with Buck Shlegeris of Redwood Research, from the 80,000 Hours Podcast",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AQgxuIE7mnU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AI Control: Using Untrusted Systems Safely with Buck Shlegeris, Redwood Research (80,000 Hours Pod)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 8940
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704372395",
+      "score": 103,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Is o3 AGI? Zvi Mowshowitz on Early AI Takeoff, the Mechanize launch, Live Players, & Why p(doom) is Rising",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IGyrP__JnI0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is OpenAI's o3 AGI? Zvi Mowshowitz on Early AI Takeoff, Mechanize launch, & Rising p(doom)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 11316
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703062443",
+      "score": 103,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Google Agents Beat Human Doctors, Make Scientific Discoveries – with Vivek Natarajan & Anil Palepu",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jo31LEns2zY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New in Nature: Google Agents Beat Human Doctors, Make Scientific Discoveries – With Vivek and Anil",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 5181
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700451757",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Unlocking Cells' Secrets: Diffusion, Deconvolution, & Discovery with Siyu He, author of Squidiff & CORAL",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tmyuSya_hUM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Unlocking Cells' Secrets: Diffusion, Deconvolution, & Discovery with Siyu He of Squidiff & CORAL",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 6234
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698411019",
+      "score": 106,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Historic AI Developments & the Emerging Shape of Superintelligence, from the Consistently Candid Podcast",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5Ql6JjxGPRU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Historic AI Developments & the Emerging Shape of Superintelligence, from Consistently Candid Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 6998
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698161711",
+      "score": 104,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Frontier Models for Frontier Science with Professor Derya Unutmaz,Immunologist & ChatGPT Pro Grantee",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JOKvE47G_xA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Frontier Models for Frontier Science with Prof. Derya Unutmaz, Immunologist & ChatGPT Pro Grantee",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 5496
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000694395421",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Inference Scaling, Alignment Faking, Deal Making? Frontier Research with Ryan Greenblatt of Redwood",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KlXTH7vuexs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inference Scaling, Alignment Faking, Deal Making? Frontier Research with Ryan of Redwood Research",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 11925
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685431704",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Emergency Pod: Reinforcement Learning Works! Reflecting on Chinese Reasoning Models DeepSeek-R1 and Kimi k1.5",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MbX9J1Tt_I0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Emergency Pod: Reinforcement Learning Works! Reflecting on Chinese Models DeepSeek-R1 and Kimi k1.5",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 6501
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685074700",
+      "score": 104,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Material Progress: Developing AI's Scientific Intuition, with Orbital Materials' Jonathan Godwin & Tim Duignan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eVlXEJhCRvo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Material Progress: Developing AI's Scientific Intuition, with Orbital Materials' Jonathan & Tim",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 6022
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684496863",
+      "score": 106,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Dodging Latent Space Detectors: Obfuscated Activation Attacks with Luke, Erik, and Scott.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WirqcBPy36A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dodging Latent Space Detectors: Obfuscated Activation Attacks with Luke, Erik & Scott",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 7795
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684149317",
+      "score": 105,
+      "record": {
+        "podcast": "\"The Cognitive Revolution\"",
+        "episode": "Gene Hunting with o1-pro: Reasoning about Rare Diseases with ChatGPT Pro Grantee Dr. Catherine Brownstein",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IM1-Vt7tK90",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gene Hunting with o1-pro: Reasoning about Rare Diseases with ChatGPT Pro Grantee Dr. Brownstein",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1669813431",
+        "youtubeChannelId": "UCjNRVMBVI30Sak_p6HRWhIA",
+        "youtubeDurationSeconds": 5581
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732505113",
+      "score": 99,
+      "record": {
+        "podcast": "Version History",
+        "episode": "Sony Watchman: Must-see TV",
+        "youtubeUrl": "https://www.youtube.com/watch?v=isJuVOeQoNk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Sony Watchman was must-see TV | Version History",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1840983742",
+        "youtubeChannelId": "UCsB9OH4ROgV3d_rotwICcoA",
+        "youtubeDurationSeconds": 3673
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731428632",
+      "score": 106,
+      "record": {
+        "podcast": "Version History",
+        "episode": "BlackBerry Messenger: Texting set free",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9bGFUyfbr0Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "BlackBerry Messenger: Why texting is free",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1840983742",
+        "youtubeChannelId": "UCsB9OH4ROgV3d_rotwICcoA",
+        "youtubeDurationSeconds": 3628
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802101452",
+      "score": 103,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Cut Up the Box: The Hacker Who Cracked the Xbox",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PGe0UOXierU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hacker Who Cracked the Xbox",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 3408
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796525204",
+      "score": 100,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Hotline Hacked Vol. 16 | Shutting Down the School During Finals",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mBNNhiNJt2M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Student Who Tried to Take His School Offline During Finals | Hotline Hacked",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 2983
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789863482",
+      "score": 106,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Hotline Hacked Vol. 15 | The $500k Server Room Mistake",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gJX_d2QjI5U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The $500K Server Room Mistake | Hotline Hacked",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 3258
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633194212",
+      "score": 102,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Halloween with Darknet Diaries' Jack Rhysider",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mFLhVq0y3C8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Darknet Diaries: Jack Rhysider on Hacked",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 4415
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606829175",
+      "score": 103,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Adrian the Video Game Hacker and GDC 2023",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0w4MvM1_Ro8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Adrian the Video Game Hacker",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 4724
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000604415725",
+      "score": 103,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Crypto Mines in Crawl Spaces + Youtube as Infinite Storage +Voice Biometrics Aren't Doing So Hot Right Now.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TV8CoqqfH5k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Crypto Mines in Crawl Spaces +  Youtube as Infinite Storage +Voice  Biometrics Arent Doing So Hot",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 3778
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000599889841",
+      "score": 103,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "The FBI Shuts Down Hive, Sky Hacks, and the Phishing Never Ends.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yST96RHRuzE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Airplane Hackers — The FBI Shuts Down Hive, Sky Hacks, and the Phishing Never Ends",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 3602
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000579654774",
+      "score": 100,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Internet Hitmen Aren't Really A Thing",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dINbCDCF1Uk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Internet Hitmen Arent Really A Thing - Exposing the Dark Web Hitmen Scam",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 2222
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000523008052",
+      "score": 100,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "The Place Where You Get Answers From",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g-nvLW_Gc5o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Place Where You Get Answers From - Data Leak Exposes Therapy Secrets",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 2149
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000470063621",
+      "score": 100,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Never Let a Good Crisis Go to Waste",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HnMl2o2qdqw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Never Let a Good Crisis go to Waste - Hidden Hacks Behind COVID Chaos",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 1521
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000354707153",
+      "score": 102,
+      "record": {
+        "podcast": "Hacked",
+        "episode": "Episode 2: Honeypots, Evil Twins, and the Perils of Open WIFI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MnmJgAwGZ3A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Honeypots, Evil Twins and the Perils of Open WIFI - Your Wi-Fi Could Be Watching",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1049420219",
+        "youtubeChannelId": "UCAK7m6PYjsffzG5Wn5RVO4g",
+        "youtubeDurationSeconds": 857
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703699172",
+      "score": 100,
+      "record": {
+        "podcast": "Copilot Espresso",
+        "episode": "05 - Copilot in Word ... in azione!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PW5H_lkn3OY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "05 - Copilot in Word ... in azione! #Copilot #Word #Microsoft365",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1797093980",
+        "youtubeChannelId": "UCfXa6wZFDsAD7jtGiSz-3EQ",
+        "youtubeDurationSeconds": 1987
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680522021",
+      "score": 103,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "Nachwuchs Landschaftsarchitektur - Vielfalt, Verantwortung & Visionen - Ein Gespräch mit Studierenden",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Sbqvw6XYqf0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nachwuchs Landschaftsarchitektur - Vielfalt, Verantwortung & Visionen - Ein Gespräch mit Studiere...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 3337
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653170253",
+      "score": 104,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "Regenwasserreinigung mit dem CARBOTEC Filtersubstrat - Stand der Technik und absoluter Deep Dive mit Dr. Alexandra Joos",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rtV7qPtunHQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Regenwasserreinigung mit dem CARBOTEC Filtersubstrat - Stand der Technik und absoluter Deep Dive ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 1595
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649542680",
+      "score": 99,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "Entwässerung von hinterlüfteten Holzfassaden",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CWyFV-XhYUc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Entwässerung von hinterlüfteten Holzfassaden - Regenwassermanagement Podcast für die Baupraxis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 963
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640869058",
+      "score": 103,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "Aktuelle Informationen und Empfehlungen zum Merkblatt DWA-M 179 für dezentrale Regenwasserbehandlungsanlagen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5bEDQk9Ymsc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Aktuelle Informationen und Empfehlungen zum Merkblatt DWA-M 179 für dezentrale Regenwasserbehandl...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 1427
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626661391",
+      "score": 99,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "Salzfrachtabtrennung zur sicheren Baumbewässerung",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vsx7Ai8jR-g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Salzfrachtabtrennung zur sicheren Baumbewässerung - Regenwassermanagement Podcast für die Baupraxis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 991
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000576887988",
+      "score": 106,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "#23 Regenwasserbehandlung von A-Z - W wie Wartung",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U_RdTDNW720",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#23 Regenwasserbehandlung von A-Z - W wie Wartung - Regenwassermanagement Podcast für die Baupraxis",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 1088
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000564485728",
+      "score": 106,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "#20 Regenwasserbehandlung von A-Z - T wie Tausalz",
+        "youtubeUrl": "https://www.youtube.com/watch?v=afx3coEc4s4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#20 Regenwasserbehandlung von A-Z - T wie Tausalz - Regenwassermanagement Podcast für die Baupraxis",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 1084
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000559299186",
+      "score": 99,
+      "record": {
+        "podcast": "Regenwassermanagement Podcast für die Baupraxis",
+        "episode": "Fassadenentwässerung - Planung und Umsetzung",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2BybcMaE8lU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fassadenentwässerung - Planung und Umsetzung - Regenwassermanagement Podcast für die Baupraxis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1566883589",
+        "youtubeChannelId": "UCGmSrsjuzl081YQq30WG1cQ",
+        "youtubeDurationSeconds": 776
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754628742",
+      "score": 103,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Senior...si diventa - Le opportunità di crescita in Kìron Partner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BDprCEWYWt0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa - Senior... si diventa - Le opportunità di crescita in Kìron Partner!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1048
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751357580",
+      "score": 103,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Tutto sotto controllo - Perché avere un sistema d'allarme in casa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dKW4HfDrXag",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa - Tutto sotto controllo - Perché installare un sistema d'allarme in casa.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1220
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749214281",
+      "score": 102,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "“Siamo imballo” – I consigli per un trasloco senza stress",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qhzB375ixAs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa - \"Siamo imballo\" - I consigli per un trasloco senza stress. Con Laura Tento",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1198
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746988649",
+      "score": 100,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Tanta roba! - L'arte del decluttering",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zakPzM9Ajpk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa - Tanta roba! L'arte del decluttering e dell'organizzazione. Con Sarah Baccenetti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1252
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740616264",
+      "score": 104,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Bella capsula...bella casa - A casa di Angelo Pisani",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_jdm6neo_l0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#LCDC - Bella capsula..bella casa - Intervista a Angelo Pisani",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1483
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731954477",
+      "score": 101,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Viaggio al centro della compravendita - Le tappe della compravendita",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WUjSZCleCLo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#LCDC Viaggio al centro della compravendita - Le tappe della compravendita. Con Mauro Onofri",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1097
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724706432",
+      "score": 103,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Formati o fermati - La formazione dell'agente immobiliare",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uC_mLiqio1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Formati o fermati - La formazione dell'agente immobiliare. Con Mauro Onofri",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1150
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718619968",
+      "score": 101,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Piso Doble - Il Gruppo Tecnocasa in Spagna",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fG_6JDRV5LI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa. Piso Doble - Il Gruppo Tecnocasa in Spagna. Con Paolo Boarini",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1009
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716458026",
+      "score": 102,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Differenza reti - Come cresce la rete Kìron Partner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Bg6E7HMOh3U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa. Differenza Reti - Come cresce la rete Kìron Partner. Con Stefano Cardona",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1009
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712408056",
+      "score": 100,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "La casa sicura - Come prevenire gli incidenti domestici in casa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kinCAfvEWMA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa - La casa sicura. Come prevenire gli intervisti domestici. Con Luciana Marzella",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1038
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708430383",
+      "score": 103,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Il giardino dei sogni - Piante dentro e fuori casa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rPGVy38gt9Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il giardino dei sogni. Piante dentro e fuori casa. Con Damiano Ravanelli",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1163
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705522417",
+      "score": 100,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Asta la busta - Guida alle aste immobiliari",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WFy3SJk8gR0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le Chiavi di Casa. Asta la busta - Il mondo delle aste immobiliari. Con Marcello Ungaretti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1061
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703713803",
+      "score": 103,
+      "record": {
+        "podcast": "Le Chiavi di Casa",
+        "episode": "Abitare emozioni - Il mondo degli immobili di lusso",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sZCSMmNwR98",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Abitare emozioni - Il mondo degli immobili di lusso. Intervista a Francesco Montesanti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1751670793",
+        "youtubeChannelId": "UCA-zCmcA93e4j4yhYehxewA",
+        "youtubeDurationSeconds": 1071
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795176",
+      "score": 106,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "fpg348 - KI-Hype oder Trend?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-59QULupPtY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg348 – KI: Hype oder Trend?KI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 1161
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795079",
+      "score": 104,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "fpg329 - Dafür habe ich keine Zeit!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QsdLaaD8Yvo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg 329 – „Dafür habe ich keine Zeit“",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 961
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795048",
+      "score": 100,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "fpg328 - Remote Work und Auszubildende",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JhE61-QI0OM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg 328 – Remote Work und Auszubildende",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 1549
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795207",
+      "score": 102,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "fpg325 - Schnullis gab es schon immer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DNcEj7fmVP4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg325 – „Schnullis“ gab es schon immer! (aka. Ist die Gen Z wirklich faul?)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 979
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795050",
+      "score": 100,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "Für wen ist Remote geeignet und für wen nicht?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CviH0amIYh4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg317 – Für wen ist Remote geeignet und für wen nicht?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 1066
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795153",
+      "score": 100,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "fpg309 - Umgang mit Generation Z",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9RBXHOg12kQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg309 – Richtiger Umgang mit der Generation Z",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 1823
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806795133",
+      "score": 103,
+      "record": {
+        "podcast": "Führung auf den Punkt gebracht",
+        "episode": "fpg307 - Als digitaler Steuerberater Zeit fürs Wesentliche finden!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o-KUlrIL-Q0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "fpg307 – Als digitaler Steuerberater Zeit fürs Wesentliche finden! – Interview mit Christian Deák",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "665733012",
+        "youtubeChannelId": "UChMPr4Ze-r3pxGStRIrTnOg",
+        "youtubeDurationSeconds": 1812
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705927163",
+      "score": 104,
+      "record": {
+        "podcast": "Radio Adria - Italien auf die Ohren mit Stefan Maiwald",
+        "episode": "#2: Alle ans Meer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7Mn0hHkREpU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#2: Alle ans Meer",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "1806736329",
+        "youtubeChannelId": "UC22nkD1LjsEIdcwN_RhXpQw",
+        "youtubeDurationSeconds": 3196
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798148680",
+      "score": 104,
+      "record": {
+        "podcast": "LatitudineZero",
+        "episode": "Sognielettrici Podcast: episodio 6",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5uvOieC3nWs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sognielettrici Podcast: episodio 6",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "499298476",
+        "youtubeChannelId": "UC8phenF0lGdsR7DR9O8JHhA",
+        "youtubeDurationSeconds": 1621
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798020716",
+      "score": 104,
+      "record": {
+        "podcast": "LatitudineZero",
+        "episode": "Sognielettrici Podcast: episodio 5",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TRBUCLTzoVs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sognielettrici Podcast: episodio 5",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "499298476",
+        "youtubeChannelId": "UC8phenF0lGdsR7DR9O8JHhA",
+        "youtubeDurationSeconds": 1048
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797901564",
+      "score": 104,
+      "record": {
+        "podcast": "LatitudineZero",
+        "episode": "Sognielettrici Podcast: episodio 4",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vRYa6a8e36E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sognielettrici Podcast: episodio 4",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T01:37:42.917541+00:00",
+        "appleCollectionId": "499298476",
+        "youtubeChannelId": "UC8phenF0lGdsR7DR9O8JHhA",
+        "youtubeDurationSeconds": 1360
+      },
+      "sourceGeneratedAt": "2026-12-23T01:37:42.426475+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
