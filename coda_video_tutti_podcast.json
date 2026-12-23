@@ -262521,6 +262521,3186 @@
       },
       "sourceGeneratedAt": "2026-12-23T12:39:50.714237+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761964877",
+      "score": 102,
+      "record": {
+        "podcast": "Weight Loss for Women Over 40 Podcast",
+        "episode": "Sleep and Cortisol - The Invisible Weight Factor",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jo6Fe6KSoaw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sleep and Cortisol - The Invisible Weight Factor - Weight Loss For Women Over 40",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494213769",
+        "youtubeChannelId": "UCu-Qyf7MtrJh2djQolcZE6g",
+        "youtubeDurationSeconds": 1306
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705829078",
+      "score": 103,
+      "record": {
+        "podcast": "Weight Loss for Women Over 40 Podcast",
+        "episode": "From Dieter to Empowered: How She Lost Almost 100 Pounds Through Mindset, Not Meal Plans - Weight Loss for Women Over 40",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rgY0DEV82Qk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Dieter to Empowered: How She Lost Almost 100 Pounds Through Mindset, Not Meal Plans",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494213769",
+        "youtubeChannelId": "UCu-Qyf7MtrJh2djQolcZE6g",
+        "youtubeDurationSeconds": 2963
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000664048538",
+      "score": 99,
+      "record": {
+        "podcast": "Umera Ahmed's Podcast",
+        "episode": "Daana Paani by Umera Ahmed Episode 3 Part 5",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FlqHEqkDI3U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daana Paani by Umera Amed Episode 3 Part 5",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1760568528",
+        "youtubeChannelId": "UCZssJnbqhEz5-jbizkefnCA",
+        "youtubeDurationSeconds": 790
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203694",
+      "score": 106,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "82 - La Scala Tonale di Ansel Adams: Come applicarla alla fotografia Digitale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yST5Wz9pG4Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La scala tonale di Ansel Adams: Come applicarla alla fotografia Digitale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 627
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203656",
+      "score": 103,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "75 - Ti sei mai chiesto perché fotografi ?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RSn-5wmP-Bk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ti sei mai chiesto perché fotografi?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 651
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203642",
+      "score": 106,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "72- Quale è la scheda di memoria giusta per la mia fotocamera?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=G_-MFsmP8Lk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quale è la scheda di memoria giusta per la mia fotocamera?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 640
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203607",
+      "score": 103,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "62 L’ allenamento del fotografo consapevole",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yh2q99w4AYc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "61 -L’ allenamento del fotografo consapevole",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 738
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203737",
+      "score": 106,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "61: Come Fotografare  le stelle : Impara a fotografare le stelle in una notte.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pJOZW70di5k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come Fotografare le stelle : Impara a fotografare le stelle in una notte.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 621
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203646",
+      "score": 106,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "56- Come fotografare i fulmini? Rispondiamo a Noemi Ventura",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bYXtqI2wk3w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "55- Come fotografare i fulmini? Rispondiamo a Noemi Ventura",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 796
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203754",
+      "score": 103,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "55- Semplificare ed astrarre - Composizione",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7oFCGG-ZGUk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "54 - Semplificare ed astrarre - Composizione",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 600
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203669",
+      "score": 106,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "53-La Fotografia sensoriale di Jean Jacques Pallot e Sophie Jacqmin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vOKjcLQsirc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La fotografia sensoriale di Jean Jacques Pallot e Sophie Jacqmin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 756
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203628",
+      "score": 103,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "32 - JPEG vs RAW la sfida dei formati.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dMapeGP4Ds4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JPEG vs RAW la sfida dei formati.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 609
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203627",
+      "score": 103,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "25 - Gioie e dolori del panning",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IHfYUnpq8R4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gioie e dolori del panning",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 658
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203632",
+      "score": 100,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "19-La temperatura della luce",
+        "youtubeUrl": "https://www.youtube.com/watch?v=roiEwLn_dPQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La temperatura della luce",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 601
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000499203625",
+      "score": 103,
+      "record": {
+        "podcast": "Impara La Fotografia",
+        "episode": "18- Impara a capire da quale direzione viene la luce",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8g5IqD4G0K0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Impara a capire da quale direzione viene la luce (creato con Spreaker)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1373643488",
+        "youtubeChannelId": "UCbYDf_0MTvQYeS13usA2nyQ",
+        "youtubeDurationSeconds": 665
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749301745",
+      "score": 101,
+      "record": {
+        "podcast": "RACCONTI DELLA LOCANDA",
+        "episode": "MANNARO – LA CACCIA | Horror sul Licantropo Vendicatore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JGbbHuvB62c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MANNARO – LA CACCIA | Racconto Horror sul Licantropo Vendicatore | Audiolibro Dark Fantasy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1865194693",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 3991
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743515787",
+      "score": 103,
+      "record": {
+        "podcast": "RACCONTI DELLA LOCANDA",
+        "episode": "IL RE DELL’INVERNO E IL RE DELL’ESTATE – Audiolibro Fantasy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WTWq0zW7ffk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL RE DELL’INVERNO E IL RE DELL’ESTATE – Audiolibro Fantasy | Mito delle Stagioni",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1865194693",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1132
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743515585",
+      "score": 103,
+      "record": {
+        "podcast": "RACCONTI DELLA LOCANDA",
+        "episode": "Il Demone della Lanterna – Audiolibro Horror Giapponese",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZDO5yBXvLUA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Demone della Lanterna – Audiolibro Horror Giapponese | Racconto Completo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1865194693",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1509
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787226143",
+      "score": 102,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "The chains of freedom | Daniel Markovits, Elizabeth Anderson, Yaron Brook",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lN3HGzBFKoQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The problem with American-style freedom | Yaron Brook, Daniel Markovits, Elizabeth Anderson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 1137
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764115275",
+      "score": 102,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "Overcoming evolution | Subrina Smith, Keith Frankish, Simon Baron-Cohen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=faAk3O1QzfA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Evolution vs Culture | Simon Baron-Cohen, Subrena Smith, Keith Frankish",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 969
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761270171",
+      "score": 102,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "How they ruined philosophy | Babette Babich, Genia Schönbaumsfeld, and Christoph Schuringa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=trK7lTSDtuc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How they ruined philosophy | Babich, Schönbaumsfeld, Schuringa",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 912
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758367245",
+      "score": 101,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "Crisis in the academy | Yaron Brook, Eric Kaufmann, Catherine Liu",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wUN9M9wbnlY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What is killing universities? | Catherine Liu, Eric Kaufmann, Yaron Brook | IAI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 698
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735543705",
+      "score": 106,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "In search of nothing | David Deutsch, Amanda Gefter, Lee Smolin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fS-NN6VRzT8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "In search of nothing | David Deutsch, Lee Smolin, Amanda Gefter",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 753
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730597556",
+      "score": 102,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "The language of the unconscious: Pyschoanalysis and AI | Alenka Zupančič",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MY9Wr0fxrdI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ChatGPT is the language of the unconscious | Alenka Zupančič",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 1005
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727026241",
+      "score": 103,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "The struggle for the good life | Massimo Pigliucci on ancient philosophy for the modern era",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iN6fWclMyNE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ancient philosophy for a modern life | Massimo Pigliucci",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 751
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718440448",
+      "score": 102,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "How other species challenge our idea of consciousness  | Peter Godfrey-Smith",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9YqS8NYQ_t0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How octopuses challenge our idea of consciousness | Peter Godfrey-Smith",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 1212
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697606340",
+      "score": 101,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "The consciousness test | Yoshua Bengio, Sabine Hossenfelder, Nick Lane, and Hilary Lawson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jK87BvoX_u4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How consciousness evolved - and why AI can't have it | Sabine Hossenfelder, Nick Lane, Yoshua Bengio",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 904
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000675761148",
+      "score": 101,
+      "record": {
+        "podcast": "Philosophy For Our Times",
+        "episode": "Consciousness predates life | Stuart Hameroff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YvLd9YUHLSs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Consciousness existed before life | Stuart Hameroff",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1151965239",
+        "youtubeChannelId": "UCTsiZiMomJo6FOyiBaFeaIw",
+        "youtubeDurationSeconds": 912
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744759114",
+      "score": 103,
+      "record": {
+        "podcast": "I Podcast Miti & Folklore",
+        "episode": "Il Re Pescatore – La Leggenda del Graal e la Ferita che non Guarisce",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a33R3PSxLeQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Re Pescatore – La Leggenda del Graal e la Ferita che non Guarisce | Podcast Mistero e Folklore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1868304830",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1317
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744758938",
+      "score": 103,
+      "record": {
+        "podcast": "I Podcast Miti & Folklore",
+        "episode": "L’Olandese Volante – La Maledizione della Nave Fantasma",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CidrTDJhl0I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L’Olandese Volante – La Maledizione della Nave Fantasma | Podcast Mistero e Folklore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1868304830",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1768
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749707637",
+      "score": 102,
+      "record": {
+        "podcast": "I Podcast Miti & Folklore",
+        "episode": "Agharti – Il Mondo Sotterraneo | Mito, Esoterismo e Civiltà Nascoste",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dBoUWymXikY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Agharti – Il Mondo Sotterraneo Nascosto | Mito, Esoterismo e Civiltà Segrete",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1868304830",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 4314
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787709747",
+      "score": 103,
+      "record": {
+        "podcast": "I Podcast Miti & Folklore",
+        "episode": "IL KRAKEN – Il Mostro Marino più Terrificante della Mitologia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fh26QCI4MLk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL KRAKEN – Il Mostro Marino più Terrificante della Mitologia - Mito e Folklore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1868304830",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1727
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791342287",
+      "score": 104,
+      "record": {
+        "podcast": "I Podcast Miti & Folklore",
+        "episode": "La Sibilla Cumana - la Profetessa di Apollo Enea e i Misteri dell’Antro di Cuma",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PNQGqE-BnhM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA SIBILLA CUMANA – La Profetessa di Apollo e i Misteri dell’Antro di Cuma",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1868304830",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1379
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803441992",
+      "score": 106,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Coloscopie avec Nicole Calfan & Daniel Russo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=43o8Be7jjis",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Coloscopie avec Nicole Calfan et Daniel Russo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4737
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753087669",
+      "score": 101,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Coloscopie avec Thierry Lhermitte",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fvBYFsNrjVE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LES BRONZÉS, COLUCHE, RÉVÉLATIONS : Coloscopie avec Thierry Lhermitte",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 5498
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735420970",
+      "score": 99,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Coloscopie avec Phillippe Geluck",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QWBHOe-oZZg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Coloscopie avec Philippe Geluck",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4745
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000719377685",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Richard Orlinski - \"J'ai tout recommencé à zéro\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l8tFBfDljP4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"J'ai tout recommencé à zéro\" - Coloscopie avec Richard Orlinski",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3690
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716518485",
+      "score": 102,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "La Bajon - « La liberté d’expression, c’est comme le transit : faut que ça sorte »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RekEm7sbRCM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« La liberté d’expression, c’est comme le transit : faut que ça sorte » - Coloscopie avec@LaBajon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3445
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715178204",
+      "score": 102,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Bob Sinclar - « J’aime la fête, pas les paillettes »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U5z_tKu9lBs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« J’aime la fête, pas les paillettes » - Coloscopie avec Bob Sinclar",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4051
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714526741",
+      "score": 102,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Philippe Lacheau - « Pour mon premier film, j’étais prêt à tout, vendre ma voiture, mon appart, tout ! »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aZ4sSDewAvA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Pour mon premier film, j’étais prêt à tout, vendre ... tout ! » - Coloscopie avec Philippe Lacheau",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4874
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714056847",
+      "score": 104,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Chicandier - « L’alcoolique fait rire…jusqu’au jour où il ne fait plus rire personne »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7ZrZ-nSPnpQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "«L’alcoolique fait rire…jusqu’au jour où il ne fait plus rire personne»- Coloscopie avec Chicandier",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4334
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712970149",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Chantal Lauby - « J’aime rire, surtout quand il faudrait pas »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BwfiE-WBW8E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« J’aime rire, surtout quand il faudrait pas » - Coloscopie avec Chantal Lauby",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 1812
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000711851397",
+      "score": 99,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Jean-Marie Bigard",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-mzxY4EoZ-k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Coloscopie avec Jean-Marie Bigard",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4227
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710305192",
+      "score": 102,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Patrick Mouratoglou - « Le tennis m’a sauvé »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pSWmGPZ_DhA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Le tennis m’a sauvé » - Coloscopie avec Patrick Mouratoglou",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4519
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709291689",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Tania Dutel - « Trash, moi ? Non, juste hyper-réaliste »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JV33NzoPgkc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Trash, moi ? Non, juste hyper-réaliste » - Coloscopie avec Tania Dutel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4421
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708159284",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "[Rediff] Thierry Ardisson - « Tout le monde en parle » c’était un phénomène de société",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VwCRrQw01lU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Tout le monde en parle » c’était un phénomène de société  - Coloscopie avec Thierry Ardisson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3964
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706850933",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Tony Gomez - « On a vécu une époque folle »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cAq0ldEMM1U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« On a vécu une époque folle » - Coloscopie avec Tony Gomez",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3766
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706202352",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "[Rediff] Bernard Campan - « Une vanne qui tombe à l’eau, je coule avec la vanne »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Y-KEj60Yer0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Une vanne qui tombe à l’eau, je coule avec la vanne » - Coloscopie avec Bernard Campan",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3824
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705708009",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Stéphane de Groodt - « De la contrainte naît le génie »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m7_5mcS-Ksw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« De la contrainte naît le génie » - Coloscopie avec Stéphane de Groodt",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3750
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705143217",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "[Rediff] Camille Lellouche - « Avec ma grande gueule, j’ai même été poissonnière ! »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=54r0kgju1bE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Avec ma grande gueule, j’ai même été poissonnière ! » - Coloscopie avec Camille Lellouche",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4023
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704618565",
+      "score": 104,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Frédéric Lenoir - « J’essaye toujours de devenir un meilleur être humain  »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=J7bhlERLsME",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« J’essaye toujours de devenir un meilleur être humain » - Coloscopie avec Frédéric Lenoir",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4225
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703432623",
+      "score": 102,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "[Rediff] Alban Ivanov - « Je ne sais plus faire Pumba »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nhKqwTOAdrw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Je ne sais plus faire Pumba » - Coloscopie avec Alban Ivanov",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3601
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702884027",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Thomas Dutronc - « Je ne mourrai pas fatigué, j’ai jamais travaillé »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ng9ws3eGq1Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Je ne mourrai pas fatigué, j’ai jamais travaillé » - Coloscopie avec Thomas Dutronc",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4668
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701922374",
+      "score": 104,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Kyan Khojandi - « Bref, c’est une coloscopie »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=81Cym7vYHFY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Bref, c’est une coloscopie » - Coloscopie avec Kyan Khojandi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3846
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700947113",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Caroline Vigneaux - « La vague metoo m’a déculpabilisée »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2s3FRWauM_s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« La vague metoo m’a déculpabilisée » - Coloscopie avec Caroline Vigneaux",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4017
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699998421",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Éric Dupont-Moretti - « Quand on défend quelqu’un, on ne défend pas son crime »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7okNhMLYkFc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Quand on défend quelqu’un, on ne défend pas son crime » - Coloscopie avec Éric Dupont-Moretti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3670
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698933706",
+      "score": 102,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Redouane Bougheraba - \" Merci Paris \"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9DnYQXv7_fs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Merci Paris » - Coloscopie avec Redouane Bougheraba",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4523
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697909922",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Virginie Hocq, Mathieu Madenian, Thomas VDB, Zize Dupanier",
+        "youtubeUrl": "https://www.youtube.com/watch?v=R6Pt4cD7KJg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chez Lolo - Virginie Hocq, Mathieu Madenian, Thomas VDB, Zize Dupanier",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 3813
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000696835532",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Edgar Yves - \"Le seul patron dans le boulot, c’est le public\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UssYdw19rgU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« Le seul patron dans le boulot, c’est le public » - Coloscopie avec Edgar Yves",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4744
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000694420094",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Philippe Katerine : « L’amitié, c’est l’amour sans le sexe… »",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Zptj3oobWvQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "« L’amitié, c’est l’amour sans le sexe… » - Coloscopie avec Philippe Katerine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4901
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000691478974",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Roselyne Bachelot : \"Le bobsleigh, c’est comme l’amour !\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_oUdV0hcm1A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Le bobsleigh, c’est comme l’amour !\" - Coloscopie avec Roselyne Bachelot",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4413
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000690030708",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Nolwenn Leroy, Benabar, Elodie Frégé, Stomy Bugsy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vV3cxgs_OSE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chez Lolo - Nolwenn Leroy, Benabar, Elodie Frégé, Stomy Bugsy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4681
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000686775668",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Hugo Clément : \"C’est la pire chose que j’aie vue en tant que journaliste”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yOuSUmQpIQk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"C’est la pire chose que j’aie vue en tant que journaliste” - Coloscopie avec Hugo Clément",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4950
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685035836",
+      "score": 103,
+      "record": {
+        "podcast": "Laurent Baffie",
+        "episode": "Fabien Olicard : “Le mentalisme, c’est une question de détails”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SAUkQBzz9Iw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“Le mentalisme, c’est une question de détails” - Coloscopie avec Fabien Olicard",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1752843346",
+        "youtubeChannelId": "UCHn3jAtbRJYKljdWbch9UMw",
+        "youtubeDurationSeconds": 4735
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757354211",
+      "score": 99,
+      "record": {
+        "podcast": "Comunicare per essere®",
+        "episode": "Essere antipatici: cosa vuol dire, come cambiare",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nHlNrbX30Fc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cambiare non vuol dire migliorare - Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "160201365",
+        "youtubeChannelId": "UC2TQYlX3l2QsKei-aU0fQOQ",
+        "youtubeDurationSeconds": 1314
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803580280",
+      "score": 103,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "81 - ENG - What If It's Not a Breakdown? Descent, the Body and the Myth of Inanna with Carly Mountain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IzUSxmaSlNo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "BREAKDOWN or DESCENT? The Body, the Dark Feminine and the Myth of Inanna | with Carly Mountain",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3258
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799396667",
+      "score": 104,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "80 - Cosa Vuoi Fare \"Da Grande\"? Scelte, direzione e coraggio con Giulio Xhaët",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KLMv7o8zaPY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cosa Vuoi Fare \"Da Grande\"? Scelte, direzione e coraggio con l'autore Giulio Xhaët",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2116
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774886868",
+      "score": 102,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "75 - Relazioni: Problema o Soluzione? Stili di Attaccamento, Amore e Libertà con Massimo Giusti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=67ZsHl5wXvE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "RELAZIONI: PROBLEMA o SOLUZIONE? ATTACCAMENTO, AMORE e CRESCITA | con Massimo GIUSTI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2638
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772538339",
+      "score": 106,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "74 - Se Non Fosse \"Solo\" Stanchezza? Disequilibrio, Stress e Medicina Cinese con Vivian Sciacca",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yXMGk5U32i4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Se NON fosse \"SOLO\" STANCHEZZA? DISEQUILIBRIO, STRESS e MEDICINA CINESE | con Vivian Sciacca",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3392
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767921180",
+      "score": 103,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "72 - Perché Non Parli di Soldi? Sesso, Potere e Libertà con Azzurra Rinaldi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bGXFdHwafkw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché NON PARLIAMO di SOLDI? SESSO, POTERE E Libertà | con Azzurra Rinaldi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2637
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761467648",
+      "score": 102,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "71 - Dove Somatizzi Davvero lo Stress? Tensioni, Emozioni e Memorie del Corpo con Fabio Sinibaldi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6b3F2qEd3Pg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dove SOMATIZZI davvero lo STRESS? MEMORIE SOMATICHE, EPIGENETICA e CORPO | con Fabio Sinibaldi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3901
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756626019",
+      "score": 104,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "70 - Perché Certi Trigger Parlano di Te? Inconscio, Zone Ombra e Individuazione con Martina Ferrari",
+        "youtubeUrl": "https://www.youtube.com/watch?v=stflgO2-ptQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché i TUOI TRIGGER PARLANO di TE? INCONSCIO, ZONE OMBRA E INDIVIDUAZIONE | con Martina Ferrari",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 4178
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754884352",
+      "score": 106,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "69 - SOLO - Quando Perdi Chi Ami Due Volte: La Mia Storia con il Lutto Ambiguo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gp_wT60yV84",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando PERDI chi AMI due VOLTE | la mia storia con il lutto ambiguo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 924
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753079991",
+      "score": 106,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "68 - Provi il Piacere che Ti Meriti? Sesso, Libertà e Desiderio con Livio Ricciardi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SmQnECzbJY0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PROVI il PIACERE che ti MERITI? SESSO, LIBERTÀ e DESIDERIO | con Livio Ricciardi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2215
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751040541",
+      "score": 103,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "67 - Quando il Male Non È Solo Fisico: Connessione Corpo-Mente, Paura e Dolore Cronico con Greta Tonelli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SB7wG6OsqMs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CONNESSIONE Corpo-MENTE? Quando il DOLORE NON è SOLO FISICO con Greta Tonelli",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3429
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747052031",
+      "score": 104,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "66 - Perché Combatti Contro Chi Sei? Mostri Interni, Ferite e Significato con Roberta Guzzardi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5iV8e1ZsPiI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché COMBATTI contro CHI SEI? MOSTRI INTERNI, DIFETTI e SIGNIFICATO | con Roberta Guzzardi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3103
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745160829",
+      "score": 106,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "65 - Smetti di Sentirti Sbagliata: Integrazione,  Spiritualità e Tarocchi con Fabiana Spagnuolo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=irLY8FdD7R8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SMETTI di SENTIRTI SBAGLIATA: INTEGRAZIONE, SPIRITUALITÀ E TAROCCHI | con Fabiana Spagnuolo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 4148
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734620002",
+      "score": 101,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "58 - Le conseguenze invisibili del trauma: Vergogna, distacco e senso di colpa con Vincenzo Caretti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B_A0jvLUdnM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TRAUMA, VERGOGNA e DISTACCO | con lo psicoterapeuta Vincenzo Caretti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3725
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728552662",
+      "score": 101,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "55 - Sensibilità o ipersensibilità? Risorse, contesti e relazioni con Francesca Santamaria Palombo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l6GKJsbaanw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SENSIBILITÀ, RELAZIONI, CONFINI | con la psicoterapeuta PAS Francesca Santamaria PALOMBO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 1637
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718145115",
+      "score": 102,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "48 - Chi ti ha detto che non puoi? Condizionamenti, paure e viaggi in solitaria con Francesca Di Pietro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Xr7b7YHPJuI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PAURE, CONDIZIONAMENTI e VIAGGI IN SOLITARIA | con la travel coach Francesca DI PIETRO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3155
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709457214",
+      "score": 101,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "Il self-love è una bugia? Amore, relazioni e riconoscimento con Leonardo Mendolicchio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CEHbDNKL2uI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SENTIRSI AMATI, SELF-LOVE E RICONOSCIMENTO | Con lo psichiatra Leonardo Mendolicchio",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2029
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708685204",
+      "score": 102,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "42 - Ciclo e salute mentale: Ormoni, fasi mestruali e contraccettivi con Serena Saracini",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bVQvckIDvRA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CICLO, SALUTE MENTALE e ORMONI | Con la farmacista Serena Saracini",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 3275
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705941936",
+      "score": 101,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "41 - SOLO - Come ho abbracciato la mia bambina interiore ferita con l'autoipnosi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FmxlmV6qL4M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FERITE EMOTIVE, INCONSCIO E AUTOIPNOSI | Come ho abbracciato la mia bambina interiore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 992
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000696450544",
+      "score": 103,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "36 - La verità sul sesso: Piacere, autoerotismo e relazioni con Leni Marseglia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x85V4a3yCmg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SESSO, PIACERE E RELAZIONI | Con la psicosessuologa Leni Marseglia",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2691
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674817703",
+      "score": 101,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "27 - Il futuro della salute mentale? Terapia ps!chedelica, neuroscienze e ricerca con Tommaso Barba",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M6LH0dLK5OU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TERAPIA, FUTURO e RICERCA | Con il PHD Tommaso Barba",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2969
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000630934510",
+      "score": 100,
+      "record": {
+        "podcast": "Essere Serena Podcast",
+        "episode": "2 - Liberarsi dall'overthinking? Pensieri intrusivi, ruminazione e DOC da relazione con Lara Pelagotti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qPNskStgtWE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "OVERTHINKING, PENSIERI INTRUSIVI e COME USCIRNE | con la psicologa Lara PELAGOTTI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1711357663",
+        "youtubeChannelId": "UCm1KqjgVldS4vUi10ItPPpw",
+        "youtubeDurationSeconds": 2314
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000464784565",
+      "score": 101,
+      "record": {
+        "podcast": "Podcast 100% in Italiano, by Italy Made Easy",
+        "episode": "Most popular italian books",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zFYOlZIw-rQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Most Popular Italian Books in Italy - Italian Listening Practice [video in italiano]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1410851204",
+        "youtubeChannelId": "UCXGt7134NOG1mgS6Ox7edtw",
+        "youtubeDurationSeconds": 606
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000463231347",
+      "score": 106,
+      "record": {
+        "podcast": "Podcast 100% in Italiano, by Italy Made Easy",
+        "episode": "Italian Restaurants in Italy: Etiquette and Obsessions",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vdbsscz5CiM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Italian Restaurants in Italy - Etiquette and Obsessions [Video in Italiano]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1410851204",
+        "youtubeChannelId": "UCXGt7134NOG1mgS6Ox7edtw",
+        "youtubeDurationSeconds": 613
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000460642928",
+      "score": 102,
+      "record": {
+        "podcast": "Podcast 100% in Italiano, by Italy Made Easy",
+        "episode": "The Christmas movies Italian love to watch",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eAEbCyMyy-4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Christmas Movies Italians Love to Watch -  Italian Listening Practice [Video in Italiano]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1410851204",
+        "youtubeChannelId": "UCXGt7134NOG1mgS6Ox7edtw",
+        "youtubeDurationSeconds": 605
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798551680",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第100集：今天的中国孩子们怎么了？What's wrong with the Chinese kids today",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sc5J5VBxLCU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第100集：今天的中国孩子们怎么了？What’s wrong with the Chinese kids today | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1737
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791532952",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第98集：项羽，英雄的悲剧 Xiang Yu, tragedy of a hero",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i6e3QRbMoCQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第98集：项羽，英雄的悲剧 Xiang Yu, tragedy of a hero | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1856
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787586228",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第97集 : 《奥德赛》和茶歇中文的回来 The Odyssey and the Comeback of TeaTime Chinese",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w5Q5y2Zmvhg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第97集 : 《奥德赛》和茶歇中文的回来 The Odyssey and the Comeback of TeaTime Chinese | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1690
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681563293",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第94集 : 一起读琼瑶的《陌生人》Read «The Stranger » by Chiung Yao",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sCtRFSu4W7I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第94集 : 一起读琼瑶的《陌生人》Read «The Stranger » by Chiung Yao | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1757
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677990074",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第93集: 张骞和丝绸之路 Zhang Qian and the Silk Road",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5fWvyFMrD9g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第93集: 张骞和丝绸之路 Zhang Qian and the Silk Road | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1419
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673210311",
+      "score": 103,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第92集:《黑神话：悟空》的成功故事 The success story of \"Black Myth: Wukong\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uloGRn4C76Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第92集:《黑神话：悟空》的成功故事 The success story of “Black Myth: Wukong” | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1333
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000671334349",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第91集: 中国历史上的刺杀事件 Assassination Attempts in Chinese History",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KJa6ByxOJ8w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第91集: 中国历史上的刺杀事件 Assassination Attempts in Chinese History | intermediate Chinese podcast (CHN sub)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1515
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669494129",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第90集 : 特朗普遇刺  Assassination Attempt on Donald Trump",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NlxvwWsamHw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第90集 : 特朗普遇刺  Assassination Attempt on Donald Trump | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1397
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653207361",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第88集: 中国学生为什么出国留学? Why do Chinese students study abroad?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4VXLhGyyaRw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第88集: 中国学生为什么出国留学? Why do Chinese students study abroad? | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1591
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649850314",
+      "score": 100,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第87集: 中国的航天计划 Chinese Space Program",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WSGCkU5JKK4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第87集: 中国的航天计划 Chinese Space Program | intermediate Chinese podcast (CHN sub)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1645
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641936856",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第83集: 汉字历史的小故事 Stories on the History of Chinese Characters",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HsKTD1R-184",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第83集: 汉字历史的小故事 Stories on the History of Chinese Characters | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1386
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633318018",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第79集: 孙悟空大闹天宫 Monkey King & Havoc in Heaven",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sHZJ0bkqYUk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第79集: 孙悟空大闹天宫 Monkey King & Havoc in Heaven | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1410
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631605368",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第78集: 越南和中国的历史 History between Vietnam and China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bf7-Utst2iU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第78集: 越南和中国的历史 History between Vietnam and China | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1301
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000629935416",
+      "score": 100,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第77集: 中国人的美国移民史 History of Chinese Immigration to the US",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XbY5XwSaL8s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第77集: 中国人的美国移民史 History of Chinese Immigration to the US | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1163
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000628258807",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第76集: 中国的人口老龄化 Ageing Population of China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wVy9hLkSBt4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第76集: 中国的人口老龄化 Ageing Population Of China | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1598
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000623849301",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第74集: 上海人的早餐 Traditional breakfast of Shanghai",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YridUU0RQZw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第74集: 上海人的早餐 Traditional breakfast of Shanghai | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1541
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621975516",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第73集：末代皇帝: 溥仪 (下) The Last Emperor: Puyi (Part 2)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UucFNTAEnYw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第73集：末代皇帝: 溥仪 (下) The Last Emperor: Puyi (Part 2) | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1613
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621974156",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第72集：末代皇帝: 溥仪 (上) The Last Emperor: Puyi (Part 1)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YumfQgBsI30",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第72集: 末代皇帝: 溥仪 (上) The Last Emperor: Puyi (Part 1) | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1465
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000619359263",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "茶歇中文第71集: 泰坦号潜水器的事故 The Accident of the Submersible \"TITAN\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9M-h20IhksM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "茶歇中文第71集: 泰坦号潜水器的事故 The Accident of the Submersible \"TITAN\" | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1027
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000614466092",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第67集: 中国神话里的世界的起源 The Origin of the World in Chinese Mythology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3-eZq06Qu7A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第67集: 中国神话里的世界的起源 The Origin of the World in Chinese Mythology | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1181
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000613348130",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第66集: 一起来读《最后一课》\"The Last Class\" by Alfonse Daudet (1873)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5SsmhK87zb8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第66集: 一起来读《最后一课》\"The Last Class\" by Alfonse Daudet (1873) | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1094
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000611006038",
+      "score": 100,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第65集: 三个关于 \"坚持\" 的成语故事 3 Chinese proverbs on \"Perseverance\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zRBoI7aPpek",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第65集: 三个关于 “坚持” 的成语故事 3 Chinese proverbs on \"Perseverance\"| intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1040
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000609997235",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第64集: 中国的社会信用体系 The \"Social Credit System\" in China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vaeUmzBbj0s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第64集: 中国的社会信用体系 The \"Social Credit System\" in China | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1057
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606814973",
+      "score": 100,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第63集: 中国历史上的抗议运动 Protests in Chinese History",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cyZ8novP4Po",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第63集: 中国历史上的抗议运动 Protests in Chinese History | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1010
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000600316890",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第61集: 一起读鲁迅的《藤野先生》Let's read \"Fujino Sensei\" by Lu Xun",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c4OEkPJmwic",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第61集: 一起读鲁迅的《藤野先生》Let's read \"Fujino Sensei\" by Lu Xun | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1247
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000598542096",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第60集: 关于冬天的成语故事 Proverbs about \"winter\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M2pGNYCq3DU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第60集: 关于冬天的成语故事 Proverbs about \"winter\" | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 891
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000593841973",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第59集: 在法国实习的经历 My Internship Experience in France",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j5CSF8jjFm0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第59集: 在法国实习的经历 My Internship Experience in France | intermediate Chinese podcast (sub)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 949
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000591592749",
+      "score": 103,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第58集: 《寄小读者》从日本到美国 To my Little Readers: From Japan to America",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yD-Lu548lkk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第58集: 《寄小读者》从日本到美国 To my Little Readers: From Japan to America | intermediate Chinese podcast (sub)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 882
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000589965030",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第57集: 一起来读冰心的寄小读者 Let's read \"To My Little Readers\" by Bing Xin (1923)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CCINRBMdMCw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第57集: 一起来读冰心的寄小读者 Let's read \"To My Little Readers\" by Bing Xin (with subtitle)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1089
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000585169506",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第55集: 中国历代的首都 All Capital Cities in the History of China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uTFBs4pc7UU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第55集: 中国历代的首都 All Capital Cities in the History of China | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1146
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000583522135",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第54集: 中国人的通讯工具 Communication Tools used by Chinese People",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wYC_fqPkjdg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第54集: 中国人的通讯工具 Communication Tools used by Chinese People | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1210
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000580150508",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第52集: 英国女王的一生 The Life of Queen Elizabeth II",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NEtfvN-YV_s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第52集: 英国女王的一生 The Life of Queen Elizabeth II | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 735
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000579244257",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第51集: 小学的生活 Life at Elementary School",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sdq-n9PK_TU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第51集: 小学的生活 Life at Elementary School | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1107
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000577730319",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第50集: 外国人对中国人的误解 Common Misunderstandings about China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=My8I2L2xfto",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第50集: 外国人对中国人的误解 Common Misunderstandings about China | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1160
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000576134450",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第49集: 中国的 \"四大发明\" The \"Four Great Inventions\" of China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jms5WPscctM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第49集: 中国的 \"四大发明\" The \"Four Great Inventions\" of China | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1064
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000569668056",
+      "score": 103,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第46集:  25年前，香港回归了 25 Years Ago, Hong Kong Returned to China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MxKPDgQiBx4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第46集: 25年前，香港回归了 25 Years Ago, Hong Kong Returned to China. | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1095
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000541299501",
+      "score": 103,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第30集: 周处: 人是可以改变的 Zhou Chu: a person can always change for the better",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X4qefcK8jyE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第30集: 周处: 人是可以改变的 Zhou Chu: a person can always change for the better | intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 818
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000539160752",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第28集: 怎么称呼别人? How to address other people?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XxceOekzhlE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第28集: 怎么称呼别人? How to address other people? | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 858
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000534767435",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第25集: 中国人为什么爱喝热水? Why do Chinese people love to drink hot water?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AEm785Z1pLI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第25集: 中国人为什么爱喝热水? Why do Chinese people love to drink hot water? | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 924
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532310675",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第23集: 近况, 以及中国人的工作观 Recent Updates & Chinese People's Work Ethics",
+        "youtubeUrl": "https://www.youtube.com/watch?v=COiBkvHzcjc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第23集: 近况, 以及中国人的工作观 Recent Updates & Chinese People's Work Ethics | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1115
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000528875315",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第20集：各种各样的中国菜 Different kinds of Chinese food",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1AzpNo41G0s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "(Visual Podcast) 第20集：各种各样的中国菜 Different kinds of Chinese food  | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 897
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000526293794",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第17集：中国人喜欢学习语言吗？Do Chinese people enjoy learning languages?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=giuJ2x41Klw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第17集：中国人喜欢学习语言吗？Do Chinese people enjoy learning languages? | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 861
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000524340303",
+      "score": 102,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第15集：我的童年，从上海到云南 My Childhood, from Shanghai to Yunnan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zKMODaQFtj0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第15集：我的童年，从上海到云南 My Childhood, from Shanghai to Yunnan | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 873
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000523190085",
+      "score": 99,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第14集：再见，袁隆平爷爷 Goodbye, Grandpa Yuan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jhbCO26CIjQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第14集：再见，袁隆平爷爷 Goodbye, Grandpa Yuan | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 695
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000522036974",
+      "score": 104,
+      "record": {
+        "podcast": "TeaTime Chinese 茶歇中文",
+        "episode": "第13集：简单介绍一下简体字 A Simple History of Simplified Chinese",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AhtqN7u_Qb0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "第13集：简单介绍一下简体字 A Simple History of Simplified Chinese | Intermediate Chinese podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1557463835",
+        "youtubeChannelId": "UCd62LH5bViDMIiPYhwcJXVQ",
+        "youtubeDurationSeconds": 1153
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768353601",
+      "score": 105,
+      "record": {
+        "podcast": "Busy, Yet Pretty",
+        "episode": "The Spring Into Summer Glow-Up Guide: Confidence, Feeling Healthy & Finding Your Aesthetic (ft. A Better You)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vCuKAdlRSrc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Spring Into Summer Glow-Up Guide: Confidence, Feeling Healthy & Finding Your Aesthetic",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1604034708",
+        "youtubeChannelId": "UCx48PsDdAossgZjWWnXbvvg",
+        "youtubeDurationSeconds": 2745
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763765873",
+      "score": 103,
+      "record": {
+        "podcast": "Busy, Yet Pretty",
+        "episode": "Spring Morning & Night Routines + Hobbies For A Whimsy Spring (ft. The Wellness Cafe)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hdjbg9D7E2w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Spring Morning & Night Routine + Hobbies For A Whimsy Spring ft. The Wellness Cafe (Podcast Ep)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1604034708",
+        "youtubeChannelId": "UCx48PsDdAossgZjWWnXbvvg",
+        "youtubeDurationSeconds": 3076
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000611308822",
+      "score": 104,
+      "record": {
+        "podcast": "Busy, Yet Pretty",
+        "episode": "Your Dream Life In Beverly Hills With A Celebrity Private Chef",
+        "youtubeUrl": "https://www.youtube.com/watch?v=noj2eYCz25w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Your Dream Life In Beverly Hills With A Celebrity Private Chef | \"Busy, Yet Pretty\" Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1604034708",
+        "youtubeChannelId": "UCx48PsDdAossgZjWWnXbvvg",
+        "youtubeDurationSeconds": 1832
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788855950",
+      "score": 104,
+      "record": {
+        "podcast": "On the Air",
+        "episode": "About the New QST Product Review Comparison Tool for ARRL Lab-Tested Devices",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0D4UA552SNw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "New QST Product Review Comparison Tool for ARRL Lab-Tested Devices",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494508201",
+        "youtubeChannelId": "UCzn9oVj62EFaJHjQcohwbmg",
+        "youtubeDurationSeconds": 1167
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000612659361",
+      "score": 103,
+      "record": {
+        "podcast": "On the Air",
+        "episode": "Getting On the Air for the June VHF Contest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UuYHVS5FfB4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "On the Air Podcast — Getting On the Air for the June VHF Contest!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494508201",
+        "youtubeChannelId": "UCzn9oVj62EFaJHjQcohwbmg",
+        "youtubeDurationSeconds": 1126
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000608837378",
+      "score": 106,
+      "record": {
+        "podcast": "On the Air",
+        "episode": "Where Do Hams Fit Into the Incident Command System?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-EQYnrCH9Kg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "On the Air Podcast — Where Hams fit into the Incident Command System?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494508201",
+        "youtubeChannelId": "UCzn9oVj62EFaJHjQcohwbmg",
+        "youtubeDurationSeconds": 1345
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000603488428",
+      "score": 106,
+      "record": {
+        "podcast": "On the Air",
+        "episode": "The Thrill of the Chase: Radio Orienteering",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UGskvR0BjHw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "On the Air Podcast — The Thrill of the Chase: Radio Orienteering",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494508201",
+        "youtubeChannelId": "UCzn9oVj62EFaJHjQcohwbmg",
+        "youtubeDurationSeconds": 1094
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000598899052",
+      "score": 100,
+      "record": {
+        "podcast": "On the Air",
+        "episode": "How to Be On the Air All Year with VOTA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E9QcqSXD8nA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "On the Air Podcast — How to Be On the Air All Year with VOTA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1494508201",
+        "youtubeChannelId": "UCzn9oVj62EFaJHjQcohwbmg",
+        "youtubeDurationSeconds": 959
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804645899",
+      "score": 104,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1446 - Interview: An Indian Mum, a Fijian Dad and an Australian Son - Kabir Battan Singh",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0aI0hc0xPBo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "An Indian Mum, a Fijian Dad and an Australian Son - Kabir Battan Singh",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 3066
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797996619",
+      "score": 105,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1441 - Interview: Indian Roots, British Childhood, Australian Life | Prithi Dey, Head of Podcasts at Spotify AU/NZ",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-nzAxYJE2V4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Indian Roots, British Childhood, Australian Life - Prithi Dey, Head of Podcasts at Spotify AU NZ",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 3145
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724242462",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1373 - 25 Things That Only Happen in Australia | Australian Culture Shock",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-01aiB1kVdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "25 Things That Only Happen in Australia | Australian Culture Shock",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1092
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723699312",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1372 - 18 Weird Things That Shock Tourists in Japan | Japanese Culture Shock",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XfB7E8dpHdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "18 Weird Things That Shock Tourists in Japan | Japanese Culture Shock",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1447
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697820645",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1331 - How Australia Nearly Killed This British Man",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eWAQr2GPwfc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Australia Nearly Killed This British Man",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1413
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000694663180",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1327 - 10 Lies Americans Believe About Australia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cNwMkNZibBk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "10 Lies AMERICANS Believe About AUSTRALIA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1209
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000689574513",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1324 - 9 Reasons Australia is SUPER WEIRD to Vietnamese People",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kri8z4zfc8A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "9 Reasons Australia is SUPER WEIRD to Vietnamese People",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1224
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000687423306",
+      "score": 101,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1322 - 11 Weird Australian Culture Shocks From an Argentinian's Perspective",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aZTlV9w38f4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "11 WEIRD Australian Culture Shocks",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1197
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680798217",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1313 - Why BRITS are MIGRATING to AUSTRALIA in Record Numbers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OVZ93A5LpfY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why BRITS are MIGRATING to AUSTRALIA in Record Numbers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1514
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678368445",
+      "score": 106,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1309 - 28+ Aussie Slang Words Foreigners DON'T UNDERSTAND!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Y1-lI-itBKI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "28+ Aussie Slang Words Foreigners DON'T UNDERSTAND!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1226
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674979032",
+      "score": 99,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1302 - 26 Australianisms Canadians Don't Understand",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5aA2yEvYzk0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "26 Australianisms Canadians DON'T Understand 🇨🇦 😲 | Aussie Slang",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 1244
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663567902",
+      "score": 103,
+      "record": {
+        "podcast": "Aussie English",
+        "episode": "AE 1287 - How I Got Fluent in a Language without Leaving Australia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vMGSUS3Y-F8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Got Fluent in a Language without Leaving Australia | Brazilian Portuguese",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1089059076",
+        "youtubeChannelId": "UCPIAvE0MO9pyWGNh5OoYInQ",
+        "youtubeDurationSeconds": 2646
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804070117",
+      "score": 99,
+      "record": {
+        "podcast": "Essere Genitore - Crescere insieme ai propri figli",
+        "episode": "7 adolescenti su 10 non si sentono capiti - Tuo figlio?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VbypUNY7kqU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "7 adolescenti su 10 non si sentono capiti | Podcast per genitori di adolescenti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1803134839",
+        "youtubeChannelId": "UCVR6VvLVYKidK69cHB37Jew",
+        "youtubeDurationSeconds": 973
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783084726",
+      "score": 112,
+      "record": {
+        "podcast": "Geburtskanal | Über Schwangerschaft, Geburt, Wochenbett & Baby-Zeit",
+        "episode": "#84 Bonusfolge: Myofasziales Training zum Mitmachen - mit Sara",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1jMUoxj4Kts",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Geburtskanal Bonusfolge #84: Myofasziales Training zum Mitmachen - mit Sara Schütz",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1693879561",
+        "youtubeChannelId": "UCA3g2VjR_OnS0o5sItUetHw",
+        "youtubeDurationSeconds": 2126
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721639657",
+      "score": 112,
+      "record": {
+        "podcast": "Talking Toddlers",
+        "episode": "The #1 Sleep Mistake Parents Don’t Know They’re Making - And How To Easily Fix It Ep 116",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ejSEum3DrsM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The #1 Sleep Mistake Parents Don't Know They're Making - And How To Fix It Easily",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1620960203",
+        "youtubeChannelId": "UCfr-xrKRzeBWTqT5zrK2sAQ",
+        "youtubeDurationSeconds": 2014
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000558665576",
+      "score": 104,
+      "record": {
+        "podcast": "Talking Toddlers",
+        "episode": "Introduction / Why Now? Ep #1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zTs0n3sqg8E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Introduction / Why Now? Ep #1",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "1620960203",
+        "youtubeChannelId": "UCfr-xrKRzeBWTqT5zrK2sAQ",
+        "youtubeDurationSeconds": 2427
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652864054",
+      "score": 99,
+      "record": {
+        "podcast": "Storynory - Audio Stories For Kids",
+        "episode": "Introducing Stories, Science & Secrets",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Uv-y77000ZU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stories, Science and Secrets Interview",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-23T15:06:26.045470+00:00",
+        "appleCollectionId": "94571049",
+        "youtubeChannelId": "UCI7gXZrVe2y-u5LGLilMvvQ",
+        "youtubeDurationSeconds": 1013
+      },
+      "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
