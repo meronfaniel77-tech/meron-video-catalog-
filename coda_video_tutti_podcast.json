@@ -265701,6 +265701,3706 @@
       },
       "sourceGeneratedAt": "2026-12-23T15:06:25.515614+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641690871",
+      "score": 104,
+      "record": {
+        "podcast": "BimbiMusicali Podcast",
+        "episode": "05 - Esprimi ciò che hai dentro con l'arte e con la musica: ne parliamo con l'artista Daniela Romagnoli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4Hlv19f7rM0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Esprimi ciò che hai dentro con l'arte e con la musica: intervista all'artista Daniela Romagnoli",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1725800574",
+        "youtubeChannelId": "UC7aYbKi9-xcyuE2VDWSlzGw",
+        "youtubeDurationSeconds": 1110
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641690843",
+      "score": 103,
+      "record": {
+        "podcast": "BimbiMusicali Podcast",
+        "episode": "03 - Le strategie educative più efficaci per il benessere di genitori e bambini- ne parliamo con Nicola Tomba",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Rcv070mBenQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Intervista a Nicola Tomba: le strategie educative più efficaci per il benessere di genitori e bimbi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1725800574",
+        "youtubeChannelId": "UC7aYbKi9-xcyuE2VDWSlzGw",
+        "youtubeDurationSeconds": 1863
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807960649",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Comment réinventer les héros de notre enfance - Marie Aubinais - #295",
+        "youtubeUrl": "https://www.youtube.com/watch?v=phTUAkAWKJE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Reinvent the Heroes of Our Childhood - Marie Aubinais - #295",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2428
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805397410",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Pourquoi les cancers d'enfants augmentent-ils ? - Laurence Huc - #293",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Zd4FE1kjdkI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why are childhood cancers on the rise? - Laurence Huc - #293",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2468
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802855547",
+      "score": 110,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Parents et école : comment trouver sa juste place ? - Chloé Riban - #291",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lkHfZp5wLkc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Parents and School: How to Find Your Place? - Chloé Riban - #291",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2211
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799954933",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Les enfants ont-ils encore le temps de grandir ? - Jérôme Colin - #289",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uA-NtV-gjrY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Do Children Still Have Time to Grow Up? - Jérôme Colin - #289",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2188
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797543025",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "A-t-on le pouvoir de rendre nos enfants heureux ? - Béatrice Millêtre - #287",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N2Ph07ligB0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Do We Have the Power to Make Our Children Happy? - Béatrice Millêtre - #287",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2879
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793790845",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Pourquoi les lycéens ne veulent plus de ce lycée - Grégoire Borst - #285",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o9kLAi2SwNw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why High School Students Are Done with High School - Grégoire Borst #285",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 3300
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791392026",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Comment traverser l'épreuve d'une naissance difficile ? - Héloïse des Monstiers - #283",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SI-TTD-Z59k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Get Through a Difficult Birth - Héloïse des Monstiers - #283",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 3233
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788783787",
+      "score": 108,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Comment éduquer nos enfants à l'intelligence artificielle ? Amélia Matar - #282",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o_dsM4-ptkQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to educate our children about artificial intelligence? Amélia Matar - #282",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2417
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766549197",
+      "score": 108,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Comment devenir compétent avec les enfants ? - Marion Cuerq - #271",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xVYGs7xjKKw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to become competent with children? - Marion Cuerq - #271",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 3241
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758767387",
+      "score": 110,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Lire aux bébés dès la naissance : pourquoi ça change tout ? - Pr Valérie Biran & Adèle Boulanger - #267",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MmE_EotUUcg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reading to babies from birth: why it changes everything? By Valérie Biran & Adèle Boulanger #267",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2379
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757417874",
+      "score": 112,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "L'adoption qui a changé sa vie, et celles de milliers de filles - Tina Kieffer - #266",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iMk2kEDSKpU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'adoption qui a changé sa vie, et celle de milliers de filles - Tina Kieffer - #266",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2079
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745234880",
+      "score": 108,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Hervé Tullet : L'enfant, cette révolution qui bouillonne en chacun de nous - #258",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6L4VLfBH200",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hervé Tullet: The child, this revolution bubbling within each of us - #258",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2754
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741781840",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "À quoi ressemble l'école idéale ? - Wandrille Marchais - #256",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hjQvZKaTpfc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What does the ideal school look like? - Wandrille Marchais - #256",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2752
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740784291",
+      "score": 112,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "[DE L'ENFANT AU PARENT] Marie Perarnau : Comment la parentalité nous révèle - #5",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pd0XiSMl-Fw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "[DE L'ENFANT AU PARENT] Comment la parentalité nous révèle - Marie Perarnau - #5",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2203
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727281946",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Pourquoi 10% des élèves (des garçons) occupent 80% de la cour de récré ? - Édith Maruéjouls - #245",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N-akVmHXEkE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why do 10% of students (boys) occupy 80% of the playground? - Édith Maruéjouls - #245",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2052
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721592599",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "BEST-OF / Le rôle d'une grand-mère - Pause éducative",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Tru63vO1OYw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le rôle d'une grand-mère  - Pause éducative",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 950
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000719583820",
+      "score": 101,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "BEST-OF / Développer la confiance en soi des enfants - Pause éducative",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I5xMLn47cVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Développer l'autonomie des enfants de 4 ans à l'adolescence - partie 2 - Pause éducative",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 1869
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718762291",
+      "score": 112,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "BEST-OF / Comment les parents influencent-ils la personnalité de leur enfant ? - Gabrielle Douieb - #233",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HuS__DIcNZI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Comment les parents influencent-ils la personnalité de leur enfant ? - Gabrielle Douieb - #233",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2585
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716598719",
+      "score": 106,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "Comment parler d'actualité aux enfants ? - Pauline Leroy - #240",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vunF-c-7MSM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to talk to children about current events? - Pauline Leroy - #240",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 2278
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714597091",
+      "score": 112,
+      "record": {
+        "podcast": "Les Adultes de Demain : Réinventer l'enfance et l'éducation",
+        "episode": "[DE L'ENFANT AU PARENT] Jonathan Langlois (Les Lueurs) : Guérir de nos blessures d'enfance - #3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xvG7nir9TL4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "[DE L'ENFANT AU PARENT] Nos blessures d'enfance nous façonnent - Jonathan Langlois (Les Lueurs) #3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1498741069",
+        "youtubeChannelId": "UCSqel3K21bF-_Hile_yEz5A",
+        "youtubeDurationSeconds": 3098
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780198356",
+      "score": 102,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "254: \"The Devils Mouth\" Cinematographer James Kniest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C6DMJ_cuDRY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "254: \"The Devil’s Mouth\" Cinematographer James Kniest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5243
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767876185",
+      "score": 101,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "242: Aerial Cinematographer Phil Arntz",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2_EAZdoHObw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "242: Aerial Cinematographer Phil Arntz (Supergirl, Mission Impossible, F1, and more!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4394
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754821833",
+      "score": 99,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "233: \"The Pitt\" Cinematographer Johanna Coelho",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nd0aWGI_KYo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "233: \"The Pitt\" Cinematographer Johanna Coehlo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3950
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741807517",
+      "score": 103,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "223: \"A House of Dynamite\" Cinematographer Barry Ackroyd, BSC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EhStgbCy_5Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "223: \"A House of Dynamite\" and \"The Hurt Locker\" Cinematographer Barry Ackroyd, BSC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4211
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726094240",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "208: \"The Handmaid's Tale\" DP Stuart Biddlecombe, BSC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MIKCo9b4K5k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "208: \"The Handmaid's Tale\" Cinematographer Stuart Biddlecombe, BSC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4022
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000719962402",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "201: ARRI Product Manager Chase Hagen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=coC6Ky6xR5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "201: ARRI Alexa35 Product Manager Chase Hagen",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5138
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709392181",
+      "score": 106,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "190: \"Black Mirror\" Cinematographer Stephan Pehrsson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=842eKOSqXnk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "190: \"Black Mirror\" Cinematographer Stephan Pehrsson, BSC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4359
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701051324",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "182: Chris Ray of \"Motion Clubhouse\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xriMNynO2XQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "182: Motion Clubhouse founder Chris Ray",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4114
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000675322412",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "163: \"Mr. Crocket\" DP Powell Robinson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nsAffo9BmMU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "163: \"Mr. Crocket\" Cinematographer Powell Robinson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3931
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669253346",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "159: \"Big Door Prize\" & \"Fargo\" DP Bella Gonzales",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PDaVkmE4hp4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "159: \"Big Door Prize\" & \"Fargo\" Cinematographer Bella Gonzales",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5596
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666224259",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "156: \"Jim Henson: Idea Man\" DPs Igor Martinovic & Vanja Cernjul",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZpY5RnJq49s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "156: \"Jim Henson: Idea Man\" Cinematographers Igor Martinovic & Vanja Cernjul",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4201
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000665427749",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "155: \"Mind Body Spirit\" DP Blake Horn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ElywtQKY1gc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "155: \"Mind Body Spirit\" Cinematographer Blake Horn",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3815
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000664698771",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "154: \"Quiet on Set\" DP Victor Tadashi Suarez",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6DbyJ0y7bOk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "154: \"Quiet on Set\" Cinematographer Victor Tadashi Suarez",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4087
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663353614",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "152: \"Prom Dates\" DP Bradford Lipson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o_mRRZ5Nvyw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "152: \"Prom Dates\" Cinematographer Bradford Lipson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3735
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000662607321",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "151: \"The Acolyte\" DP Chris Teague",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XAwz4U6YMsA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "151: \"The Acolyte\" Cinematographer Chris Teague",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3640
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661119105",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "149: \"Frasier\" 2023 DP Gary Baum, ASC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b7SotF2Gitc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "149: \"Frasier\" Cinematographer Gary Baum, ASC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3866
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000660675508",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "148: \"Bridgerton\" Season 3 DP Alicia Robbins",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hXmrrzO3wO8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "148: \"Bridgerton\" Season 3 Cinematographer Alicia Robbins",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4591
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000656481128",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "143: \"Constellation\" DP Markus Forderer, ASC BVK",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ezjcFC0oFQQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "143: \"Constellation\" Cinematographer Markus Forderer, ASC BVK",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5178
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655023693",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "141: \"Blackout\" DP Collin Brazie",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9fnBCqAo8E4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "141: \"Blackout\" Cinematographer Collin Brazie",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4212
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652205153",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "137: \"The Gentlemen\" DP Callan Green, ACS NZCS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4IuO9CIgzDE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "137: \"The Gentlemen\" Cinematographer Callan Green ACS, NZCS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3798
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000646367721",
+      "score": 99,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "130: \"Ferrari\" DP Erik Messerschmidt, ASC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JTf9LyAWLiI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "130: \"Ferrari\" & \"The Killer\" Cinematographer Erik Messerschmidt, ASC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 3009
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000644602706",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "128: \"The Creator\" DP Oren Soffer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AkUclcr1OYE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "128: \"The Creator\" Cinematographer Oren Soffer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5091
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642069308",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "125: \"The Holdovers\" DP Eigil Bryld",
+        "youtubeUrl": "https://www.youtube.com/watch?v=80E3v2wtOKM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "125: \"The Holdovers\" Cinematographer Eigil Bryld",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4489
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000635060478",
+      "score": 102,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "120: \"Asteroid City\" DP Robert Yeoman, ASC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vz-uR5uf-GU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "120: \"Asteroid City\" & \"Dogma\" Cinematographer Robert Yeoman, ASC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5012
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633518119",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "118: \"Foundation\" & \"Peaky Blinders\" DP Cathal Watters, ASC, ISC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BVGzOZhIAlc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "118: \"Foundation\" & \"Peaky Blinders\" Cinematographer Cathal Watters, ASC ISC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4739
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631837190",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "116: \"Foundation\" DP Owen McPolin, ISC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ke1aSeL1p_0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "116: \"Foundation\" Cinematographer Owen McPolin, ISC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 6226
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000628669226",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "112: \"Andor\" & \"The Crown\" DP Adriano Goldman",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HEMD7OyVdHk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "112: \"Andor\" & \"The Crown\" Cinematographer Adriano Goldman, ASC BSC ABC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4026
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000627061294",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "110: \"Wednesday\" DP David Lanzenberg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rSs-5qM6IUA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "110: \"Wednesday\" Cinematographer David Lanzenberg",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5350
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626300960",
+      "score": 106,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "109: \"Anamorphic on Budget\" creator Tito Ferradans",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eez8On616hc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "109: \"Anamorphic on a Budget\" creator Tito Ferradans",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5281
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622509474",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "104: \"Star Trek: Strange New Worlds\" DP Benji Bakshi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PEAnoPRCvuQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "104: \"Star Trek: Strange New Worlds\" Cinematographer Benji Bakshi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5146
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617763569",
+      "score": 101,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "97: \"Extrapolations\", \"Wonder Woman\" 1 & 2 & \"The Mandalorian\" DP Matthew Jensen, ASC",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UY5K8zA0OkI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "97: \"The Mandalorian\" and \"Extrapolations\" Cinematographer Matthew Jensen, ASC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4478
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617595049",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "96: \"Perry Mason\" Season 2 DP Marialy Rivas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MLWsCNX0iWI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "96: \"Perry Mason\" Cinematographer Marialy Rivas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4111
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000613514735",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "93: \"Mrs. Davis\" DP Xavier Dolleans",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0nKksxgpdps",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "93: \"Mrs. Davis\" Cinematographer Xavier Dolleans",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4409
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606676547",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "89: \"King Coal\" DP Curren Sheldon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JrL8vvruQcY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "89: \"King Coal\" Cinematographer Curren Sheldon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4491
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000597714369",
+      "score": 104,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "82: \"Pitch Perfect: Bumper in Berlin\" DP Agnesh Pakozdi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dkPvaO4WtNM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "82: \"Pitch Perfect: Bumper in Berlin\" Cinematographer Agnesh Pakozdi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4238
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000589456308",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "81: “Devotion” DP Erik Messerschmidt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eTRVjaeNrYY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "81: \"Devotion\" Cinematographer Erik Messerschmidt, ASC",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 5760
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000585905524",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "77: \"Bandit\" DP Alexander Chinnici",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JcRyw-R1ut8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "77: \"Bandit\" & \"V/H/S/99\" Cinematographer Alexander Chinnici",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 4867
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000582347555",
+      "score": 100,
+      "record": {
+        "podcast": "Frame & Reference Podcast",
+        "episode": "73: \"Key and Peele\" DP Charles Papert",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gg6MzHj_hog",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "73: \"Key and Peele\" Cinematographer Charles Papert",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1551390088",
+        "youtubeChannelId": "UCc6dGx5Q0XE3sCsYUMEDHNw",
+        "youtubeDurationSeconds": 6201
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805170964",
+      "score": 100,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "Sunshine Through the Rain Review | Episode 200",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4bl5HxZgtIQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sunshine Through the Rain Review ☀️ | One of the Most Comforting & Beautifully Written C-Dramas",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 5418
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801131703",
+      "score": 101,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "When C-Dramas Lose the Plot | The Storylines That Tested Our Patience (Episode 197)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UxWkvxkY41c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When C-Dramas LOSE THE PLOT! 😤 The Most Frustrating Storylines",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 4535
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796236970",
+      "score": 110,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "Cdrama Actors Hall of Fame 🏆 Who Makes the Cut? (Ep 193)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kDTB7HRLeIU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cdrama Actors Hall of Fame 🏆 Who Deserves a Spot? | Tea & Soju Ep. 193",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 5277
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784201010",
+      "score": 112,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "The C-Drama Survival Kit: Things I Wish Someone Had Told Me (Ep 189)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jOHaU54cJmk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The C-Drama Survival Guide: Things I Wish Someone Had Told Me (Ep 189)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 2967
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773965536",
+      "score": 112,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "The Bad Kids: Still the Best Chinese Thriller? | Review (Ep 182)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ew7RBUB0G08",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Bad Kids Review: Is This Still the Best Chinese Thriller Ever Made? (Ep 182)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 5535
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770867057",
+      "score": 106,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "How My Cdrama Taste Has Evolved Since 2018 (Ep 179)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8EiYhbvBl4c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How I Watch Cdramas Now | My Taste Has Changed Since 2018 (Ep 179)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 2783
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769742050",
+      "score": 104,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "May Wrap Up - June Buzz (Ep. 178)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0z4yLcT9U08",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The C-Dramas I Watched in May + June Drama News & Rumours (Ep. 178)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 2369
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642716516",
+      "score": 104,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "Douban vs MDL - Top 10 2023 (Ep. 66)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wMCLfRr_za0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Douban vs MDL - Top 10 2023 (Ep. 66)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 3529
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000625401612",
+      "score": 104,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "1st Anniversary Q&A (Ep. 49)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BL0uRFnw2lg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "1st Anniversary Q&A (Ep. 49)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 4366
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000604221387",
+      "score": 104,
+      "record": {
+        "podcast": "Tea And Soju - A C-drama Podcast",
+        "episode": "The Xianxia Special (Ep. 27)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sldTdhlWVhw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Xianxia Special (Ep. 27)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1640521377",
+        "youtubeChannelId": "UCL78Iy79wsgHVwAcYhDT2Bw",
+        "youtubeDurationSeconds": 4117
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808835498",
+      "score": 99,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Gilmore to Consider: Forgotten Gilmore Gifts and FLORIDA!!!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sGxCZStK4Q4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Forgotten Gilmore Gifts!!! | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3059
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806352570",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Bracebridge Dinner, Revisited",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6M8RbqnhXgg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Bracebridge Dinner, Revisited | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5998
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805025839",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Haley’s Birthday Party: Taylor Swift x Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zXpwnbRysC4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Haley’s Birthday Party: Taylor Swift x Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4481
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799581284",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Greatest Hits of Jess Mariano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uJMN2ZE-I-A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Greatest Hits of Jess Mariano | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4709
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798321052",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Stars Holloween Returns",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B4bCoI-Uct0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stars Holloween Returns | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4697
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797234161",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Wedding Bell Dos & Donts: Tara’s Wedding Week",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fkeFVo0N7ng",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wedding Bell Dos & Donts: Tara’s Wedding Week | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 6457
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788821110",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Before They Were Stars in Stars Hollow",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XIndaI-UfWU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Before They Were Stars in Stars Hollow | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4872
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787148800",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Puffs, The Life and Death Brigade, and Rory Gilmore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h5QTiekNCk8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Puffs, The Life and Death Brigade, and Rory Gilmore | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4571
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786228042",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Gilmore to Consider: Rory’s Relationship to Money vs Dean, Jess, and Logan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l0laHhE-N1U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rory’s Relationship to Money vs Dean, Jess, and Logan | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 1980
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784014249",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Emily Henry Says Hello",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tgyncvJa53Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Emily Henry Says Hello | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 6936
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000782662203",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Scenes From A Gilmore Girls Prequel",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yRYmGtMay-Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scenes From A Gilmore Girls Prequel | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4019
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779843413",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Ins and Outs of Money on Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7XXovUIeNyk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Ins and Outs of Money on Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3744
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778672416",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Super Cool Slumber Parties",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uxaDEnNr7GE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Super Cool Slumber Parties | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3620
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776733158",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Gilmore to Consider: Did Jess push Rory and Dean together in Season 4?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O73VlJ-6WLM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Did Jess push Rory and Dean together in Season 4? | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 2544
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774822181",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Say Goodbye to Gilmore Girls on Netflix",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yyoZQt9GHKM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Say Goodbye to Gilmore Girls on Netflix | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 2866
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770741680",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Incredible Talking Townies",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2Pl2GwC-d28",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Incredible Talking Townies | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4427
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769975847",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Gilmore to Consider: When Did Rory Gilmore Hit Rock Bottom?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lZygmIHZSJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When Did Rory Gilmore Hit Rock Bottom? | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 1862
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768534012",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "That Lazy, Hazy, Crazy, Daisy Proposal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YDac8UcJjNE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "That LAZY, Hazy, Crazy, Daisy Proposal | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3843
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762595791",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Emily's Invested, Richard's Doin' The Least (with Kenzie Elizabeth)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fo0w8FWaUd8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Emily's Invested, Richard's Doin' The Least (with Kenzie Elizabeth) | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3513
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760001107",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Take The Easter Eggs…",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LEB-fmmTwbA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Take The Easter Eggs… | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3044
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756110737",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "A Marvelous Time: Pilot Recap (Preview)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bV1H1uBpcDI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Marvelous Mrs Maisel PILOT Recap [PREVIEW]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3230
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754430415",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "They Hate Blondes on Gilmore Girls, Don’t They?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VW6nG0-hY40",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "They Hate Blondes on Gilmore Girls, Don’t They? | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5944
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752858250",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Like Lane, Like Lorelai",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lzelaZqQHfs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Like Lane, Like Lorelai | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4798
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751169868",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Zack & Lane/Lane & Dave with Maya & Hunter",
+        "youtubeUrl": "https://www.youtube.com/watch?v=41AfNx-f-8o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Zack & Lane/Lane & Dave with Maya & Hunter | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5080
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750463631",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Brett Finished Gilmore Girls…Dig?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cvFPTIVqm6A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brett Finished Gilmore Girls…Dig? | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4615
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749014923",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "How Many Rom-Coms To Gilmore Girls?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-4LJBFYIcgI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Many Rom-Coms To Gilmore Girls? | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 1632
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743167857",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Gilmore to Say Wrapped 2025",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IWbVpsR7nPo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gilmore to Say Wrapped 2025 | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4815
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741506301",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Presenting “A Gilmore Girls Christmas Special”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9MPKOLR_x6Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Presenting “A Gilmore Girls Christmas Special” | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5174
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740384253",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Emily and Richard/Blair and Chuck",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RokrLb5LyqE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Emily and Richard/Blair and Chuck | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 8302
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735188201",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Votes Wanted: Elections on Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8mWdxAGpueg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Votes Wanted: Elections on Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4064
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734187217",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "A Tale of Gilmores and Murder [Gilmore to Say Revisited]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kzzzGevtOww",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Tale of Gilmores and Murder | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5540
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733844243",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Stars Holloween Dinner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=psO4pSBux2s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Stars Holloween Dinner | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3751
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732787264",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Kenny Ortega’s Alright For Directing Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KUnRr0-I7po",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kenny Ortega’s Alright For Directing Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4451
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730586880",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Just Like Luke and Rory",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SSjP5aphNUw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Just Like Luke and Rory | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5247
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726106255",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Love, Music, and The Town Troubadour",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r_y2dOJY10k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Love, Music, and The Town Troubadour | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3597
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725680389",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Real Town Troubadour with Grant-Lee Phillips",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VJttvW2G9z8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Real Town Troubadour with Grant-Lee Phillips | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3942
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724524615",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Back to School Again",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UPkPS2WmGaM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Back to School Again | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3779
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723570644",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "They Rank Gilmore Guys, Don’t They?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cgLWrbxgb_Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "They Rank Gilmore Guys, Don’t They? | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4993
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718441498",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Kill Me Now, We Have To Talk About Season 7",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jhsnqgSfDco",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kill Me Now, We Have To Talk About Season 7 | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5729
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714327264",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "That Darling Hannah Brown is Obsessed with Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DIlZrFh5BNI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "That Darling Hannah Brown is Obsessed with Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4258
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000713221146",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "ATX Revisited: Ten Years Later",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gRIK3ICfu4Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ATX Revisited: Ten Years Later | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5204
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712235975",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Sadie, Sadie, Tara’s an Engaged Lady!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fhCU3yRUwQo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sadie, Sadie, Tara’s an Engaged Lady! | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4616
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709132515",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "One’s Got Vegetables and the Other One Cooks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xZKTv0mq8tI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "One’s Got Vegetables and the Other One Cooks | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3356
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708301049",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Always A Mother, More Like Best Friends",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zfP1_iXOLm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Always A Mother, More Like Best Friends | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3285
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706497261",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Will You Fight Me Lorelai Gilmore?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kaWYELf8OjI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Will You Fight Me Lorelai Gilmore? | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5115
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705380208",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Fighting Like Mother Like Daughter",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4xS6R3yy9pw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fighting Like Mother Like Daughter | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 6028
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699618164",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Sebastian Conelli is Burning to Talk About Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=P8X-3N-rQSA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sebastian Conelli is Burning to Talk About Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 6703
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697607902",
+      "score": 99,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Emily in What-If Land",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qLGfVh4DU3Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Emily in What-If Land | Gilmore to Say Pocast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4581
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000691063607",
+      "score": 103,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "We Got Us A Gilmore Girls Virgin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kFu-XITYmMU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "We Got Us A Gilmore Girls Virgin | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5946
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000688845080",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "It Shouldn’t Have Been Marty",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4rso8k8KBIc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "It Shouldn’t Have Been Marty | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4597
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000686170238",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Dean & Luke, Jess & Chris",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X7soJso2pHs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dean & Luke, Jess & Chris | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4627
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684825662",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Perfect Winter Premiere",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-fRWheg6yrM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Perfect Winter Premiere | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4563
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680674531",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Winter Finales and Stuff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oZV13RWNwKQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Winter Finales and Stuff | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3639
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679050951",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Tortured Gilmores Department",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3OAl0Qfty_Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Tortured Gilmores Department | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 6761
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676624291",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Like Mother, Like Diner Owner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ymfKnECdXms",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Like Mother, Like Diner Owner | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3408
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674840146",
+      "score": 103,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Miss Gilmore, With The Bop-It, At The Gazebo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eY61UvC4F7Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Miss Gilmore, With The Bop-It, At The Gazebo | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 3413
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673143212",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Logan is the New and Improved Lorelai",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KLQS6DqE5B0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Logan is the New and Improved Lorelai | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5418
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672190170",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "I Solemnly Swear We’re Not in A Cult with Amanda Montell",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Toav6zfUMZM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Solemnly Swear We’re Not in A Cult with Amanda Montell | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4745
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000671400043",
+      "score": 103,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "The Reigning Gilmore Girls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZWzW3Q2Mp6Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Reigning Gilmore Girls | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4043
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668994362",
+      "score": 99,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Stassi in Stars Hollow",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L7H0JIbgwWM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stassi in Stars Hollow (with Stassi Schroeder) | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4464
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666763899",
+      "score": 106,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Gilmore Girls is Where They Found the Cozy Drama",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u65Yy34h9YY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gilmore Girls is Where They Found the Cozy Drama | Gilmore To Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 4578
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000665982454",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Face-Off (Tara and Haley’s Version)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JxKupFqJOtY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Face-Off (Tara and Haley’s Version) | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 2927
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663774786",
+      "score": 100,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Stan Zimmerman, We're Podcasting!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dFVEypuBZxU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stan Zimmerman, We're Podcasting! | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5732
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000662387826",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Wedding Bell Blues Revisited",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CvWId5MFFOM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wedding Bell Blues Revisited | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 7319
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000660893390",
+      "score": 104,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "It Should've Been Summer in Stars Hollow",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GzBlV8_NY0I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "It Should've Been Summer in Stars Hollow | Gilmore to Say Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 5408
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000659615860",
+      "score": 103,
+      "record": {
+        "podcast": "Gilmore To Say: A Gilmore Girls Podcast",
+        "episode": "Yulin Kuang’s Fangirl Heart Led Her To Her Creative Writing Career",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OAJoedXItdA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Yulin Kuang’s Fangirl Heart Led Her To Her Creative Writing Career | Gilmore To Say xGilmore To Read",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1606894327",
+        "youtubeChannelId": "UCBeO96pnJOaps9dexVqFcew",
+        "youtubeDurationSeconds": 7987
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648392061",
+      "score": 112,
+      "record": {
+        "podcast": "Машина эмпатии",
+        "episode": "«Прошлые жизни» Селин Сон: inyeon = one true love?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fUwHw_twkUY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "«Прошлые жизни» Селин Сон: inyeon = one true love? | подкаст \"Машина эмпатии\"",
+        "matchRule": "Titolo identico",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1723209582",
+        "youtubeChannelId": "UC_8dV2zLvL9VeTWgw06x08Q",
+        "youtubeDurationSeconds": 3492
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789484085",
+      "score": 102,
+      "record": {
+        "podcast": "RÉALISÉ SANS TRUCAGE",
+        "episode": "📰 BREAKING NEWS - Sommet lumière, Oradour-sur-Glane & remakes européens",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lMG1Lo3lbJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "📰 BREAKING NEWS - Sommet lumière, Oradour-sur-Glane & remakes européensepisode actu 14 septembre",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1661556314",
+        "youtubeChannelId": "UCaQpSbgEKQIgWEH8VtqL7EA",
+        "youtubeDurationSeconds": 2144
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746152487",
+      "score": 101,
+      "record": {
+        "podcast": "RÉALISÉ SANS TRUCAGE",
+        "episode": "🎤 ANNE ÉMOND et PATRICK HIVON - L'Entretien Sans Trucage (AMOUR APOCALYPSE)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PqX0qWDc2Go",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🎤 L'INTERVIEW - Anne Émond et Patrick Hivon pour AMOUR APOCALYPSE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1661556314",
+        "youtubeChannelId": "UCaQpSbgEKQIgWEH8VtqL7EA",
+        "youtubeDurationSeconds": 847
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808517162",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "TECHEXPERT - KISS.CLUB.MIX (20.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AkTMv1YWhOo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TECHEXPERT - Melodic Techno | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3773
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808418937",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "WANDER - KISS.CLUB.MIX (19.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uq8p67qPa_8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "WANDER - Hypnotic Techno | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3628
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808385214",
+      "score": 110,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "Ukraine Dancing - #485 (Lipich & Mytko HotMix) (18.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vvLEdWKfJSw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ukraine Dancing #485 | Танцювальний драйв від Lipich & Mytko",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3483
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807142801",
+      "score": 101,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "TAYLA MOSS - KISS.CLUB.MIX (12.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=47nQErrrj90",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TAYLA MOSS - Melodic House & Techno | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3601
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806776186",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "SHAROVARSKA - KISS.CLUB.MIX (10.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ulCBbffZOus",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SHAROVARSKA - Indie Dance | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 4513
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806567992",
+      "score": 100,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "DANNY BOY - KISS.CLUB.MIX (09.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5bQFFEKfZ9Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DANNY BOY - House | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3617
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805999827",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "MARGORA - KISS.CLUB.MIX (06.12.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4g7sWtLeUlc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MARGORA - Organic House | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3624
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803813445",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "SUN RISER - KISS.CLUB.MIX (24.11.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VLtT4hsjulY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SUN RISER - Progressive House | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3350
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803426620",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "TERUKO - KISS.CLUB.MIX (22.11.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=91sCwtSRNTs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TERUKO - Melodic Techno | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3480
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802952425",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "DINSLER - KISS.CLUB.MIX (19.11.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SNJTRmbW0oA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DINSLER - Afro House | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3747
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802282715",
+      "score": 99,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "BLUDOV - KISS.CLUB.MIX (16.11.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_Ujs7R4lXpY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "BLUDOV - Indie Dance | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3626
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802081712",
+      "score": 101,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "SONY NICK - KISS.CLUB.MIX (15.11.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FFvfvNVfMOc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SONY NICK - Melodic House & Techno  | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3995
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801525414",
+      "score": 100,
+      "record": {
+        "podcast": "KISS FM Ukraine",
+        "episode": "MECHANIC - KISS.CLUB.MIX (12.11.26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8brs0qtsdGw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MECHANIC - House | KISS.CLUB.MIX",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "437590435",
+        "youtubeChannelId": "UCHSEbr8S6EQUAhJYTCclapA",
+        "youtubeDurationSeconds": 3772
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754932668",
+      "score": 103,
+      "record": {
+        "podcast": "MZANSI DEEP",
+        "episode": "Session 404 - GUEST MIX by Motique + PRODUCERS CORNER by Sphecific",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GFyyzQ5ozm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Session 404 - GUEST MIX by Motique + PRODUCERS CORNER by Sphecific | MZANSI DEEP",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1141941405",
+        "youtubeChannelId": "UC0jMTAoqkqHqvSHgsN6-3Ag",
+        "youtubeDurationSeconds": 4248
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753466133",
+      "score": 103,
+      "record": {
+        "podcast": "MZANSI DEEP",
+        "episode": "Session 403 - Terence Rhoda - Producers Corner - Lukamusic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8rT26lE7-uI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Session 403 - Terence Rhoda - Producers Corner - Lukamusic | MZANSI DEEP",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1141941405",
+        "youtubeChannelId": "UC0jMTAoqkqHqvSHgsN6-3Ag",
+        "youtubeDurationSeconds": 4028
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732503842",
+      "score": 104,
+      "record": {
+        "podcast": "MZANSI DEEP",
+        "episode": "DEEP SOUL Journals 386 - Current Deep House Favourites",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RoZlU7TOveE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DEEP HOUSE Journals 386   Current Deep House Favourites",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1141941405",
+        "youtubeChannelId": "UC0jMTAoqkqHqvSHgsN6-3Ag",
+        "youtubeDurationSeconds": 3981
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712950636",
+      "score": 106,
+      "record": {
+        "podcast": "MZANSI DEEP",
+        "episode": "MZANSI DEEP SUNDAYS - DJ NAID - LIVE AT TEQUILA GANG",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QYhjlk_koAE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DJ NAID   LIVE AT TEQUILA GANG - MZANSI DEEP SUNDAYS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1141941405",
+        "youtubeChannelId": "UC0jMTAoqkqHqvSHgsN6-3Ag",
+        "youtubeDurationSeconds": 6842
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000687280791",
+      "score": 103,
+      "record": {
+        "podcast": "MZANSI DEEP",
+        "episode": "Session 350 - Problem Child TEN83 - Phoneless Vinyl Mix",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VLdHfHhltVE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Problem Child TEN83 - Phoneless Vinyl Mix - Session 350 -  DEEP HOUSE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1141941405",
+        "youtubeChannelId": "UC0jMTAoqkqHqvSHgsN6-3Ag",
+        "youtubeDurationSeconds": 5869
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757596287",
+      "score": 101,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Babaji e la Luce che Trasforma: Il Viaggio Spirituale con Jayadev Jaerschky | MantraVibes Podcast con Thea Crudi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3Cu9AvfuymE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Babaji and the Transforming Light with Jayadev Jaerschky | MantraVibes Podcast with Thea Crudi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 4440
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698158433",
+      "score": 102,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "L’Arte di Raccontare per Risvegliare le Coscienze con Thomas Torelli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Qh_R9M1Gy_U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L’Arte di Raccontare per Risvegliare le Coscienze con Thomas Torelli | MantraVibes con Thea Crudi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 3198
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000691981742",
+      "score": 103,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Viaggi, Miti e Incontri di uno Spirito Ribelle con Syusy Blady",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4b3wv7xPbRE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Viaggi, Miti e Incontri di uno Spirito Ribelle con Syusy Blady | MantraVibes con Thea Crudi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 3230
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684289322",
+      "score": 102,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Scoprire la Vocazione dell'Anima con Lucia Giovannini",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fkjSaT3Ia7U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scoprire la Vocazione dell'Anima con Lucia Giovannini | MantraVibes con Thea Crudi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 2945
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681027530",
+      "score": 104,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Quando l'India ti cambia la vita con Richard Romagnoli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nTG4qs2qbBY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando l'India Ti Cambia La Vita con Richard Romagnoli | MantraVibes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 2803
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654793233",
+      "score": 102,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "India: il potere delle esperienze trasformative",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fQUFlzk6ybk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "India: il potere delle esperienze trasformative | Mantra Vibes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 1639
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653114469",
+      "score": 102,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Ritrova i tuoi luoghi sacri",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-bGjKAQJ0ew",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ritrova i tuoi luoghi sacri | Mantra Vibes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 1523
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650252827",
+      "score": 102,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Kundalini, Tantra e l'Elemento Terra",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uNcGqSPqJxw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kundalini, Tantra e l'Elemento Terra | Mantra Vibes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 1004
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649469089",
+      "score": 100,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Perché pratico i Mantra?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X8CLa5C6EqI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perchè pratico i Mantra? | Mantra Vibes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 1899
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648649165",
+      "score": 103,
+      "record": {
+        "podcast": "Mantra Vibes",
+        "episode": "Energia Femminile e Shiva: un'8 Marzo Diverso dal Solito",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3Vwg-Gvqxuk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Energia Femminile e Shiva: un'8 Marzo Diverso dal Solito | Mantra Vibes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1719628298",
+        "youtubeChannelId": "UCvhW52qOJXfE8B9-HUKrJOA",
+        "youtubeDurationSeconds": 1543
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784645929",
+      "score": 101,
+      "record": {
+        "podcast": "RebeldesPodcast",
+        "episode": "32. Especial ÁFRICA: ¿por qué Dios permite el sufrimiento? | Fray Marcos, Gordo Verde y Carlos Bobillo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YfeME6jO0GA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AFRICA Special: Why does God allow suffering? | Fray Marcos, Gordo Verde and Carlos Bobillo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1868358568",
+        "youtubeChannelId": "UCwD2TLg-wPBUowNCvJpCIfg",
+        "youtubeDurationSeconds": 6791
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799544870",
+      "score": 104,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Cardinal Czerny on migrants, martyrs, and working for justice",
+        "youtubeUrl": "https://www.youtube.com/watch?v=quX9EXpogl0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cardinal Michael Czerny on migrants, martyrs, and working for justice",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3106
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792127956",
+      "score": 101,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "What does it mean to have a personal relationship with Jesus?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OJ66RdQcPIU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How can I have a personal relationship with Jesus?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3645
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751140389",
+      "score": 103,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "A Black, gay Catholic priest on living authentically",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MO6yAZMzoVA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Black, gay Catholic priest on living authentically | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2999
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750078872",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Praying with the Bible during Lent",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1lFSnUjKi88",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Praying with the Bible during Lent | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2979
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749021932",
+      "score": 104,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "\"Help, Thanks, Wow\": Three prayers that changed Anne Lamott",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9WZ_y_d05rk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Help, Thanks, Wow\": Three prayers that changed Anne Lamott | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2952
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747811240",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Richard Rohr on God, brokenness and healing",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gSQMtt6rhXo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Richard Rohr on God, brokenness and healing | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2897
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746799878",
+      "score": 103,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "The Catholic sister ministering to migrants at our border",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Jy_3teyW1Cc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Catholic sister ministering to migrants at our border | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2606
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745844694",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Cardinal Nemet’s practical advice for recovering from burnout",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MJlK9Yl6uzQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cardinal Nemet’s advice for recovering from burnout | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3004
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733809403",
+      "score": 103,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Brené Brown on Jesus and vulnerable spirituality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jddNUhUL-uI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brené Brown on Jesus and vulnerable spirituality | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3637
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731738799",
+      "score": 99,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Br. Guy Consolmagno on praying as a scientist",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LE_NFQzxUrE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Br. Guy Consolmagno on praying as a scientist | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3215
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730518370",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Adriana Trigiani on the spirituality of ‘showing up’",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c7aDwZPvRQA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Adriana Trigiani on the spirituality of \"showing up\" | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2784
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729214726",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "A Trappist monk on how to stop judging others",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zDzjdVsMLoc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Trappist monk on how to stop judging others | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3173
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727980100",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Mirabai Starr on mysticism for everyone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x0bNQiLE7jg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mirabai Starr on mysticism for everyone | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3554
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726994524",
+      "score": 101,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Catholic comedian Jim Gaffigan sometimes feels like a fraud",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rlYGb_5_wqA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jim Gaffigan sometimes feels like a fraud | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3078
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725642970",
+      "score": 103,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Cardinal Stephen Chow on being Christian in a Chinese culture",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3Y-cm7XEzKo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cardinal Stephen Chow on being Christian in a Chinese culture | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2146
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722619179",
+      "score": 102,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Spiritual wisdom from the youngest woman at the Vatican Synod, Julia Osęka",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gGBprsxlWTk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Spiritual wisdom from the youngest woman at the Synod | The Spiritual Life Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 2916
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715233190",
+      "score": 100,
+      "record": {
+        "podcast": "The Spiritual Life with Fr. James Martin, S.J.",
+        "episode": "Mary Karr: ‘a black belt sinner’ loved by God",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZUT6bTfcVgE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mary Karr on being ‘a black belt sinner’ | The Spiritual Life with Fr. James Martin, S.J.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-24T01:45:03.107396+00:00",
+        "appleCollectionId": "1819566062",
+        "youtubeChannelId": "UCKrLOIYtxTfjkBy5ho3FSaA",
+        "youtubeDurationSeconds": 3789
+      },
+      "sourceGeneratedAt": "2026-12-24T01:45:02.439055+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
