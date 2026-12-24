@@ -241,7 +241,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-24T12:40:52.192248+00:00",
+      "lastAttempt": "2026-12-24T14:57:00.653749+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -34226,12 +34226,12 @@
     },
     "1774505095": {
       "name": "Raging Moderates with Scott Galloway and Jessica Tarlov",
-      "lastAttempt": "2026-12-24T12:47:55.706228+00:00",
+      "lastAttempt": "2026-12-24T14:56:52.586352+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCcvDWzvxz6Kn1iPQHMl2teA",
       "youtubeSourceUrl": "https://www.youtube.com/@RagingModerates",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "672288149": {
       "name": "Il cacciatore di libri",
@@ -34281,6 +34281,742 @@
       "lastAttempt": "2026-12-24T12:48:16.159008+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1534829787": {
+      "name": "A Matter of Degrees",
+      "lastAttempt": "2026-12-24T14:57:01.105632+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCIe8votDkGvYhZteFodmPOA",
+      "youtubeSourceUrl": "https://www.youtube.com/@degreespod",
+      "status": "SCANSIONATO"
+    },
+    "940596219": {
+      "name": "eGovernment Podcast",
+      "lastAttempt": "2026-12-24T14:57:04.378503+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1656161127": {
+      "name": "The Merge",
+      "lastAttempt": "2026-12-24T14:57:09.453690+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCg55FbkgHrzwYZCEijhpcIw",
+      "youtubeSourceUrl": "https://www.youtube.com/@TheMergeMedia",
+      "status": "SCANSIONATO"
+    },
+    "1648031107": {
+      "name": "La via dei Guerrieri ViVi",
+      "lastAttempt": "2026-12-24T14:57:12.815606+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1697236184": {
+      "name": "Tinig Pinoy",
+      "lastAttempt": "2026-12-24T14:57:14.254455+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1442718224": {
+      "name": "Sights & Sounds Jingle Bell Run",
+      "lastAttempt": "2026-12-24T14:57:20.292038+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1567281128": {
+      "name": "The Capitol Forum",
+      "lastAttempt": "2026-12-24T14:57:20.591349+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1721159690": {
+      "name": "The Foreign Area Officer Podcast",
+      "lastAttempt": "2026-12-24T14:57:25.034794+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6825479132": {
+      "name": "The Economics Of It",
+      "lastAttempt": "2026-12-24T14:57:26.759689+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6829370989": {
+      "name": "Débloquer la machine",
+      "lastAttempt": "2026-12-24T14:57:30.284283+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6826604888": {
+      "name": "Sieh's mal so",
+      "lastAttempt": "2026-12-24T14:57:33.897280+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1307252136": {
+      "name": "The Holistic Herbalism Podcast",
+      "lastAttempt": "2026-12-24T14:57:37.201672+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCQZkDBYcBpka88DSGE3STWg",
+      "youtubeSourceUrl": "https://www.youtube.com/c/commonwealthherbs",
+      "status": "SCANSIONATO"
+    },
+    "1610884982": {
+      "name": "Autismo e dintorni",
+      "lastAttempt": "2026-12-24T14:57:49.344186+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1651103661": {
+      "name": "Osteopathic Saloon - Dr Alessio Collalti Osteopata D.O. & Fisioterapista",
+      "lastAttempt": "2026-12-24T14:57:50.538888+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1531540529": {
+      "name": "Spazio di consapevolezza",
+      "lastAttempt": "2026-12-24T14:57:53.335421+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCh1V1fOer5E5hmUURRBrp9A",
+      "youtubeSourceUrl": "https://www.youtube.com/c/BeatriceMazza",
+      "status": "SCANSIONATO"
+    },
+    "1607848109": {
+      "name": "Kabasho",
+      "lastAttempt": "2026-12-24T14:58:08.558201+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "73330911": {
+      "name": "All In The Mind",
+      "lastAttempt": "2026-12-24T14:58:09.749565+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1869674466": {
+      "name": "#ImperfettiLiberiFelici - Podcast di psicologia e crescita personale",
+      "lastAttempt": "2026-12-24T14:58:14.866727+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1422483488": {
+      "name": "Ghost of a Podcast: Astrology & Advice with Jessica Lanyadoo",
+      "lastAttempt": "2026-12-24T14:58:15.089381+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1634902202": {
+      "name": "Meditation Sounds",
+      "lastAttempt": "2026-12-24T14:58:18.205668+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1441342853": {
+      "name": "Coming hOMe®️ W/Dr.Onalee",
+      "lastAttempt": "2026-12-24T14:58:22.469486+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCuf9SgbWICcgNXpRxLJ4oXQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCuf9SgbWICcgNXpRxLJ4oXQ",
+      "status": "SCANSIONATO"
+    },
+    "1726156462": {
+      "name": "Where To Be A Woman",
+      "lastAttempt": "2026-12-24T14:58:30.730386+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1456803176": {
+      "name": "Dirty Talk",
+      "lastAttempt": "2026-12-24T14:58:30.890595+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1686407565": {
+      "name": "White Noise Sounds",
+      "lastAttempt": "2026-12-24T14:58:35.648998+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1744153829": {
+      "name": "Wybity z Orbity",
+      "lastAttempt": "2026-12-24T14:58:37.830387+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCvl-GLiyt508gotTCPovTFQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@wybityzorbity",
+      "status": "SCANSIONATO"
+    },
+    "1820098242": {
+      "name": "MICRO ET DOPAMINE, le TDAH de l'adulte au travail et dans la vie !",
+      "lastAttempt": "2026-12-24T14:58:44.890970+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1717743907": {
+      "name": "FONDAMENTALE",
+      "lastAttempt": "2026-12-24T14:58:48.152060+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1566872001": {
+      "name": "AIMS - Neuropsichiatria Infantile",
+      "lastAttempt": "2026-12-24T14:58:49.808530+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1846701533": {
+      "name": "unPAUSED with Dr. Mary Claire Haver",
+      "lastAttempt": "2026-12-24T14:58:52.803137+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "740675898": {
+      "name": "Sleep With Me",
+      "lastAttempt": "2026-12-24T14:58:54.586947+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1450935718": {
+      "name": "Inside Aesthetics",
+      "lastAttempt": "2026-12-24T14:58:57.636456+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCmtrSyerhWylenLdqFzeoIQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCmtrSyerhWylenLdqFzeoIQ",
+      "status": "SCANSIONATO"
+    },
+    "1488499843": {
+      "name": "Sleep Meditation Music - Relaxing Music for Sleep, Meditation & Relaxation",
+      "lastAttempt": "2026-12-24T14:59:08.017266+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1569466131": {
+      "name": "Pillow Talks",
+      "lastAttempt": "2026-12-24T14:59:08.370584+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCzf8xqC-GJd5tSPYYOjFiOw",
+      "youtubeSourceUrl": "https://www.youtube.com/c/VanessaMarin",
+      "status": "SCANSIONATO"
+    },
+    "1508380100": {
+      "name": "Live Well Be Well with Sarah Ann Macklin | Health, Lifestyle, Nutrition",
+      "lastAttempt": "2026-12-24T14:59:29.677877+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCASEE6WVp31E3FNeM-Mk_bw",
+      "youtubeSourceUrl": "https://www.youtube.com/@livewellbewellsarah",
+      "status": "SCANSIONATO"
+    },
+    "1826123551": {
+      "name": "The Dr. Layne Norton Podcast",
+      "lastAttempt": "2026-12-24T14:59:38.872989+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1572909667": {
+      "name": "The NASM-CPT Podcast With Rick Richey",
+      "lastAttempt": "2026-12-24T14:59:39.011764+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCjWgUFeyDbeQ3Q_eVCup_7Q",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCjWgUFeyDbeQ3Q_eVCup_7Q",
+      "status": "SCANSIONATO"
+    },
+    "1595620437": {
+      "name": "UNLOCKING PERFORMANCE",
+      "lastAttempt": "2026-12-24T14:59:50.586885+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1721280757": {
+      "name": "The Endurance Drive Podcast",
+      "lastAttempt": "2026-12-24T14:59:50.856059+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1742735655": {
+      "name": "Mamme e donne in movimento",
+      "lastAttempt": "2026-12-24T14:59:54.982658+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1552139215": {
+      "name": "The Daniel Yores Podcast",
+      "lastAttempt": "2026-12-24T14:59:57.321888+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC9n61fO9vkPuYHDuZtdP0Nw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC9n61fO9vkPuYHDuZtdP0Nw",
+      "status": "SCANSIONATO"
+    },
+    "623520420": {
+      "name": "Power Athlete Radio",
+      "lastAttempt": "2026-12-24T15:00:07.997225+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1552821965": {
+      "name": "The Bone Health Blueprint",
+      "lastAttempt": "2026-12-24T15:00:10.802966+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1893974173": {
+      "name": "Where We Ride",
+      "lastAttempt": "2026-12-24T15:00:11.175683+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCBvzYfrdy2jGbl5mxuKTymQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@whereweridepodcast",
+      "status": "SCANSIONATO"
+    },
+    "1610414870": {
+      "name": "LiftingLindsay's More Than Fitness",
+      "lastAttempt": "2026-12-24T15:00:16.527084+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCTrAyoXi6PWO1lsdbqT6k-Q",
+      "youtubeSourceUrl": "https://www.youtube.com/@liftinglindsay",
+      "status": "SCANSIONATO"
+    },
+    "1491248459": {
+      "name": "Coffee, Pods and Wods",
+      "lastAttempt": "2026-12-24T15:00:22.939679+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6799746034": {
+      "name": "Audiobooks Create Engaging Escapes Through Meaningful Stories and Powerful Narration Performances Daily",
+      "lastAttempt": "2026-12-24T15:00:24.490068+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1642690931": {
+      "name": "تمرینو",
+      "lastAttempt": "2026-12-24T15:00:27.264540+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC87bMmdxbAfGHtUuL9Jo4fw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC87bMmdxbAfGHtUuL9Jo4fw",
+      "status": "SCANSIONATO"
+    },
+    "1510414873": {
+      "name": "Andrea Pesce",
+      "lastAttempt": "2026-12-24T15:00:39.734093+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1200570855": {
+      "name": "Run to the Top Extra Kick Podcast | Answers to Your Running Questions",
+      "lastAttempt": "2026-12-24T15:00:41.567166+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1510067692": {
+      "name": "Camp 4 Performance Podcast",
+      "lastAttempt": "2026-12-24T15:00:43.131653+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1492482048": {
+      "name": "The Practice Brave Podcast",
+      "lastAttempt": "2026-12-24T15:00:46.057097+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 520: <none>",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1783114170": {
+      "name": "The Energy Equation",
+      "lastAttempt": "2026-12-24T15:00:49.461175+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1560608048": {
+      "name": "Fitness e scienza. Tutto ciò che il business del fitness non vuole farvi sapere.",
+      "lastAttempt": "2026-12-24T15:00:52.627234+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1588270298": {
+      "name": "The Strength Connection",
+      "lastAttempt": "2026-12-24T15:00:56.551965+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6785467956": {
+      "name": "Storia dell'Antico Egitto",
+      "lastAttempt": "2026-12-24T15:00:58.806402+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1694781056": {
+      "name": "Dicono di te",
+      "lastAttempt": "2026-12-24T15:01:02.810419+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1544129088": {
+      "name": "Spazio 70",
+      "lastAttempt": "2026-12-24T15:01:05.656475+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1698966031": {
+      "name": "I monologhi di Manera",
+      "lastAttempt": "2026-12-24T15:01:07.853575+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "315957741": {
+      "name": "La rosa purpurea",
+      "lastAttempt": "2026-12-24T15:01:10.912280+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1450178975": {
+      "name": "La domenica dei libri",
+      "lastAttempt": "2026-12-24T15:01:14.126850+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1743131343": {
+      "name": "Закладка | Эхо",
+      "lastAttempt": "2026-12-24T15:01:19.904124+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCs8I8inqV5b-_UY0Hm7K0Jg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCs8I8inqV5b-_UY0Hm7K0Jg",
+      "status": "SCANSIONATO"
+    },
+    "1857941393": {
+      "name": "Audiolibri Senza Tempo",
+      "lastAttempt": "2026-12-24T15:01:25.376283+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1510981052": {
+      "name": "Noi - E. Zamjatin",
+      "lastAttempt": "2026-12-24T15:01:26.484039+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1648165003": {
+      "name": "Audiolibro Il Villaggio Aereo - Jules Verne",
+      "lastAttempt": "2026-12-24T15:01:29.789094+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@lalocandadellatormenta",
+      "status": "SCANSIONATO"
+    },
+    "1566827897": {
+      "name": "【睡前相声】郭德纲于谦相声合集",
+      "lastAttempt": "2026-12-24T15:01:37.501415+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1646650430": {
+      "name": "Wine Speaking: la comunicazione del vino",
+      "lastAttempt": "2026-12-24T15:01:38.721763+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UC2XYZTxA3HveFbeIDCXNPjw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC2XYZTxA3HveFbeIDCXNPjw",
+      "status": "SCANSIONATO"
+    },
+    "1661400809": {
+      "name": "Audiolibro Il Padrone del Mondo - Jules Verne",
+      "lastAttempt": "2026-12-24T15:01:43.412118+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@lalocandadellatormenta",
+      "status": "SCANSIONATO"
+    },
+    "6820514152": {
+      "name": "Dove Porta La Strada",
+      "lastAttempt": "2026-12-24T15:01:49.167969+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1565002181": {
+      "name": "هزارداستانHazardastan",
+      "lastAttempt": "2026-12-24T15:01:49.653602+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1456772823": {
+      "name": "Something Rhymes with Purple",
+      "lastAttempt": "2026-12-24T15:01:52.732514+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6811605848": {
+      "name": "A Hercule Poirot Mystery",
+      "lastAttempt": "2026-12-24T15:01:55.566788+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1458714520": {
+      "name": "De Groene Amsterdammer Podcast",
+      "lastAttempt": "2026-12-24T15:01:59.740654+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1874531482": {
+      "name": "朝井リョウ・加藤千恵 信頼できない語り手",
+      "lastAttempt": "2026-12-24T15:02:04.553733+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCYAyn8wOO_JIsIDtnnqgvGw",
+      "youtubeSourceUrl": "https://www.youtube.com/@nippon_podcast_station",
+      "status": "SCANSIONATO"
+    },
+    "724294998": {
+      "name": "Pride and Prejudice by Jane Austen",
+      "lastAttempt": "2026-12-24T15:02:11.890789+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1528356667": {
+      "name": "L’Indolente",
+      "lastAttempt": "2026-12-24T15:02:12.184083+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCqKuVw0KOYSa1KEybLx92yg",
+      "youtubeSourceUrl": "https://www.youtube.com/@ameliaciclopica",
+      "status": "SCANSIONATO"
+    },
+    "1792643496": {
+      "name": "42 la risposta - Libri e vita",
+      "lastAttempt": "2026-12-24T15:02:17.502942+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "674014669": {
+      "name": "Un libro tira l'altro",
+      "lastAttempt": "2026-12-24T15:02:19.871101+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1528861347": {
+      "name": "GIRODIRE' - Fiabe e Leggende della tradizione popolare italiana",
+      "lastAttempt": "2026-12-24T15:02:21.458562+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "342927791": {
+      "name": "The Food Programme",
+      "lastAttempt": "2026-12-24T15:02:26.466326+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1558964281": {
+      "name": "The Watership Down Podcast",
+      "lastAttempt": "2026-12-24T15:02:27.634734+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCYArHTKhgfWVEI-oqBUxCZw",
+      "youtubeSourceUrl": "https://www.youtube.com/@thewatershipdownpodcast",
+      "status": "SCANSIONATO"
+    },
+    "1719098560": {
+      "name": "Graphics Design | Neurogram",
+      "lastAttempt": "2026-12-24T15:02:37.928255+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1194913358": {
+      "name": "The Losers' Club: A Stephen King Podcast",
+      "lastAttempt": "2026-12-24T15:02:38.891730+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1587317762": {
+      "name": "Ultrapop",
+      "lastAttempt": "2026-12-24T15:02:41.334006+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1659674737": {
+      "name": "Pierwsza Młodość",
+      "lastAttempt": "2026-12-24T15:02:44.338544+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCBJgirbKc_u5OVpcBf7vVMg",
+      "youtubeSourceUrl": "https://www.youtube.com/@karolinakorwinpiotrowska8501",
+      "status": "SCANSIONATO"
+    },
+    "1565228814": {
+      "name": "H. G. Wells – Audiolibro La Macchina del Tempo",
+      "lastAttempt": "2026-12-24T15:02:54.032564+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@lalocandadellatormenta",
+      "status": "SCANSIONATO"
+    },
+    "1672459994": {
+      "name": "Knowledge = Power",
+      "lastAttempt": "2026-12-24T15:02:58.977742+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "499762704": {
+      "name": "The Bookshelf",
+      "lastAttempt": "2026-12-24T15:02:59.678540+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1797401737": {
+      "name": "Alcolibri Anonimi | Podcast libri",
+      "lastAttempt": "2026-12-24T15:03:05.608026+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1823092878": {
+      "name": "Fotografia in Ascolto | Corso",
+      "lastAttempt": "2026-12-24T15:03:05.757836+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "957430475": {
+      "name": "The Allusionist",
+      "lastAttempt": "2026-12-24T15:03:11.310207+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1555344764": {
+      "name": "Every Outfit",
+      "lastAttempt": "2026-12-24T15:03:13.223892+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1587369865": {
+      "name": "NPR's Book of the Day",
+      "lastAttempt": "2026-12-24T15:03:15.852415+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1562490008": {
+      "name": "Fotografia in calzamaglia",
+      "lastAttempt": "2026-12-24T15:03:20.071056+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCLmCxiyaee4KdtQFJS3oaeA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCLmCxiyaee4KdtQFJS3oaeA",
+      "status": "SCANSIONATO"
+    },
+    "1254836209": {
+      "name": "Les lectures érotiques de Charlie",
+      "lastAttempt": "2026-12-24T15:03:24.907776+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UC-EIo7TTjrqGzC107BYTyCA",
+      "youtubeSourceUrl": "https://www.youtube.com/c/CharlieTantra",
+      "status": "SCANSIONATO"
+    },
+    "1442410652": {
+      "name": "Diseño y Diáspora",
+      "lastAttempt": "2026-12-24T15:03:32.657142+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "904185341": {
+      "name": "优斯迪吧",
+      "lastAttempt": "2026-12-24T15:03:33.241598+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1022024768": {
+      "name": "Beef And Dairy Network",
+      "lastAttempt": "2026-12-24T15:03:35.903757+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1767855956": {
+      "name": "La chronique de Julien Santini",
+      "lastAttempt": "2026-12-24T15:03:39.161191+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     }
   },
