@@ -3,245 +3,264 @@
   "shows": {
     "291100561": {
       "name": "La Zanzara",
-      "lastAttempt": "2026-11-03T11:49:37.040542+00:00",
+      "lastAttempt": "2026-12-26T01:31:09.219152+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1616476688": {
       "name": "Indagini",
-      "lastAttempt": "2026-11-04T08:50:00.117580+00:00",
+      "lastAttempt": "2026-12-26T01:32:45.713636+00:00",
       "channelProof": "CANALE_DOCUMENTATO_V4: Canale Indagini: descrizione ufficiale Il Post / Stefano Nazzi",
-      "status": "SCANSIONATO",
+      "status": "DA_SCANSIONARE",
       "discoveryRevision": 4,
       "youtubeChannelId": "UCm6hxoiPOykrgjVG8y6wY3g",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCm6hxoiPOykrgjVG8y6wY3g"
     },
     "1642167995": {
       "name": "Non hanno un amico",
-      "lastAttempt": "2026-11-04T08:29:32.047923+00:00",
+      "lastAttempt": "2026-12-26T01:29:01.750953+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "6828918982": {
       "name": "Democracy - Noi siamo politica",
-      "lastAttempt": "2026-11-04T08:29:34.594098+00:00",
+      "lastAttempt": "2026-12-26T01:29:03.856802+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1797866685": {
       "name": "SEIETRENTA - La rassegna stampa di Chora Media",
-      "lastAttempt": "2026-11-04T08:29:36.319169+00:00",
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "lastAttempt": "2026-12-26T01:29:05.531458+00:00",
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4,
+      "youtubeChannelId": "UC1jyxSTCoRw13ZJwj6t9YvQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@TheTalk-ChoraWill"
     },
     "1603848579": {
       "name": "Stories",
-      "lastAttempt": "2026-11-04T08:29:39.279298+00:00",
+      "lastAttempt": "2026-12-26T01:29:11.753951+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1649904820": {
       "name": "Passa dal BSMT",
-      "status": "GIA_COPERTO_DAL_CATALOGO",
-      "lastAttempt": "2026-11-03T11:49:58.214304+00:00",
+      "status": "SCANSIONATO",
+      "lastAttempt": "2026-12-26T01:31:15.049895+00:00",
       "youtubeChannelId": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
-      "source": "videos.json"
+      "source": "videos.json",
+      "discoveryRevision": 4,
+      "channelProof": "CONFIGURAZIONE_PREESISTENTE"
     },
     "1568493219": {
       "name": "Alessandro Barbero Podcast - La Storia",
-      "lastAttempt": "2026-11-04T08:29:42.277665+00:00",
+      "lastAttempt": "2026-12-26T01:29:12.031200+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1648334875": {
       "name": "Black Box - La scatola nera della finanza",
-      "lastAttempt": "2026-11-04T08:29:47.104879+00:00",
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "lastAttempt": "2026-12-26T01:29:16.895603+00:00",
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4,
+      "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+      "youtubeSourceUrl": "https://www.youtube.com/@BlackBoxChora"
     },
     "1705847056": {
       "name": "The Essential",
-      "lastAttempt": "2026-11-04T08:29:50.304787+00:00",
+      "lastAttempt": "2026-12-26T01:29:22.674618+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1781213268": {
       "name": "PULP PODCAST",
-      "status": "GIA_COPERTO_DAL_CATALOGO",
-      "lastAttempt": "2026-11-03T11:50:08.036363+00:00",
+      "status": "SCANSIONATO",
+      "lastAttempt": "2026-12-26T01:31:22.827243+00:00",
       "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
-      "source": "videos.json"
+      "source": "videos.json",
+      "discoveryRevision": 4,
+      "channelProof": "CONFIGURAZIONE_PREESISTENTE"
     },
     "1667941272": {
       "name": "Il Mondo",
-      "lastAttempt": "2026-11-04T08:29:53.054180+00:00",
+      "lastAttempt": "2026-12-26T01:29:25.164230+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1692088632": {
       "name": "The Bull - Il tuo podcast di finanza personale",
-      "lastAttempt": "2026-11-04T08:29:56.315257+00:00",
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "lastAttempt": "2026-12-26T01:29:28.077836+00:00",
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4,
+      "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+      "youtubeSourceUrl": "https://www.youtube.com/@thebull_finance"
     },
     "1522058082": {
       "name": "Giorno per giorno",
-      "lastAttempt": "2026-11-04T08:29:59.251148+00:00",
+      "lastAttempt": "2026-12-26T01:29:37.396170+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1775666184": {
       "name": "SUPERNOVA",
-      "lastAttempt": "2026-11-04T08:50:03.873200+00:00",
+      "lastAttempt": "2026-12-26T01:32:45.713643+00:00",
       "channelProof": "CANALE_DOCUMENTATO_V4: Link al canale riportato nella descrizione delle puntate SUPERNOVA",
-      "status": "SCANSIONATO",
+      "status": "DA_SCANSIONARE",
       "discoveryRevision": 4,
       "youtubeChannelId": "UCm8v8cj_Y9oXIOHo8McJTdA",
       "youtubeSourceUrl": "https://choramedia.com/podcast/supernova/"
     },
     "1591647170": {
       "name": "Lo Zoo di 105",
-      "lastAttempt": "2026-11-04T08:30:03.976177+00:00",
+      "lastAttempt": "2026-12-26T01:29:39.404535+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1863459408": {
       "name": "Un avvertimento prima di iniziare",
-      "lastAttempt": "2026-11-04T08:30:06.985018+00:00",
+      "lastAttempt": "2026-12-26T01:29:41.896287+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "6817022205": {
       "name": "La caduta - La misteriosa morte di David Rossi",
-      "lastAttempt": "2026-11-04T08:30:10.211492+00:00",
+      "lastAttempt": "2026-12-26T01:29:44.141557+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "6827205917": {
       "name": "Come le Cipolle - lo sguardo di Stefania Andreoli",
-      "lastAttempt": "2026-11-04T08:30:13.287981+00:00",
+      "lastAttempt": "2026-12-26T01:29:47.105158+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1501956064": {
       "name": "Il podcast di Alessandro Barbero: Lezioni e Conferenze di Storia",
-      "lastAttempt": "2026-11-04T08:30:16.517952+00:00",
+      "lastAttempt": "2026-12-26T01:29:50.323543+00:00",
       "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1795670148": {
-      "name": "Golden Boy",
-      "lastAttempt": "2026-11-04T08:30:23.925645+00:00",
+      "name": "La buona e la cattiva stella | Chora Storie",
+      "lastAttempt": "2026-12-26T01:29:57.056973+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1695901195": {
       "name": "Geopop - Le Scienze nella vita di tutti i giorni",
-      "lastAttempt": "2026-11-03T11:50:38.827802+00:00",
+      "lastAttempt": "2026-12-26T01:31:27.325655+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCx7EWheHmjCW3vX8K2d09vg",
       "youtubeSourceUrl": "https://www.youtube.com/c/geopop",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1537557135": {
       "name": "ONE MORE TIME  di Luca Casadei",
-      "status": "GIA_COPERTO_DAL_CATALOGO",
-      "lastAttempt": "2026-11-03T11:50:48.272337+00:00",
+      "status": "SCANSIONATO",
+      "lastAttempt": "2026-12-26T01:31:35.513594+00:00",
       "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
-      "source": "videos.json"
+      "source": "videos.json",
+      "discoveryRevision": 4,
+      "channelProof": "CONFIGURAZIONE_PREESISTENTE"
     },
     "1896716561": {
       "name": "Di Nuovo BARBERO - Alessandro Barbero Podcast",
-      "lastAttempt": "2026-11-04T08:30:24.143182+00:00",
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "lastAttempt": "2026-12-26T01:29:57.388095+00:00",
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4,
+      "youtubeChannelId": "UCpIZxLKPR8gkMD80Kl8sTTQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCpIZxLKPR8gkMD80Kl8sTTQ"
     },
     "1540796758": {
       "name": "Market Mover",
-      "lastAttempt": "2026-11-04T08:30:29.147634+00:00",
+      "lastAttempt": "2026-12-26T01:30:05.834014+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1627694492": {
       "name": "Una Parola al Giorno - il podcast",
-      "lastAttempt": "2026-11-04T08:30:31.752781+00:00",
+      "lastAttempt": "2026-12-26T01:30:08.345543+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1650539882": {
       "name": "3 Fattori - Il podcast di Mariangela Pira",
-      "lastAttempt": "2026-11-04T08:30:35.232680+00:00",
+      "lastAttempt": "2026-12-26T01:30:11.674393+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1872105369": {
       "name": "Storie per Dormire Bene",
-      "lastAttempt": "2026-11-04T08:30:36.460538+00:00",
+      "lastAttempt": "2026-12-26T01:30:12.385605+00:00",
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1434243021": {
       "name": "Tintoria",
-      "status": "GIA_COPERTO_DAL_CATALOGO",
-      "lastAttempt": "2026-11-03T11:55:40.934345+00:00",
+      "status": "SCANSIONATO",
+      "lastAttempt": "2026-12-26T01:31:42.029293+00:00",
       "youtubeChannelId": "UCvbLX67F72gQBrqE4IX5yGA",
-      "source": "videos.json"
+      "source": "videos.json",
+      "discoveryRevision": 4,
+      "channelProof": "CONFIGURAZIONE_PREESISTENTE"
     },
     "6827490676": {
       "name": "I profeti del codice",
-      "lastAttempt": "2026-11-04T08:30:39.457652+00:00",
+      "lastAttempt": "2026-12-26T01:30:15.231015+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1483404084": {
       "name": "STORIE DI BRAND",
-      "lastAttempt": "2026-11-04T08:30:44.148779+00:00",
+      "lastAttempt": "2026-12-26T01:30:18.617421+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1666594164": {
       "name": "Ma perché?",
-      "lastAttempt": "2026-11-03T11:55:47.293154+00:00",
+      "lastAttempt": "2026-12-26T01:31:49.614763+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1708281258": {
       "name": "Non Aprite Quella Podcast",
-      "lastAttempt": "2026-11-04T08:30:45.769269+00:00",
+      "lastAttempt": "2026-12-26T01:30:21.620070+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-25T14:55:35.108909+00:00",
+      "lastAttempt": "2026-12-26T01:26:00.907932+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -249,282 +268,312 @@
     },
     "1624729929": {
       "name": "Rame",
-      "lastAttempt": "2026-11-04T08:30:52.107619+00:00",
+      "lastAttempt": "2026-12-26T01:30:28.623515+00:00",
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1648645980": {
       "name": "Altri Orienti",
-      "lastAttempt": "2026-11-04T08:30:55.656390+00:00",
+      "lastAttempt": "2026-12-26T01:30:29.281950+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1719454472": {
       "name": "Tavolo Parcheggio",
-      "lastAttempt": "2026-11-04T08:31:00.085867+00:00",
+      "lastAttempt": "2026-12-26T01:30:35.243985+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1626183517": {
       "name": "Sky Crime Podcast",
-      "lastAttempt": "2026-11-04T08:31:01.620900+00:00",
+      "lastAttempt": "2026-12-26T01:30:35.641563+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "465501415": {
       "name": "Scientificast, la scienza come non l'hai mai sentita",
-      "lastAttempt": "2026-11-03T11:56:14.261410+00:00",
+      "lastAttempt": "2026-12-26T01:31:59.029447+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCFRP3ZXT1kxG9qbxei7AV-g",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCFRP3ZXT1kxG9qbxei7AV-g",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1661637004": {
       "name": "PoretCast di Giacomo Poretti",
-      "status": "GIA_COPERTO_DAL_CATALOGO",
-      "lastAttempt": "2026-11-03T11:56:27.248999+00:00",
+      "status": "SCANSIONATO",
+      "lastAttempt": "2026-12-26T01:32:06.131520+00:00",
       "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
-      "source": "videos.json"
+      "source": "videos.json",
+      "discoveryRevision": 4,
+      "channelProof": "CONFIGURAZIONE_PREESISTENTE"
     },
     "135067274": {
       "name": "Global News Podcast",
-      "lastAttempt": "2026-11-04T08:31:04.495781+00:00",
+      "lastAttempt": "2026-12-26T01:30:38.636704+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1765112255": {
       "name": "Qui si fa l'Italia",
-      "lastAttempt": "2026-11-04T08:31:07.668679+00:00",
+      "lastAttempt": "2026-12-26T01:30:41.878075+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "560454583": {
       "name": "Tutti convocati",
-      "lastAttempt": "2026-11-03T11:56:30.813350+00:00",
+      "lastAttempt": "2026-12-26T01:32:12.773516+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1835998425": {
       "name": "Impara l'inglese",
-      "lastAttempt": "2026-11-04T08:31:10.931551+00:00",
+      "lastAttempt": "2026-12-26T01:30:44.943165+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "status": "ERRORE",
+      "discoveryRevision": 4,
+      "lastError": "Podcast non trovato tramite lookup Apple"
     },
     "308039446": {
       "name": "24 Mattino",
-      "lastAttempt": "2026-11-03T11:56:38.465920+00:00",
+      "lastAttempt": "2026-12-26T01:32:18.315772+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1547953350": {
       "name": "Altre/Storie Americane",
-      "lastAttempt": "2026-11-04T08:31:14.109864+00:00",
+      "lastAttempt": "2026-12-26T01:30:47.839397+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "291685321": {
       "name": "Focus economia",
-      "lastAttempt": "2026-11-03T11:56:46.780711+00:00",
+      "lastAttempt": "2026-12-26T01:32:23.822498+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "262026947": {
       "name": "6 Minute English",
-      "lastAttempt": "2026-11-04T08:31:18.515355+00:00",
+      "lastAttempt": "2026-12-26T01:30:53.106224+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1756062803": {
       "name": "Cenni storici per fare lo splendido",
-      "lastAttempt": "2026-11-03T11:56:53.977429+00:00",
+      "lastAttempt": "2026-12-26T01:32:29.386434+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1502634775": {
       "name": "Start",
-      "lastAttempt": "2026-11-04T08:31:20.133162+00:00",
+      "lastAttempt": "2026-12-26T01:30:54.323465+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1722421308": {
       "name": "Delitti Invisibili",
-      "lastAttempt": "2026-11-04T08:31:24.192039+00:00",
+      "lastAttempt": "2026-12-26T01:30:58.574807+00:00",
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1590831722": {
       "name": "BRANDY | Storie di Brand Daily Show",
-      "lastAttempt": "2026-11-04T08:31:26.711418+00:00",
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "lastAttempt": "2026-12-26T01:31:00.582415+00:00",
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4,
+      "youtubeChannelId": "UCal2PGS4ESoEGqRc8bOU6GQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@StoriediBrand"
     },
     "1799662714": {
       "name": "Terruzzi Racconta",
-      "lastAttempt": "2026-11-04T08:31:29.398080+00:00",
+      "lastAttempt": "2026-12-26T01:31:08.764176+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE",
-      "discoveryRevision": 3
+      "discoveryRevision": 4
     },
     "1800430064": {
       "name": "PARLARNE TRA AMICI - Il podcast di libri di Daria Bignardi",
-      "lastAttempt": "2026-11-03T12:17:29.137770+00:00",
+      "lastAttempt": "2026-12-26T01:28:00.752998+00:00",
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "6789093821": {
       "name": "La Nave dei Folli | Oltre la ragione",
-      "lastAttempt": "2026-11-03T12:17:32.780818+00:00",
+      "lastAttempt": "2026-12-26T01:28:01.911190+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "6825456463": {
       "name": "Artificiale",
-      "lastAttempt": "2026-11-03T12:17:35.281027+00:00",
+      "lastAttempt": "2026-12-26T01:28:04.834255+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "659155419": {
       "name": "Philosophize This!",
-      "lastAttempt": "2026-11-03T12:17:39.561034+00:00",
+      "lastAttempt": "2026-12-26T01:28:10.244993+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1605369639": {
       "name": "Dee Giallo",
-      "lastAttempt": "2026-11-03T12:17:41.469205+00:00",
+      "lastAttempt": "2026-12-26T01:32:37.452577+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "SCANSIONATO"
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4
     },
     "1523673044": {
       "name": "Bouquet of Madness",
-      "lastAttempt": "2026-11-03T12:17:54.078302+00:00",
+      "lastAttempt": "2026-12-26T01:28:11.067490+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1816664859": {
       "name": "Dentro il caso",
-      "lastAttempt": "2026-11-03T12:17:55.873853+00:00",
+      "lastAttempt": "2026-12-26T01:28:21.622155+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1688392438": {
       "name": "Chiedilo alla Storia - Intesa Sanpaolo On Air",
-      "lastAttempt": "2026-11-03T12:17:57.586882+00:00",
+      "lastAttempt": "2026-12-26T01:28:22.085090+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1516817035": {
       "name": "Actually",
-      "lastAttempt": "2026-11-03T12:18:01.469044+00:00",
+      "lastAttempt": "2026-12-26T01:28:29.507903+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1671462668": {
       "name": "Rasoiate",
-      "lastAttempt": "2026-11-03T12:18:05.134751+00:00",
+      "lastAttempt": "2026-12-26T01:28:31.700088+00:00",
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1507448801": {
       "name": "Dpen Crimini",
-      "lastAttempt": "2026-11-03T12:18:14.948256+00:00",
+      "lastAttempt": "2026-12-26T01:32:45.713612+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC6lK120vnexlBHshNv8cWiQ",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UC6lK120vnexlBHshNv8cWiQ",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE",
+      "discoveryRevision": 4
     },
     "1852464399": {
       "name": "L' Ultima Granita",
-      "lastAttempt": "2026-11-03T12:18:21.421948+00:00",
+      "lastAttempt": "2026-12-26T01:28:37.960326+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1495593341": {
       "name": "Notizie a colazione",
-      "lastAttempt": "2026-11-03T12:18:22.354254+00:00",
+      "lastAttempt": "2026-12-26T01:28:39.217174+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1835378422": {
       "name": "Now What?",
-      "lastAttempt": "2026-11-03T12:18:24.905922+00:00",
+      "lastAttempt": "2026-12-26T01:28:41.347761+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1511482217": {
       "name": "Otto e mezzo",
-      "lastAttempt": "2026-11-03T12:18:27.995149+00:00",
+      "lastAttempt": "2026-12-26T01:28:44.497964+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1524361166": {
       "name": "Ultimi attimi",
-      "lastAttempt": "2026-11-03T12:18:31.887113+00:00",
+      "lastAttempt": "2026-12-26T01:28:52.368952+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "status": "SENZA_CANALE_VERIFICABILE",
+      "discoveryRevision": 4
     },
     "1544521916": {
       "name": "Cose Molto Umane di Gianpiero Kesten",
-      "lastAttempt": "2026-11-03T12:18:34.221613+00:00",
-      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "lastAttempt": "2026-12-26T01:28:52.944294+00:00",
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "status": "SCANSIONATO",
+      "discoveryRevision": 4,
+      "youtubeChannelId": "UCDzJ8RDhYJ_l4Eq_WeEG39g",
+      "youtubeSourceUrl": "https://www.youtube.com/c/Patreon"
     },
     "6812396863": {
       "name": "Le parole che contano",
-      "lastAttempt": "2026-11-03T12:18:37.168278+00:00",
+      "lastAttempt": "2026-12-26T01:32:45.713626+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE",
+      "discoveryRevision": 4
     },
     "1511551427": {
       "name": "Storia in Podcast",
-      "lastAttempt": "2026-11-04T08:50:10.920293+00:00",
+      "lastAttempt": "2026-12-26T01:32:45.713650+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCcAff8iLU7m4FXeyta_fIbQ",
       "youtubeSourceUrl": "https://www.youtube.com/user/focusitvideo",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "6825042769": {
       "name": "Quello che il potere non dice",
-      "lastAttempt": "2026-11-04T08:50:18.839345+00:00",
+      "lastAttempt": "2026-12-26T01:32:45.713657+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6816897498": {
       "name": "The Bull Playbook",
-      "lastAttempt": "2026-11-04T08:50:19.332403+00:00",
+      "lastAttempt": "2026-12-26T01:32:46.056426+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6816875625": {
       "name": "Mappe. Capire il mondo",
-      "lastAttempt": "2026-11-04T08:50:22.344810+00:00",
+      "lastAttempt": "2026-12-26T01:32:49.158702+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -37225,6 +37274,201 @@
     "1696267235": {
       "name": "Sesso libera tutti",
       "lastAttempt": "2026-12-25T15:04:24.326080+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6825842541": {
+      "name": "Zade Masked: Dark Romance Sleep Stories and Comfort Audio",
+      "lastAttempt": "2026-12-26T01:26:02.425249+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1535821757": {
+      "name": "Get happy",
+      "lastAttempt": "2026-12-26T01:26:04.257740+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCM7bWZAx-4WAJbFa6z28qJQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCM7bWZAx-4WAJbFa6z28qJQ",
+      "status": "SCANSIONATO"
+    },
+    "1537313683": {
+      "name": "Jakobs Weg - Psychologie erleben mit Lukas Klaschinski",
+      "lastAttempt": "2026-12-26T01:26:13.320999+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCclerccQveFrDyMxjIsaBAw",
+      "youtubeSourceUrl": "https://www.youtube.com/@Lukas.Klaschinski",
+      "status": "SCANSIONATO"
+    },
+    "1744471655": {
+      "name": "URGENŤÁCI",
+      "lastAttempt": "2026-12-26T01:26:17.216976+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1606012623": {
+      "name": "The Fitness Racing Podcast",
+      "lastAttempt": "2026-12-26T01:26:17.838074+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCgWjhG9A7cfn3SyxR9OYHHg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCgWjhG9A7cfn3SyxR9OYHHg",
+      "status": "SCANSIONATO"
+    },
+    "1011924486": {
+      "name": "Physical Preparation Podcast Archives - Robertson Training Systems",
+      "lastAttempt": "2026-12-26T01:26:28.936462+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+      "youtubeSourceUrl": "https://www.youtube.com/user/RobTrainSystems",
+      "status": "SCANSIONATO"
+    },
+    "1816258373": {
+      "name": "Making Moves with Vanja",
+      "lastAttempt": "2026-12-26T01:26:40.379356+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UChmNK7YKTj2cbObO84BuVew",
+      "youtubeSourceUrl": "https://www.youtube.com/@Making.Moves.Podcast",
+      "status": "SCANSIONATO"
+    },
+    "1823676986": {
+      "name": "Strong Principles",
+      "lastAttempt": "2026-12-26T01:26:43.850949+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1533086037": {
+      "name": "NORDIC WALKING • Salute in cammino",
+      "lastAttempt": "2026-12-26T01:26:44.631518+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1447339536": {
+      "name": "STERKER, SNELLER & SLIMMER",
+      "lastAttempt": "2026-12-26T01:26:47.211654+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCRs-1GTh5WprUAknGqYen9A",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCRs-1GTh5WprUAknGqYen9A",
+      "status": "SCANSIONATO"
+    },
+    "1618796184": {
+      "name": "Reasonably Fit",
+      "lastAttempt": "2026-12-26T01:26:54.163158+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1585034570": {
+      "name": "The Adaptable Athlete Podcast",
+      "lastAttempt": "2026-12-26T01:26:54.462509+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1502295220": {
+      "name": "The Fitness Movement",
+      "lastAttempt": "2026-12-26T01:26:57.938671+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@zoarfitness",
+      "status": "SCANSIONATO"
+    },
+    "710541646": {
+      "name": "50% Facts",
+      "lastAttempt": "2026-12-26T01:27:08.728173+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1525094730": {
+      "name": "Getting Shredded Secrets",
+      "lastAttempt": "2026-12-26T01:27:09.117134+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1521048633": {
+      "name": "The Freediving Podcast",
+      "lastAttempt": "2026-12-26T01:27:12.297120+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1800483931": {
+      "name": "Fit After 50",
+      "lastAttempt": "2026-12-26T01:27:15.939405+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1062052755": {
+      "name": "Ticinosthetics Music: la motivazione per il tuo allenamento (by Bornersthetics)",
+      "lastAttempt": "2026-12-26T01:27:19.717070+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1803068665": {
+      "name": "Exercise Matters",
+      "lastAttempt": "2026-12-26T01:27:21.709526+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1701923063": {
+      "name": "In Moderation",
+      "lastAttempt": "2026-12-26T01:27:26.319785+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCuWSp3WMqJLaoC5akMv9BlA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCuWSp3WMqJLaoC5akMv9BlA",
+      "status": "SCANSIONATO"
+    },
+    "1454042483": {
+      "name": "Dave Tate's Table Talk",
+      "lastAttempt": "2026-12-26T01:27:34.127945+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCSo2azieL7E7uzkXGvEeMSw",
+      "status": "SCANSIONATO"
+    },
+    "1833138337": {
+      "name": "The Athlete Mom Project | Pregnancy Workouts, Postpartum Exercises, Meal Plans, Diastasis Recti, Back Pain, and Mindset Tips",
+      "lastAttempt": "2026-12-26T01:27:44.650677+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1861920587": {
+      "name": "Muscle Mind: Fitness & Strength",
+      "lastAttempt": "2026-12-26T01:27:46.374784+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1836156689": {
+      "name": "Just Fit - Dein Weg zu mehr Power",
+      "lastAttempt": "2026-12-26T01:27:49.223067+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCQ9asDDs--XEKYJK1G7Ug8A",
+      "youtubeSourceUrl": "https://www.youtube.com/user/FitnessFirstGER",
+      "status": "SCANSIONATO"
+    },
+    "1785409368": {
+      "name": "Body & Balance",
+      "lastAttempt": "2026-12-26T01:27:58.206717+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"

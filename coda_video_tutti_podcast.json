@@ -303101,6 +303101,2846 @@
       },
       "sourceGeneratedAt": "2026-12-25T15:04:27.299382+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788343311",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "3 Core Competencies You MUST Develop to Build a Gym That Lasts (with Andy and Luka)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nEL1Hm9g1I4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Andy McCloy and Luka Hocevar on 3 Core Competencies You MUST Develop to Build a Gym That Lasts",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4091
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772351965",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Tanner Care on Foot Strength, In-Season Training, and Unlocking an Athletes Superpowers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OA_aXS9uVzQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tanner Care on Foot Strength, In Season Training, and Unlocking an Athlete's Superpowers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2556
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762002135",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Luka Hocevar on the Toughest Lessons He’s Learnined in Business and Coaching",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B7uif9DkS00",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luka Hocevar on the Toughest Lessons He's Learned in Business and Coaching",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4715
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741984537",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Earned Confidence, Fix it Frameworks and Buildng a High-Performance Mindset with Wil Fleming",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7O2AZb3xz58",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Earned Confidence, Fix it Frameworks, and Building a High Performance Mindset with Wil Fleming",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2698
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732286710",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Dr. Jim Stoppani on Pre-Workouts, Creatine for Cognition, and Navigating the World of Supplements",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Swd_jYRl5b0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jim Stoppani on Pre-Workouts, Creatine for Cognition, and Navigating the World of Supplements",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3416
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726491271",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Brady Howe on 3×3 Basketball, Mental Performance, and Life After the NBA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=htwvoHuD6aQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brady Howe on 3x3 Basketball, Mental Performance, and Life After the NBA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3184
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725137089",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "10 Years of Lessons About Training, Podcasting and Life (Episode 500!)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=id__Mc-I8oU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "10 Years of Lessons About Training, Podcasting and Life - 500th Episode!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3823
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722079793",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Business Building Tips, Favorite Books and Young Athelte Buy-In",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L28NXBUMSGc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Business Building Tips, Favorite Books, and Young Athlete Buy-In",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2973
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684372942",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Unlocking the Secrets of Vertical Jump Training with Tyler Ray",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eKpQE1aOg80",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tyler Ray on Unlocking the Secrets of Vertical Jump Training",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3919
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677906011",
+      "score": 102,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Dr. Jim Stoppani on Science-Backed Training and Nutrition for Fat Loss",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m2EhXAdGQaU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dr. Jim Stoppani on the Science Behind Effective Training and Nutrition for Fat Loss",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 5240
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672718181",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "James Collins on Session RPE, Neuromuscular Fatigue, and the Science of Training Load in Soccer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=W8UFxn9eXug",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "James Collins on Injury Risk, Neuromuscular Fatigue, and the Science of Training Load in Soccer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2498
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670170283",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Victoria Saucedo on Training Autonomy, Trickle Down Buy-In, and the Importance of Details in College Hoops",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CU9uHgpHrXc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Victoria Saucedo on Training Autonomy, Trickle Down Buy-In, Importance of Details in College Hoops",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3564
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655172768",
+      "score": 105,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Cameron Josse on Sprint Training, Neural Outputs, and Football Specific-Speed",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lsy8SxpqZog",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cameron Josse on Sprint Training, Neural Outputs, and Enhancing Football Specific Speed",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3276
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653684992",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "10 Random Thoughts on Training, Coaching and Professional Development",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0Eh_58li-i0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "10 Random Thoughts on Training, Coaching, & Professional Development",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2816
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647668253",
+      "score": 105,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Andy McCloy on His Coaching Journey, Building a Legacy Business, and Outworking Your Self Doubt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=li9X8BVdf6s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Andy McCloy on His Coaching Journey, Building a Legacy Business, and Outworking Self Doubt",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4136
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000646611400",
+      "score": 105,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Eric Cressey on Load vs. Capacity, “Sticky” Businesses, and the 8-Week Magic Mark in Rehab",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yx58XiCsA4Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eric Cressey on Load vs  Capacity, Sticky Businesses, and the 8 Week Magic Mark",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4410
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000643081309",
+      "score": 102,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Luka Hocevar on Using Deliberate Practice to Become an Elite Trainer or Coach",
+        "youtubeUrl": "https://www.youtube.com/watch?v=f5C3Psg4tn8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luka Hocevar on How to Become an Elite Trainer or Coach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4938
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642225783",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Rett Larson on Problem Solving Warm-ups, Ankle Durability, Deceleration and Straight-Arm Strength",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mrpeDmpELZ4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rett Larson on Problem Solving Warm ups, Ankle Durability, Deceleration and Strai",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3962
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641432582",
+      "score": 99,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "2024 Dreams, Goals and Aspirations",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xizD2roIbaw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mike Robertson's 2024 Dreams, Goals and Aspirations",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4372
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640655597",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Christina Chu on Building the Performance Plate and Fueling for Athletic Performance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zG4eSh-xIn8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Christina Chu on the Building the Performance Plate and Fueling for Athletic Performance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4229
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000639451216",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Don Saladino on Training Celebrities, Physical Transformation and the Business of Fitness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q3oNQatnGAk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Don Saladino on Training Celebrities, Physical Transformation and the Business of",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3472
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000627180398",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Les Spellman on Reverse Engineering Acceleration and Speed Development",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tvJ8QWSF6mo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 399 - Les Spellman Reverse Engineering Acceleration and Speed Development",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4605
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626448681",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Bill Hartman on How Body Shapes Drive Movement and Performance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=td3sonMs55k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep - 398 - Bill Hartman on How Body Shapes Drive Movement and Performance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4454
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000625658745",
+      "score": 106,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Neal Valera and Dennis Dunphy on Unlocking Your Mobility, Athleticism and Performance with The Stick",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vUVUgBaq-w4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "397 - Neal Valera Dennis Dunphy Unlocking Your Mobility Athleticism and Performance with The Stick",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3241
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000624872880",
+      "score": 105,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Derek Hansen: Why Are We Seeing More Achilles Tendon Ruptures Than Ever Before?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2z1WB_ejR50",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 396 - Derek Hansen - Why Are We Seeing More Achilles Tendon Ruptures Than Ever Before?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3633
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000624141293",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Joey Burton on Principles, Communication and Decision-Making in Skill Development",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ojwspe_6SB8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 395 - Joey Burton - Principles, Communication, and Decision Making in Skill Developmen",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4179
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622628181",
+      "score": 103,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Ryan Patrick on Filling Empty Buckets and Integrating Tech in the Private Sector",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GDjT_onQ2jc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep393 - Ryan Patrick - Filling Empty Buckets and Using Tech in the Private Sector",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3486
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621135068",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Joel Jamieson on Zone 2 Training, Smarter Conditioning and Maximizing Recovery",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1LW-Q411LyQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep - 391 - Joel Jamieson - Zone 2 Training Smarter Conditioning and Maximizing Recovery",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2890
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000619827744",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "3 Questions You MUST Answer to Be a Successful Trainer or Coach",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WuTmaycc_vs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 390 - 3 Questions You MUST Answer to Be a Successful Trainer or Coach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3177
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000618857985",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Kevin Neeld on FAI, Movement Variability, and Eccentric Training in Ice Hockey",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_AeHsaNP2aY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 389 - Kevin Neeld - FAI Movement Variability and Eccentric Training in Ice Hockey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4735
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000618078640",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Pat Rigsby on Accountability, Winning the Week, and “The Process”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YBoBXqU4jFs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 388 - Pat Rigsby - Accountability Winning the Week and \"The Process\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3335
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000617259138",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Loren Landow on Lessons Learned During 5 Years in the NFL",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9GJ__HPAEco",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 387 - Loren Landow - Lessons Learned During 5 Years in the NFL",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3274
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000616264425",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "June Q&A: VBT, Personalizing Group Sessions, and Professional Development",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YQvYRToJKWA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 386 - June Q&A VBT, Personalizing Group Sessions, and Professional Development",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3121
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000615414488",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Matthew Ibrahim on Building the Brakes and Training Deceleration",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L0fI0T5cgac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 385 - Matthew Ibrahim Building the Brakes and Training Deceleration",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3620
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000613658254",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "How to Manage Your Energy and Avoid Burnout as a Coach",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CzuP2BE4HWM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 383 - How to Manage Your Energy and Avoid Burnout as a Coach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3441
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000612764055",
+      "score": 105,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Anthony Iannarino on Meta Principles and Silver Linings in the Return to Play Process",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aitwJc6wuF8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep382 - Anthony Iannarino on Meta Principles and Silver Linings in the Return to Play Process",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 4208
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000611872810",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "May Q&A: Movement Models, Con Ed and Augmented Eccentrics",
+        "youtubeUrl": "https://www.youtube.com/watch?v=68znQMYP61w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 381 - May Q&A Movement Models, Con Ed, and Augmented Eccentrics VIDEO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 2856
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000611013957",
+      "score": 104,
+      "record": {
+        "podcast": "Physical Preparation Podcast Archives - Robertson Training Systems",
+        "episode": "Julia Glanz on Using Your Hormones to Super Charge Your Results In the Gym",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_0njaQV37EE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PhysPrep 380 - Julia Glanz on Using Your Hormones to Super Charge Your Results In the Gym",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1011924486",
+        "youtubeChannelId": "UCVT3TSx8xtIVDVWwqU61Z5g",
+        "youtubeDurationSeconds": 3542
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734212378",
+      "score": 102,
+      "record": {
+        "podcast": "Making Moves with Vanja",
+        "episode": "Why I Don't Believe in Injury Prevention (And What I Do Instead)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0WupLz0o5ZE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why I Don't Believe in Injury Rehab (And What I Do Instead)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1816258373",
+        "youtubeChannelId": "UChmNK7YKTj2cbObO84BuVew",
+        "youtubeDurationSeconds": 709
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807633877",
+      "score": 102,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "Can You Make a Living from CrossFit?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DMCPLEWWZ9M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can You Make a Living from CrossFit? | Coaches Interrupted",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 2815
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805044895",
+      "score": 103,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "Should Readiness Checks Change Your Training?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YOWFLUETTUY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Should Readiness Checks Change Your Training? | Coaches Interrupted",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 3532
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800989498",
+      "score": 101,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "Does Lifting After a MetCon Kill Your Gains? Seth Page of Jump Ship Training",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gDox8xAiDYk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Does Lifting After a MetCon Kill Your Gains?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 4559
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793432353",
+      "score": 99,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "Pin the Tail on the Moving Donkey | Camp Talk",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FyFfLrgpsJA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CrossFit = Pin the Tail on the Moving Donkey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 1932
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792181370",
+      "score": 104,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "Adam Rogers on When & How To Focus On Weakness Work in CrossFit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CGzEXaSG6eg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When & How To Focus On Weakness Work in CrossFit with Coach Adam Rogers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 4003
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761801586",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Polymath\" — A Grindy Chipper (yes, it has GHDs)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9G_gDuIeqKk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Grindy Chipper (yes, it has GHDs) | \"Polymath\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 1106
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745805916",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Gold Kangaroo\" | A CrossFit Quarters Style Workout",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jBwvc1VlVME",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CrossFit Quarters Style Workout | \"Gold Kangaroo\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 1219
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732287783",
+      "score": 99,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "Ben Wise On The Movement Mindset Podcast",
+        "youtubeUrl": "https://www.youtube.com/watch?v=65cFmCO9d4o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ben Wise Interview // The Movement Mindset [Full Show]",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 2681
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730973691",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Two By Fifteen\" | Handstand Walks & Rope Climbs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=G07-mqhqxPc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Handstand Walks & Rope Climbs | \"Two By Fifteen\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 873
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723870521",
+      "score": 100,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Jerry-Rig\" | Run, Row & Lift",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3pOmvNIs1l8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Run, Row & Lift | \"Jerry-Rig\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 893
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714653497",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Crash & Burn\" | A 100's Chipper Workout",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0Q3cVrfEMcE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "100's Chipper Workout | \"Crash & Burn\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 870
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708815970",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Cat Box\" | A Twist on Rope Climbs & Box Get Overs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_r_CZoeO4OE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Twist on Rope Climbs & Box Get Overs | \"Cat Box\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 989
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704722311",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Simple & Repeatable\" | Squat Snatches & Double Unders",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PlJZrisSt-U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Squat Snatches & Double Unders | \"Simple & Repeatable\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 601
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000694335429",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Big Fish, Little Pond\" | A Back Squat CrossFit MetCon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YaInr9ElaVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Back Squat CrossFit MetCon | \"Big Fish, Little Pond\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 968
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683311463",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Karen Gets Around\" | A Chipper with 150 Wall Balls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CEOqRxtHJgM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chipper with 150 Wall Balls | \"Karen Gets Around\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 1092
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680960835",
+      "score": 103,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Matchstick\" | A Sprint Chipper WOD",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PYG6bgntrJA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sprint Chipper WOD | \"Matchstick\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 909
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678522782",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Popcorn\" | Barbell + Box Jump Over WOD",
+        "youtubeUrl": "https://www.youtube.com/watch?v=38BK9xKd0w8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Barbell + Box Jump Over WOD | \"Popcorn\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 866
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676060694",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Smith & Wesson\" | A Tactical Games KPI WOD",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WIW-wUSB7Js",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tactical Games KPI WOD | \"Smith & Wesson\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 632
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673429856",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Awful Annie v2\" | A Twist on The Games Workout",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5f8qd0X-Jjg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Twist on The Games Workout | \"Awful Annie v2\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 714
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000667081089",
+      "score": 106,
+      "record": {
+        "podcast": "The Fitness Movement",
+        "episode": "\"Bench Betch\" | Rowing & Bench Press WOD",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RTav3yR6jws",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rowing & Bench Press WOD | \"Bench Betch\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1502295220",
+        "youtubeChannelId": "UCVghaCc908qos1NlA1PM1vQ",
+        "youtubeDurationSeconds": 674
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809223880",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#464 Why a Football Strength Coach Cut Snatches and Jerks | John Patrick",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v9Z2eSXG7xE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why a Football Strength Coach Cut Snatches and Jerks | John Patrick #464",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9565
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806150526",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#460 The Personal Work Behind Professional Success | Tim Riley",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sWwckurutbg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Personal Work Behind Professional Success | Tim Riley #460",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9126
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793215258",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#447 \"F*ck Your Micronutrients\" | Anthony Oliveira & Roman Mustaccio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7S6vo6-yN5o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"F*ck Your Micronutrients\" | Anthony Oliveira & Roman Mustaccio #447",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9083
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790907425",
+      "score": 110,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#444 You're Not Overtrained (You're Overstimulated) | Steve Denovi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a7UxiQ-kSTo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "You’re Not Overtrained (You’re Overstimulated) | Steve Denovi #444",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 8238
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776571248",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#429 I Ignored My Surgeon's Warning (And Benched 435lbs Anyway) | Jordan Wong",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MZUOyXOD70g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Ignored My Surgeon's Warning (And Benched 435lbs Anyway) | Jordan Wong #429",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 8576
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766017849",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#412 How Westside Training Saved Me From 4 Years of Cancer | Kalil Sherrod",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qAuHeinqvVk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Westside Training Saved Me From 4 Years of Cancer | Kalil Sherrod #412",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9058
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763781177",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#411 How to Get Every Type of Jacked (Even With Zero Genetics) | Drew Donaldson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YhIQYWk5W5U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Get Every Type of Jacked (Even With Zero Genetics) | Drew Donaldson #411",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9114
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655712088",
+      "score": 110,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#282 Dr. Derek Wilcox & Dr. Jen Case (Wilcox) | Renaissance Periodization, RP Strength",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PTVtDlsfV1U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "3 Rules of Periodization & Sports Performance  I Dr. Derek Wilcox & Dr. Jen Case |  Table Talk #282",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9769
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654955409",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#281 Ben Pauli | Michigan BarBenders, 1107 Pound Squat",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VRBrlv9TR0I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ben Pauli | Michigan BarBenders, 1107 Pound Squat, Table Talk #281",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 15546
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654693594",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#280 John & Renee Jewett | 3 X IFBB OLYMPIAN, J3 University",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Mb8o299l6X8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "John & Renee Jewett | 3 X IFBB OLYMPIAN, J3 University, Table Talk #280",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 7633
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653718148",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#279 Anthony Oliveira | Trigger Warning Conjugate, Lifting With Gear",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aBi4fyAU9c0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anthony Oliveira | Trigger Warning Conjugate, Lifting With Gear, Table Talk #279",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 7095
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652902303",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#276 Alan Aragon | Nutrition, Nutrient Timing, Stone-Cold Steve Austin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lMQky9GVTs8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alan Aragon | Nutrition, Nutrient Timing, Stone-Cold Steve Austin, Table Talk #276",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 10660
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652626316",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#275 Jaden Lacaria, Nydir Hayden, Josh Gallone | Meet Prep, Ghost Clash",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VFlI9KjcZ6Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jaden Lacaria, Nydir Hayden, Josh Gallone | Meet Prep, Ghost Clash, Table Talk #275",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 8132
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652169098",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#274 Laura Phelps Stackhouse | 45 X ALL TIME WORLD RECORDS, Queen Bee Conjugate",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gevyTdKtNc0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Laura Phelps Stackhouse | 45 X ALL TIME WORLD RECORDS, Queen Bee Conjugate, Table Talk #274",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 10067
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651447917",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#273 Mike Israetel | Renaissance Periodization, Bulking With Dr. Mike",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AX9liPXmk9c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mike Israetel | Renaissance Periodization, Bulking With Dr. Mike, Table Talk #273",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 9799
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650633323",
+      "score": 112,
+      "record": {
+        "podcast": "Dave Tate's Table Talk",
+        "episode": "#272 David Weck | Bosu Ball Inventor, Future Of Lifting, Weck Method",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4BuX6UHSiw8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Weck | Bosu Ball Inventor, Future Of Lifting, Weck Method, Table Talk #272",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1454042483",
+        "youtubeChannelId": "UCSo2azieL7E7uzkXGvEeMSw",
+        "youtubeDurationSeconds": 15047
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808172735",
+      "score": 106,
+      "record": {
+        "podcast": "Black Box - La scatola nera della finanza",
+        "episode": "Rally, l’Asia insegue WS. Micron record ma delude. Nvidia e Lutnick. Rialzo BOJ e BCE | Morning Finance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rHca2HOI9V8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rally, l’Asia insegue WS. Micron record, delude. Nvidia e Lutnick. Rialzo BOJ, BCE | Morning Finance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1648334875",
+        "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+        "youtubeDurationSeconds": 1660
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806916032",
+      "score": 104,
+      "record": {
+        "podcast": "Black Box - La scatola nera della finanza",
+        "episode": "Sell-off Asia, contagio AI Trade. T-bond sotto 4,9%, re dollaro. Nvidia, gatekeeper dell’AI| Morning Finance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qxePwFy-vFU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sell-off Asia, contagio AI Trade. T-bond sotto 4,9%, re $. Nvidia, gatekeeper AI| Morning Finance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1648334875",
+        "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+        "youtubeDurationSeconds": 1911
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806124819",
+      "score": 102,
+      "record": {
+        "podcast": "Black Box - La scatola nera della finanza",
+        "episode": "The price of Power: Investire nel 2027 | The market dispatch",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iPW-2tyGP-E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Price of Power: Investing in 2027 | The Market Dispatch",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1648334875",
+        "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+        "youtubeDurationSeconds": 960
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805419663",
+      "score": 106,
+      "record": {
+        "podcast": "Black Box - La scatola nera della finanza",
+        "episode": "Rally Taiwan e Corea. Huang al Senato. Re Dollaro e Fed. Yen, oggi Bessent-Katayama  | Morning Finance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oS9J1C3l8sg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rally Taiwan e Corea. Huang al Senato. Re Dollaro, Fed. Yen: Bessent-Katayama  | Morning Finance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1648334875",
+        "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+        "youtubeDurationSeconds": 1686
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805251686",
+      "score": 101,
+      "record": {
+        "podcast": "Black Box - La scatola nera della finanza",
+        "episode": "THERANOS: ELIZABETH HOLMES e la più grande truffa della Silicon Valley | Black Box Files",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qa6mCPJ1KM0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "THERANOS: ELIZABETH HOLMES and the biggest scam in Silicon Valley",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1648334875",
+        "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+        "youtubeDurationSeconds": 1575
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803732354",
+      "score": 104,
+      "record": {
+        "podcast": "Black Box - La scatola nera della finanza",
+        "episode": "Dagli Usa all’Asia: Jensen rally. E adesso? Re dollaro, rame, Fed. I rischi del mercato  | Morning Finance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QIHru5cGSQw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dagli Usa all’Asia: Jensen rally. E adesso? Re dollaro, rame, Fed. Rischi nascosti | Morning Finance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1648334875",
+        "youtubeChannelId": "UCvejw138Od25xe5d66rAeZA",
+        "youtubeDurationSeconds": 1624
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799965877",
+      "score": 104,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "368. Inflazione al 5%: perché ti serve un aumento dell’10%",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eIwYxABiHSc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inflazione al 5%: perché ti serve un aumento del 10%",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1666
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767134533",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "317. Guerra Iran: perché i mercati NON stanno crollando",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U8Rkwd_8g1U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guerra Iran: perché i mercati NON stanno crollando",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2014
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764631703",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "314. Come investire nelle migliori azioni",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b7ogaw0iZXI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come investire nelle migliori azioni",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1944
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762335930",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "311. Perché il dollaro potrebbe indebolirsi ancora (e cosa c'entra il Petrolio)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=d5We0CCmzrI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché il dollaro potrebbe indebolirsi ancora (e cosa c'entra il Petrolio)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2069
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753958934",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "299. Aswath Damodaran: valuations, AI hype and looming risks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QQAEAUlhv-Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Aswath Damodaran: valuations, AI hype and looming risks",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2950
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749385178",
+      "score": 100,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "292. L'AI (non) ci ruberà il lavoro?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dCy-Ab2jVE8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'AI (non) ci ruberà il lavoro?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1911
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747132996",
+      "score": 103,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "288. Le aziende sono gli investitori più intelligenti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CmjwrhCGh8g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le aziende sono gli investitori più intelligenti",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1863
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745698666",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "285. Mario Seminerio: i grandi temi dell'economia globale, dagli USA all'Italia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xl50z_CLACM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mario Seminerio: I grandi temi dell'economia globale, dagli USA all'Italia",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 4806
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745244618",
+      "score": 103,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "284. Perché sto alla larga dai Certificati",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MCXeuSbxwKY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché sto alla larga dai Certificati",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2006
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744760090",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "283. Bitcoin, Stablecoin e il futuro del mondo cripto con Gianluigi Guida – powered by Binance Italy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_z1FUJgIe8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bitcoin, Stablecoin e il futuro del mondo cripto con Gianluigi Guida – powered by Binance Italy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 3892
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744243811",
+      "score": 100,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "282. Cos'è successo sui mercati nel 2025",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RRmkT0m96MA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cos'è successo sui mercati nel 2025",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1935
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743770525",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "281. Addio MSCI World? Dimensional è arrivata in Europa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=R2-pWNRZ6uM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Addio MSCI World? Dimensional è arrivata in Europa",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1924
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743016235",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "279. Perché (forse) ci sarà un crollo nel 2026?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dYC1OjlugIU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché (forse) ci sarà un crollo nel 2026?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 1569
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742665235",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "278. Il Canto dei Mercati: una Storia di Natale su chi non voleva investire",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WwL3dhkgzHg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Canto dei Mercati: una Storia di Natale su chi non voleva investire",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2004
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742271096",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "277. Lettera di Natale al Presidente del Consiglio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YHLF3j-qMxk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lettera di Natale al Presidente del Consiglio",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2084
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740795720",
+      "score": 100,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "274. Perché non è (ancora) una bolla",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Qvmm4bKKj8c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché non è (ancora) una bolla",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2233
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738628630",
+      "score": 106,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "270. Hendrik Bessembinder: why it is so hard to invest in stocks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=noQEyjsc13I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hendrik Bessembinder: why it is so hard to invest in stocks",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2900
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728768347",
+      "score": 103,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "253. Il Mutuo, da debito a opportunità: come gestirlo al meglio  (con Ivano Cresto, Managing Director Facile.it)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=s589lS-H7RI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "253. Il Mutuo, da debito a opportunità: come gestirlo al meglio  (con Ivano Cresto, Managing Dire...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2109
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702803940",
+      "score": 104,
+      "record": {
+        "podcast": "The Bull - Il tuo podcast di finanza personale",
+        "episode": "203. Robin Wigglesworth (FT): Investimento Passivo e la forza della Semplicità (anche durante le crisi)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Lh1lmUTxqIs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "203. Robin Wigglesworth (FT): Investimento Passivo e la forza della Semplicità (anche durante le ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1692088632",
+        "youtubeChannelId": "UCNp1e5n6rlnfm5aWbHe3cJw",
+        "youtubeDurationSeconds": 2837
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806758720",
+      "score": 103,
+      "record": {
+        "podcast": "Passa dal BSMT",
+        "episode": "RAZ DEGAN | Da icona degli anni '90 a una favela di LIMA | Passa Dal BSMT S06E22",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5JlDvXakmyQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Da icona degli anni '90 a una favela di LIMA !!! Raz Degan è passato dal BSMT",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1649904820",
+        "youtubeChannelId": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
+        "youtubeDurationSeconds": 7710
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804541539",
+      "score": 103,
+      "record": {
+        "podcast": "Passa dal BSMT",
+        "episode": "GIULIA INNOCENZI | Cosa si RISCHIA a fare inchieste per Report | Passa dal BSMT S06EP19",
+        "youtubeUrl": "https://www.youtube.com/watch?v=woUi8_FmUlQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cosa si RISCHIA a fare inchieste per Report ? Giulia Innocenzi è passata dal BSMT",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1649904820",
+        "youtubeChannelId": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
+        "youtubeDurationSeconds": 7528
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802911646",
+      "score": 104,
+      "record": {
+        "podcast": "Passa dal BSMT",
+        "episode": "LELE ADANI | Restiamo idratati | Passa dal BSMT S06E16",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xnI-xFDYHFU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "RESTIAMO IDRATATI 💦⚽ LELE ADANI passa dal BSMT",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1649904820",
+        "youtubeChannelId": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
+        "youtubeDurationSeconds": 8761
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800031446",
+      "score": 104,
+      "record": {
+        "podcast": "Passa dal BSMT",
+        "episode": "LOLLOLACUSTRE | Il fenomeno che gli adulti non capiscono | Passa Dal BSMT S06E12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dxvO5ju0wT4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL FENOMENO CHE GLI ADULTI NON CAPISCONO! LOLLOLACUSTRE passa dal BSMT !",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1649904820",
+        "youtubeChannelId": "UC0Ku9Mx_Q6MYrnrLpv5R-KA",
+        "youtubeDurationSeconds": 5615
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808669043",
+      "score": 112,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "Cuciniamo con Iginio Massari, Awed, Dadda e Dose | Pulp Podcast #77",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mbZVrjcUOpI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cooking with Iginio Massari, Awed, Dadda, and Dose | Pulp Podcast #77",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 5944
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807419685",
+      "score": 106,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "Misteri Inspiegati con Massimo Polidoro | Pulp Podcast #76",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7RklTF3vKZ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Unexplained Mysteries with Massimo Polidoro | Pulp Podcast #76",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 4785
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806954866",
+      "score": 106,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "Esiste il Libero Arbitrio? con Carlo Rovelli | Pulp Special #23",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PM19d6xEFkU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Does Free Will Exist?🧠with Carlo Rovelli | Pulp Special #23",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 5151
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804853287",
+      "score": 110,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "Vuoi sapere quanto valgono Enrico Papi e Paolo Cannone? | Pulp Podcast #74",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TuAJu2gV4y0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Do you want to know what Enrico Papi and Paolo Cannone are worth? | Pulp Podcast #74",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 6327
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803585681",
+      "score": 112,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "L’uomo di Musk, ex hacker Anonymous: Andrea Stroppa | Pulp Podcast #73",
+        "youtubeUrl": "https://www.youtube.com/watch?v=H9Ba12_cRGY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Musk's man, former Anonymous hacker: Andrea Stroppa | Pulp Podcast #73",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 5655
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802262972",
+      "score": 108,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "Lascia 3 Miliardi per fare il Trapper in Francia: Paolo Rotelli | Pulp Podcast #72",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8zClVo3I2E0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Leaves 3 Billion💰to be a Trapper in France: Paolo Rotelli | Pulp Podcast #72",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 5407
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800757924",
+      "score": 106,
+      "record": {
+        "podcast": "PULP PODCAST",
+        "episode": "Il caso David Rossi. | Pulp Podcast #71",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oRFuohjWMpA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The David Rossi case. | Pulp Podcast #71",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1781213268",
+        "youtubeChannelId": "UCY99TnBJ8xyat2lpeN_hcEA",
+        "youtubeDurationSeconds": 4621
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771271971",
+      "score": 106,
+      "record": {
+        "podcast": "Geopop - Le Scienze nella vita di tutti i giorni",
+        "episode": "381 - \"Cose nostre\": l'attaccamento agli oggetti, dalla psicologia al disturbo da accumulo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sGHstc88kyE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Cose nostre\": l'attaccamento agli oggetti, dalla psicologia al disturbo da accumulo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1695901195",
+        "youtubeChannelId": "UCx7EWheHmjCW3vX8K2d09vg",
+        "youtubeDurationSeconds": 982
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808656433",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Davide Cavallo, acc0ltellat0 per 50 euro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3ODuZAoBj50",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Davide Cavallo, acc0ltellat0 per 50 euro - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 7535
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808656517",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Eduardo Montefusco, aprire 200 palestre partendo da zero",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cKQv5SpHoRE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eduardo Montefusco, aprire 200 palestre partendo da zero - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 7705
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808656650",
+      "score": 100,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "A Teatro con Andrea Alongi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GDkDAKAh7fI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Teatro con Andrea Alongi - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 3292
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000605648479",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Renzo Rosso, Diesel il seme di una grande famiglia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=10BwODKOFVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Renzo Rosso, Diesel il seme di una grande famiglia - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 5788
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145201",
+      "score": 100,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Sara Tommasi, 10 anni di buio (2 di 2)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=frOKHl3-kg8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sara Tommasi, 10 anni di buio (2 di 2) - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 2300
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145160",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Luce Caponegro, prima e dopo Selen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6WtNXIDU1_g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luce Caponegro, prima e dopo Selen - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 5949
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145255",
+      "score": 100,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Giacobbe Fragomeni, un combattente per la vita",
+        "youtubeUrl": "https://www.youtube.com/watch?v=17HUVmIT9Og",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Giacobbe Fragomeni, un combattente per la vita - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 4962
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145304",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Sara Tommasi, quando il bipolarismo prende il sopravvento (1 di 2)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Uq96mBBzkbU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sara Tommasi, quando il bipolarismo prende il sopravvento (1 di 2) - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 3175
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601150064",
+      "score": 100,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Sammy Basso, la progeria e’ la mia vita",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CalRRWSBOIc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sammy Basso, la progeria è la mia vita - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 3274
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145256",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Jacopo De Carli, l’arte al servizio delle sneakers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JCDB-SkUQZM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jacopo De Carli, l'arte al servizio delle sneakers - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 6183
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145275",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Kristian Pengwin, la rockstar dei tipster",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fEr8HoAettE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kristian Pengwin, la rockstar dei tipster - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 4245
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145215",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Randi Ingerman, prima e dopo l’epilessia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8XBwz0ZyZz0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Randi Ingerman, prima e dopo l'epilessia - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 3498
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145305",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Steven Basalari, un imprenditore Number One",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SO7Comn4zIk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Steven Basalari, un imprenditore Number One - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 4839
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145257",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Fred De Palma, dalla strada alla vetta in classifica",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Kt892tpatzY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fred De Palma, dalla strada alla vetta in classifica - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 4427
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145203",
+      "score": 104,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Sabrina Salerno, un’icona pop internazionale mai dimenticata",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XvoDAtG8P6g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sabrina Salerno, un'icona pop internazionale mai dimenticata - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 3019
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145162",
+      "score": 100,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Nicoletta Amato, una vita giocata",
+        "youtubeUrl": "https://www.youtube.com/watch?v=S3Yy0ZqGfoA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nicoletta Amato, una vita giocata - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 5242
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000601145106",
+      "score": 100,
+      "record": {
+        "podcast": "ONE MORE TIME  di Luca Casadei",
+        "episode": "Luca Casadei, la mia storia: dall’infanzia al fallimento - part.1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dn5hp-W-PcE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luca Casadei, la mia storia: dall’infanzia al fallimento - Parte 1 - One More Time",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1537557135",
+        "youtubeChannelId": "UCXuc_HVyuWFoWQa1zyyuqJw",
+        "youtubeDurationSeconds": 3220
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679068660",
+      "score": 104,
+      "record": {
+        "podcast": "Tintoria",
+        "episode": "Tintoria #233 Irene Grandi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KpYC88DMauQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tintoria #233 Irene Grandi",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1434243021",
+        "youtubeChannelId": "UCvbLX67F72gQBrqE4IX5yGA",
+        "youtubeDurationSeconds": 7105
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809097976",
+      "score": 112,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep.13 S5 PAOLO BENANTI | Stiamo sostituendo Dio con l’intelligenza artificiale? | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7jECg6UYRtg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.13 S5 \"Stiamo sostituendo Dio con l'intelligenza artificiale?\" con Paolo Benanti | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3940
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807875231",
+      "score": 110,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep. 12 S5 LINUS | \"Non è mai troppo tardi per ricominciare\" | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fDPKfKrd5e8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 12 S5 \"Non è mai troppo tardi per ricominciare\" con Linus | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3583
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806601192",
+      "score": 112,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep. 11 S5 FABIO BALSAMO | \"Il potere dell'umorismo\" | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Qea95OFHEXY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 11 S5 \"Il potere dell'umorismo\" con Fabio Balsamo | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 4114
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805864019",
+      "score": 110,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep.10 S5 PACO ARANGO | Il numero di telefono di Dio | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oNOe8SvLYfw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.10 S5 \"Il numero di telefono di Dio\" con Paco Arango | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3619
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805298597",
+      "score": 112,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep. 9 S5 SAMANTHA CRISTOFORETTI | \"La Terra vista da lassù\" | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kUt8exTgRiE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 9 S5 \"La Terra vista da lassù\" con Samantha Cristoforetti | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3548
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804030896",
+      "score": 110,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep. 8 S5 CONCITA DE GREGORIO | \"Abbiamo smesso di rispettarci\" | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rwZzaxa6O8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 8 S5 \"Abbiamo smesso di rispettarci\" con Concita De Gregorio | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3414
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803285596",
+      "score": 112,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep.7 S5 FICARRA E PICONE | Lo facciamo un film insieme? | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SdzXB0kpiak",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.7 S5 \"Lo facciamo un film insieme?\" con Ficarra e Picone | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3982
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802750132",
+      "score": 112,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep.6 S5 DONATO CARRISI | \"Il male stupisce sempre\" | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dUVSyQEGPoM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.6 S5 \"Il male stupisce sempre\" con Donato Carrisi | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3482
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801259570",
+      "score": 112,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep. 4 S5 SIMONA VENTURA | Quando a Mai dire Gol volavano gli schiaffi | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xjczmQQ_G4k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 4 S5 | Quando a Mai dire Gol volavano gli schiaffi con Simona Ventura | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3747
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800757784",
+      "score": 100,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Come salvare una iena - BARBASCURA X al PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-w5lfPJW4LQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come salvare una iena dai bracconieri | BARBASCURA X al PORETCAST",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 836
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799839894",
+      "score": 106,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep.3 S5 BARBASCURA X | Cosa ci ha fatti evolvere | PORETCAST",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L4TQSYbE6KI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.3 S5 | Cosa ci ha fatto evolvere con Barbascura X | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 4421
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640732596",
+      "score": 110,
+      "record": {
+        "podcast": "PoretCast di Giacomo Poretti",
+        "episode": "Ep.8 S2 FEDELE CONFALONIERI | L'importanza delle relazioni",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l5p7xNnoBSg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.8 S2 | L'importanza delle relazioni con Fedele Confalonieri | PORETCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T01:32:54.345429+00:00",
+        "appleCollectionId": "1661637004",
+        "youtubeChannelId": "UCR34kAAMqN7wVdJ4hoo2qWg",
+        "youtubeDurationSeconds": 3168
+      },
+      "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
