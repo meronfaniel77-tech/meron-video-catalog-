@@ -12,9 +12,9 @@
     },
     "1616476688": {
       "name": "Indagini",
-      "lastAttempt": "2026-12-26T01:32:45.713636+00:00",
+      "lastAttempt": "2026-12-26T11:50:42.963588+00:00",
       "channelProof": "CANALE_DOCUMENTATO_V4: Canale Indagini: descrizione ufficiale Il Post / Stefano Nazzi",
-      "status": "DA_SCANSIONARE",
+      "status": "SCANSIONATO",
       "discoveryRevision": 4,
       "youtubeChannelId": "UCm6hxoiPOykrgjVG8y6wY3g",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCm6hxoiPOykrgjVG8y6wY3g"
@@ -115,9 +115,9 @@
     },
     "1775666184": {
       "name": "SUPERNOVA",
-      "lastAttempt": "2026-12-26T01:32:45.713643+00:00",
+      "lastAttempt": "2026-12-26T11:50:46.627320+00:00",
       "channelProof": "CANALE_DOCUMENTATO_V4: Link al canale riportato nella descrizione delle puntate SUPERNOVA",
-      "status": "DA_SCANSIONARE",
+      "status": "SCANSIONATO",
       "discoveryRevision": 4,
       "youtubeChannelId": "UCm8v8cj_Y9oXIOHo8McJTdA",
       "youtubeSourceUrl": "https://choramedia.com/podcast/supernova/"
@@ -260,7 +260,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-26T01:26:00.907932+00:00",
+      "lastAttempt": "2026-12-26T11:51:00.961725+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -488,11 +488,11 @@
     },
     "1507448801": {
       "name": "Dpen Crimini",
-      "lastAttempt": "2026-12-26T01:32:45.713612+00:00",
+      "lastAttempt": "2026-12-26T11:50:27.660848+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC6lK120vnexlBHshNv8cWiQ",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UC6lK120vnexlBHshNv8cWiQ",
-      "status": "DA_SCANSIONARE",
+      "status": "SCANSIONATO",
       "discoveryRevision": 4
     },
     "1852464399": {
@@ -541,21 +541,21 @@
     },
     "6812396863": {
       "name": "Le parole che contano",
-      "lastAttempt": "2026-12-26T01:32:45.713626+00:00",
+      "lastAttempt": "2026-12-26T11:50:37.867100+00:00",
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "DA_SCANSIONARE",
+      "status": "SCANSIONATO",
       "discoveryRevision": 4
     },
     "1511551427": {
       "name": "Storia in Podcast",
-      "lastAttempt": "2026-12-26T01:32:45.713650+00:00",
+      "lastAttempt": "2026-12-26T11:50:53.136214+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCcAff8iLU7m4FXeyta_fIbQ",
       "youtubeSourceUrl": "https://www.youtube.com/user/focusitvideo",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6825042769": {
       "name": "Quello che il potere non dice",
@@ -37472,6 +37472,708 @@
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1553473999": {
+      "name": "Italia Mistero",
+      "lastAttempt": "2026-12-26T11:51:01.506373+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1736470159": {
+      "name": "Curiuss",
+      "lastAttempt": "2026-12-26T11:51:01.790653+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC5fmXZRQS-6xa2kCbCQds8g",
+      "youtubeSourceUrl": "https://www.youtube.com/c/curiuss",
+      "status": "SCANSIONATO"
+    },
+    "6835806172": {
+      "name": "Il vero podcast di Alessandro Barbero",
+      "lastAttempt": "2026-12-26T11:51:16.090850+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1601656415": {
+      "name": "First Date Follow Up - The Jubal Show",
+      "lastAttempt": "2026-12-26T11:51:17.910490+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCd3aoLHjbGxEnGwIrW4VoGw",
+      "youtubeSourceUrl": "https://www.youtube.com/@JubalFresh",
+      "status": "SCANSIONATO"
+    },
+    "1618400511": {
+      "name": "Ci vuole una scienza",
+      "lastAttempt": "2026-12-26T11:51:30.568622+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1584173459": {
+      "name": "Racconti di Storia Podcast",
+      "lastAttempt": "2026-12-26T11:51:32.695547+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_NEL_FEED",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "382552036": {
+      "name": "Best Video Feltrinelli",
+      "lastAttempt": "2026-12-26T11:51:34.038633+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "579744274": {
+      "name": "ReadBabyRead",
+      "lastAttempt": "2026-12-26T11:51:40.311183+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1725197382": {
+      "name": "Sara Boero | The Storytelling Nerd",
+      "lastAttempt": "2026-12-26T11:51:40.376938+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "561715706": {
+      "name": "The Moby-Dick Big Read",
+      "lastAttempt": "2026-12-26T11:51:43.624491+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6795454996": {
+      "name": "Come stai?",
+      "lastAttempt": "2026-12-26T11:51:46.577287+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1517314321": {
+      "name": "La Taverna dei Racconti",
+      "lastAttempt": "2026-12-26T11:51:50.154506+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1520686401": {
+      "name": "Espions, une histoire vraie",
+      "lastAttempt": "2026-12-26T11:51:53.634980+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1735724332": {
+      "name": "Le Fiabe di Hans Christian Andersen",
+      "lastAttempt": "2026-12-26T11:51:55.919032+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCFn6eBDezc5fBWcg27G8W8Q",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCFn6eBDezc5fBWcg27G8W8Q",
+      "status": "SCANSIONATO"
+    },
+    "1509836867": {
+      "name": "Gom Jabbar: A Dune Podcast",
+      "lastAttempt": "2026-12-26T11:52:02.260112+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCj2X-Be3aCq4AZH-oDoHrWg",
+      "youtubeSourceUrl": "https://www.youtube.com/@loreparty",
+      "status": "SCANSIONATO"
+    },
+    "1711363674": {
+      "name": "Was liest du gerade?",
+      "lastAttempt": "2026-12-26T11:52:10.407614+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: ",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1707453208": {
+      "name": "2 a Teatro - Speciale Danza",
+      "lastAttempt": "2026-12-26T11:52:10.846607+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1726742385": {
+      "name": "The Go To Food Podcast",
+      "lastAttempt": "2026-12-26T11:52:15.366509+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+      "youtubeSourceUrl": "https://www.youtube.com/@gotofood",
+      "status": "SCANSIONATO"
+    },
+    "1630659781": {
+      "name": "FAVOLANDIA - Fiabe, Storie Tradizionali, Leggende",
+      "lastAttempt": "2026-12-26T11:52:26.694534+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCtpdt1HrvHEs2I-9Eq4TzvQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@hypercaststudio",
+      "status": "SCANSIONATO"
+    },
+    "1789800439": {
+      "name": "Curious Readers",
+      "lastAttempt": "2026-12-26T11:52:37.246578+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1736318557": {
+      "name": "Fortezza Fumetto",
+      "lastAttempt": "2026-12-26T11:52:39.517004+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1565153531": {
+      "name": "Racconti erotici, scritti e narrati da Nadia Boyko/ Erotic short stories in Italian, written and narrated by Nadia Boyko",
+      "lastAttempt": "2026-12-26T11:52:44.700898+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCaE196W0Pvkl9qDaKmgS5Sg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCaE196W0Pvkl9qDaKmgS5Sg",
+      "status": "SCANSIONATO"
+    },
+    "253191824": {
+      "name": "Selected Shorts",
+      "lastAttempt": "2026-12-26T11:52:46.280331+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1620792211": {
+      "name": "Odissea - un audiolibro di Glaucopis",
+      "lastAttempt": "2026-12-26T11:52:50.527917+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1755728948": {
+      "name": "Goethe: Die Leiden des jungen Werther (Hörbuch)",
+      "lastAttempt": "2026-12-26T11:52:52.678770+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1521356482": {
+      "name": "The Junkees - Dave O'Neil and Kitty Flanagan",
+      "lastAttempt": "2026-12-26T11:52:54.750267+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCBno_zUjaC-gk_X9jQR6AxA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCBno_zUjaC-gk_X9jQR6AxA",
+      "status": "SCANSIONATO"
+    },
+    "1554910753": {
+      "name": "Neplecha ukončena",
+      "lastAttempt": "2026-12-26T11:53:00.916969+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1815740441": {
+      "name": "سلسلة رجل المستحيل",
+      "lastAttempt": "2026-12-26T11:53:02.436112+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1711089044": {
+      "name": "The Infinite Library",
+      "lastAttempt": "2026-12-26T11:53:05.722471+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1590546613": {
+      "name": "Radiotube - Social Village",
+      "lastAttempt": "2026-12-26T11:53:08.288610+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1543525695": {
+      "name": "Verga: Novelle",
+      "lastAttempt": "2026-12-26T11:53:10.799185+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1778987223": {
+      "name": "All the Young Dudes - Audiobook",
+      "lastAttempt": "2026-12-26T11:53:15.047320+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "350709629": {
+      "name": "The Sporkful",
+      "lastAttempt": "2026-12-26T11:53:17.718060+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCyZaAGoXl2YuD8w_p0LWUGA",
+      "youtubeSourceUrl": "https://www.youtube.com/@TheSporkful",
+      "status": "SCANSIONATO"
+    },
+    "1281890452": {
+      "name": "Radiotube - Social network",
+      "lastAttempt": "2026-12-26T11:53:23.178870+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1562105478": {
+      "name": "Gambero Podcast",
+      "lastAttempt": "2026-12-26T11:53:23.553915+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1273612905": {
+      "name": "Opera For Everyone",
+      "lastAttempt": "2026-12-26T11:53:28.957850+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1754234127": {
+      "name": "Un baule di libri",
+      "lastAttempt": "2026-12-26T11:53:29.585984+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1661400730": {
+      "name": "Audiolibro I Naufraghi del Chancellor - Jules Verne",
+      "lastAttempt": "2026-12-26T11:53:33.441876+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@lalocandadellatormenta",
+      "status": "SCANSIONATO"
+    },
+    "1279361017": {
+      "name": "Spooked",
+      "lastAttempt": "2026-12-26T11:53:41.684788+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1488200539": {
+      "name": "Aleja y La Grúa PODCAST",
+      "lastAttempt": "2026-12-26T11:53:42.056540+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1892452176": {
+      "name": "No Homework",
+      "lastAttempt": "2026-12-26T11:53:45.804382+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1783432568": {
+      "name": "The Kelly Mantle Show",
+      "lastAttempt": "2026-12-26T11:53:48.394614+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1538165808": {
+      "name": "Who Shat On The Floor At My Wedding? And Other Crimes",
+      "lastAttempt": "2026-12-26T11:53:53.529012+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1669125364": {
+      "name": "Drifting Off with Joe Pera: A Sleep Podcast",
+      "lastAttempt": "2026-12-26T11:53:56.171624+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1674438791": {
+      "name": "El Método Podcast",
+      "lastAttempt": "2026-12-26T11:53:57.872255+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "666751844": {
+      "name": "James O'Brien's Mystery Hour",
+      "lastAttempt": "2026-12-26T11:54:02.089924+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "923957904": {
+      "name": "Gilmore Guys",
+      "lastAttempt": "2026-12-26T11:54:03.644983+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1041201977": {
+      "name": "TigerBelly",
+      "lastAttempt": "2026-12-26T11:54:07.754517+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1744015941": {
+      "name": "Äffchen mit Käffchen",
+      "lastAttempt": "2026-12-26T11:54:11.558819+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1613702339": {
+      "name": "Beisenherz und Polak – Friendly Fire",
+      "lastAttempt": "2026-12-26T11:54:13.130256+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1236963001": {
+      "name": "This Paranormal Life",
+      "lastAttempt": "2026-12-26T11:54:16.959830+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1775888686": {
+      "name": "TeleKaddi - Coldmirrors Kinderserien",
+      "lastAttempt": "2026-12-26T11:54:19.209319+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "473501583": {
+      "name": "新闻酸菜馆",
+      "lastAttempt": "2026-12-26T11:54:22.823085+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1540500007": {
+      "name": "The Alexei Sayle Podcast",
+      "lastAttempt": "2026-12-26T11:54:25.963288+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1484265669": {
+      "name": "Unfiltered with Sahar",
+      "lastAttempt": "2026-12-26T11:54:28.375259+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "480486345": {
+      "name": "Monday Morning Podcast",
+      "lastAttempt": "2026-12-26T11:54:32.501050+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1335843384": {
+      "name": "Very Really Good",
+      "lastAttempt": "2026-12-26T11:54:36.830174+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC7zsxKqd5MicTf4VhS9Y74g",
+      "youtubeSourceUrl": "https://www.youtube.com/user/kurtisconner",
+      "status": "SCANSIONATO"
+    },
+    "1214550333": {
+      "name": "Niemand muss ein Promi sein - Der Nr. 1 Gossip-Podcast!",
+      "lastAttempt": "2026-12-26T11:54:44.947427+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1352800687": {
+      "name": "History Hyenas with Chris Distefano and Yannis Pappas",
+      "lastAttempt": "2026-12-26T11:54:48.245509+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1481951440": {
+      "name": "Keeping up med Jennie & Johanna",
+      "lastAttempt": "2026-12-26T11:54:48.503603+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1658660161": {
+      "name": "I Wish I Knew w/ Neal Brennan",
+      "lastAttempt": "2026-12-26T11:54:56.114767+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1770866532": {
+      "name": "Monét Talks with Monét X Change",
+      "lastAttempt": "2026-12-26T11:54:56.605443+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1589571397": {
+      "name": "三言两语 | 脱口秀演员闲谈录",
+      "lastAttempt": "2026-12-26T11:55:00.198445+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "316045799": {
+      "name": "Comedy Bang Bang: The Podcast",
+      "lastAttempt": "2026-12-26T11:55:04.787435+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCxPmXKxJcDAhuYVHeFFyGTA",
+      "youtubeSourceUrl": "https://www.youtube.com/@sebastiancomedy",
+      "status": "SCANSIONATO"
+    },
+    "1863982135": {
+      "name": "劭中日記",
+      "lastAttempt": "2026-12-26T11:55:13.466001+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1714853722": {
+      "name": "Young Hot Guys",
+      "lastAttempt": "2026-12-26T11:55:13.886344+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC_50mgW0gAwyMny902taKbg",
+      "youtubeSourceUrl": "https://www.youtube.com/@YoungHotGuys",
+      "status": "SCANSIONATO"
+    },
+    "1653946628": {
+      "name": "Les Grosses Têtes - Les archives de Philippe Bouvard",
+      "lastAttempt": "2026-12-26T11:55:22.899211+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1482221142": {
+      "name": "Easy Japanese: Conversation Lessons | NHK WORLD-JAPAN",
+      "lastAttempt": "2026-12-26T11:55:23.307951+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1443363507": {
+      "name": "Just Mick - Pensieri fuori posto",
+      "lastAttempt": "2026-12-26T11:55:28.869181+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: Redirect non pubblico/non HTTPS",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6847657609": {
+      "name": "Il nostro fuoco è l’unica luce",
+      "lastAttempt": "2026-12-26T11:55:29.601144+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1695921304": {
+      "name": "Manifest Her Podcast",
+      "lastAttempt": "2026-12-26T11:55:32.813002+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UChgwH-smi8aHix2s-my1apg",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UChgwH-smi8aHix2s-my1apg",
+      "status": "SCANSIONATO"
+    },
+    "1896274660": {
+      "name": "Slow English Podcast",
+      "lastAttempt": "2026-12-26T11:55:38.064507+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1517202943": {
+      "name": "Lamberto Giannini - Lambe Canale",
+      "lastAttempt": "2026-12-26T11:55:39.064283+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCsjsoyoxpyVboTvIgV2bg1Q",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCsjsoyoxpyVboTvIgV2bg1Q",
+      "status": "SCANSIONATO"
+    },
+    "828868503": {
+      "name": "Hörsaal - Deutschlandfunk Nova",
+      "lastAttempt": "2026-12-26T11:55:48.547185+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1332528973": {
+      "name": "Canguro English",
+      "lastAttempt": "2026-12-26T11:55:51.658382+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1541011527": {
+      "name": "Corso di Storia e Letteratura",
+      "lastAttempt": "2026-12-26T11:56:04.498162+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1540146563": {
+      "name": "Lezioni di letteratura italiana",
+      "lastAttempt": "2026-12-26T11:56:05.608328+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCExEI24gv4Mp_Wq_LTn8k3A",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCExEI24gv4Mp_Wq_LTn8k3A",
+      "status": "SCANSIONATO"
+    },
+    "1574637326": {
+      "name": "Moon Tales",
+      "lastAttempt": "2026-12-26T11:56:11.589751+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1541107864": {
+      "name": "Lotus Flower",
+      "lastAttempt": "2026-12-26T11:56:12.895619+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1542972491": {
+      "name": "Quarks Science Cops",
+      "lastAttempt": "2026-12-26T11:56:16.218811+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1754592060": {
+      "name": "The Jefferson Fisher Podcast",
+      "lastAttempt": "2026-12-26T11:56:23.384037+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@jeffersonfisher",
+      "status": "SCANSIONATO"
+    },
+    "1633725927": {
+      "name": "Know Thyself",
+      "lastAttempt": "2026-12-26T11:56:30.575316+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+      "youtubeSourceUrl": "https://www.youtube.com/@Andreduqum",
+      "status": "SCANSIONATO"
+    },
+    "1557912141": {
+      "name": "MosaLingua Language Lab",
+      "lastAttempt": "2026-12-26T11:56:39.573707+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC1cyqXp83lgxsZhfv5lHyuQ",
+      "youtubeSourceUrl": "https://www.youtube.com/user/mosaLingua",
+      "status": "SCANSIONATO"
+    },
+    "6835821954": {
+      "name": "Storie in Uniforme",
+      "lastAttempt": "2026-12-26T11:56:53.298825+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1867002763": {
+      "name": "100 Notti per Cambiare - The Quiet Shift",
+      "lastAttempt": "2026-12-26T11:56:54.081471+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1465709276": {
+      "name": "O Zmierzchu",
+      "lastAttempt": "2026-12-26T11:56:56.706294+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1551708647": {
+      "name": "Dialoghi Interiori",
+      "lastAttempt": "2026-12-26T11:56:59.752768+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1874329083": {
+      "name": "La gita",
+      "lastAttempt": "2026-12-26T11:57:04.465346+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1578184140": {
+      "name": "زندگی مایندفول با مدیتیشن | مراقبه‌ی فارسی",
+      "lastAttempt": "2026-12-26T11:57:05.996245+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCI1c81ZJhnwffrJKdSyn_Mg",
+      "youtubeSourceUrl": "https://www.youtube.com/@maryamMeditations",
+      "status": "SCANSIONATO"
+    },
+    "1720715436": {
+      "name": "Über Israel und Palästina sprechen",
+      "lastAttempt": "2026-12-26T11:57:16.606925+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCCelgkBwtJESkjvLAudlwMg",
+      "youtubeSourceUrl": "https://www.youtube.com/@israelpalastinabildungsvid4216",
+      "status": "SCANSIONATO"
+    },
+    "257473028": {
+      "name": "Pride and Prejudice by Jane Austen - Free Audiobook",
+      "lastAttempt": "2026-12-26T11:57:21.943903+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1344999619": {
+      "name": "The Jordan Harbinger Show",
+      "lastAttempt": "2026-12-26T11:57:22.785990+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCGLcx_fFZ3GlLXO5anHSm9w",
+      "youtubeSourceUrl": "https://www.youtube.com/c/THEJORDANHARBINGERSHOW",
+      "status": "SCANSIONATO"
+    },
+    "1645545070": {
+      "name": "Crescita personale e cambiamento",
+      "lastAttempt": "2026-12-26T11:57:34.266097+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1797638586": {
+      "name": "Learn French | La Pause Café Croissant",
+      "lastAttempt": "2026-12-26T11:57:35.674320+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
     }
   },
   "chartShows": {
@@ -37560,7 +38262,7 @@
       "source": "classifica_apple_all"
     },
     "1795670148": {
-      "name": "Maradona, una storia politica | Chora Storie",
+      "name": "La buona e la cattiva stella | Chora Storie",
       "source": "classifica_apple_all"
     },
     "1695901195": {
@@ -37585,7 +38287,7 @@
     },
     "1650539882": {
       "name": "3 Fattori - Il podcast di Mariangela Pira",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "1872105369": {
       "name": "Storie per Dormire Bene",
@@ -37597,7 +38299,7 @@
     },
     "6827490676": {
       "name": "I profeti del codice",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_1318"
     },
     "1483404084": {
       "name": "STORIE DI BRAND",
@@ -37749,7 +38451,7 @@
     },
     "1511482217": {
       "name": "Otto e mezzo",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1324"
     },
     "1524361166": {
       "name": "Ultimi attimi",
@@ -37861,7 +38563,7 @@
     },
     "1291423644": {
       "name": "The Diary Of A CEO with Steven Bartlett",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1321"
     },
     "1392985832": {
       "name": "Morgana",
@@ -37885,7 +38587,7 @@
     },
     "1676929022": {
       "name": "Comodino",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1301"
     },
     "1690118522": {
       "name": "Timbuctu",
@@ -37933,7 +38635,7 @@
     },
     "1506830291": {
       "name": "Sherlock Holmes - Audiolibri",
-      "source": "classifica_apple_1301"
+      "source": "classifica_apple_all"
     },
     "1538698298": {
       "name": "PDR - Il Podcast di Daniele Rielli",
@@ -38277,7 +38979,7 @@
     },
     "1809772659": {
       "name": "Illumina Show",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1303"
     },
     "1651156027": {
       "name": "POV il podcast",
@@ -39441,7 +40143,7 @@
     },
     "1834950653": {
       "name": "Dicono che è bello, al cinema",
-      "source": "classifica_apple_1309"
+      "source": "classifica_apple_all"
     },
     "6796674702": {
       "name": "151eg - Storie di animazione",
@@ -39865,7 +40567,7 @@
     },
     "1567378582": {
       "name": "Rumore Ambientale - Suoni per Dormire - Suoni della Natura",
-      "source": "classifica_apple_1310"
+      "source": "classifica_apple_all"
     },
     "251507798": {
       "name": "PRISMATIC",
@@ -40657,7 +41359,7 @@
     },
     "1448127905": {
       "name": "Bitcoin Italia Podcast",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1318"
     },
     "1502871393": {
       "name": "All-In with Chamath, Jason, Sacks & Friedberg",
@@ -41037,7 +41739,7 @@
     },
     "1785537065": {
       "name": "Chapeau",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1321"
     },
     "1746169285": {
       "name": "Too Big To Fail - Finanza personale a 3 voci",
@@ -41617,7 +42319,7 @@
     },
     "1652531571": {
       "name": "Vite Scomode",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1324"
     },
     "1525992328": {
       "name": "AI CONFINI - di Massimo Polidoro",
@@ -41709,7 +42411,7 @@
     },
     "1802163963": {
       "name": "Partners in (True) Crime",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1488"
     },
     "1800473533": {
       "name": "Midnight's Legends  - Soprannaturale ma vero",
@@ -41745,7 +42447,7 @@
     },
     "1865730671": {
       "name": "Luminol",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1488"
     },
     "1895889729": {
       "name": "Confini Sottili - Il Podcast del Mistero",
@@ -41781,7 +42483,7 @@
     },
     "1889903800": {
       "name": "Giada Crime – Il Podcast",
-      "source": "classifica_apple_1488"
+      "source": "classifica_apple_all"
     },
     "1843066616": {
       "name": "Il Mostro di Firenze",
@@ -41901,7 +42603,7 @@
     },
     "1731539225": {
       "name": "Casi Umani",
-      "source": "classifica_apple_1488"
+      "source": "classifica_apple_all"
     },
     "1500971966": {
       "name": "The Troubles Podcast",
@@ -41965,7 +42667,7 @@
     },
     "1837207372": {
       "name": "L'Angolo del Crimine",
-      "source": "classifica_apple_1488"
+      "source": "classifica_apple_all"
     },
     "998568017": {
       "name": "Casefile True Crime",
@@ -42037,7 +42739,7 @@
     },
     "1836438746": {
       "name": "SCANNER",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "1485097768": {
       "name": "Phastidio Podcast",
@@ -42049,11 +42751,11 @@
     },
     "1869867257": {
       "name": "Complotti",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_all"
     },
     "1621290418": {
       "name": "News dal pianeta Terra",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "1814548989": {
       "name": "Wilson - Le notizie, spiegate bene",
@@ -42081,7 +42783,7 @@
     },
     "1637354322": {
       "name": "Circo Massimo - Lo spettacolo della politica",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "673995033": {
       "name": "24 Mattino - Rassegna stampa",
@@ -42089,7 +42791,7 @@
     },
     "1438449989": {
       "name": "FT News Briefing",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "1435052305": {
       "name": "Uno, nessuno, 100Milan",
@@ -42121,7 +42823,7 @@
     },
     "1554071963": {
       "name": "Catteland",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "1796846274": {
       "name": "Limes - Il podcast di Geopolitica",
@@ -42177,7 +42879,7 @@
     },
     "1811531541": {
       "name": "Fentanyl. La molecola del diavolo",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_all"
     },
     "6815990373": {
       "name": "Medium",
@@ -42189,15 +42891,15 @@
     },
     "1611374685": {
       "name": "The Rest Is Politics",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "567990910": {
       "name": "Giornale Radio",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_all"
     },
     "1658096986": {
       "name": "Linea mercati",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "1792814565": {
       "name": "L’oblò",
@@ -42205,7 +42907,7 @@
     },
     "1867799420": {
       "name": "Tecno",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_1318"
     },
     "1743030473": {
       "name": "The Rest Is Politics: US",
@@ -42221,11 +42923,11 @@
     },
     "1687174172": {
       "name": "2024 - Speciale Intelligenza Artificiale",
-      "source": "classifica_apple_1318"
+      "source": "classifica_apple_all"
     },
     "1642362071": {
       "name": "TG Luna",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1489"
     },
     "151230264": {
       "name": "Economist Podcasts",
@@ -42249,7 +42951,7 @@
     },
     "1278866964": {
       "name": "Due di denari",
-      "source": "classifica_apple_1321"
+      "source": "classifica_apple_all"
     },
     "802899350": {
       "name": "Deejay Training Center",
@@ -42717,7 +43419,7 @@
     },
     "1615949216": {
       "name": "L'Allena-Mente",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1512"
     },
     "1669217040": {
       "name": "Troppo Poco",
@@ -42805,7 +43507,7 @@
     },
     "1617665280": {
       "name": "Suoni per rilassarsi | by Relaxing White Noise",
-      "source": "classifica_apple_1512"
+      "source": "classifica_apple_all"
     },
     "1758530583": {
       "name": "ESC - Every Step Counts",
@@ -43145,7 +43847,7 @@
     },
     "1764978495": {
       "name": "PESO LE PAROLE",
-      "source": "classifica_apple_1514"
+      "source": "classifica_apple_1512"
     },
     "1697477055": {
       "name": "Fit & Gesund mit Professor Froböse",
@@ -43169,7 +43871,7 @@
     },
     "1569475710": {
       "name": "Skeptical Talks di Skeptical Dragoon",
-      "source": "classifica_apple_1512"
+      "source": "classifica_apple_1514"
     },
     "1453401289": {
       "name": "Performance Advantage Podcast",
@@ -43185,7 +43887,7 @@
     },
     "1725022545": {
       "name": "Perform with Dr. Andy Galpin",
-      "source": "classifica_apple_1512"
+      "source": "classifica_apple_1514"
     },
     "905054765": {
       "name": "The Jeff Nippard Podcast",
@@ -43197,7 +43899,7 @@
     },
     "1877846685": {
       "name": "The Jake Dearden Podcast",
-      "source": "classifica_apple_1512"
+      "source": "classifica_apple_1514"
     },
     "1787380122": {
       "name": "EL TEMPLO DE LA HIPERTROFIA",
@@ -43349,7 +44051,7 @@
     },
     "1606000644": {
       "name": "That Triathlon Life Podcast",
-      "source": "classifica_apple_1514"
+      "source": "classifica_apple_1512"
     },
     "1799636910": {
       "name": "Menopausa 2.0 chiacchiere in allenamento",
@@ -44245,7 +44947,7 @@
     },
     "1802353955": {
       "name": "Liberi Oltre Le Illusioni",
-      "source": "classifica_apple_1304"
+      "source": "classifica_apple_all"
     },
     "1378125252": {
       "name": "‌BPLUS بی‌پلاس پادکست فارسی خلاصه کتاب",
@@ -47513,7 +48215,7 @@
     },
     "1582828457": {
       "name": "Lanz + Precht",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_all"
     },
     "1072894402": {
       "name": "IO&TEch",
@@ -47521,7 +48223,7 @@
     },
     "6832937197": {
       "name": "Oro Nero: come il petrolio ha plasmato il mondo moderno",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_1324"
     },
     "1245287776": {
       "name": "DopoGP MotoGP - Moto.it",
@@ -47693,7 +48395,7 @@
     },
     "1793073080": {
       "name": "Squali",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_1488"
     },
     "1591962689": {
       "name": "Judging Freedom",
@@ -48592,7 +49294,7 @@
       "source": "classifica_apple_all"
     },
     "6836247990": {
-      "name": "Per le altre | Chora Inchieste",
+      "name": "Poteri Invisibili: come sono cambiati i servizi segreti  | Chora Inchieste",
       "source": "classifica_apple_1324"
     },
     "1864857695": {
@@ -49484,7 +50186,7 @@
       "source": "classifica_apple_1309"
     },
     "1896297259": {
-      "name": "Harry Potter: The Official Film Podcast",
+      "name": "Harry Potter: The Official Series Podcast",
       "source": "classifica_apple_1309"
     },
     "1884910061": {
@@ -54173,7 +54875,7 @@
     },
     "1773061271": {
       "name": "La geopolitica dello spazio",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_all"
     },
     "6841056099": {
       "name": "Noi, i ragazzi di Crans - Montana",
@@ -55537,7 +56239,7 @@
     },
     "6840968026": {
       "name": "Incubi",
-      "source": "classifica_apple_all"
+      "source": "classifica_apple_1488"
     },
     "1674134350": {
       "name": "X調查",
@@ -55629,7 +56331,7 @@
     },
     "672288149": {
       "name": "Il cacciatore di libri",
-      "source": "classifica_apple_1301"
+      "source": "classifica_apple_all"
     },
     "1618445014": {
       "name": "Piers Morgan Uncensored",
@@ -57029,7 +57731,7 @@
     },
     "6848027098": {
       "name": "MICROCHIP: una storia di genio, tecnologia e potere",
-      "source": "classifica_apple_1489"
+      "source": "classifica_apple_all"
     },
     "1438726711": {
       "name": "C dans l'air",
@@ -57334,7 +58036,1767 @@
     "1785409368": {
       "name": "Body & Balance",
       "source": "classifica_apple_1514"
+    },
+    "1553473999": {
+      "name": "Italia Mistero",
+      "source": "classifica_apple_all"
+    },
+    "1736470159": {
+      "name": "Curiuss",
+      "source": "classifica_apple_all"
+    },
+    "6835806172": {
+      "name": "Il vero podcast di Alessandro Barbero",
+      "source": "classifica_apple_all"
+    },
+    "1601656415": {
+      "name": "First Date Follow Up - The Jubal Show",
+      "source": "classifica_apple_all"
+    },
+    "1618400511": {
+      "name": "Ci vuole una scienza",
+      "source": "classifica_apple_all"
+    },
+    "1584173459": {
+      "name": "Racconti di Storia Podcast",
+      "source": "classifica_apple_all"
+    },
+    "382552036": {
+      "name": "Best Video Feltrinelli",
+      "source": "classifica_apple_1301"
+    },
+    "579744274": {
+      "name": "ReadBabyRead",
+      "source": "classifica_apple_1301"
+    },
+    "1725197382": {
+      "name": "Sara Boero | The Storytelling Nerd",
+      "source": "classifica_apple_1301"
+    },
+    "561715706": {
+      "name": "The Moby-Dick Big Read",
+      "source": "classifica_apple_1301"
+    },
+    "6795454996": {
+      "name": "Come stai?",
+      "source": "classifica_apple_1301"
+    },
+    "1517314321": {
+      "name": "La Taverna dei Racconti",
+      "source": "classifica_apple_1301"
+    },
+    "1520686401": {
+      "name": "Espions, une histoire vraie",
+      "source": "classifica_apple_1301"
+    },
+    "1735724332": {
+      "name": "Le Fiabe di Hans Christian Andersen",
+      "source": "classifica_apple_1301"
+    },
+    "1509836867": {
+      "name": "Gom Jabbar: A Dune Podcast",
+      "source": "classifica_apple_1301"
+    },
+    "1711363674": {
+      "name": "Was liest du gerade?",
+      "source": "classifica_apple_1301"
+    },
+    "1707453208": {
+      "name": "2 a Teatro - Speciale Danza",
+      "source": "classifica_apple_1301"
+    },
+    "1726742385": {
+      "name": "The Go To Food Podcast",
+      "source": "classifica_apple_1301"
+    },
+    "1630659781": {
+      "name": "FAVOLANDIA - Fiabe, Storie Tradizionali, Leggende",
+      "source": "classifica_apple_1301"
+    },
+    "1789800439": {
+      "name": "Curious Readers",
+      "source": "classifica_apple_1301"
+    },
+    "1736318557": {
+      "name": "Fortezza Fumetto",
+      "source": "classifica_apple_1301"
+    },
+    "1565153531": {
+      "name": "Racconti erotici, scritti e narrati da Nadia Boyko/ Erotic short stories in Italian, written and narrated by Nadia Boyko",
+      "source": "classifica_apple_1301"
+    },
+    "253191824": {
+      "name": "Selected Shorts",
+      "source": "classifica_apple_1301"
+    },
+    "1620792211": {
+      "name": "Odissea - un audiolibro di Glaucopis",
+      "source": "classifica_apple_1301"
+    },
+    "1755728948": {
+      "name": "Goethe: Die Leiden des jungen Werther (Hörbuch)",
+      "source": "classifica_apple_1301"
+    },
+    "1521356482": {
+      "name": "The Junkees - Dave O'Neil and Kitty Flanagan",
+      "source": "classifica_apple_1301"
+    },
+    "1554910753": {
+      "name": "Neplecha ukončena",
+      "source": "classifica_apple_1301"
+    },
+    "1815740441": {
+      "name": "سلسلة رجل المستحيل",
+      "source": "classifica_apple_1301"
+    },
+    "1711089044": {
+      "name": "The Infinite Library",
+      "source": "classifica_apple_1301"
+    },
+    "1590546613": {
+      "name": "Radiotube - Social Village",
+      "source": "classifica_apple_1301"
+    },
+    "1543525695": {
+      "name": "Verga: Novelle",
+      "source": "classifica_apple_1301"
+    },
+    "1778987223": {
+      "name": "All the Young Dudes - Audiobook",
+      "source": "classifica_apple_1301"
+    },
+    "350709629": {
+      "name": "The Sporkful",
+      "source": "classifica_apple_1301"
+    },
+    "1281890452": {
+      "name": "Radiotube - Social network",
+      "source": "classifica_apple_1301"
+    },
+    "1562105478": {
+      "name": "Gambero Podcast",
+      "source": "classifica_apple_1301"
+    },
+    "1273612905": {
+      "name": "Opera For Everyone",
+      "source": "classifica_apple_1301"
+    },
+    "1754234127": {
+      "name": "Un baule di libri",
+      "source": "classifica_apple_1301"
+    },
+    "1661400730": {
+      "name": "Audiolibro I Naufraghi del Chancellor - Jules Verne",
+      "source": "classifica_apple_1301"
+    },
+    "1279361017": {
+      "name": "Spooked",
+      "source": "classifica_apple_1301"
+    },
+    "1488200539": {
+      "name": "Aleja y La Grúa PODCAST",
+      "source": "classifica_apple_1303"
+    },
+    "1892452176": {
+      "name": "No Homework",
+      "source": "classifica_apple_1303"
+    },
+    "1783432568": {
+      "name": "The Kelly Mantle Show",
+      "source": "classifica_apple_1303"
+    },
+    "1538165808": {
+      "name": "Who Shat On The Floor At My Wedding? And Other Crimes",
+      "source": "classifica_apple_1303"
+    },
+    "1669125364": {
+      "name": "Drifting Off with Joe Pera: A Sleep Podcast",
+      "source": "classifica_apple_1303"
+    },
+    "1674438791": {
+      "name": "El Método Podcast",
+      "source": "classifica_apple_1303"
+    },
+    "666751844": {
+      "name": "James O'Brien's Mystery Hour",
+      "source": "classifica_apple_1303"
+    },
+    "923957904": {
+      "name": "Gilmore Guys",
+      "source": "classifica_apple_1303"
+    },
+    "1041201977": {
+      "name": "TigerBelly",
+      "source": "classifica_apple_1303"
+    },
+    "1744015941": {
+      "name": "Äffchen mit Käffchen",
+      "source": "classifica_apple_1303"
+    },
+    "1613702339": {
+      "name": "Beisenherz und Polak – Friendly Fire",
+      "source": "classifica_apple_1303"
+    },
+    "1236963001": {
+      "name": "This Paranormal Life",
+      "source": "classifica_apple_1303"
+    },
+    "1775888686": {
+      "name": "TeleKaddi - Coldmirrors Kinderserien",
+      "source": "classifica_apple_1303"
+    },
+    "473501583": {
+      "name": "新闻酸菜馆",
+      "source": "classifica_apple_1303"
+    },
+    "1540500007": {
+      "name": "The Alexei Sayle Podcast",
+      "source": "classifica_apple_1303"
+    },
+    "1484265669": {
+      "name": "Unfiltered with Sahar",
+      "source": "classifica_apple_1303"
+    },
+    "480486345": {
+      "name": "Monday Morning Podcast",
+      "source": "classifica_apple_1303"
+    },
+    "1335843384": {
+      "name": "Very Really Good",
+      "source": "classifica_apple_1303"
+    },
+    "1214550333": {
+      "name": "Niemand muss ein Promi sein - Der Nr. 1 Gossip-Podcast!",
+      "source": "classifica_apple_1303"
+    },
+    "1352800687": {
+      "name": "History Hyenas with Chris Distefano and Yannis Pappas",
+      "source": "classifica_apple_1303"
+    },
+    "1481951440": {
+      "name": "Keeping up med Jennie & Johanna",
+      "source": "classifica_apple_1303"
+    },
+    "1658660161": {
+      "name": "I Wish I Knew w/ Neal Brennan",
+      "source": "classifica_apple_1303"
+    },
+    "1770866532": {
+      "name": "Monét Talks with Monét X Change",
+      "source": "classifica_apple_1303"
+    },
+    "1589571397": {
+      "name": "三言两语 | 脱口秀演员闲谈录",
+      "source": "classifica_apple_1303"
+    },
+    "316045799": {
+      "name": "Comedy Bang Bang: The Podcast",
+      "source": "classifica_apple_1303"
+    },
+    "1863982135": {
+      "name": "劭中日記",
+      "source": "classifica_apple_1303"
+    },
+    "1714853722": {
+      "name": "Young Hot Guys",
+      "source": "classifica_apple_1303"
+    },
+    "1653946628": {
+      "name": "Les Grosses Têtes - Les archives de Philippe Bouvard",
+      "source": "classifica_apple_1303"
+    },
+    "1482221142": {
+      "name": "Easy Japanese: Conversation Lessons | NHK WORLD-JAPAN",
+      "source": "classifica_apple_1304"
+    },
+    "1443363507": {
+      "name": "Just Mick - Pensieri fuori posto",
+      "source": "classifica_apple_1304"
+    },
+    "6847657609": {
+      "name": "Il nostro fuoco è l’unica luce",
+      "source": "classifica_apple_1304"
+    },
+    "1695921304": {
+      "name": "Manifest Her Podcast",
+      "source": "classifica_apple_1304"
+    },
+    "1896274660": {
+      "name": "Slow English Podcast",
+      "source": "classifica_apple_1304"
+    },
+    "1517202943": {
+      "name": "Lamberto Giannini - Lambe Canale",
+      "source": "classifica_apple_1304"
+    },
+    "828868503": {
+      "name": "Hörsaal - Deutschlandfunk Nova",
+      "source": "classifica_apple_1304"
+    },
+    "1332528973": {
+      "name": "Canguro English",
+      "source": "classifica_apple_1304"
+    },
+    "1541011527": {
+      "name": "Corso di Storia e Letteratura",
+      "source": "classifica_apple_1304"
+    },
+    "1540146563": {
+      "name": "Lezioni di letteratura italiana",
+      "source": "classifica_apple_1304"
+    },
+    "1574637326": {
+      "name": "Moon Tales",
+      "source": "classifica_apple_1304"
+    },
+    "1541107864": {
+      "name": "Lotus Flower",
+      "source": "classifica_apple_1304"
+    },
+    "1542972491": {
+      "name": "Quarks Science Cops",
+      "source": "classifica_apple_1304"
+    },
+    "1754592060": {
+      "name": "The Jefferson Fisher Podcast",
+      "source": "classifica_apple_1304"
+    },
+    "1633725927": {
+      "name": "Know Thyself",
+      "source": "classifica_apple_1304"
+    },
+    "1557912141": {
+      "name": "MosaLingua Language Lab",
+      "source": "classifica_apple_1304"
+    },
+    "6835821954": {
+      "name": "Storie in Uniforme",
+      "source": "classifica_apple_1304"
+    },
+    "1867002763": {
+      "name": "100 Notti per Cambiare - The Quiet Shift",
+      "source": "classifica_apple_1304"
+    },
+    "1465709276": {
+      "name": "O Zmierzchu",
+      "source": "classifica_apple_1304"
+    },
+    "1551708647": {
+      "name": "Dialoghi Interiori",
+      "source": "classifica_apple_1304"
+    },
+    "1874329083": {
+      "name": "La gita",
+      "source": "classifica_apple_1304"
+    },
+    "1578184140": {
+      "name": "زندگی مایندفول با مدیتیشن | مراقبه‌ی فارسی",
+      "source": "classifica_apple_1304"
+    },
+    "1720715436": {
+      "name": "Über Israel und Palästina sprechen",
+      "source": "classifica_apple_1304"
+    },
+    "257473028": {
+      "name": "Pride and Prejudice by Jane Austen - Free Audiobook",
+      "source": "classifica_apple_1304"
+    },
+    "1344999619": {
+      "name": "The Jordan Harbinger Show",
+      "source": "classifica_apple_1304"
+    },
+    "1645545070": {
+      "name": "Crescita personale e cambiamento",
+      "source": "classifica_apple_1304"
+    },
+    "1797638586": {
+      "name": "Learn French | La Pause Café Croissant",
+      "source": "classifica_apple_1304"
+    },
+    "1562025210": {
+      "name": "The Resilient Mind",
+      "source": "classifica_apple_1304"
+    },
+    "1875509049": {
+      "name": "Learn Italian 🇮🇹 While You Sleep 😴 1000 Phrases for Beginners | with 1000-words.com",
+      "source": "classifica_apple_1304"
+    },
+    "1805187869": {
+      "name": "Povesti Pentru Copii",
+      "source": "classifica_apple_1305"
+    },
+    "1549501862": {
+      "name": "סיפורים לפני השינה",
+      "source": "classifica_apple_1305"
+    },
+    "1736929072": {
+      "name": "Résilientes",
+      "source": "classifica_apple_1305"
+    },
+    "1608707465": {
+      "name": "The Midlife Momma Podcast -  Empty nest mom, Parenting adult children, Midlife transition, Christian mom",
+      "source": "classifica_apple_1305"
+    },
+    "1585545168": {
+      "name": "Stillleben - Der Podcast mit einem Schuss Muttermilch",
+      "source": "classifica_apple_1305"
+    },
+    "1519504919": {
+      "name": "Favole Per Bambini Da 0 a 99 anni",
+      "source": "classifica_apple_1305"
+    },
+    "279613777": {
+      "name": "Das Geheimnis – Musikalische Rätsel und Krimis zum Mitraten",
+      "source": "classifica_apple_1305"
+    },
+    "1613582927": {
+      "name": "قصه های کودکانه رادیوشبانه",
+      "source": "classifica_apple_1305"
+    },
+    "1508290854": {
+      "name": "Dai nonna",
+      "source": "classifica_apple_1305"
+    },
+    "1884502686": {
+      "name": "Hollywood \"Mom\"",
+      "source": "classifica_apple_1305"
+    },
+    "6847060032": {
+      "name": "Lindas Zeitmaschine. Geschichtspodcast für Kinder mit Linda Zervakis",
+      "source": "classifica_apple_1305"
+    },
+    "1552235878": {
+      "name": "Favole in musica",
+      "source": "classifica_apple_1305"
+    },
+    "1775479604": {
+      "name": "Pokémon Stories",
+      "source": "classifica_apple_1305"
+    },
+    "1722280774": {
+      "name": "Fiabe di Natale",
+      "source": "classifica_apple_1305"
+    },
+    "1648149849": {
+      "name": "The Arthur Podcast",
+      "source": "classifica_apple_1305"
+    },
+    "1871535072": {
+      "name": "Hope & Humor Podcast",
+      "source": "classifica_apple_1305"
+    },
+    "1842189172": {
+      "name": "La leggenda dell'Orsetto Stregone",
+      "source": "classifica_apple_1305"
+    },
+    "1434443225": {
+      "name": "Tai Asks Why",
+      "source": "classifica_apple_1305"
+    },
+    "1781638431": {
+      "name": "A Christmas Carol by Charles Dickens",
+      "source": "classifica_apple_1305"
+    },
+    "1369702170": {
+      "name": "二丫讲故事｜睡前童话｜伊索寓言",
+      "source": "classifica_apple_1305"
+    },
+    "1877100023": {
+      "name": "Virbac Italia",
+      "source": "classifica_apple_1305"
+    },
+    "6830107577": {
+      "name": "ויכוחימפיאדה",
+      "source": "classifica_apple_1305"
+    },
+    "1525276436": {
+      "name": "Clopotelul Magic",
+      "source": "classifica_apple_1305"
+    },
+    "1711281052": {
+      "name": "Silly Stories for Kids",
+      "source": "classifica_apple_1305"
+    },
+    "1471731529": {
+      "name": "Pregnancy & Birth Made Easy",
+      "source": "classifica_apple_1305"
+    },
+    "1728205354": {
+      "name": "ORDENTLICH DURCHEINANDER - der Familienpodcast von Deine Freunde",
+      "source": "classifica_apple_1305"
+    },
+    "1574922601": {
+      "name": "Raconte-moi une bêtise",
+      "source": "classifica_apple_1305"
+    },
+    "6849502266": {
+      "name": "قصه صوتی کودکانه برای خواب | شهرقصه",
+      "source": "classifica_apple_1305"
+    },
+    "1705949868": {
+      "name": "Трудности перехода",
+      "source": "classifica_apple_1305"
+    },
+    "6807461680": {
+      "name": "Yoto Dreams",
+      "source": "classifica_apple_1305"
+    },
+    "1495962934": {
+      "name": "Magical Storybook. English Nanny Bedtime Stories for children",
+      "source": "classifica_apple_1305"
+    },
+    "1382127252": {
+      "name": "F.A.Z. Wie erkläre ich’s meinem Kind?",
+      "source": "classifica_apple_1305"
+    },
+    "1616876081": {
+      "name": "MausNachrichten",
+      "source": "classifica_apple_1305"
+    },
+    "1650468812": {
+      "name": "Lively Lewis Stories",
+      "source": "classifica_apple_1305"
+    },
+    "1640992339": {
+      "name": "Le Avventure del Cerchio d'Argento",
+      "source": "classifica_apple_1305"
+    },
+    "1599344203": {
+      "name": "Пътят на родителя",
+      "source": "classifica_apple_1305"
+    },
+    "1757539273": {
+      "name": "Surviving Reality",
+      "source": "classifica_apple_1309"
+    },
+    "1624716757": {
+      "name": "Cocktails and Gossip",
+      "source": "classifica_apple_1309"
+    },
+    "1288323368": {
+      "name": "Greatest Trek: New Star Trek Reviewed",
+      "source": "classifica_apple_1309"
+    },
+    "1484390700": {
+      "name": "Dime Pelis Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1863459680": {
+      "name": "Long Game: a Heated Rivalry Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1603065714": {
+      "name": "Un Podcast di Troppo",
+      "source": "classifica_apple_1309"
+    },
+    "6799782438": {
+      "name": "Il filo nascosto",
+      "source": "classifica_apple_1309"
+    },
+    "1556969784": {
+      "name": "Baseless Speculation",
+      "source": "classifica_apple_1309"
+    },
+    "1431963108": {
+      "name": "Screen Drafts",
+      "source": "classifica_apple_1309"
+    },
+    "1895688428": {
+      "name": "ポッドフリックス -秘密の発信局-",
+      "source": "classifica_apple_1309"
+    },
+    "1846198705": {
+      "name": "Pluribus: The Official Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1716095838": {
+      "name": "Blister Cinematic",
+      "source": "classifica_apple_1309"
+    },
+    "1827247974": {
+      "name": "Blue Velvet | Cinema Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1629908611": {
+      "name": "Pod Meets World",
+      "source": "classifica_apple_1309"
+    },
+    "567149631": {
+      "name": "Chassis",
+      "source": "classifica_apple_1309"
+    },
+    "1577848888": {
+      "name": "Beyond The Blinds",
+      "source": "classifica_apple_1309"
+    },
+    "74257105": {
+      "name": "Film Junk Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1304545801": {
+      "name": "CINECAST - Sorties cinéma & streaming",
+      "source": "classifica_apple_1309"
+    },
+    "1744392236": {
+      "name": "Bravi Tutti",
+      "source": "classifica_apple_1309"
+    },
+    "1640539805": {
+      "name": "TV Pilot’s License",
+      "source": "classifica_apple_1309"
+    },
+    "1709525948": {
+      "name": "The K-Watch Party: A Korean TV Recap Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1609648137": {
+      "name": "The Rings of Power Wrap-up",
+      "source": "classifica_apple_1309"
+    },
+    "1488920774": {
+      "name": "I Know That Face",
+      "source": "classifica_apple_1309"
+    },
+    "1603302127": {
+      "name": "DC Studios Showcase: The Official Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1451842273": {
+      "name": "El Cine en la SER",
+      "source": "classifica_apple_1309"
+    },
+    "1827193581": {
+      "name": "Esto salía en una peli francesa",
+      "source": "classifica_apple_1309"
+    },
+    "1762989762": {
+      "name": "Neden Filmimi Çekemiyorum?",
+      "source": "classifica_apple_1309"
+    },
+    "1614690292": {
+      "name": "Sisters and the Stars",
+      "source": "classifica_apple_1309"
+    },
+    "1578356061": {
+      "name": "UnWrapped",
+      "source": "classifica_apple_1309"
+    },
+    "1327778133": {
+      "name": "Trust Nobody - Een podcast over Wie is de Mol?",
+      "source": "classifica_apple_1309"
+    },
+    "717997884": {
+      "name": "Mostly Nitpicking",
+      "source": "classifica_apple_1309"
+    },
+    "1491992561": {
+      "name": "CUTS - Der kritische Film-Podcast",
+      "source": "classifica_apple_1309"
+    },
+    "1651044885": {
+      "name": "HorrOhr - Der Horrorfilm-Talk",
+      "source": "classifica_apple_1309"
+    },
+    "1439126593": {
+      "name": "INGLORIOUS TREKSPERTS",
+      "source": "classifica_apple_1309"
+    },
+    "1123347203": {
+      "name": "Rose Pricks: A Bachelor Roast",
+      "source": "classifica_apple_1309"
+    },
+    "1460157002": {
+      "name": "Million Dollaz Worth Of Game",
+      "source": "classifica_apple_1310"
+    },
+    "1705959955": {
+      "name": "The Nightingale of Iran",
+      "source": "classifica_apple_1310"
+    },
+    "1711342720": {
+      "name": "70's Groove",
+      "source": "classifica_apple_1310"
+    },
+    "1719094400": {
+      "name": "No Tags",
+      "source": "classifica_apple_1310"
+    },
+    "1846509539": {
+      "name": "K-Pop Radio",
+      "source": "classifica_apple_1310"
+    },
+    "1373668470": {
+      "name": "Planète Rap - L'intégrale",
+      "source": "classifica_apple_1310"
+    },
+    "1618232505": {
+      "name": "Discoball",
+      "source": "classifica_apple_1310"
+    },
+    "1462587848": {
+      "name": "Nothing Is Real - A Beatles Podcast",
+      "source": "classifica_apple_1310"
+    },
+    "1538298076": {
+      "name": "Vinyl Mixing | Hardstyle, Hardtrance, HandsUp",
+      "source": "classifica_apple_1310"
+    },
+    "1151222673": {
+      "name": "Beenoise Rec",
+      "source": "classifica_apple_1310"
+    },
+    "6841106319": {
+      "name": "La Seconda scuola di Vienna",
+      "source": "classifica_apple_1310"
+    },
+    "1494045070": {
+      "name": "Sultan + Shepard present Dialekt Radio",
+      "source": "classifica_apple_1310"
+    },
+    "1512740484": {
+      "name": "Calm Rain Sounds",
+      "source": "classifica_apple_1310"
+    },
+    "1713003481": {
+      "name": "LES MEZ CAST",
+      "source": "classifica_apple_1310"
+    },
+    "1136298688": {
+      "name": "Beardo Podcast",
+      "source": "classifica_apple_1310"
+    },
+    "1603841132": {
+      "name": "FRIDAY.",
+      "source": "classifica_apple_1310"
+    },
+    "1118856349": {
+      "name": "DJ建斌 |每日一首车载神曲串烧",
+      "source": "classifica_apple_1310"
+    },
+    "1729757220": {
+      "name": "Viaggio nel mondo di Gustav Mahler",
+      "source": "classifica_apple_1310"
+    },
+    "481998997": {
+      "name": "Dj Optick - Obsession - Ibiza Global Radio",
+      "source": "classifica_apple_1310"
+    },
+    "1094870430": {
+      "name": "Learn Jazz Standards Podcast",
+      "source": "classifica_apple_1310"
+    },
+    "269880758": {
+      "name": "Qool DJ Marv // Buttamilk Archives // Instruments of Mass Construction",
+      "source": "classifica_apple_1310"
+    },
+    "1464657570": {
+      "name": "Music from Baba Beach Club",
+      "source": "classifica_apple_1310"
+    },
+    "154325887": {
+      "name": "Mr. Suave's Mod Mod World",
+      "source": "classifica_apple_1310"
+    },
+    "916495813": {
+      "name": "La Série musicale",
+      "source": "classifica_apple_1310"
+    },
+    "1452110637": {
+      "name": "Dj Puffy’s Podcast",
+      "source": "classifica_apple_1310"
+    },
+    "998067819": {
+      "name": "Hot House Hours: Essential House Music Mix",
+      "source": "classifica_apple_1310"
+    },
+    "1499187600": {
+      "name": "Klassik für Klugscheisser",
+      "source": "classifica_apple_1310"
+    },
+    "1765387235": {
+      "name": "The Jam Session",
+      "source": "classifica_apple_1310"
+    },
+    "1541813903": {
+      "name": "Country Bunker Medicine Show",
+      "source": "classifica_apple_1310"
+    },
+    "974561482": {
+      "name": "Gabry Ponte - #RobotizeMe",
+      "source": "classifica_apple_1310"
+    },
+    "200781955": {
+      "name": "Kongkast - Drum and Bass / Bass Music Podcast",
+      "source": "classifica_apple_1310"
+    },
+    "1504853797": {
+      "name": "JORDI CARRERAS",
+      "source": "classifica_apple_1310"
+    },
+    "1228255217": {
+      "name": "Dancehall Generals",
+      "source": "classifica_apple_1310"
+    },
+    "1491711802": {
+      "name": "I grandi della musica di RDS",
+      "source": "classifica_apple_1310"
+    },
+    "705803924": {
+      "name": "Transmissions",
+      "source": "classifica_apple_1310"
+    },
+    "1887107808": {
+      "name": "Sleep Anchor: Deep Sleep Music",
+      "source": "classifica_apple_1310"
+    },
+    "513811122": {
+      "name": "Pinoy Radio Tivo",
+      "source": "classifica_apple_1310"
+    },
+    "1618419762": {
+      "name": "The ARMCHAIR Jazz Collection",
+      "source": "classifica_apple_1310"
+    },
+    "1592992979": {
+      "name": "Country Music on Jupiter",
+      "source": "classifica_apple_1310"
+    },
+    "1757810054": {
+      "name": "Muhammad Al-Faqih",
+      "source": "classifica_apple_1314"
+    },
+    "1717403605": {
+      "name": "À table avec Annabelle EMCI TV",
+      "source": "classifica_apple_1314"
+    },
+    "1527632381": {
+      "name": "luxvincit.org",
+      "source": "classifica_apple_1314"
+    },
+    "1787521112": {
+      "name": "Mindful Podcast. Tra Psicologia e Spiritualità. Riflessioni e Consigli pratici per vivere meglio.",
+      "source": "classifica_apple_1314"
+    },
+    "1578135529": {
+      "name": "القران الكريم بصوت عامر الكاظمي",
+      "source": "classifica_apple_1314"
+    },
+    "6827580343": {
+      "name": "La Vita ti Ama",
+      "source": "classifica_apple_1314"
+    },
+    "1750913847": {
+      "name": "FRAGRANZE",
+      "source": "classifica_apple_1314"
+    },
+    "1741264803": {
+      "name": "Osho Hindi Podcast",
+      "source": "classifica_apple_1314"
+    },
+    "1675683934": {
+      "name": "Bedtime Bible Stories for Adults",
+      "source": "classifica_apple_1314"
+    },
+    "1553696337": {
+      "name": "David Pawson - ’Unlocking the Bible’ Podcast",
+      "source": "classifica_apple_1314"
+    },
+    "336829720": {
+      "name": "Amaravati Podcast | Latest Dhamma Talks",
+      "source": "classifica_apple_1314"
+    },
+    "1687888418": {
+      "name": "Between Sundays with The Chandlers",
+      "source": "classifica_apple_1314"
+    },
+    "1617097042": {
+      "name": "Battle Ready with Father Dan Reehil",
+      "source": "classifica_apple_1314"
+    },
+    "1798706992": {
+      "name": "Apostle Joshua selman Messages",
+      "source": "classifica_apple_1314"
+    },
+    "997551565": {
+      "name": "Noise Of Thunder Radio Show",
+      "source": "classifica_apple_1314"
+    },
+    "1695840539": {
+      "name": "Alpha Hour With Pastor Elvis",
+      "source": "classifica_apple_1314"
+    },
+    "216763425": {
+      "name": "Rosary Cast - The Gospel as a Meditation",
+      "source": "classifica_apple_1314"
+    },
+    "1613541654": {
+      "name": "Mother Angelica Live Classics",
+      "source": "classifica_apple_1314"
+    },
+    "1447749598": {
+      "name": "Pray As You Go - Daily Prayer",
+      "source": "classifica_apple_1314"
+    },
+    "1487384040": {
+      "name": "Daily Gospel Exegesis",
+      "source": "classifica_apple_1314"
+    },
+    "1787179397": {
+      "name": "The Bible in a Year - Malayalam",
+      "source": "classifica_apple_1314"
+    },
+    "1682525796": {
+      "name": "Garabug Tuubaa",
+      "source": "classifica_apple_1314"
+    },
+    "1719521830": {
+      "name": "Paleo Tomista",
+      "source": "classifica_apple_1314"
+    },
+    "1501057447": {
+      "name": "No Matter What with Hanna Seymour",
+      "source": "classifica_apple_1314"
+    },
+    "1274228164": {
+      "name": "Knowing Faith",
+      "source": "classifica_apple_1314"
+    },
+    "1655760715": {
+      "name": "Schamanismus, der Podcast – Schamanische Praxis, Spiritualität und Bewusstseinsentwicklung",
+      "source": "classifica_apple_1314"
+    },
+    "1894630468": {
+      "name": "The Neville Goddard Podcast",
+      "source": "classifica_apple_1314"
+    },
+    "1048515651": {
+      "name": "Israel Story",
+      "source": "classifica_apple_1314"
+    },
+    "599849932": {
+      "name": "The Church of Eleven22",
+      "source": "classifica_apple_1314"
+    },
+    "1676839311": {
+      "name": "Maniero della Magia",
+      "source": "classifica_apple_1314"
+    },
+    "1638050913": {
+      "name": "À la découverte de soi - Michel Ambouroue",
+      "source": "classifica_apple_1314"
+    },
+    "1772419295": {
+      "name": "The Modern Buddhism Podcast",
+      "source": "classifica_apple_1314"
+    },
+    "1604282057": {
+      "name": "from the universe",
+      "source": "classifica_apple_1314"
+    },
+    "1524694607": {
+      "name": "Keutamaan Surat Al Qur'an",
+      "source": "classifica_apple_1314"
+    },
+    "1745713867": {
+      "name": "Musulmane en Chemin",
+      "source": "classifica_apple_1314"
+    },
+    "1467696377": {
+      "name": "JIA CMNV with Stephen Prado",
+      "source": "classifica_apple_1314"
+    },
+    "1547235063": {
+      "name": "Il Vangelo secondo Matteo",
+      "source": "classifica_apple_1314"
+    },
+    "1526885135": {
+      "name": "Blurry Creatures",
+      "source": "classifica_apple_1314"
+    },
+    "264931305": {
+      "name": "Time To Pray: Common Worship Day and Night Prayer",
+      "source": "classifica_apple_1314"
+    },
+    "91473880": {
+      "name": "Truth For Life Daily Program",
+      "source": "classifica_apple_1314"
+    },
+    "1529341876": {
+      "name": "Unpacking Israeli History",
+      "source": "classifica_apple_1314"
+    },
+    "1470581285": {
+      "name": "القارئ محمد صديق المنشاوي - المصحف المجود -  Mohammed Siddiq Al Minshawi |",
+      "source": "classifica_apple_1314"
+    },
+    "1046434351": {
+      "name": "Deeper Dhamma Buddhist Society of Western Australia",
+      "source": "classifica_apple_1314"
+    },
+    "761135884": {
+      "name": "Running to Win - 25 Minute Edition",
+      "source": "classifica_apple_1314"
+    },
+    "1646208872": {
+      "name": "ابن عثيمين - ibnothaimeen",
+      "source": "classifica_apple_1314"
+    },
+    "1759573191": {
+      "name": "L’altro zio Sam",
+      "source": "classifica_apple_1318"
+    },
+    "6797742891": {
+      "name": "Codice Europa",
+      "source": "classifica_apple_1318"
+    },
+    "1350518924": {
+      "name": "FvgTech - Tecnologia, intelligenza artificiale e cultura digitale con Gabriele Gobbo",
+      "source": "classifica_apple_1318"
+    },
+    "1213708671": {
+      "name": "CaSE: Conversations about Software Engineering",
+      "source": "classifica_apple_1318"
+    },
+    "1391337832": {
+      "name": "CISO Series Podcast",
+      "source": "classifica_apple_1318"
+    },
+    "1719010199": {
+      "name": "Q5 Worldwide Ham Radio",
+      "source": "classifica_apple_1318"
+    },
+    "1271708161": {
+      "name": "Daniel Jung lädt ein - KI, Forschung, Zukunft 🚀",
+      "source": "classifica_apple_1318"
+    },
+    "1450197741": {
+      "name": "Defense in Depth",
+      "source": "classifica_apple_1318"
+    },
+    "1591206359": {
+      "name": "ZD Tech : tout comprendre en moins de 3 minutes avec ZDNet",
+      "source": "classifica_apple_1318"
+    },
+    "1217098823": {
+      "name": "Equilibrio digitale",
+      "source": "classifica_apple_1318"
+    },
+    "1602572955": {
+      "name": "Software Unscripted",
+      "source": "classifica_apple_1318"
+    },
+    "1194284040": {
+      "name": "Faces of Digital Health",
+      "source": "classifica_apple_1318"
+    },
+    "1738540494": {
+      "name": "Hybrid Cloud Show",
+      "source": "classifica_apple_1318"
+    },
+    "1397056653": {
+      "name": "Engineering Matters",
+      "source": "classifica_apple_1318"
+    },
+    "1245391611": {
+      "name": "KREWKAST",
+      "source": "classifica_apple_1318"
+    },
+    "1817108529": {
+      "name": "Exploring Machine Consciousness",
+      "source": "classifica_apple_1318"
+    },
+    "6845693117": {
+      "name": "Inside Anthropic",
+      "source": "classifica_apple_1318"
+    },
+    "1782089942": {
+      "name": "L'ingegno",
+      "source": "classifica_apple_1318"
+    },
+    "1488945593": {
+      "name": "Запуск завтра",
+      "source": "classifica_apple_1318"
+    },
+    "1583252688": {
+      "name": "Camerosity",
+      "source": "classifica_apple_1318"
+    },
+    "1769373720": {
+      "name": "Generazione climate change",
+      "source": "classifica_apple_1318"
+    },
+    "1620752295": {
+      "name": "וויקלי סינק",
+      "source": "classifica_apple_1318"
+    },
+    "1526487568": {
+      "name": "This Week in Retro",
+      "source": "classifica_apple_1318"
+    },
+    "1818133762": {
+      "name": "Cogs of War",
+      "source": "classifica_apple_1318"
+    },
+    "6819309503": {
+      "name": "Future Proof from Semafor Technology",
+      "source": "classifica_apple_1318"
+    },
+    "1505530552": {
+      "name": "Boundaryless Conversations Podcast",
+      "source": "classifica_apple_1318"
+    },
+    "1654550188": {
+      "name": "Supercrash",
+      "source": "classifica_apple_1321"
+    },
+    "1357681712": {
+      "name": "Il Truffone | Podcast di Economia",
+      "source": "classifica_apple_1321"
+    },
+    "6845998689": {
+      "name": "Fuori di testa - Idee che prendono forma",
+      "source": "classifica_apple_1321"
+    },
+    "1862434353": {
+      "name": "Moneta: storia dell’invenzione che ha cambiato il mondo",
+      "source": "classifica_apple_1321"
+    },
+    "1457379809": {
+      "name": "RESTAURANT STRATEGY",
+      "source": "classifica_apple_1321"
+    },
+    "730188152": {
+      "name": "Masters in Business",
+      "source": "classifica_apple_1321"
+    },
+    "1101084642": {
+      "name": "brand eins-Podcast",
+      "source": "classifica_apple_1321"
+    },
+    "1508684829": {
+      "name": "Rockeando con - El podcast de Woman Rocks",
+      "source": "classifica_apple_1321"
+    },
+    "1639884311": {
+      "name": "Marktgeflüster",
+      "source": "classifica_apple_1321"
+    },
+    "1792712758": {
+      "name": "Future of Work, Future Skills & AI",
+      "source": "classifica_apple_1321"
+    },
+    "1515070058": {
+      "name": "The Iced Coffee Hour",
+      "source": "classifica_apple_1321"
+    },
+    "6788141492": {
+      "name": "کتاب صوتی راوی جنایت | Ravi e Jenayat",
+      "source": "classifica_apple_1321"
+    },
+    "1553790340": {
+      "name": "15 minuti di finanza",
+      "source": "classifica_apple_1321"
+    },
+    "1333577622": {
+      "name": "AML Conversations",
+      "source": "classifica_apple_1321"
+    },
+    "1895758031": {
+      "name": "Hospitality QB",
+      "source": "classifica_apple_1321"
+    },
+    "1557447630": {
+      "name": "LOOKAUT",
+      "source": "classifica_apple_1321"
+    },
+    "1714154552": {
+      "name": "Talk-Show Métiers de rêve",
+      "source": "classifica_apple_1321"
+    },
+    "1779310884": {
+      "name": "הפודקאסט של יעל דרומי",
+      "source": "classifica_apple_1321"
+    },
+    "1151802385": {
+      "name": "The Big Talk with Tricia Brouk",
+      "source": "classifica_apple_1321"
+    },
+    "1096706702": {
+      "name": "Der Dirk Kreuter Podcast",
+      "source": "classifica_apple_1321"
+    },
+    "1442284870": {
+      "name": "Alpha Exchange",
+      "source": "classifica_apple_1321"
+    },
+    "1511786820": {
+      "name": "Startup Insider",
+      "source": "classifica_apple_1321"
+    },
+    "674014284": {
+      "name": "Voci d'impresa",
+      "source": "classifica_apple_1321"
+    },
+    "1540559311": {
+      "name": "Подкаст Глеба Соломина",
+      "source": "classifica_apple_1321"
+    },
+    "1414557402": {
+      "name": "echtgeld.tv - Geldanlage, Börse, Altersvorsorge, Aktien, Fonds, ETF",
+      "source": "classifica_apple_1321"
+    },
+    "6836686429": {
+      "name": "Una Volta nella Vita",
+      "source": "classifica_apple_1321"
+    },
+    "1252035397": {
+      "name": "הפודקאסט של גיא קצוביץ'",
+      "source": "classifica_apple_1321"
+    },
+    "1559120677": {
+      "name": "Business Breakdowns",
+      "source": "classifica_apple_1321"
+    },
+    "1455404820": {
+      "name": "Confidenze Imprenditoriali",
+      "source": "classifica_apple_1321"
+    },
+    "1459993408": {
+      "name": "Value Investing with Legends",
+      "source": "classifica_apple_1321"
+    },
+    "1244410653": {
+      "name": "Talent Bay - Storie di Talenti: Lifestyle | Business | Motivazione",
+      "source": "classifica_apple_1321"
+    },
+    "1466239230": {
+      "name": "Ospitalità 4.0 - Slope Podcast",
+      "source": "classifica_apple_1321"
+    },
+    "1871999757": {
+      "name": "Voci di Servizio Sociale",
+      "source": "classifica_apple_1321"
+    },
+    "1605766928": {
+      "name": "Спи под интересное (АСМР)",
+      "source": "classifica_apple_1324"
+    },
+    "1797269614": {
+      "name": "A cosa servono i russi",
+      "source": "classifica_apple_1324"
+    },
+    "1847319481": {
+      "name": "Soulsista",
+      "source": "classifica_apple_1324"
+    },
+    "1850289136": {
+      "name": "Luca Foresti Podcast",
+      "source": "classifica_apple_1324"
+    },
+    "1724710019": {
+      "name": "Questo è Messina Denaro",
+      "source": "classifica_apple_1324"
+    },
+    "1616817624": {
+      "name": "Психология | Подкасты | Психотерапия | Дмитрий Мелешко",
+      "source": "classifica_apple_1324"
+    },
+    "1676892773": {
+      "name": "Dark Matters – Geheimnisse der Geheimdienste",
+      "source": "classifica_apple_1324"
+    },
+    "1374777021": {
+      "name": "Alles gesagt?",
+      "source": "classifica_apple_1324"
+    },
+    "1554535518": {
+      "name": "The Crux True Survival Stories",
+      "source": "classifica_apple_1324"
+    },
+    "1593827957": {
+      "name": "QUiD",
+      "source": "classifica_apple_1324"
+    },
+    "1876525151": {
+      "name": "Die Lieblingsschülerin",
+      "source": "classifica_apple_1324"
+    },
+    "1693739175": {
+      "name": "A Bit Fruity with Matt Bernstein",
+      "source": "classifica_apple_1324"
+    },
+    "1585070946": {
+      "name": "vibes em análise",
+      "source": "classifica_apple_1324"
+    },
+    "1479417603": {
+      "name": "جولان مع محمد الشثري",
+      "source": "classifica_apple_1324"
+    },
+    "792508884": {
+      "name": "Occult Symbolism and Pop Culture with Isaac Weishaupt",
+      "source": "classifica_apple_1324"
+    },
+    "1590862426": {
+      "name": "Les Diaboliques",
+      "source": "classifica_apple_1324"
+    },
+    "1454408831": {
+      "name": "Full Disclosure with James O'Brien",
+      "source": "classifica_apple_1324"
+    },
+    "1653232800": {
+      "name": "Giornaliste",
+      "source": "classifica_apple_1324"
+    },
+    "6843804764": {
+      "name": "Arcanova – Storia, Misteri e Leggende",
+      "source": "classifica_apple_1324"
+    },
+    "1614642122": {
+      "name": "Un etto di fumetto",
+      "source": "classifica_apple_1324"
+    },
+    "1812601524": {
+      "name": "Il Maradona delle Carceri",
+      "source": "classifica_apple_1324"
+    },
+    "1895911450": {
+      "name": "Il Maggio dei Classici - UniBo",
+      "source": "classifica_apple_1324"
+    },
+    "1200197545": {
+      "name": "Old Time Radio Mystery, Suspense, & Horror",
+      "source": "classifica_apple_1324"
+    },
+    "1731106082": {
+      "name": "Culpa",
+      "source": "classifica_apple_1324"
+    },
+    "1375979734": {
+      "name": "Grimm Reading",
+      "source": "classifica_apple_1324"
+    },
+    "6824186707": {
+      "name": "Panoramika Podcast",
+      "source": "classifica_apple_1324"
+    },
+    "1536374746": {
+      "name": "唐陽雞酒屋",
+      "source": "classifica_apple_1324"
+    },
+    "1628574655": {
+      "name": "Marga",
+      "source": "classifica_apple_1324"
+    },
+    "158128098": {
+      "name": "Venganzas del Pasado",
+      "source": "classifica_apple_1324"
+    },
+    "1492220042": {
+      "name": "The 50 Year Secret",
+      "source": "classifica_apple_1488"
+    },
+    "6849083948": {
+      "name": "Mondo Noir",
+      "source": "classifica_apple_1488"
+    },
+    "1628093166": {
+      "name": "Karanlık Dosyalar",
+      "source": "classifica_apple_1488"
+    },
+    "1895030669": {
+      "name": "Sucedió aquí",
+      "source": "classifica_apple_1488"
+    },
+    "1682504024": {
+      "name": "Outlore with Eleanor Neale",
+      "source": "classifica_apple_1488"
+    },
+    "1707875517": {
+      "name": "In Her Defence: Breach of Trust",
+      "source": "classifica_apple_1488"
+    },
+    "1792846161": {
+      "name": "Profondo Thriller",
+      "source": "classifica_apple_1488"
+    },
+    "1403172116": {
+      "name": "Kryminatorium",
+      "source": "classifica_apple_1488"
+    },
+    "1510265909": {
+      "name": "Una Creepypasta Per Mr. Awful",
+      "source": "classifica_apple_1488"
+    },
+    "1612793093": {
+      "name": "Die Nachbarn",
+      "source": "classifica_apple_1488"
+    },
+    "1693440406": {
+      "name": "Prime Crime: Solved Murders",
+      "source": "classifica_apple_1488"
+    },
+    "1496318579": {
+      "name": "abgründe. - Der True-Crime-Podcast",
+      "source": "classifica_apple_1488"
+    },
+    "1205030005": {
+      "name": "Killer Stories with Harvey Guillén",
+      "source": "classifica_apple_1488"
+    },
+    "1794970831": {
+      "name": "Squali",
+      "source": "classifica_apple_1488"
+    },
+    "1772410285": {
+      "name": "回音谷 | 罪案故事",
+      "source": "classifica_apple_1488"
+    },
+    "1693261729": {
+      "name": "Ireland Crimes and Mysteries",
+      "source": "classifica_apple_1488"
+    },
+    "6827209611": {
+      "name": "Crimineel Nederland",
+      "source": "classifica_apple_1488"
+    },
+    "1440376184": {
+      "name": "Giallo Criminale",
+      "source": "classifica_apple_1488"
+    },
+    "6849089970": {
+      "name": "72 ore",
+      "source": "classifica_apple_1489"
+    },
+    "400203229": {
+      "name": "NHKラジオニュース",
+      "source": "classifica_apple_1489"
+    },
+    "77354946": {
+      "name": "The Pope's Voice",
+      "source": "classifica_apple_1489"
+    },
+    "673997918": {
+      "name": "Rassegna Stampa Europa",
+      "source": "classifica_apple_1489"
+    },
+    "917918570": {
+      "name": "Serial",
+      "source": "classifica_apple_1489"
+    },
+    "1503226625": {
+      "name": "Consider This from NPR",
+      "source": "classifica_apple_1489"
+    },
+    "1460276302": {
+      "name": "Code source",
+      "source": "classifica_apple_1489"
+    },
+    "1896817024": {
+      "name": "La resa",
+      "source": "classifica_apple_1489"
+    },
+    "268104291": {
+      "name": "Laser",
+      "source": "classifica_apple_1489"
+    },
+    "1767675909": {
+      "name": "Inside Trump's Head",
+      "source": "classifica_apple_1489"
+    },
+    "6783732175": {
+      "name": "Nome in codice",
+      "source": "classifica_apple_1489"
+    },
+    "977602870": {
+      "name": "Six O'Clock News",
+      "source": "classifica_apple_1489"
+    },
+    "1460665200": {
+      "name": "Breaking Italy Night",
+      "source": "classifica_apple_1489"
+    },
+    "1665265193": {
+      "name": "The Rest Is Politics: Leading",
+      "source": "classifica_apple_1489"
+    },
+    "1343817432": {
+      "name": "Servus. Grüezi. Hallo.",
+      "source": "classifica_apple_1489"
+    },
+    "1506761994": {
+      "name": "NZZ Akzent",
+      "source": "classifica_apple_1489"
+    },
+    "1057255460": {
+      "name": "The NPR Politics Podcast",
+      "source": "classifica_apple_1489"
+    },
+    "1553686409": {
+      "name": "אחד ביום",
+      "source": "classifica_apple_1489"
+    },
+    "1567718103": {
+      "name": "Divided Argument",
+      "source": "classifica_apple_1511"
+    },
+    "1674686116": {
+      "name": "Technology & Security Podcast with Dr Miah Hammond-Errey",
+      "source": "classifica_apple_1511"
+    },
+    "6833538107": {
+      "name": "Deep Cuts",
+      "source": "classifica_apple_1511"
+    },
+    "6850128731": {
+      "name": "Raccontaci l'Europa",
+      "source": "classifica_apple_1511"
+    },
+    "1608572107": {
+      "name": "Mattarella e il dovere del bis",
+      "source": "classifica_apple_1511"
+    },
+    "1606431101": {
+      "name": "Breaking Hezbollah's Golden Rule",
+      "source": "classifica_apple_1511"
+    },
+    "1552828043": {
+      "name": "International Relations: Keohane, Waltz, Wendt, Mearsheimer, and Stacy-Vance",
+      "source": "classifica_apple_1511"
+    },
+    "1286906615": {
+      "name": "Intelligence Matters",
+      "source": "classifica_apple_1511"
+    },
+    "1697971279": {
+      "name": "Pivotal States",
+      "source": "classifica_apple_1511"
+    },
+    "1554260794": {
+      "name": "FARNESINAXLEIMPRESE",
+      "source": "classifica_apple_1511"
+    },
+    "1823289204": {
+      "name": "Zohran Mamdani - Biography Flash",
+      "source": "classifica_apple_1511"
+    },
+    "1811369625": {
+      "name": "Re-Orient",
+      "source": "classifica_apple_1511"
+    },
+    "1586709244": {
+      "name": "Global Strategy | Defensa y Estrategia",
+      "source": "classifica_apple_1511"
+    },
+    "6850265323": {
+      "name": "پادکست ملاتونین | Melatonin",
+      "source": "classifica_apple_1512"
+    },
+    "1611469997": {
+      "name": "Ninja Nerd",
+      "source": "classifica_apple_1512"
+    },
+    "1792648411": {
+      "name": "Nadia Talks Wellness",
+      "source": "classifica_apple_1512"
+    },
+    "1466030419": {
+      "name": "Almanacco del Giorno Dopo · K-Radio per TranItaliaNews",
+      "source": "classifica_apple_1512"
+    },
+    "1619842537": {
+      "name": "Sons apaisants | by Relaxing White Noise",
+      "source": "classifica_apple_1512"
+    },
+    "1713750363": {
+      "name": "Sleep Psalms with Bishop T.D. Jakes",
+      "source": "classifica_apple_1512"
+    },
+    "1579487992": {
+      "name": "Madre terra",
+      "source": "classifica_apple_1512"
+    },
+    "1493806566": {
+      "name": "Mindfulness For Beginners",
+      "source": "classifica_apple_1512"
+    },
+    "1514880062": {
+      "name": "Therapy in a Nutshell",
+      "source": "classifica_apple_1512"
+    },
+    "1552067978": {
+      "name": "SoundSky - Relaxing White Noises",
+      "source": "classifica_apple_1512"
+    },
+    "1820528172": {
+      "name": "Trenches in Transplant Surgery",
+      "source": "classifica_apple_1512"
+    },
+    "1793253181": {
+      "name": "Lofi Sounds",
+      "source": "classifica_apple_1512"
+    },
+    "1809336100": {
+      "name": "Autismo, oltre i falsi miti | Fondazione Sospiro",
+      "source": "classifica_apple_1512"
+    },
+    "1509272724": {
+      "name": "Meditazione per dormire",
+      "source": "classifica_apple_1512"
+    },
+    "411665520": {
+      "name": "Emergency Medicine Cases",
+      "source": "classifica_apple_1512"
+    },
+    "1524220585": {
+      "name": "Fast Asleep with Gena Marie",
+      "source": "classifica_apple_1512"
+    },
+    "1644762752": {
+      "name": "Obiettivo salute in tavola",
+      "source": "classifica_apple_1512"
+    },
+    "1707385930": {
+      "name": "碳基生物生存指南",
+      "source": "classifica_apple_1512"
+    },
+    "1561481726": {
+      "name": "Mindfulness con Benedetta",
+      "source": "classifica_apple_1512"
+    },
+    "1533148236": {
+      "name": "Багатий внутрішній світ",
+      "source": "classifica_apple_1512"
+    },
+    "1437790797": {
+      "name": "einfach ganz leben",
+      "source": "classifica_apple_1512"
+    },
+    "1501182638": {
+      "name": "WDR 2 Frag dich fit – mit Doc Esser und Johanna",
+      "source": "classifica_apple_1512"
+    },
+    "1809429436": {
+      "name": "Ganz schön wir(r)",
+      "source": "classifica_apple_1512"
+    },
+    "1679628136": {
+      "name": "10 cose sull’autismo",
+      "source": "classifica_apple_1512"
+    },
+    "1460393880": {
+      "name": "PM Confidential - Sesso, anima e rock'n'roll",
+      "source": "classifica_apple_1512"
+    },
+    "1553772490": {
+      "name": "Sleepy Stories: To help you sleep",
+      "source": "classifica_apple_1512"
+    },
+    "1753757139": {
+      "name": "动点心思ThingsChange|泛心理",
+      "source": "classifica_apple_1512"
+    },
+    "1539173757": {
+      "name": "Frauenstimmen",
+      "source": "classifica_apple_1512"
+    },
+    "1554473285": {
+      "name": "De Piel a Cabeza",
+      "source": "classifica_apple_1512"
+    },
+    "291693940": {
+      "name": "Libre antenne - Valérie Darmon",
+      "source": "classifica_apple_1512"
+    },
+    "1808319761": {
+      "name": "Soul Wav SoundCast",
+      "source": "classifica_apple_1512"
+    },
+    "1639358593": {
+      "name": "DARE: Panic & Anxiety Relief Podcast",
+      "source": "classifica_apple_1512"
+    },
+    "1229434818": {
+      "name": "UnF*ck Your Brain: Feminist Self-Help for Everyone",
+      "source": "classifica_apple_1512"
+    },
+    "1770199152": {
+      "name": "You Make Sense",
+      "source": "classifica_apple_1512"
+    },
+    "1497612287": {
+      "name": "Merdiven Altı Terapi",
+      "source": "classifica_apple_1512"
+    },
+    "1586693145": {
+      "name": "Longevity Muscle",
+      "source": "classifica_apple_1514"
+    },
+    "1746772760": {
+      "name": "The Storey StrengthCast",
+      "source": "classifica_apple_1514"
+    },
+    "1528521450": {
+      "name": "The Joanne Avison Podcast",
+      "source": "classifica_apple_1514"
+    },
+    "1896312569": {
+      "name": "Mamba Mentality Motivation",
+      "source": "classifica_apple_1514"
+    },
+    "1607598182": {
+      "name": "Balanced & Empowered Fitness Podcast",
+      "source": "classifica_apple_1514"
+    },
+    "1585828181": {
+      "name": "Der DKKA Fitness- und Personal Trainer Podcast | Ausbildung | Karriere | Weiterentwicklung",
+      "source": "classifica_apple_1514"
+    },
+    "903871206": {
+      "name": "Flipping 50 the Stronger Way",
+      "source": "classifica_apple_1514"
+    },
+    "1552609236": {
+      "name": "Overcoming Proximal Hamstring Tendinopathy",
+      "source": "classifica_apple_1514"
+    },
+    "1537670928": {
+      "name": "Level Up Your Gym",
+      "source": "classifica_apple_1514"
+    },
+    "1667166902": {
+      "name": "Runneando",
+      "source": "classifica_apple_1514"
+    },
+    "1776849299": {
+      "name": "Her Strength Revolution",
+      "source": "classifica_apple_1514"
+    },
+    "1633235112": {
+      "name": "Femmes et Sport Podcast",
+      "source": "classifica_apple_1514"
+    },
+    "1456179226": {
+      "name": "Brains and Gains with Dr. David Maconi",
+      "source": "classifica_apple_1514"
+    },
+    "1406171039": {
+      "name": "Spirituality of Strength Training",
+      "source": "classifica_apple_1514"
+    },
+    "1798080022": {
+      "name": "The Yoga Podclass",
+      "source": "classifica_apple_1514"
+    },
+    "1828766669": {
+      "name": "Legends and Masters Podcast",
+      "source": "classifica_apple_1514"
+    },
+    "1740805607": {
+      "name": "My First Marathon",
+      "source": "classifica_apple_1514"
     }
   },
-  "chartRefreshed": "2026-12-19T10:52:12.707767+00:00"
+  "chartRefreshed": "2026-12-26T11:50:27.646907+00:00"
 }

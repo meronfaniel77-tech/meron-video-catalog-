@@ -305941,6 +305941,3946 @@
       },
       "sourceGeneratedAt": "2026-12-26T01:32:53.754144+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000667223590",
+      "score": 102,
+      "record": {
+        "podcast": "Dpen Crimini",
+        "episode": "American Murder: il caso Laci Peterson (pt.1)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Pas8_hShbdg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "American Murder: The Laci Peterson Case (Part 1)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1507448801",
+        "youtubeChannelId": "UC6lK120vnexlBHshNv8cWiQ",
+        "youtubeDurationSeconds": 2093
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802868142",
+      "score": 101,
+      "record": {
+        "podcast": "SUPERNOVA",
+        "episode": "ALESSIA MARCUZZI TRA UFO, SKIN CARE E TRADITORI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JdGVETugW3U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ALESSIA MARCUZZI ON UFOS, SKIN CARE, AND TRAITORS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1775666184",
+        "youtubeChannelId": "UCm8v8cj_Y9oXIOHo8McJTdA",
+        "youtubeDurationSeconds": 4080
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799970254",
+      "score": 99,
+      "record": {
+        "podcast": "SUPERNOVA",
+        "episode": "ERNST KNAM E LA CIOCCOLATA SACHER",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PQ9Px_y7HUA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ERNST KNAM AND THE SACHER CHOCOLATE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1775666184",
+        "youtubeChannelId": "UCm8v8cj_Y9oXIOHo8McJTdA",
+        "youtubeDurationSeconds": 3575
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804768343",
+      "score": 100,
+      "record": {
+        "podcast": "Curiuss",
+        "episode": "Buchi Neri (Serie Completa)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RUFWsUy6HyQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Buchi Neri (serie completa) - CURIUSS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1736470159",
+        "youtubeChannelId": "UC5fmXZRQS-6xa2kCbCQds8g",
+        "youtubeDurationSeconds": 5071
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791817052",
+      "score": 100,
+      "record": {
+        "podcast": "Curiuss",
+        "episode": "Il processo Haber - Bosch",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aDmbZzB0zI4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Processo Haber - Bosch - CURIUSS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1736470159",
+        "youtubeChannelId": "UC5fmXZRQS-6xa2kCbCQds8g",
+        "youtubeDurationSeconds": 1247
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750850599",
+      "score": 110,
+      "record": {
+        "podcast": "Curiuss",
+        "episode": "Una scoperta sconvolgente - Materia Oscura #01",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BSOrG4tfDfU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cos'è la Materia Oscura? #01 - Una scoperta sconvolgente",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1736470159",
+        "youtubeChannelId": "UC5fmXZRQS-6xa2kCbCQds8g",
+        "youtubeDurationSeconds": 743
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732489432",
+      "score": 100,
+      "record": {
+        "podcast": "Curiuss",
+        "episode": "La bufala del Moto Perpetuo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cbO3f1ngKKA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La Bufala del Moto Perpetuo - CURIUSS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1736470159",
+        "youtubeChannelId": "UC5fmXZRQS-6xa2kCbCQds8g",
+        "youtubeDurationSeconds": 1563
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796429912",
+      "score": 105,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Jean-Georges Vongerichten - Trump's Wedding, Marco Pierre White's Meltdown & Losing His Third Michelin Star",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i3831K_An1Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jean-Georges: Trump's Wedding, Marco Pierre White's Meltdown & Losing His Third Michelin Star",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4185
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793799689",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Dylan Jones: Inside London’s Wildest Restaurant Era | David Bowie, The Groucho Club & Boris Johnson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lSgVMSr7jFg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dylan Jones: Inside London’s Wildest Restaurant Era; David Bowie, The Groucho Club & Robbie Williams",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5220
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792506756",
+      "score": 101,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Robert Reid & J-C Slowik: The Madness of Running Harveys, Winning 3 Stars for Marco at The Oak Room & Working for Raymond Blanc, Joël Robuchon & Roger Vergé",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Aw0xTlGFLs8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Robert Reid & J-C Slowik: The Madness of Running Harveys & Winning 3 Stars for Marco at The Oak Room",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5482
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791401293",
+      "score": 99,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "EXCLUSIVE - John Torode - From Running Terence Conran's Restaurants To Life After MasterChef",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qgw_bj9r0vA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EXCLUSIVE - John Torode: From Quaglino’s to MasterChef - 35 Years at the Top",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4652
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789490371",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Josh Niland — The Chef Who Reinvented How We Cook Fish, Heston Blumenthal’s Magic & Why Some Chefs Think He’s Crazy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h9Op-AYf24w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Josh Niland - The Chef Who Reinvented How We Eat Fish, Heston Blumenthal & Why Chefs Think I’m Crazy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5732
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787571147",
+      "score": 105,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Aktar Islam -  Chasing 3 Michelin Stars, How Gordon Ramsay Saved My Career & The Problem With Curry Houses",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8Zu5VEyAbJ8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Aktar Islam: How Gordon Ramsay Saved My Career, Chasing 3 Stars & The Problem With Curry Houses",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5398
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775104298",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Mario Carbone – Why Michelin Is Bullsh*t, Critics Don't Matter & The Secret Behind Carbone's Success",
+        "youtubeUrl": "https://www.youtube.com/watch?v=12f1G_6uiFc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mario Carbone -The Secret Behind Carbone's Success & Why Food Critics Don't Matter",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4189
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767132327",
+      "score": 101,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Hugh Fearnley-Whittingstall - Getting Fired From The River Cafe - Eating Human Placenta Pâté & The Wild Stories Behind River Cottage",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yEcleRI5YPY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hugh Fearnley-Whittingstall - Gordon Ramsay, Eating Human Placenta & Wild River Cottage Stories!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5013
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763191195",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Tony Allan - Losing £1.6 Million To Marco P-W In Court, Crazy Weekends With Vinnie Jones & Making Millions As A Fish Supplier To The Stars!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SFCtMuqM4Ls",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tony Allan - Crazy Weekends With Vinnie Jones & Making Millions As A Fish Supplier To The Stars!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4841
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757428422",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "David Moore - Inside 35 Years of London’s Longest-Running Michelin-Starred Restaurant | Ramsay vs Aikens & Why Michelin's Rating System Is Broken",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HI89nIUfDtA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Moore - Inside the UK's Longest-Running Michelin Starred Restaurant & Why the System Is Broken",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5357
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753167919",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Michael Caines - From Being Written Off After Losing His Arm In A Horror Crash To Winning 2 Michelin Stars & Becoming A Culinary Icon!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zVclvIQfOyM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Michael Caines - Losing His Arm In A Horror Crash To Winning 2 Michelin Stars & Becoming An Icon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5033
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745697558",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Ben Benton - Burns, Bankrupty & His Incredible New Book - All You Can Eat: The Search For A New British Menu!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kev8YnHliQI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ben Benton - Burns, Bankrupty & His Incredible New Book - All You Can Eat!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 3177
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745244285",
+      "score": 104,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Neil Rankin - Why I Called Out Marco P-W - The Kitchen That Broke Me & Why I Walked Out On My Empire!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_sP5fwQkawI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Neil Rankin - Beef With Marco P-W - The Kitchen That Broke Me & Why I Walked Out On My Empire!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4726
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744758819",
+      "score": 100,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Alex Dilling - Brutal New York Kitchens, Running Hélène Darroze's Empire and Winning Two Michelin Stars After Just 6 Months!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9XKRt0X5LfQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alex Dilling - From Brutal New York Kitchens to Two Michelin Stars!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4594
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000744242964",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Eating With Tod - Controversy, Criticism & How He Became The Most Powerful Person In The UK Food Scene?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9OiDPIDo5XY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eating With Tod: Controversy, Criticism & How He Became The Most Powerful Man In The UK Food World!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4147
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743008322",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Adam Spicer - Have We Uncovered The Modern Day Fergus Henderson In Rural Suffolk?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=skP6ekXoY9k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Adam Spicer - Have We Uncovered The Next Fergus Henderson At This 400 Year Old Rural Suffolk Pub?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 2987
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739626339",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Natty Can Cook - From Getting Stabbed & Serving 2.5 Years In Brixton Prison To Aiming For Michelin Star Glory!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fBz_6nOniUc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Natty Can Cook - From Getting Stabbed & Serving 3 Years In Prison To Aiming For Michelin Stars!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4671
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737039447",
+      "score": 104,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Alison Roman - Working In A Kitchen For $7 An Hour To Becoming A Food Icon & Best Selling Cookbook Author!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GvIF2mYqf2M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alison Roman - Working In A Kitchen For $7 An Hour To Becoming Best Selling Cookbook Author!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 3543
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736543283",
+      "score": 104,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "The Secrets to Hospitality, Restaurant Success and The Future of Dining - Live Podcast @ The Barbican!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=44375ZNk3ag",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Live Podcast - The Secrets to Hospitality, Restaurant Success and The Future of Dining.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 2613
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734988654",
+      "score": 101,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Merlin Labron-Johnson - From School Cook To Creating 'Osip' The Best Rated Michelin Starred Restaurant In The UK!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E08B7apez9c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Merlin Labron-Johnson - Running 'Osip' The Best Michelin Starred Restaurant In The UK!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4579
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733646572",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Ravneet Gill - Getting Bullied By Chefs, The Magic Of The Bake Off & The Half-Million-Pound Restaurant Gamble!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dLImLz-NX-c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rav Gill - Getting Bullied By Chefs, Abusive Trolls & the Half-Million-Pound Restaurant Gamble",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4298
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728332770",
+      "score": 99,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Tomos Parry - How He Created 2 Of London's Greatest Restaurants - Brat & Mountain + The Craziness Of Working At Noma & Being Papped By Gary Oldman!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5OhY83huhg0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tomos Parry - How I Created London's Best Rated Michelin Starred Restaurants - Brat & Mountain!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5176
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726847669",
+      "score": 100,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Lennox Hastie - How He Turned Etxebarri Into The World's Best Restaurant, Dodging 'Flying Pans' At Le Manoir & Creating A Food Revolution In Australia!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LYrrLg9lMpk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chef Lennox Hastie - How I Turned Asador Etxebarri Into The World's Best Restaurant!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4455
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718224620",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Eric Huang - The Dark Secrets Of New York's Elite Kitchens, Creating Viral Fried Chicken With A 20,000 + Wait List & Why Michelin Has Become CORRUPT!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=G_Dotr8MF2A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Eric Huang - The Dark Secrets Of New York's Elite Kitchens & Why Michelin Has Become CORRUPT!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4491
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717122391",
+      "score": 100,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Claude Bosi - The Secrets To Winning 7 Michelin Stars - That Infamous Public Spat With The Food Blogger & Getting Brutally Fired From Alain Ducasse In Paris!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aKGMzpNhTrI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chef Claude Bosi - The SECRET To Winning 7 Michelin Stars & Getting BRUTALLY FIRED By Alain Ducasse!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4437
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714128331",
+      "score": 100,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Legends Roundtable - Ruth Rogers, Jeremy King & Francois O'Neill - The Secrets To Being A Successful Restaurateur & How To Overcome The Industry Challenges!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BMZ2NCtCwIw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The SECRETS To Running SUCCESSFUL Restaurants - Ruth Rogers, Jeremy King & Francois O'Neill",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4245
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710752079",
+      "score": 104,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Sabrina Ghayour - From Fleeing Iran To Working At McDonalds To Becoming A Multi Best Selling Cookbook Author!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N3u8LRQh7gI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sabrina Ghayour - From Working At McDonalds To Becoming A Multi Best Selling Cookbook Author!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4699
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709856397",
+      "score": 101,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Jimi Famurewa - How He Was Brutally Fired From 'The Standard' - Why London Restaurant's Scene Is Getting Boring & His Horrifying Experience With Salt Bae!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GIC1q_AcTQ4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jimi Famurewa - Why London Restaurants Scene Is Getting Boring & Getting Brutally Fired As A Critic!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4252
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708947190",
+      "score": 100,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Tom Kerridge - Kitchen Trauma, Alcohol Abuse & Risking Everything To Create The First 2 Michelin Star Pub In The World!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IBJLF6ViWkk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tom Kerridge - Kitchen Trauma, Alcohol Abuse & How I Won 2 Michelin Stars For My Pub!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4857
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708058662",
+      "score": 99,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Giorgio Locatelli - The Tragedy That Nearly Ruined His Career, Getting Bullied In Paris & The Reason Why He Decided To Walk Away From His Michelin Stars!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-vF5DgxbMj0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Giorgio Locatelli - Why He Turned His Back On His Michelin Stars & Getting Bullied In Paris!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4757
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705210771",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Legends Roundtable: Michelin Starred Chefs; Phil Howard, John Williams & Adam Byatt | Escoffier's Legacy & The Current State Of The Industry.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eTpTzptG9VI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Legends Roundtable: Michelin Starred Chefs; Phil Howard, John Williams & Adam Byatt",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5695
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702444905",
+      "score": 103,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Chef Theo Randall - Winning The River Cafe Its Michelin Star -The Magic Of Working At Chez Panisse & Uncovering A Young Jamie Oliver!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UjwB2GupWso",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chef Theo Randall - Uncovering A Young Jamie Oliver & Winning The River Cafe Its Michelin Star!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4540
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701530894",
+      "score": 101,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Chef Kate Austen - How She Became The Youngest 2 Michelin Starred Female Chef In The World - Why She's Turned Her Back On The Industry & The Secrets To Winning The Great British Menu!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g0HWMAbj8OY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chef Kate Austen - How She Became The Youngest Female 2 Michelin Starred Head Chef In The World!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 4447
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699454856",
+      "score": 101,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Chef Sally Clarke - The Secrets To Remaining A Great Restaurant For 40+ Years - Why Alice Waters Is A Genius & Banning A Hollywood Director!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oCbtqCcInk4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chef Sally Clarke - The Secrets To Having A Great Restaurant For 40+ Years & Banning A Film Director",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 3799
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698539855",
+      "score": 102,
+      "record": {
+        "podcast": "The Go To Food Podcast",
+        "episode": "Chef Jocky Petrie - Heston Blumenthal's Genius - Gordon Ramsay's Temper & The Reality Of Working At The Craziest Restaurant In The World!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=APye2yzaKX4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chef Jocky Petrie - Heston Blumenthal's Genius & Gordon Ramsay's Temper!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1726742385",
+        "youtubeChannelId": "UCEJBSHk-wb51LTJSwpU7_mw",
+        "youtubeDurationSeconds": 5447
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000498611429",
+      "score": 103,
+      "record": {
+        "podcast": "Lezioni di letteratura italiana",
+        "episode": "Carducci, la poetica e le opere",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JYmeqKgxECQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Carducci, la poetica e le opere 2",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1540146563",
+        "youtubeChannelId": "UCExEI24gv4Mp_Wq_LTn8k3A",
+        "youtubeDurationSeconds": 699
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806394576",
+      "score": 108,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "The #1 Sign You're With a Narcissist ft. Jimmy Knowles",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6eGkLG3NuEw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The #1 Sign You're With a Narcissist ft. Jimmy On Relationships",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 6426
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798310707",
+      "score": 103,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "Married 30+ Years: \"I Like to Resolve Conflict. He Doesn't.\" with Leanne Morgan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g9ceOZBiEZY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Married 30+ Years: \"I Like to Resolve Conflict. He Doesn't.\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 4366
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796616346",
+      "score": 106,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "The #1 Sign Someone Is Emotionally Immature ft. Sabrina Zohar",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PuwnX2rBf7k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The #1 Sign Someone Is Secretly Deeply Insecure | Jefferson Fisher",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 1248
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000794006717",
+      "score": 99,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "The Wrong (and Right) Way to Apologize",
+        "youtubeUrl": "https://www.youtube.com/watch?v=60VBpFRsARA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Wrong (and Right) Way to Apologize ft. Cory Asbury",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 4147
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777220646",
+      "score": 102,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "How To Have Hard Conversations With Friends ft. Bobby Bones",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EUB6Z6telds",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Have Hard Conversations without Conflict Ft. Bobby Bones",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 2691
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775320511",
+      "score": 103,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "Clinical Psychologist on Setting Clear Boundaries ft. Dr. Henry Cloud",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r3Dckcm887M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Clinical Psychologist: How To Set Boundaries ft. Dr. Henry Cloud",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 3337
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774327685",
+      "score": 110,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "The #1 Habit That Builds Lifelong Trust",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mEZhdOMTTZ4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The #1 Habit That Builds Trust",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 2178
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769616199",
+      "score": 106,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "The 3 Relationship Habits Every Couple Should Steal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xBO4h_sTS0I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "3 Relationship Habits Every Couple Should Steal",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 2588
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758391279",
+      "score": 103,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "Harvard Professor: 4 Secrets to a Happy Marriage (Backed by Neuroscience)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=J9T17gTp-a8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Harvard Professor: 4 Secrets to a Happy Relationship (Backed by Neuroscience)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 5891
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754429137",
+      "score": 99,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "3 Habits of Strong Adult Friendships",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9jQR5UyLfc4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The 3 Rules for Strong Adult Friendships",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 1091
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705387054",
+      "score": 101,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "Communication Habits That Build Your Reputation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p6lUiRTKfKo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Communication Habits That Build TRUST",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 5410
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000662347200",
+      "score": 99,
+      "record": {
+        "podcast": "The Jefferson Fisher Podcast",
+        "episode": "How to Have a Difficult Conversation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2JmOAfoWSyg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "About To Have A Difficult Conversation? DO NOT Do This!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1754592060",
+        "youtubeChannelId": "UCXjnpu6lK0HoUyOMh2ZBwhQ",
+        "youtubeDurationSeconds": 605
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807654047",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E225 - Dr. Diane Hennacy: What Savants, Autism & Gifted Abilities Reveal About Human Consciousness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FtVk4JTheUg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Savants, Autism & Gifted Abilities Reveal About Human Consciousness | Dr. Diane Hennacy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7264
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806388204",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E224 - Connor Beaton: A Modern Guide to Manhood (For Men & the People Who Love Them)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aJLYfLUUv1U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Modern Guide to Manhood (For Men & the People Who Love Them) | Connor Beaton",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8150
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803998098",
+      "score": 100,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E222 - 30 Lessons From 30 Years",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ddlgD070OAk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "30 Lessons From 30 Years",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3483
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802487180",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E221 - Jim George: The Formula To Find Your Life’s Calling (Live Workshop)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=czBJ2pirHaw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Formula To Find Your Life’s Calling (Live Workshop) w/ Jim George",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8561
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801009883",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E220 - Peter Crone: The Single Thought Keeping You Stuck In a State of Survival | Peter Crone (LIVE)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3VQcW17Nyso",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Single Thought Keeping You Stuck In a State of Survival | Peter Crone (LIVE)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8428
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799612858",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E219 - Robert Greene: The 12 Doorways to the Sublime & What Almost Dying Taught Me About Being Alive",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x6LnZKiZWRA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The 12 Doorways to the Sublime & What Almost Dying Taught Me About Being Alive | Robert Greene",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 12016
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798351987",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E218 - Mel Robbins: The Secret to Actually Transforming Your Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YKVCHjk0F9A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secret to Actually Transforming Your Life | Mel Robbins",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5679
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793453814",
+      "score": 100,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E215 - Elizabeth Gilbert: Love Addiction, Telling the Truth & Hearing Your Inner Voice",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AR1BHILNEhk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The One Way to Stop Betraying Your Inner Voice | Elizabeth Gilbert",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8016
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792201425",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E214 - Tom Bilyeu: Humanity Is Splitting into 4 Futures… Choose Wisely",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SPmtkiz3SO0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Humanity Is Splitting into 4 Futures… Choose Wisely | Tom Bilyeu",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 9555
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789790120",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E212 - Dr. Shefali: How To Raise Conscious Children (It Starts With You)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2dgVFdTmxIc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Raise Conscious Children (It Starts With You) | Dr. Shefali",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7019
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788469690",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E211 - John Wineland: Love, Safety & Desire - What Your Wounds Are Deciding for You",
+        "youtubeUrl": "https://www.youtube.com/watch?v=As4gGMPG_8A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Love, Safety & Desire: What Your Wounds Are Deciding for You | John Wineland",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6811
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787185906",
+      "score": 112,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E210 - Dr. David Spiegel: #1 Hypnotism Expert, “Wake Up From The Trance of Your Life”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EwmoAKwNChs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#1 Hypnotism Expert: “Your Personality is a Trance, Do This to Wake Up” | Dr. David Spiegel",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5391
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000782753168",
+      "score": 102,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E207 - Jim George: Stillness Expert: “How To Not Miss Your Life”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QsucBPDfCiY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stillness Expert: “You’re Missing Your Own Life” | Jim George",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7811
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778707449",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E205 - Anil Seth: Your Perception of Reality & Self Is a Hallucination",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C8iK4tocNh0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Your Perception of Reality & Self Is a Hallucination | Anil Seth",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7916
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769646742",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E196 - Dr. Vasant Lad: The Doctor From India: The Forgotten 5,000-Year-Old Science of the Human Body (Ayurveda",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i7QSfM4rZBI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Doctor From India: The Forgotten 5,000-Year-Old Science of the Human Body | Dr. Vasant Lad",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5468
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767386025",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E194 - Arthur Brooks: How To Find The Meaning of Your Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k4RtHWx8NLs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Find The Meaning of Your Life | Arthur Brooks",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7149
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762883793",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E191 - Roman Yampolskiy: The Man Who Proved We Can't Control AI (And What That Means for Humanity)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U9xygNoXnZQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Man Who Proved We Can't Control AI (And What That Means for Humanity) | Roman Yampolskiy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6564
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757049557",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E187 - Shi Heng Yi: Shaolin Master’s Guide to Self-Mastery & Inner Stability",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Yg_vu7MelmU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Shaolin Master’s Guide to Self-Mastery & Inner Stability | Shi Heng Yi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8267
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000755765069",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E186 - Nicole LePera: What Your Childhood Home Did to Your Nervous System",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BlpyzG5vV_o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Your Childhood Home Did to Your Nervous System | Dr. Nicole LePera",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6904
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747870210",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E181 - Joscha Bach: A Cognitive Scientist’s Guide to Consciousness & The Illusion of Reality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HTCRIX3P32M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Cognitive Scientist’s Guide to Consciousness & The Illusion of Reality | Joscha Bach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5222
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746867282",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E180 - David Ghiyam: The Universal Laws of Creating Prosperity & Wholeness in Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_LGPkyw51pc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Universal Laws of Creating Prosperity and Wholeness in Life | David Ghiyam",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5678
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745899152",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E179 - Reggie Watts: The Absurdity of Being a Human Being",
+        "youtubeUrl": "https://www.youtube.com/watch?v=av3jm-sWEJM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Absurdity of Being a Human Being | Reggie Watts",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5607
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738528545",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E173 - Birthday Q&A: What I’m Unlearning About Spirituality and Who I’m Becoming",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Bz4vhq1IyzY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Birthday Q&A: What I’m Unlearning About Spirituality and Who I’m Becoming",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4221
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000731799096",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E167 - Donald Hoffman: The Greatest Discovery About Reality & the Consciousness Behind It",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xaeafKPfs1M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Greatest Discovery About Reality & the Consciousness Behind It | Donald Hoffman",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10838
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730594899",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E166 - Tim Ferriss: The Hard Truth About Self-Improvement (After 25 Years of Experimenting)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NxmUCGuapNw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hard Truth About Self-Improvement (After 25 Years of Experimenting) | Tim Ferriss",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 9297
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727057037",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E163 - Dr. Tara Swart: The Hidden Language of Signs, Synchronicity & the Mystery of Consciousness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=exAAKSeHP9E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hidden Language of Signs, Synchronicity & the Mystery of Consciousness | Dr. Tara Swart",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6656
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725713119",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E162 - Charlie Houpert: The 6 Laws of Charisma: Become Magnetic by Being Yourself",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0Dqied-LBPM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The 6 Laws of Charisma: Become Magnetic by Being Yourself | Charlie Houpert",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6557
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724557430",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E161 - Pete Holmes: Life is a Cosmic Joke - Finding God, Wonder & Freedom in the Unknown",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PSPMP7DPEqM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Life is a Cosmic Joke: Finding God, Wonder & Freedom in the Unknown | Pete Holmes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5722
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723596268",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E160 - Aaron Abke: 3 Hidden Beliefs That Keep You Miserable (and How to Break Free)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zXMKj8fNnYQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "3 Hidden Beliefs That Keep You Miserable (and How to Break Free) | Aaron Abke",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8864
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722658096",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E159 - Jaiya: The Ancient Practice That Turns Sexuality Into a Path for Awakening",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kflCnwz3ig0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Ancient Practice That Turns Sexuality Into a Path for Awakening | Jaiya",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6273
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721658242",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E158 - Tom Campbell: A Physicist’s Guide to Consciousness & The Purpose of Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IoGSWLuH2Js",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Physicist’s Guide to Consciousness & The Purpose of Life | Tom Campbell",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10252
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720725553",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E157 - Ky Dickens: “These Kids Are Telepathic!” This Reframes Consciousness Forever",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ql1uYi2P6Bs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“These Kids Are Telepathic!” This Reframes Consciousness Forever | Ky Dickens",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5821
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000719634559",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E156 - Joe Hudson: How to Embrace the Emotions You Resist & Find Lasting Freedom",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dhlupWyTNYM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Embrace the Emotions You Resist & Find Lasting Freedom | Joe Hudson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8164
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718462489",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E155 - Dr. K: How Eastern Wisdom & Neuroscience Unite to Unlock Human Potential",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zj40FT631P4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Eastern Wisdom & Neuroscience Unite to Unlock Human Potential | Dr. K",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10654
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717373065",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E154 - Sadhguru: Life, Death & Why We Miss What Matters Most",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FMoXXb-wKE8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sadhguru on Life, Death & Why We Miss What Matters Most",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7613
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716323075",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E153 - Dan Harris: How to Conquer the Voice in Your Head",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EVMbmZbwiBY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Conquer the Voice in Your Head | Dan Harris",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4979
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715293961",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E152 - Mark Manson: Life Advice that Doesn’t Suck: Happiness, Identity & Success",
+        "youtubeUrl": "https://www.youtube.com/watch?v=to-APJvffFQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Life Advice that Doesn’t Suck: Happiness, Identity & Success | Mark Manson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4702
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714356134",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E151 - Alberto Villoldo: What Shamans Know About Healing & The Human Journey (That We’ve Forgotten)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6wuFmuCzxm4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Shamans Know About Healing & The Human Journey (That We’ve Forgotten) | Alberto Villoldo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5528
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000713251167",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E150 - Gary Zukav: Discover Your Authentic Power & Live from The Seat of Your Soul",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c9q8PgXrKY4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Discover Your Authentic Power & Live from The Seat of Your Soul | Gary Zukav",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4028
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710109015",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E148 - Vishen Lahkiani: The Formula for Thriving in a Changing World (Success, Intuition, & Fulfillment)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uXlRU_Suw2g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Formula for Thriving in a Changing World (Success, Intuition, & Fulfillment) | Vishen Lahkiani",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5458
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708324676",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E146 - Cory Muscara: Former Monk: “Stop Missing Your Life!” Here’s the Key To Lasting Happiness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IrxFMkYUBFg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Former Monk: “Stop Missing Your Life!” Here’s the Key To Lasting Happiness | Cory Muscara",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7263
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706524256",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E145 - Dr. Theresa Bullard: Physicist Explores The Missing Link Between Alchemy & Quantum Mechanics",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mrKiH4J0_5U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Physicist Explores The Missing Link Between Alchemy & Quantum Mechanics | Dr. Theresa Bullard",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8144
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705407473",
+      "score": 103,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E144 - Phillip Goff: Why Does The Universe Exist? Panpsychism, Fine-Tuning & Cosmic Purpose",
+        "youtubeUrl": "https://www.youtube.com/watch?v=svwVz2NDPmo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Does The Universe Exist? Panpsychism, Fine-Tuning & Cosmic Purpose | Philip Goff",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7041
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703596758",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E143 - Michael Beckwith: Discover The Life You Were Designed to Live",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r3wrUmE1L3w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Discover The Life You Were Designed to Live | Michael Beckwith",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5005
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701730279",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E141 - Deepak Chopra: Mind, Memory & The Multiverse: What is Reality?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZhIQ5bzv-0w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mind, Memory & The Multiverse: What is Reality? | Deepak Chopra",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4240
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700760649",
+      "score": 103,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E140 - Dr. Sue Morter: How To Awaken The Body’s Energy Field, “We Were Never Taught This!”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p0TWCSEPl3A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Activate The Body’s Energy Field, “We Were Never Taught This!” | Dr. Sue Morter",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8324
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699650969",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E139 - Lewis Howes: The Secret to Unlocking Real Abundance (It’s Not What You Think)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PTPjCtF9es4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secret to Unlocking Real Abundance (It’s Not What You Think) | Lewis Howes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6395
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000698737151",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E138 - Veda Austin: The Hidden Intelligence of Water: Structure, Memory & Healing",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7g167YIYL1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hidden Intelligence of Water: Structure, Memory & Healing | Veda Austin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3999
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697646970",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E137 - Dr. Will Bulsiewicz: “Your Gut is Wiser Than Your Mind!” - Science of Intuition, Mood & Microbiome",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6UX-GcOKAJk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“Your Gut is Wiser Than Your Mind!” - Science of Intuition, Mood & Microbiome | Dr. Will Bulsiewicz",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7570
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000695878978",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E136 - Jillian Turecki: How To Find Love, Keep Love & Become Love",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z8z1gtM0ti8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Find Love, Keep Love & Become Love | Jillian Turecki",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4385
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000693534042",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E135 - Yung Pueblo: Reflections on Awakening & Becoming a Presence of Love",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bwom9Y6ybcg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reflections on Awakening & Becoming a Presence of Love | Yung Pueblo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6007
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000691116297",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E134 - Peter Crone: Finding Freedom From Ego & Subconscious Limiting Beliefs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VCi93m9lloM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Finding Freedom From Ego & Subconscious Limiting Beliefs | Peter Crone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7407
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000688914209",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E133 - Azrya Bequer: Transform Pain into Purpose & Grief into Gold",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NMyFDrM0IDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Transform Pain into Purpose & Grief into Gold | Azrya Bequer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6145
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000686261964",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E132 - Jeff Krasno: “Comfort is Killing You” - Know THIS about Stress & Anxiety",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9Ja9XwJWr_I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“Comfort is Killing You” - Know THIS about Stress & Anxiety | Jeff Krasno",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5758
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683025795",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E130 - Gregg Braden: Artificial vs Ancient Intelligence: The Rise of Tech Without Losing Our Power",
+        "youtubeUrl": "https://www.youtube.com/watch?v=US3xwB59864",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Artificial vs Ancient Intelligence: The Rise of Tech Without Losing Our Power | Gregg Braden",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6117
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000682239312",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E129 - Know Your True Nature & Unlock Your Purpose in 2025 (Know Thyself Best Moments)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fuMSH-NOj_8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Know Your True Nature & Unlock Your Purpose in 2025 (Know Thyself Best Moments)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8466
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681562708",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E128 - Dr. Mindy Pelz: Harness Your Body's Intelligence: The Miracle Of Fasting, Hormones & Women's Cycles",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pgWnbRg5-cg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Harness Your Body's Intelligence: The Miracle Of Fasting, Hormones & Women's Cycles | Dr. Mindy Pelz",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7266
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680699082",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E127 - Dr. Rangan Chatterjee: Become the Architect of Your Health, Happiness, and Purpose",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oFmNKGL0gU0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Become the Architect of Your Health, Happiness, and Purpose | Dr. Rangan Chatterjee",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6877
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679891308",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E126 - Gabby Bernstein: Rewire Limiting Beliefs, Heal Your Wounded Parts & Find Inner Freedom",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wzckcKM-ZoA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rewire Limiting Beliefs, Heal Your Wounded Parts & Find Inner Freedom | Gabby Bernstein",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4441
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678291882",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E124 - Dr. Lisa Miller: The Neuroscience of Spirituality, Synchronicity & The Awakened Brain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DUe0oaH7GtQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Neuroscience of Spirituality, Synchronicity & The Awakened Brain | Dr. Lisa Miller",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3445
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677481345",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E123 - Alison Armstrong, Relationship Expert: We’ve Been Lied To, Here’s What Men ACTUALLY Want",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UoPRWA9De5E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Relationship Expert: We’ve Been Lied To, Here’s What Men ACTUALLY Want | Alison Armstrong",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7112
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676660306",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E122 - John Vervaeke: Humanity’s Meaning Crisis: What Ancient Wisdom & Modern Psychology Reveal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NOwnb6CkFlQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Humanity’s Meaning Crisis: What Ancient Wisdom & Modern Psychology Reveal | John Vervaeke",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10784
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674000921",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E119 - Marianne Williamson: “Heaven & Hell Exist Right NOW…” Do This To Create A Mind Of Love",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AQzKagUJGvI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“Heaven & Hell Exist Right NOW…” Do This To Create A Mind Of Love | Marianne Williamson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4837
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672225261",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E117 - Marc Gafni: Decoding The Kabbalah Tree Of Life: Realize Your Unique Self & Unleash Eros",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o1RqiQ1yDi4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Decoding The Kabbalah Tree Of Life: Realize Your Unique Self & Unleash Eros | Marc Gafni",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10754
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000671443246",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E116 - Nassim Haramein: Exploring Our Holographic Universe, Unified Field Theory & The Illusion of Time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ElW0WQkWeVk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Exploring Our Holographic Universe, Unified Field Theory & The Illusion of Time | Nassim Haramein",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10846
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670533272",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E115 - 6LACK: The Inner Work of An Artist: Healing Through Vulnerability, Creativity, and Self Care",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LZkdi8OC3A4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Inner Work of An Artist: Healing Through Vulnerability, Creativity and Self Care | 6LACK",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5483
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669824692",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E114 - Preston Smiles: The Freedom Frequency: How To Realize You’re Already Abundant",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lgiGa14FhqE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Freedom Frequency: How To Realize You’re Already Abundant | Preston Smiles",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6071
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669027319",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E113 - Kute Blackson: The Power of Surrender: Allowing a Greater Intelligence to Guide Your Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OEfBfw-Wy74",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Power of Surrender: Allowing a Greater Intelligence to Guide Your Life | Kute Blackson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7341
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668169167",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E112 - Kimberly Snyder: Re-Awakening The Lost Power of Our HEART to HEAL, Connect & Remember",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AIH2kGolxgk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Re-Awakening The Lost Power of Our HEART to HEAL, Connect & Remember | Kimberly Snyder",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5082
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666785894",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E111 - Federico Faggin, Top Physicist:“Science & Spirituality Merge in this New Theory of Consciousness”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=d6NHRB5V1eE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Top Physicist: “Science & Spirituality Merge in this New Theory of Consciousness” | Federico Faggin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7342
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666003267",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E110 - Omarion: Redefining Spiritual Growth, Betrayal, Celibacy & Becoming Unbothered",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BvDlrVmGrKw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Redefining Spiritual Growth: Betrayal, Celibacy & Becoming Unbothered | Omarion",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5405
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000665150263",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E109 - Paul Chek: Unlock The Full Potential Of Your MIND, BODY & SOUL",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ic4d21EeyKc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Unlock The Full Potential Of Your MIND, BODY & SOUL | Paul Chek",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 10987
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000664483377",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E108 - Alexis Ren: Shed Your Outdated Identity & Embrace Your Multi-Dimensional Self",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UUeAw7vuPfU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Shed Your Outdated Identity & Embrace Your Multi-Dimensional Self | Alexis Ren",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5218
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663799727",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E107 - Swami Chidananda: “I Quit Wall Street, Became A Monk & Found The Key To Happiness”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vk6ePoQwMSI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“I Quit Wall Street, Became A Monk & Found The Key To Happiness” | Swami Chidananda",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7428
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663092567",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E106 - Donald Hoffman: The Emerging Science, “We Are ONE Consciousness” - Life, Death & The Simulation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ffgzkHCGZGE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Emerging Science: “We Are ONE Consciousness” - Life, Death & The Simulation | Donald Hoffman",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8418
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661659240",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E104 - Annaka Harris: Reality Is Stranger Than You Think, Consciousness, Perception, Free Will, AI & Love",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Kabwgbq9Fhg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reality Is Stranger Than You Think: Consciousness, Perception, Free Will, AI & Love | Annaka Harris",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8710
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000660917405",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E103 - Matt Kahn: Embody This Spiritual Wisdom & Become Your True Self",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a5KzMNxns3A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Embody This Spiritual Wisdom & Become Your True Self | Matt Kahn",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7866
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000660181529",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E102 - Rich Roll: Transform Your Life At Any Age & Awaken Your Hidden Potential",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K8vMjFGLmoA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Transform Your Life At Any Age & Awaken Your Hidden Potential | Rich Roll",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6670
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000659396844",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E101 - Jaspreet Singh: Follow This Wealth Formula to GROW RICH with Peace of Mind",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3ELNSM4pQV8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Follow This Wealth Formula to GROW RICH with Peace of Mind | Jaspreet Singh",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6171
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000658622454",
+      "score": 105,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E100 - Bruce Lipton: Reprogram Your Limiting Beliefs While You SLEEP & Design Your Destiny",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0WKjO78zDUI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reprogram Your Limiting Beliefs While You SLEEP & Design Your Destiny | Bruce Lipton",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8435
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000657031977",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E98 - Michael B. Beckwith: STOP Sleepwalking Through Life, The 4 Steps To Activate Your Highest Potential",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uwxSB0-dfKg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "STOP Sleepwalking Through Life: The 4 Steps To Activate Your Highest Potential | Michael B. Beckwith",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5086
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000656269759",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E97 - Sadia Khan: How To Avoid The Traps Of Modern Dating & Attract Aligned Love",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I_6Db987LVE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Avoid The Traps Of Modern Dating & Attract Aligned Love | Sadia Khan",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5698
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655554911",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E96 - Dr. John Churchill: How To Wake Up & Show Up For A Planet That Needs You",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nA_3f720-Go",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Wake Up & Show Up For A Planet That Needs You | Dr. John Churchill",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 9812
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654809556",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E95 - Aaron Abke: The Forgotten Teachings Of Jesus, The Essenes & Dead Sea Scrolls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bHzCvcN_1X0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Forgotten Teachings Of Jesus, The Essenes & Dead Sea Scrolls | Aaron Abke",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8720
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654052293",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E94 - Jim Kwik: Being Distracted Wastes Your Potential, Do This To Sharpen Your Mind & Become Limitless",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2I6LZbnBVfo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Being Distracted Wastes Your Potential, Do This To Sharpen Your Mind & Become Limitless | Jim Kwik",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5900
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651905061",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E91 - Dr. Robert Gilbert: Rosicrucian Secrets To Self Mastery, Sacred Geometry & The Subtle Body",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jB9UGRzoSl8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rosicrucian Secrets To Self Mastery, Sacred Geometry & The Subtle Body | Dr Robert Gilbert",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7937
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000651189112",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E90 - Anita Moorjani: Woman in Coma Nearly Dies and Discovers the Purpose Behind Her Pain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=snV0pXF1i8U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Woman in Coma Nearly Dies and Discovers the Purpose Behind Her Pain | Anita Moorjani",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6048
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000649712033",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E88 - Garrain Jones: The Missing Key To Unlocking Your Inner Child",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pnmdBeviIcc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Missing Key To Unlocking Your Inner Child | Garrain Jones",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5478
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648914306",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E87 - Max Lugavere, Health Expert: The 6 Primal Needs To Have A THRIVING Mind, Body & Spirit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JLE5oRN7oBA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The 6 Primal Needs To Have A THRIVING Mind, Body & Spirit | Max Lugavere",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6433
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648083340",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E86 - Matías De Stefano: Unlock Your Potential In Manifesting, Money & The Mystical",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ES3AXfRSgTc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Unlock Your Potential In Manifesting, Money & The Mystical | Matías De Stefano",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8250
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647236024",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E85 - Alex O’Connor: Philosopher Reflects On Death, Atheism, Morality & Meaning",
+        "youtubeUrl": "https://www.youtube.com/watch?v=angqXJtF4Os",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Philosopher Reflects on Death, Atheism, Morality & Meaning | Alex O’Connor",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5448
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000645179101",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E83 - Steven Pressfield: Win The WAR of ART & Unlock Your Creative Potential",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0H8kHnReaVk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Win The WAR of ART & Unlock Your Creative Potential | Steven Pressfield",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5772
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000644361631",
+      "score": 112,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E82 - Dr. Ramani Durvasula, #1 Narcissism Expert: The Harsh Reality Of Toxic People & Setting Boundaries",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K17jv8K7QmU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#1 Narcissism Expert: The Harsh Reality Of Toxic People & Setting Boundaries | Dr. Ramani Durvasula",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5830
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642642361",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E80 - Kelly Brogan MD: The Painful Truth About Polarity, Reclaiming The Self & Freeing The Feminine",
+        "youtubeUrl": "https://www.youtube.com/watch?v=opKgXU4QTFU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Painful Truth About Polarity, Reclaiming The Self & Freeing The Feminine | Kelly Brogan MD",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7630
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641848244",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E79 - Dr. Zach Bush: Healing The ROOT Cause Of DISEASE By Awakening Our Biology Of LIGHT",
+        "youtubeUrl": "https://www.youtube.com/watch?v=COgsQl87jeo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Healing The ROOT Cause Of DISEASE By Awakening Our Biology Of LIGHT | Zach Bush MD",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8390
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640322627",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E78 - How To Make 2024 Your Best Year Yet: Joe Dispenza, Gabor Maté & Sam Harris",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8vm-tC5UDgQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Make 2024 Your Best Year Yet | Joe Dispenza, Gabor Maté & Sam Harris",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4125
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000639088592",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E77 - Mooji: Awakening, Conscious Relating & Cultivating The Fire For Self Discovery",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RIjTlEBwrHQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Awakening, Conscious Relating & Cultivating The Fire For Self Discovery | Mooji",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7099
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000638319916",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E76 - Teal Swan: Ancestral Healing, The Shadow-Side of \"Light Workers\" & Predications For Humanity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2lVmSomjq7s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ancestral Healing, The Shadow-Side of \"Light Workers\" & Predications For Humanity | Teal Swan",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6258
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000636784607",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E74 - Stephan Speaks, LOVE Expert: When A Man REALLY Loves You, He Will SHOW UP Like This!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fEleiY8Z03E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LOVE Expert: When A Man REALLY Loves You, He Will SHOW UP Like This! | Stephan Speaks",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5320
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000635549357",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E73 - Aubrey Marcus & Samir Chaudry: The Secrets To Creating A Thriving Podcast With Purpose",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1tTMAeCbwHE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secrets To Creating A Thriving Podcast With Purpose | Aubrey Marcus & Samir Chaudry",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6222
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634773438",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E72 - Dr. John Demartini: The Hidden Purpose Behind Human Values & Judgement That Causes SUFFERING",
+        "youtubeUrl": "https://www.youtube.com/watch?v=H0mg7FxiFt0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hidden Purpose Behind Human Values & Judgement That Causes SUFFERING | Dr. John Demartini",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6267
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634008496",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E71 - Dr. Tara Swart: Leading Neuroscientist: How Intuition, Your 6th Sense & Manifestation ACTUALLY Work",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8WqjpE_XsjI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Leading Neuroscientist: How Intuition, Your 6th Sense & Manifestation ACTUALLY Work | Dr. Tara Swart",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6460
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253662",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E70 - Snow Raven: Indigenous Wisdom From Arctic Siberia: Animal Spirits, Shamanism & Healing Music",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V2j-T8KFk0Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Indigenous Wisdom From Arctic Siberia: Animal Spirits, Shamanism & Healing Music | Snow Raven",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5109
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253935",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E69 - Blu of Earth: Life After Our Breakup: The Journey From Grief To Grace & Authentic Beauty",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AKZLGd9hty8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Life After Our Breakup: The Journey From Grief To Grace & Authentic Beauty | Blu of Earth",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4359
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253933",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E68 - Marisa Peer, No. 1 Therapist: How Our Words & BELIEFS Powerfully Shape REALITY",
+        "youtubeUrl": "https://www.youtube.com/watch?v=roY5ZB61Ibw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "No. 1 Therapist: How Our Words & BELIEFS Powerfully Shape REALITY | Marisa Peer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6084
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253786",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E66 - Peter Crone: Transcend Self-Made Suffering & Discover Your Inherent Worth",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TgnOfiYTMOg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Transcend Self-Made Suffering & Discover Your Inherent Worth | Peter Crone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5463
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253950",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E65 - Mike Posner: How To Claim A Powerful Life of Abundance, Freedom & Fulfillment",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Pe2jUAp8-BY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Claim A Powerful Life of Abundance, Freedom & Fulfillment | Mike Posner",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5983
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253951",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E64 - Aubrey Marcus: Navigating Purpose, Prosperity & Plant Medicine Pitfalls",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XOLvUUd5QUY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Navigating Purpose, Prosperity & Plant Medicine Pitfalls | Aubrey Marcus",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5402
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253895",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E63 - Donald Hoffman, Proof That Reality Is An ILLUSION: The Mystery Beyond Space-Time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I7z26d8IsUc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Proof That Reality Is An ILLUSION: The Mystery Beyond Space-Time | Donald Hoffman",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7363
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253894",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E62 - Robert Edward Grant: Decoding The Hermetic Principles & NEW Pyramid DISCOVERY",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sGrOShjXojE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Decoding The Hermetic Principles & NEW Pyramid DISCOVERY | Robert Edward Grant",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 9545
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253934",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E61 - Marianne Williamson, Heart-Centered Leadership: A New Political Paradigm",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HNl5n_ShFCU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Heart-Centered Leadership: A New Political Paradigm | Marianne Williamson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3787
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253870",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E60 - Charles Eisenstein, Visions For A More Beautiful World: A Wake Up Call",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h4zGuuCE5Yk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Visions For A More Beautiful World: A Wake Up Call | Charles Eisenstein",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3848
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253936",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E59 - Aaron Doughty: How To Raise Your Vibration & MAGNETIZE Your Dream Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8K1z940roms",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Raise Your Vibration & MAGNETIZE Your Dream Life | Aaron Doughty",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5852
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253787",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E58 - Steven Kotler: Achieve Peak Performance, Find FLOW & Do The Impossible",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_o9KWyI7Kik",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Achieve Peak Performance, Find FLOW & Do The Impossible | Steven Kotler",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5935
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633254029",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E57 - Jonah Kest: Discovering Your Spiritual Power & Inner Peace Through Yoga",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HkAjBzyxjm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Discovering Your Spiritual Power & Inner Peace Through Yoga | Jonah Kest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3974
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633254001",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E56 - Aaron Alexander: How To Align Your Body and Free Your Mind",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6K4Ls6S01SI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Align Your Body and Free Your Mind | Aaron Alexander",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4866
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253952",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E55 - Darin Olien: The Invisible Fatal Conveniences That Are Making Us SICK",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kjAPy5OFknA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Invisible Fatal Conveniences That Are Making Us SICK | Darin Olien",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6083
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253937",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E54 - Simon Hill: Nutrition EXPERT Reveals The SECRETS To Health & Longevity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=d5B0rlNvhog",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nutrition Expert Reveals The Secrets To Health & Longevity | Simon Hill",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 8526
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253896",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E53 - Hitomi Mochizuki: Embracing Your Path To Wholeness, Spirituality & Inner Beauty",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ncUuheHgP0o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Embracing Your Path To Wholeness, Spirituality & Inner Beauty | Hitomi Mochizuki",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5748
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253953",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E52 - RY X: How to Unleash Your Creativity, Heal Your Pain & Find Your Voice (LIVE)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ftF8iPWK-oI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Unleash Your Creativity, Heal Your Pain & Find Your Voice | RY X (LIVE)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4662
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633254000",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E51 - Klee Irwin: Exploring The Self-Simulation Hypothesis & Nature Of Reality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h_6pYpM0Jg8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Exploring The Self-Simulation Hypothesis & Nature Of Reality | Klee Irwin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 9524
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253897",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E50 - Gurudev Sri Sri Ravi Shankar: Awakening Joy & 100k Subscriber Q&A",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iQWZdALmOcw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Awakening Joy & 100k Subscriber Q&A | Gurudev Sri Sri Ravi Shankar",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 3859
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253938",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E49 - Richard Rudd: The Effortless Path To Enlightenment",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yRMvW6toUDg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Effortless Path To Enlightenment | Richard Rudd",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6211
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253954",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E47 - Sam Harris: A Rational Mystics Guide To Consciousness & Awakening",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gqA-ZRpl1jQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Rational Mystics Guide To Consciousness & Awakening | Sam Harris",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 9678
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253971",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E45 - Mark Manson: The Subtle Art of Not Giving a F*ck",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SMZjbWgWSUQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Subtle Art of Not Giving a F*ck | Mark Manson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5414
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633254003",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E44 - Vylana Marcus: How The Power of SOUND Can Transform your LIFE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dfHb3WG-v0Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How The Power of SOUND Can Transform your LIFE | Vylana Marcus",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6735
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253663",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E43 - Chervin Jafarieh: Reclaim Your SOVEREIGNTY & Discover TRUE Vitality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ztQnDB6BVRw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reclaim Your SOVEREIGNTY & Discover TRUE Vitality | Chervin Jafarieh",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5425
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633254004",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E42 - Aaron Abke: Find Enlightenment & End Suffering Using The LAW OF ONE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uWcVOL8Z9-o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Find Enlightenment & End Suffering Using The LAW OF ONE | Aaron Abke",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6777
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633253955",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E40 - Lukis Mac: How To CLAIM Your VISION with CREATOR CONSCIOUSNESS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LWjYrgiNKPM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To CLAIM Your VISION with CREATOR CONSCIOUSNESS | Lukis Mac",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4166
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606330433",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E39 - Sophia Esperanza: Discovering Authenticity In a Fake World",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N8O88S4A_T8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Discovering Authenticity In a Fake World | Sophia Esperanza",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5075
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000605196601",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E38 - Humble The Poet: How to Find TRUE LOVE by Becoming It",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NIXj8WidUBg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Find TRUE LOVE by Becoming It | Humble The Poet",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5019
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000604159253",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E37 - Jesse Israel: Overcome Adversity With Meditation & Discover Your TRUE Calling",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wRWGHyyS8d8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Overcome Adversity With Meditation & Discover Your TRUE Calling | Jesse Israel",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4321
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000603171213",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E36 - Lewis Howes: The Secret to Unleashing Your Inner Greatness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OnOwzu2S3gs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secret to Unleashing Your Inner Greatness | Lewis Howes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4598
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000600942798",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E34 - Dr. Gabor Maté: Finding Our TRUE Selves in a Crazy World",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vMax92zeVck",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gabor Maté: Finding Our TRUE Selves in a Crazy World",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5501
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000599593482",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E33 - Dr. Gabor Maté (LIVE): Healing Trauma in a Toxic Culture",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gPU0JcjybkY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Healing Trauma in a Toxic Culture | Dr. Gabor Maté",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7296
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000598517722",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E32 - Zach Bush MD: Building The New Earth - Humanity’s Great Opportunity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bWGTiKrchOU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Building The NEW EARTH, Humanity's Great Opportunity | Zach Bush MD",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6327
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000597438635",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E31 - Mike Majlak: It’s a Miracle I’m Alive",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MiN4IyrVq7Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mike Majlak: It’s a Miracle I’m Alive",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 7466
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000596355611",
+      "score": 104,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E30 - Blu of Earth: Lessons Through Love & Conscious Uncoupling - A Chat With My Ex",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4heWoI7lWSM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lessons Through Love & Conscious Uncoupling | A Chat With My Ex Blu",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 6457
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000595014480",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E29 - Nimai Delgado, Vegan Bodybuilder: Finding Success Through Alignment",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KSmipC8l6Iw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Finding Success Through Alignment | Vegan Bodybuilder Nimai Delgado",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5023
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000593552216",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E28 - Ben Nemtin: Live the life YOU want & Die With No Regrets",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZScnW87nb-4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Live the life YOU want & Die With No Regrets | Ben Nemtin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 4061
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000592150650",
+      "score": 106,
+      "record": {
+        "podcast": "Know Thyself",
+        "episode": "E27 - Oren Harris: Find Flow State & Become The Master Your Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B0Tbtg6eg_8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Find Flow State & Become The Master Your Life | Oren Harris",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1633725927",
+        "youtubeChannelId": "UCOFr2M0innfMCzpMeMQ7zNw",
+        "youtubeDurationSeconds": 5207
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756941117",
+      "score": 102,
+      "record": {
+        "podcast": "The Jordan Harbinger Show",
+        "episode": "1302: Mariana van Zeller | The Drug Cartels Running Small-Town America",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ozWEVMzo79g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Cartels Are Thriving in Small-Town America | Mariana van Zeller",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-26T11:57:39.351747+00:00",
+        "appleCollectionId": "1344999619",
+        "youtubeChannelId": "UCGLcx_fFZ3GlLXO5anHSm9w",
+        "youtubeDurationSeconds": 5823
+      },
+      "sourceGeneratedAt": "2026-12-26T11:57:38.582812+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
