@@ -323441,6 +323441,4106 @@
       },
       "sourceGeneratedAt": "2026-12-27T01:06:25.273181+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702195035",
+      "score": 102,
+      "record": {
+        "podcast": "LOOKAUT",
+        "episode": "Wie hart trifft uns Trumps Handelskrieg?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=siuJEBcErg4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wie hart trifft Trumps Handelskrieg Europas Wirtschaft?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1557447630",
+        "youtubeChannelId": "UCdFGWsPGh5NQkuiaCk6yHLA",
+        "youtubeDurationSeconds": 2488
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684235886",
+      "score": 102,
+      "record": {
+        "podcast": "LOOKAUT",
+        "episode": "Trump, Musk & Zuckerberg - Was planen die \"Tech-Bros\"?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-Hq6OYbMYxo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump, Musk & Zuckerberg - What are the \"Tech Bros\" planning?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1557447630",
+        "youtubeChannelId": "UCdFGWsPGh5NQkuiaCk6yHLA",
+        "youtubeDurationSeconds": 2758
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661909437",
+      "score": 106,
+      "record": {
+        "podcast": "LOOKAUT",
+        "episode": "Osaka 2025: Das bringt die Expo - LOOKAUT AUSSENWIRTSCHAFT - Staffel: EXPO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qSs59XNosq4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Osaka 2025: Das bringt die Expo - LOOKAUT AUSSENWIRTSCHAFT Podcast - Staffel EXPO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1557447630",
+        "youtubeChannelId": "UCdFGWsPGh5NQkuiaCk6yHLA",
+        "youtubeDurationSeconds": 1853
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652807899",
+      "score": 104,
+      "record": {
+        "podcast": "LOOKAUT",
+        "episode": "AI first - Die neue Weltmacht künstliche Intelligenz",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tMLPSe8Efbw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sonderfolge: AI first - Die neue Weltmacht künstliche Intelligenz",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1557447630",
+        "youtubeChannelId": "UCdFGWsPGh5NQkuiaCk6yHLA",
+        "youtubeDurationSeconds": 1642
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718846642",
+      "score": 106,
+      "record": {
+        "podcast": "Talk-Show Métiers de rêve",
+        "episode": "La France ne voulait pas de sa boîte, alors il en a créé 100 000 !",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Pm0wO3DHe8g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La France ne voulait pas de sa boîte, alors il en a créé + de 100 ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1714154552",
+        "youtubeChannelId": "UCtSNggS2fln1-a9FVL13g4g",
+        "youtubeDurationSeconds": 6765
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700372935",
+      "score": 103,
+      "record": {
+        "podcast": "Talk-Show Métiers de rêve",
+        "episode": "Il quitte le conseil en strat pour jouer aux échecs ?!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XOkihPSxI0U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il quitte le conseil en strat pour jouer aux échecs ?! (Julien Song)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1714154552",
+        "youtubeChannelId": "UCtSNggS2fln1-a9FVL13g4g",
+        "youtubeDurationSeconds": 8774
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752865385",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Breaking Barriers and Building Voices with Denise Woods",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U_q_nTin9g4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "731 Denise Woods | Breaking Barriers and Building Voices",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 2047
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732283410",
+      "score": 100,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "What Ancient Trees Can Teach Us About Our Future Human Potential with Stephanie Trager (Speaker Salon Showcase)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rY4LI4Bvf9k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Understanding Our Future Human Potential | Keynote Speaker Stephanie Trager",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 617
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729318922",
+      "score": 104,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Finding Hope and Taking Action in Uncertain Times with Sharyl West",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MVCRyJGBNEo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "698 Sharyl West Loeung | Finding Hope and Taking Action in Uncertain Times",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 2217
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722640431",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Rewriting Your Wealth Story with Stacy Kehren Idema",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1bAgZ5mh_bI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "689  Stacy Kehren Idema | Rewriting Your Wealth Story",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1756
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720704187",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "From Stage to Sustainability with Micki Weiner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=A8O6RS-M0Nc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "686 Micki Weiner | From Stage to Sustainability",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1568
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718447013",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Redefining Success with Ivana Ivanek",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wt_KseyIGtQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "683 Ivana Ivanek | Redefining Success",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1738
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716306228",
+      "score": 103,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Speaking to Serve with Les Brown",
+        "youtubeUrl": "https://www.youtube.com/watch?v=24b8IYm2aAA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "680 Les Brown | Speaking to Serve",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 2880
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714338834",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "The Courage to Be Unique with Lilly Wong",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BLKBY9t9gaw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "677 Lilly Wong | The Courage to Be Unique",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1759
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000712250301",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "How to Become More Resilient with Chad E. Foster",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vSg-qrxfTK4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "674 Chad E. Foster | How to Become More Resilient",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1586
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710547741",
+      "score": 101,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Leading Through The Lens of Love with Jenny Lincoln (Speaker Salon Showcase)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rg_fo8pv6JE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Leading With Love | Keynote Speaker Jenny Lincoln",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 601
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000710084952",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Building Brilliant Teams with Jeannette Linfoot",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vQiLdEx0a0M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "671 Jeannette Linfoot | Building Brilliant Teams",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1323
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708306437",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "The Power of Connection with Tammy Cohen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EI_Vlu0Kd28",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "668 Tammy Cohen | The Power of Connection",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1461
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705388943",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "How to Create Lasting Connections with Jeffrey Sanow",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V_zO9YF4zfs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "665 Jeffrey Sanow | How to Create Lasting Connections",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1553
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703578340",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Commanding the Stage as an Introvert with Brian Galke",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g082SsY9ZHs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "662 Brian Galke | Commanding the Stage as an Introvert",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1595
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701713111",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Trusting the Process with John Librett",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dKSzxw63uk8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "659 John Librett | Trusting the Process",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1810
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000699627929",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Speaking Honestly with Sarah Bierstock",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7QeMaC9FwXo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "656 Sarah Bierstock | Speaking Honestly",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1812
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000697607720",
+      "score": 103,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "The Power of 15 Minutes with Sam Bennett",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kkogYy0cjjM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "653 Sam Bennett | The Power of 15 Minutes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1673
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000693404828",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Transforming Anger into Empathy with Micah Johnson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U1aTl0Eru7E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "650 Micah Johnson | Transforming Anger into Empathy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1923
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000688845065",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Leading and Living in Alignment with Hertha Lund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Va08Jk2xaQ8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "647 Hertha Lund | Leading and Living in Alignment",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1834
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684826362",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Why We're Stronger Together with Linda Mitchell and Shelly Mattes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LZof1cT-QEg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "644  Linda Mitchell and Shelly Mattes | Why We’re Stronger Together",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1558
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681547284",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Overcoming Trauma & Finding Your Voice with Farrah Domaoan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rWU41sj0xiA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "638 Farrah Domaoan | Overcoming Trauma & Finding Your Voice",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1709
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679867091",
+      "score": 106,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "The Power of Curiosity with Dr. Debra Clary",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E23Fps--OF4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "635 Dr. Debra Clary | The Power of Curiosity",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1589
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000678623338",
+      "score": 100,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "How to Brave Creativity and Turn Fear Into Excitement with Naomi Vladeck (Bonus Virtual Showcase)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IbpHLAISxmo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Turn Fear Into Excitement | Keynote Speaker Naomi Vladeck",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 779
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676616009",
+      "score": 103,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Speaking Up with Jennifer Wilkov",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ggcZudRguvY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "629 Jennifer Wilkov | Speaking Up",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1856
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674840080",
+      "score": 99,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Creating Abundance with Rebecca Whitman",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ge3Lbc-hRhE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "626 Rebecca Whitman | How to Create Abundance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1507
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673141915",
+      "score": 100,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Increasing Trust & Profits Through Client Experience with Katrina Scarlett",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g2_JDV8r0Eg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "623 Katrina Scarlett | The Power of Client Experience",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1844
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000664464285",
+      "score": 101,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Cultivating Radical Self-Trust with Alex Pursglove",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ab2em65TPHc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "608 Alex Pursglove | How to Cultivate Self-Trust",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1877
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000658898516",
+      "score": 101,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Unlocking Your Peak Potential with Dr. Leonaura Rhodes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oD00eWQKOfY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "596 Leonaura Rhodes | How to Tap Into Your Potential",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1475
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654026819",
+      "score": 102,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Building Powerful Creative Collaborations with Holiday Mathis and Friday Jones",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ba2dsdKKLqs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "587 Friday Jones and Holiday Mathis | How to Form Creative Collaborations",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1993
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000652599691",
+      "score": 101,
+      "record": {
+        "podcast": "The Big Talk with Tricia Brouk",
+        "episode": "Turning Grief into Purpose with Dr. Parul Dua Makkar",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9PaFsRUfClY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "584 Parul Dua Makkar | How to Find Purpose in Grief",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1151802385",
+        "youtubeChannelId": "UC4vFT0yTSLMIQKdzIxJabog",
+        "youtubeDurationSeconds": 1838
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000472814292",
+      "score": 101,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Come trovare i business angels giusti? Il caso GenomeUp. Intervista al COO Giovanni Stracquadaneo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Urij4MPfhhI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come trovare i business angel per una startup? Con Giovanni Stracquadaneo, COO di GenomeUp",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1852
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000462006028",
+      "score": 101,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Da dipendente, a startupper, a freelancer: la storia di Alice Marmieri",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zPq6j36aOFE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il passaggio da lavorare in multinazionale a startupper a freelancer: la storia di Alice Marmieri.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1435
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000455603484",
+      "score": 99,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "La fase di prototipazione - con Andrea Citton, co-founder di River Cleaning, startup che vuole ripulire i fiumi dalla plastica",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SU4rEKxhpW4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'evoluzione dei prototipi di River Cleaning: intervista al co-founder, Andrea Citton",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1138
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000453730495",
+      "score": 105,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Le difficoltà di marketing e recruitment dovute al vendere sex toys: intervista a Norma Rossetti, CEO di My Secret Case",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8BkmUoCKTaw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le difficoltà di marketing e recruitment del vendere sex toys: Norma Rossetti, CEO di My Secret Case",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 2082
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000450184543",
+      "score": 106,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Crescita in bootstrap, team in remoto e LifeTime Deals. Intervista a Luca Micheli, CEO di Customerly",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vGR7eXoi3Iw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luca Micheli ci racconta Customerly: la crescita in bootstrap con team in remoto e i LifeTime Deals",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1742
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000444233144",
+      "score": 104,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Tutelare il pianeta acquistando una pianta: intervista a Andrea Evangelista, CEO di Piantando",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fab3zs5GdJU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Donare e tutelare il pianeta acquistando una pianta: intervista ad Andrea Evangelista, CEO Piantando",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1027
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000443786777",
+      "score": 101,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Cambio di business model nel settore legale: LexDoIt - con il CEO Giovanni Toffoletto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-Slyp8bMwn4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lo sviluppo di Lexdo.it e il cambio di business model - Intervista al CEO Giovanni Toffoletto",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 2103
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000441574734",
+      "score": 102,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Quando dire no agli investitori. Con Andrea Severino, CEO di Healthy Virtuoso",
+        "youtubeUrl": "https://www.youtube.com/watch?v=frcjQZO6VZo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando dire no ad un investitore. Intervista: Andrea Severino, CEO di Healthy Virtuoso",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1546
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000440911728",
+      "score": 104,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Raccogliere 400k € tramite Corporate Venture Capital: Alberto Baccari ci racconta Namu",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vYlmp92uxgc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Raccogliere capitali tramite Corporate Venture Capital: intervista al CEO di Namu Alberto Baccari",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1306
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000440296853",
+      "score": 101,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Da una pagina Instagram ad una piattaforma con 60.000 utenti: Marco Cortinovis ci racconta Daily Internship",
+        "youtubeUrl": "https://www.youtube.com/watch?v=47ilZhkd-lM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily Internship: da pagina Instagram ad una piattaforma in crescita: intervista al CEO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1222
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000440285491",
+      "score": 106,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "MVP e validazione del prodotto: il caso di Worldz raccontato dal CEO Joshua Priore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xiMBewTNLws",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MVP e validazione del prodotto: il caso di Worldz raccontato dal CEO Joshua Priore (INTERVISTA)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1301
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000439281889",
+      "score": 101,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Dalla Germania all'Italia: quando tornare conviene - Intervista a Andrea Massenz, CEO di Techmass",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3GKsRngjrgI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dalla Germania all'Italia: Andrea Massenz ci racconta la crescita di Techmass",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1347
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000437871117",
+      "score": 103,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "L'importanza del focus in una startup - intervista a Nicola Biffi, CEO di PrenotaUnCampo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yAjtwDSbNhg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'importanza del focus: intervista a Nicola Biffi, Co-Founder&CEO di Prenotauncampo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1258
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000437727498",
+      "score": 102,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "La gamification nei punti vendita: intervista a Marco De Landro, CEO di Prizeme",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c0N8o3NwcqY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Prizeme e la gamification nel punto vendita: intervista al fondatore Marco De Landro",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1223
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000437003444",
+      "score": 100,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "L'internazionalizzazione - intervista a Raffaele Giaquinto di MAAM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NPH1VxNDVSA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MAAM: intervista al COO Raffaele Giaquinto",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 842
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000436458892",
+      "score": 102,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Costruire il brand di una startup. Ne parliamo con Federico Sbandi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0zPBH_uKlh0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Costruire il brand di una startup - Pillole di strategia con Federico Sbandi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 686
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000434656561",
+      "score": 102,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Come convincere gli investitori quando il mercato non esiste ancora - Intervista a Francesco tassi, CEO di ForTune",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-JOBmrPz-4A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Come convincere un investitore quando il mercato non esiste in Italia? Intervista a Francesco Tassi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1483
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000434125515",
+      "score": 102,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "200Crowd e il crowdfunding in Italia: intervista al CEO Matteo Masserdotti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_yQ55GLN6Dg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Two Hundred e 200Crowd raccontate dal CEO Matteo Masserdotti - Il crowdfunding in Italia",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1829
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000434123222",
+      "score": 104,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "Farsi organizzare i viaggi dai travel blogger: intervista ai fondatori di Wanderoo.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K8wKkGxSSrQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wanderoo: la startup per farsi organizzare i viaggi dai travel blogger. Intervista ai fondatori.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1176
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000433672398",
+      "score": 101,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "La startup contro cyberbullismo, sexting e haters.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j_xCzC3jgpI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kaitiaki: la startup riconoscere e ridurre cyberbullismo, sexting & haters",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 1171
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000431742666",
+      "score": 103,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "4gifters propone un nuovo modo di fare regali - Intervista al CEO Giorgio Finzi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Yn3egOslPSM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "4Gifters: il nuovo modo di fare regali. intervista al fondatore Giorgio Finzi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 903
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000431725074",
+      "score": 102,
+      "record": {
+        "podcast": "Confidenze Imprenditoriali",
+        "episode": "SOSPediatra: la startup dei pediatri a domicilio - intervista al fondatore Alessandro Basso",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ymx9g43Ario",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SOSpediatra - Intervista al fondatore Alessandro Basso | Pediatra a domicilio",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1455404820",
+        "youtubeChannelId": "UCYsQ2EkZpXrbsNspicE1JIA",
+        "youtubeDurationSeconds": 2029
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778172495",
+      "score": 102,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "Lindsey Graham Died In The Closet (with Moira Donegan)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PnD6vjUV-ko",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lindsey Graham Died In The Closet",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 5620
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774325826",
+      "score": 102,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "How Jerry Seinfeld Bombed His Legacy (with Emma Vigeland)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kAWtYcwfoyI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Jerry Seinfeld Bombed His Legacy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 5836
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000729849802",
+      "score": 99,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "The Unraveling of Debra Messing and “Liberal Zionism”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2_YMlTus7tg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Unraveling of Debra Messing",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 6036
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716791761",
+      "score": 103,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "The New York Times Thinks Gays Have Gone Too Far (with Chase Strangio)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vTyR3oIn6is",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The New York Times Thinks Gays Have Gone Too Far",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 7266
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703967087",
+      "score": 102,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "“Alpha Males” Are Making Men Lonelier (with Ryan Broderick)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VOdyRkX4044",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“Alpha Males” Are Making Men Lonelier",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 4613
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000677049324",
+      "score": 99,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "How the Right is Winning Young Men (with Taylor Lorenz)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kf5i2cc6-JY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How the Right is Winning Young Men",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 4621
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672475771",
+      "score": 100,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "Jubilee Must Be Stopped",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1JP7DbzxRK8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jubilee Must Be Stopped (with Big Joel)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 5201
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670749559",
+      "score": 99,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "The Cult of Stan Culture (with Amanda Montell)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vGgFI8Dklbk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Cult of Stan Culture",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 4630
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669254915",
+      "score": 99,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "Chappell Roan’s War on Fame (with Eliza McLamb)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XQSQ02k0RTc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chappell Roan’s War on Fame",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 5049
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000657898491",
+      "score": 102,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "Oli London & the Right Wing Grift (with Taylor Lorenz)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vT32-40G_Vc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oli London & the Right Wing Grift",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 4176
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000656235752",
+      "score": 102,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "Amy Schumer & the Plague of White Feminism (with Broey Deschanel)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2bNnGD-aqkA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Amy Schumer & the Plague of White Feminism",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 3763
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000639177666",
+      "score": 104,
+      "record": {
+        "podcast": "A Bit Fruity with Matt Bernstein",
+        "episode": "George Santos is a Terrible Person and the Embodiment of the American Dream",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QDjfqWzPenI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "George Santos is a Terrible Person and the American Dream",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1693739175",
+        "youtubeChannelId": "UCAsbcajgc4tlzwInKWSdeyg",
+        "youtubeDurationSeconds": 4139
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808475375",
+      "score": 101,
+      "record": {
+        "podcast": "Arcanova – Storia, Misteri e Leggende",
+        "episode": "CODICE VOYNICH: il manoscritto MISTERIOSO che nessuno riesce a DECIFRARE!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8X3rQg3kIhg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Codice VOYNICH: Il Manoscritto che NEPPURE l’Intelligenza ARTIFICIALE Riesce a DECIFRARE!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "6843804764",
+        "youtubeChannelId": "UCJIdFOu2od5FpxivoX98eOA",
+        "youtubeDurationSeconds": 2072
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809365401",
+      "score": 104,
+      "record": {
+        "podcast": "唐陽雞酒屋",
+        "episode": "EP572 你適合的工作方向💼開創星座",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FpXgpuckHOc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP572 你適合的工作方向💼開創星座",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1536374746",
+        "youtubeChannelId": "UCK7LdglLCApOTaylxX8hW2Q",
+        "youtubeDurationSeconds": 3865
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808833882",
+      "score": 104,
+      "record": {
+        "podcast": "唐陽雞酒屋",
+        "episode": "EP571 你藏不住的強者氣息👑看星盤",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5Nl8aKiTyDc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP571 你藏不住的強者氣息👑看星盤",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1536374746",
+        "youtubeChannelId": "UCK7LdglLCApOTaylxX8hW2Q",
+        "youtubeDurationSeconds": 3623
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808193387",
+      "score": 104,
+      "record": {
+        "podcast": "唐陽雞酒屋",
+        "episode": "EP570 十二星座封印解除💃土星牡羊順行",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BKqM3bPU7Wk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP570 十二星座封印解除💃土星在牡羊順行",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1536374746",
+        "youtubeChannelId": "UCK7LdglLCApOTaylxX8hW2Q",
+        "youtubeDurationSeconds": 3195
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806936432",
+      "score": 104,
+      "record": {
+        "podcast": "唐陽雞酒屋",
+        "episode": "EP568 愛情裡的虐戀組❤️‍🩹金星相位（海冥合輯）",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9gOZakPI6EQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP568 愛情裡的虐戀組❤️ 🩹金星相位（海冥合輯）",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1536374746",
+        "youtubeChannelId": "UCK7LdglLCApOTaylxX8hW2Q",
+        "youtubeDurationSeconds": 2848
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742864244",
+      "score": 104,
+      "record": {
+        "podcast": "Karanlık Dosyalar",
+        "episode": "Kırılma Anı: Bir Manifestonun Ardında Unabomber Ted Kaczynski  I Karanlık Dosyalar Videocast #3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-1JTQCSEVeM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Senin Karanlık Dosyan. #3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1628093166",
+        "youtubeChannelId": "UCXyXJAMl-GJpjHG2WXO37Ug",
+        "youtubeDurationSeconds": 1154
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626862840",
+      "score": 101,
+      "record": {
+        "podcast": "Karanlık Dosyalar",
+        "episode": "Sam'in Oğlu - 1. Bölüm: Sokaklar Güvenli Değil #Podbee Dinlesen Duyarsın",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HfcIwHqbZxk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sam'in Oğlu - 1. Bölüm: Sokaklar Güvenli Değil | KARANLIK DOSYALAR Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1628093166",
+        "youtubeChannelId": "UCXyXJAMl-GJpjHG2WXO37Ug",
+        "youtubeDurationSeconds": 1564
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000627877110",
+      "score": 101,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "Strage di Ustica: il DC-9 Itavia del 1980 e l'intervista di Amato",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m5oKjUQqglo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Strage di Ustica: il DC-9 Itavia del 1980 e l'intervista di Giuliano Amato | Giallo Criminale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 2072
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000551556346",
+      "score": 104,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | Platone e le sfere del Metaverso per la cyberdemocrazia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tlKVGthocwI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PLATONE E LE SFERE DEL METAVERSO PER LA CYBERDEMOCRAZIA (blockchain, nft e cyberdemocrazia) Webinar",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 8747
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000548146384",
+      "score": 100,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | Il falso documentale in opere d'arte",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vnRr2A_NldI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL FALSO DOCUMENTALE IN OPERE D'ARTE: PROFILI GIURIDICI E TECNICI - Webinar Series Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 8197
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000531961302",
+      "score": 103,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "Emanuela Orlandi: la scomparsa del 1983 e la pista dell'attentato al Papa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uUd3VkZKRJQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Emanuela Orlandi: la scomparsa del 1983 e la pista dell'attentato al Papa | Giallo Criminale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 5556
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000523382097",
+      "score": 101,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | Il fenomeno della criminalità organizzata",
+        "youtubeUrl": "https://www.youtube.com/watch?v=shfXIrFzumg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL FENOMENO DELLA CRIMINALITÀ ORGANIZZATA - Webinar Series sulle Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 8880
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000518202670",
+      "score": 100,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | La criminalità informatica e le garanzie difensive",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hmjS3h-A8eI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA CRIMINALITÀ INFORMATICA E LE GARANZIE INVESTIGATIVE - Webinar Series sulle Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 7757
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000515149446",
+      "score": 101,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | L'acquisizione delle prove nel processo del lavoro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BFM1-j4qc1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'ACQUISIZIONE DELLE PROVE NEL PROCESSO DEL LAVORO - Webinar Series sulle Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 8220
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000513101519",
+      "score": 100,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | Microcriminalità e Videogames ai tempi della neurocriminologia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rmzOemwhnOQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MICROCRIMINALITÀ E VIDEGAMES AI TEMPI DELLA NEUROCRIMINOLOGIA - Webinar Series sulle Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 8048
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000508860109",
+      "score": 101,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | La modellizzazione matematica del processo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l4fbJwxZ8B8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA MODELLIZZAZIONE MATEMATICA DEL PROCESSO - Webinar Series sulle Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 7953
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000505554550",
+      "score": 100,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | Il ruolo del biologo forense",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kh7LoJ0iTHI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL RUOLO DEL BIOLOGO FORENSE e la RICERCA DELLE EVIDENZE BIOLOGICHE - Webinar Series Scienze Forensi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 7911
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000502951078",
+      "score": 103,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "Donato Bilancia, il serial killer dei treni: 17 omicidi fra 1997 e 1998",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1bOtlVwm9eA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Donato Bilancia, il serial killer dei treni: 17 omicidi fra 1997 e 1998 | Giallo Criminale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 3232
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000501066798",
+      "score": 104,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#Webinar | Criticità nella difesa dell'imputato debole",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1wi1V6ET9j0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CRITICITÀ NELLA DIFESA DELL'IMPUTATO DEBOLE - Webinar Series",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 7235
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000473790299",
+      "score": 103,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "Omicidio di Marco Vannini: Ladispoli, i soccorsi e il processo d'appello",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TSub__QT1FU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Omicidio di Marco Vannini: Ladispoli, i soccorsi e il processo d'appello bis | Giallo Criminale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 3141
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000471649657",
+      "score": 103,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "Caso Bergamini: la morte del calciatore del Cosenza sulla statale 106",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oCbklKADwac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Caso Bergamini: la morte del calciatore del Cosenza sulla statale 106 nel 1989 | Giallo Criminale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 4359
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000424923890",
+      "score": 106,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#8 Ep. | Armi & Criminali",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KjWcTgDGp6U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | Armi & Criminali - Ep8",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 5476
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000424474669",
+      "score": 108,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#7 Ep. | Giustizia: occorre una riforma?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1Vj-QJa_9pc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | Giustizia, occorre una riforma? - Ep7",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 4551
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000424027648",
+      "score": 108,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#6 Ep. | Amedeo Modigliani, Vita & Misteri",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Na4YzxMJyrU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | Amedeo Modigliani, Vita & Misteri - Ep6",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 6345
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000423344342",
+      "score": 106,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#4 Ep. | Comics & Crime",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZGY3IMokrNY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | Comics & Crime - Ep4",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 5447
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000422687116",
+      "score": 104,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#3 Ep. | In-Giustizia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IFA3It9i3N4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | In-Giustizia, Il Giusto Processo? - Ep3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 5489
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000512553178",
+      "score": 104,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#2 Ep. | Dna & delitti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QI1Y2dgxaZM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | Dna & Delitti - Ep2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 5177
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000422687117",
+      "score": 104,
+      "record": {
+        "podcast": "Giallo Criminale",
+        "episode": "#1 Ep. | La Mafia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DzWfyxpt6R0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIALLO CRIMINALE | La Mafia - Ep1",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1440376184",
+        "youtubeChannelId": "UCS1vNylsERPbU_2cdBmg0CA",
+        "youtubeDurationSeconds": 4103
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809379012",
+      "score": 101,
+      "record": {
+        "podcast": "The Pope's Voice",
+        "episode": "25.12.2026 CHRISTMAS MESSAGE AND URBI ET ORBI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dbKYiDrj3yA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "25 December 2026, Christmas Message and “Urbi et Orbi” Blessing- Pope Leo XIV ASL",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "77354946",
+        "youtubeChannelId": "UCxIsefyl9g9A5SGWA4FvGIA",
+        "youtubeDurationSeconds": 2381
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800768447",
+      "score": 101,
+      "record": {
+        "podcast": "The Pope's Voice",
+        "episode": "09.11.2026 VISIT TO DON ORIONE CARE CENTER",
+        "youtubeUrl": "https://www.youtube.com/watch?v=65RR17nTHR4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Visit to Don Orione Care Center in Claypole, November 9, 2026 – Pope Leo XIV",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "77354946",
+        "youtubeChannelId": "UCxIsefyl9g9A5SGWA4FvGIA",
+        "youtubeDurationSeconds": 4047
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809571881",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Truth Behind Trump’s Delusional Christmas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Djxs7CsIYw4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Truth Behind Trump’s Delusional Christmas | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3524
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809337611",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Trump Desertion Reaches Humiliating New Heights",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8OGJTSJGfJc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump Desertion Reaches Humiliating New Heights | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2723
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808990360",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Trump Destroyed MAGA But No One Wants to Blame Him",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PfSW6yuO7YQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump Destroyed MAGA But No One Wants to Blame Him | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3704
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808471016",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Trump Can Get Away with Everything Except Epstein",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rpMFK0rOses",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump Can Get Away with Everything Except Epstein | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4188
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807771515",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is How Putin and Xi Will Dupe Idiot Trump",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gy8HpPPBkUE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is How Putin and Xi Will Dupe Idiot Trump | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3613
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807218416",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is the Truth About Melania’s Bizarre Speech",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7R8eJ3FjjDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is the Truth About Melania’s Bizarre Speech | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3351
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806898723",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Deluded Trump Is Now in His Crazy Elvis Era",
+        "youtubeUrl": "https://www.youtube.com/watch?v=y55aHrry40Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Deluded Trump Is Now in His Crazy Elvis Era | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3748
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806492374",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump Is Doubling Down on Jensen Catastrophe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fzsTndLGDO0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump Is Doubling Down on Jensen Catastrophe | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3701
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805952946",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Jensen Huang Is Taking Trump Down with Him",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6Tc8AISJ75w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Jensen Huang Is Taking Trump Down with Him | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4258
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805613180",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Why Trump’s Removal Is Finally In Sight",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WB9dXxYvxJg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Why Trump’s Removal Is Finally In Sight | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2582
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805186130",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Miller’s Desperate Plea Exposes Trump’s Doom",
+        "youtubeUrl": "https://www.youtube.com/watch?v=01Me2nHMYZk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Miller’s Desperate Plea Exposes Trump’s Doom | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3636
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804629693",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Deranged Rant Proves He’s Lost It",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GV83_iD5FIY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Deranged Rant Proves He’s Lost It | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3825
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804310302",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Why Trump Has Nothing to Be Thankful For",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0nP8yK7I1Co",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Why Trump Has Nothing to Be Thankful For | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3383
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803908554",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Exclusive: Trump Made Pardon Pledge to Sex-Mad CEO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=weXAR94X8yM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Exclusive: Trump Made Pardon Pledge to Sex-Mad CEO | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3083
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803374114",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Insiders Spill How Trump, 80, Can’t Remember Name",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_p_J5_9C49o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Insiders Spill How Trump, 80, Can’t Remember Name | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4355
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803052840",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Insane Way Natalie Fuels Trump’s Delusions",
+        "youtubeUrl": "https://www.youtube.com/watch?v=phSgep9fcko",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Insane Way Natalie Fuels Trump’s Delusions | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3113
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802627293",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is the Scandal that Will Get Trump Impeached",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FaQGDrNGMKc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is the Scandal that Will Get Trump Impeached | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3402
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801662624",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Top Trump Aide Utterly Hates Him Now",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a5OEpBLI8PA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Top Trump Aide Utterly Hates Him Now | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3067
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801140878",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Exactly What Trump Will Do to Hegseth",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FtreuRMoJf8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Exactly What Trump Will Do to Hegseth | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3908
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800510485",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Miller Is Trump’s Most Dangerous Move Yet",
+        "youtubeUrl": "https://www.youtube.com/watch?v=scwKkyfPA2Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Miller Is Trump’s Most Dangerous Move Yet | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4560
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800186551",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Who Trump's Going to Fire in MAGA Massacre",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NuN9PPdUbos",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Who Trump's Going to Fire in MAGA Massacre | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3276
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799760954",
+      "score": 101,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "ITH LIVE: Trump's Ultimate Nightmare Begins",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ocoPiIVM9BA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ITH LIVE: Trump's Ultimate Nightmare Begins w/ Joanna Coles & Michael Wolff",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 15747
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799164507",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s White House Is About to Get Very Ugly",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mosq0I0ZFTI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s White House Is About to Get Very Ugly | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4675
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798824496",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Panicked Goons are About to Lawyer Up",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uHitoBQaL-4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Panicked Goons are About to Lawyer Up | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3468
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798459826",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Billions Won’t Save Trump from Crushing Defeat",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aqX5eXBWvng",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Billions Won’t Save Trump from Crushing Defeat | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3789
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797982137",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump Will Pay the Price for MAGA’s Vilest Ad",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pyizOUtUXMU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump Will Pay the Price for MAGA’s Vilest Ad | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3222
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797718015",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is the Sordid Reason Trump Bows to Putin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N8BkHMhbskI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is the Sordid Reason Trump Bows to Putin | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 5270
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797371219",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know What Trump Will Do After Crushing Defeat",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Bja1s1eJ4XQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know What Trump Will Do After Crushing Defeat | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2486
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796868722",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Who Will Go Next in Trump's Reign of Chaos",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-fmDeJfWQnw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Who Will Go Next in Trump's Reign of Chaos | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3646
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796587352",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Trump's Sinister Plot Against His Own Aide",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-OwtUCTJ3dY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Trump's Sinister Plot Against His Own Aide | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3167
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796246002",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Real Reason Trump Fired Kimberly Guilfoyle",
+        "youtubeUrl": "https://www.youtube.com/watch?v=T4ox75LspFM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Real Reason Trump Fired Kimberly Guilfoyle | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3173
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000795206262",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Laughable Truth About Trump's 'Tough Guy'",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XutAgu8rX_k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Laughable Truth About Trump's 'Tough Guy' | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2443
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793581898",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump's Self-Destruction Is Finally Happening",
+        "youtubeUrl": "https://www.youtube.com/watch?v=S-t1FgEUuqc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump's Self-Destruction Is Finally Happening | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3049
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793045868",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "These Are the 10 Things that Terrify Trump Most",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1QwMBaR-MoI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "These Are the 10 Things that Terrify Trump Most | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2716
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792686796",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Why Trump's Aides Endure his Endless Rage",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u-Yu7xWDTDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Why Trump's Aides Endure His Endless Rage | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3680
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792305840",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Exactly What Humiliated Trump Will Do Next",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bpV0cZ7DFDc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Exactly What Humiliated Trump Will Do Next | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3319
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791824343",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is How Idiot Trump Is Being Played by China",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UAPsZLULXhg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is How Idiot Trump Is Being Played by China | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4363
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791214979",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Floundering Trump Will Sell Out on World Stage",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gk5b1cODldk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Floundering Trump Will Sell Out on World Stage | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3217
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790442973",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Biggest Weakness Is About to Doom Him",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g7c7LF_Heto",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Biggest Weakness Is About to Doom Him | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2614
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789956486",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Why Cry-Baby Trump Is in Terminal Tantrum",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r4ao_B-QxXo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Why Cry-Baby Trump Is in Terminal Tantrum | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3455
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000789253330",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is How Trump Staged His Own Political Funeral",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PKYmFi0oUTE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is How Trump Staged His Own Political Funeral | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 4044
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788589759",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Why Trump is Addicted to Unhinged AI Slop",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K94Nr2i6b-0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Why Trump is Addicted to Unhinged AI Slop | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3292
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788080679",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Diva Trump’s Hair Secrets Exposed: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3vZrULDl0aE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Diva Trump’s Hair Secrets Exposed: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3638
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787770300",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Hegseth Problem Exposes His Fatal Flaw",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7ETRAEaB8Pw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Hegseth Problem Exposes His Fatal Flaw | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3319
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787298214",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is How Melania Is Profiteering From Trump",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L2e9wa52rK4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is How Melania Is Profiteering From Trump | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3505
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786727450",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump Is Dooming Himself with MAGA Candidates",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Zb4g0he_BQ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump Is Dooming Himself with MAGA Candidates | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2590
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786398511",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is Why Trump Surrounds Himself With Idiots",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BTNWckdZrYk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Why Trump Surrounds Himself With Idiots | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3776
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785928101",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Harp’s Special Perk Stunned Trump Staff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k64IEh0pRmA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Harp’s Special Perk Stunned Trump Staff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2840
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785183165",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "How Melania Has Abdicated Her First Lady Duties",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7VZEF-TuiJI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Melania Has Abdicated Her First Lady Duties | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3290
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784712902",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Have Natalie Harp's 'Love Letters' to Trump",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QfcfNMRRM1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Have Natalie Harp's 'Love Letters' to Trump | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3663
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784221644",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Here’s Everything I Know About Natalie Harp: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2lqlpC6iT30",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Here’s Everything I Know About Natalie Harp: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3573
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783548702",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Weird Fixations are Exploding Now",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gKKqW4c2u4Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Weird Fixations are Exploding Now | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3379
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783242320",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Why Everyone Talks About Trump's Diapers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RWvBMQxJE44",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Why Everyone Talks About Trump's Diapers | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3418
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000782865061",
+      "score": 104,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Dark Truth About Trump's Plane Switch Leak: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PIsWLtNU7ec",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dark Truth About Trump's Plane Switch Leak: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3091
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000781148029",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "What Trump Is Screaming After Ballroom Humiliation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XfhBveXdHkQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Trump Is Screaming After Ballroom Humiliation | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3419
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779483913",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Desperate Ploy to Be Serious Is a Sham",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LCz8ohr5feo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Desperate Ploy to Be Serious Is a Sham | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3662
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779210984",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump Is Melting Down Over His Unsolvable Mess",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qVMHISoWlbk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump Is Melting Down Over His Unsolvable Mess | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3875
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778813233",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is What Trump Is Plotting Instead of Death",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RA-wj3xwXlk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is What Trump Is Plotting Instead of Death | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3737
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778374832",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is What Happens After Trump’s Public Meltdown",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6qnUn8Wa-IQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is What Happens After Trump’s Public Meltdown | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3196
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777816644",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Melania's New Grab Is Terrifying Trump: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JHzZ3lOFWy8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Melania's New Grab Is Terrifying Trump: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3006
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777387707",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Loser Trump Melted Down In Front of Me: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zshnHoeLMak",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Loser Trump Melted Down In Front of Me: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3526
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777160289",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is The Truth About Hegseth's Bizarre HRT Plan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MZI2yqfnFJo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is The Truth About Hegseth's Bizarre HRT Plan | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3028
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776853366",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is The Dark Reason Trump Terrified Graham",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rZEC5YBtmFE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is The Dark Reason Trump Terrified Graham | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3422
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776422920",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump Is Raging at Enemy Who Keeps Beating Him",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YQgHiJIMbJ8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump Is Raging at Enemy Who Keeps Beating Him | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3105
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775491958",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "This Is How Trump Will Destroy His Own Goons",
+        "youtubeUrl": "https://www.youtube.com/watch?v=34hKx_Cqh94",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is How Trump Will Destroy His Own Goons | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2855
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775271009",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Melania Is Unleashing Revenge Dogs on Me: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kYYyx8yAzws",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Melania Is Unleashing Revenge Dogs on Me: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3466
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774942902",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know the Truth About Trump's Demented Greed",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QlJDKG6QPXA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know the Truth About Trump's Demented Greed | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3107
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774519319",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump Inner Circle Fears Blonde Companion, 34",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oof83ka9mrQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump Inner Circle Fears Blonde Companion, 34 | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3330
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773982974",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump's Slimy Humiliation Is Driving Him Mad",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pzZCoNwPntA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump's Slimy Humiliation Is Driving Him Mad | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2950
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773357785",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know What Ego Maniac Trump Is Really Fixated On",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ahmzfBVVfUw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know What Ego Maniac Trump Is Really Fixated On | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2861
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772586791",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I know Why Trump Is Dreading His 80th Birthday",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ou-BjWvwTb4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I know Why Trump Is Dreading His 80th Birthday | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3406
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772306504",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "White House’s New Epstein Scapegoat Is Revealed",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NZFKstkKOow",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "White House’s New Epstein Scapegoat Is Revealed | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2658
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771966733",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump's Boundless Ego Is Sabotaging Him: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VkN_FIYBovw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump's Boundless Ego Is Sabotaging Him: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3285
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771261055",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Trump’s Now Losing on a ‘Daily Basis’: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FCiVyjtgcA4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Trump’s Now Losing on a ‘Daily Basis’: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3498
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770879257",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Why Trump Is in His Shameless Cash Grab Era",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dNCtkFfPmL0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Why Trump Is in His Shameless Cash Grab Era | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3122
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770384213",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Why Mad King Trump Loves to Sue: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qqGmDF_LX4s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Why Mad King Trump Loves to Sue: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3442
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769755832",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "The Trump Mental Health Issue We Don't See: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O4vPfUk1iqk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Trump Mental Health Issue We Don't See: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3160
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769294519",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "My Melania Legal Battle Has Only Just Begun: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6MJ5emXatIQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Melania Legal Battle Has Only Just Begun: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2742
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768673910",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know the Secret of Trump’s Creepy New Friendship",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LDJKTFbjxk4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know the Secret of Trump’s Creepy New Friendship | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3118
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768214683",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Desperate Trump Can’t Spin This Failure",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hWPAbXyLjJM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Desperate Trump Can’t Spin This Failure | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3172
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767883010",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "How Trump Is Exposing Own Psychotic State: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JweNVsg4_8g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Trump Is Exposing Own Psychotic State: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3117
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767515409",
+      "score": 104,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Which Goon Trump Will Turn on Next: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=APPvU8nPJmw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Which Goon Trump Will Turn on Next: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2810
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767011985",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why Bizarre Melania Moves Have White House Alarmed",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EA2YwQ5Z_ac",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Bizarre Melania Moves Have White House Alarmed | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3034
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766726981",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "The Melania Comparison Trump Won’t Like: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JykjHnqVPMc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Melania Comparison Trump Won’t Like: Wolff  | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2921
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766371247",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "Why the White House Is Spiraling Over Trump’s War",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PT1sN88qpHE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why the White House Is Spiraling Over Trump’s War | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2179
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000765843147",
+      "score": 102,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know Why Trump Is Terrified of Firing RFK Jr.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=x7Q-8OizbjQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know Why Trump Is Terrified of Firing RFK Jr. | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2774
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000765045210",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "I Know How Trump Will Make Things Uglier: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fRRKjm2wICM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "I Know How Trump Will Make Things Uglier: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 2777
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764232345",
+      "score": 103,
+      "record": {
+        "podcast": "Inside Trump's Head",
+        "episode": "How Melania Is Trump’s Insider Threat: Wolff",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YW1NIebC1uE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Melania Is Trump’s Insider Threat: Wolff | Inside Trump's Head",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1767675909",
+        "youtubeChannelId": "UC7qZ_e097NBkgOljy1joVRA",
+        "youtubeDurationSeconds": 3082
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777711221",
+      "score": 106,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "Pensamiento militar en la Guerra de Secesión de Estados Unidos | Estrategia podcast 194",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zN8g8j_ekaE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "El pensamiento militar en la Guerra de Secesión de Estados Unidos | Estrategia podcast 194",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 7358
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668867568",
+      "score": 103,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "Carros de combate en España: desde la Guerra Civil hasta el fin de la Guerra Fría | Estrategia podcast 115",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0IRYAnDth5s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Carros de combate en España: de la Guerra Civil al fin de la Guerra Fría | Estrategia podcast 115",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 6435
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642822027",
+      "score": 101,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "¿Es realista la política de Defensa española? | Estrategia podcast 92",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HT2RFVTLPF4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cuatro retos de la política de Defensa española | Estrategia podcast 29",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 5465
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000633349988",
+      "score": 104,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "Antecedentes y futuro de la guerra de Ucrania: un análisis desde la teoría realista",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TQW4UsDHJSI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Antecedentes y futuro de la guerra de Ucrania: análisis desde la teoría realista, con Javier Jordán",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 3552
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000555247548",
+      "score": 104,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "El orden liberal ante el equilibrio de poder y la redefinición de la legitimidad | Estrategia podcast 26",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_DTbbS0njMA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "El orden liberal, el equilibrio de poder y la redefinición de la legitimidad | Estrategia podcast 26",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 4563
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000547791344",
+      "score": 106,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "Implicaciones para Europa de las operaciones multidominio y la guerra mosaico | Estrategia podcast 15",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xLHJvGgbKaM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Implicaciones para Europa de las operaciones multidominio y guerra mosaico | Estrategia podcast 15",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 6887
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000542968888",
+      "score": 106,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "La vigencia de las operaciones anfibias | Estrategia podcast 09",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XaTK57b7vm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La vigencia de las operaciones anfibias | Estrategia podcast 10",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 6212
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000542377237",
+      "score": 102,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "Enseñanzas de Clausewitz para entender la estrategia y los conflictos actuales | Estrategia podcast 09",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vvxKK8hsQ8s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Enseñanzas de Clausewitz sobre estrategia y conflictos actuales | Estrategia podcast 09",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 4965
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000536073359",
+      "score": 103,
+      "record": {
+        "podcast": "Global Strategy | Defensa y Estrategia",
+        "episode": "Las guerras del futuro: combate urbano en el litoral | Clase estratégica 08",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PWY3REXC7bE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Las guerras del futuro: combate urbano en el litoral",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1586709244",
+        "youtubeChannelId": "UCglZVoLgVaapiJUdoX_KpDg",
+        "youtubeDurationSeconds": 2959
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809081836",
+      "score": 99,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Sepsis and Septic Shock",
+        "youtubeUrl": "https://www.youtube.com/watch?v=drzHN_yzYYE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sepsis and Septic Shock | Clinical Medicine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 6174
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804217933",
+      "score": 99,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "AIDS Defining Illnesses",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PuVvSLVkq5k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AIDS Defining Illnesses | Clinical Medicine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 7305
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758863618",
+      "score": 100,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Throat Infections",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xgsIFU1aK5E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Throat Infections | Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 2874
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757513819",
+      "score": 100,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Sinus Infections",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RxtN5i1oDdM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sinus Infections | Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 1659
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735572246",
+      "score": 103,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Pancreatic and Hepatobiliary Cancer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UDh_ZYdESeo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pancreatic & Hepatobiliary Cancer | Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 2220
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000692267081",
+      "score": 100,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Myeloproliferative Neoplasia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iAaKWAu-gtM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Myeloproliferative Neoplasia | Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 2237
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670957578",
+      "score": 100,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Approach to Hematuria",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LqjVotoH-ec",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Approach to Hematuria | Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 1146
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000566642282",
+      "score": 103,
+      "record": {
+        "podcast": "Ninja Nerd",
+        "episode": "Acute Respiratory Distress Syndrome | ARDS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bXWksu3APic",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T12:03:20.952841+00:00",
+        "appleCollectionId": "1611469997",
+        "youtubeChannelId": "UC6QYFutt9cluQ3uSM963_KQ",
+        "youtubeDurationSeconds": 2286
+      },
+      "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
