@@ -260,7 +260,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-26T14:18:41.444213+00:00",
+      "lastAttempt": "2026-12-27T00:58:01.213023+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -38911,6 +38911,753 @@
       "lastAttempt": "2026-12-26T14:25:31.947769+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1499187600": {
+      "name": "Klassik für Klugscheisser",
+      "lastAttempt": "2026-12-27T00:58:02.691350+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1765387235": {
+      "name": "The Jam Session",
+      "lastAttempt": "2026-12-27T00:58:09.079949+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1541813903": {
+      "name": "Country Bunker Medicine Show",
+      "lastAttempt": "2026-12-27T00:58:11.355820+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "974561482": {
+      "name": "Gabry Ponte - #RobotizeMe",
+      "lastAttempt": "2026-12-27T00:58:24.309171+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "200781955": {
+      "name": "Kongkast - Drum and Bass / Bass Music Podcast",
+      "lastAttempt": "2026-12-27T00:58:25.004850+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1504853797": {
+      "name": "JORDI CARRERAS",
+      "lastAttempt": "2026-12-27T00:58:28.427048+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1228255217": {
+      "name": "Dancehall Generals",
+      "lastAttempt": "2026-12-27T00:58:34.446643+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1491711802": {
+      "name": "I grandi della musica di RDS",
+      "lastAttempt": "2026-12-27T00:58:38.059542+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "705803924": {
+      "name": "Transmissions",
+      "lastAttempt": "2026-12-27T00:58:42.917781+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCzHF8BTIXRq-FwBB3nWV5mw",
+      "youtubeSourceUrl": "https://www.youtube.com/user/BelieveinBoris",
+      "status": "SCANSIONATO"
+    },
+    "1887107808": {
+      "name": "Sleep Anchor: Deep Sleep Music",
+      "lastAttempt": "2026-12-27T00:58:54.027233+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCMxL_bxGm6GVFiet5ttjJsg",
+      "youtubeSourceUrl": "https://www.youtube.com/@SleepAnchor",
+      "status": "SCANSIONATO"
+    },
+    "513811122": {
+      "name": "Pinoy Radio Tivo",
+      "lastAttempt": "2026-12-27T00:58:58.861236+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1618419762": {
+      "name": "The ARMCHAIR Jazz Collection",
+      "lastAttempt": "2026-12-27T00:58:59.344986+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1592992979": {
+      "name": "Country Music on Jupiter",
+      "lastAttempt": "2026-12-27T00:59:03.376451+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1757810054": {
+      "name": "Muhammad Al-Faqih",
+      "lastAttempt": "2026-12-27T00:59:07.725937+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1717403605": {
+      "name": "À table avec Annabelle EMCI TV",
+      "lastAttempt": "2026-12-27T00:59:08.849255+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1527632381": {
+      "name": "luxvincit.org",
+      "lastAttempt": "2026-12-27T00:59:17.612965+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1787521112": {
+      "name": "Mindful Podcast. Tra Psicologia e Spiritualità. Riflessioni e Consigli pratici per vivere meglio.",
+      "lastAttempt": "2026-12-27T00:59:18.314941+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1578135529": {
+      "name": "القران الكريم بصوت عامر الكاظمي",
+      "lastAttempt": "2026-12-27T00:59:21.578408+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6827580343": {
+      "name": "La Vita ti Ama",
+      "lastAttempt": "2026-12-27T00:59:26.766236+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1750913847": {
+      "name": "FRAGRANZE",
+      "lastAttempt": "2026-12-27T00:59:30.002221+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UCW7Pl9eMLzmlP_BHG7bIXPQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@SokaGakkaiItaliachannel",
+      "status": "SCANSIONATO"
+    },
+    "1741264803": {
+      "name": "Osho Hindi Podcast",
+      "lastAttempt": "2026-12-27T00:59:38.881658+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1675683934": {
+      "name": "Bedtime Bible Stories for Adults",
+      "lastAttempt": "2026-12-27T00:59:39.685896+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UC8en9SApcREyn1jZ1j_zLcQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@BedtimeBibleStoriesforAdults",
+      "status": "SCANSIONATO"
+    },
+    "1553696337": {
+      "name": "David Pawson - ’Unlocking the Bible’ Podcast",
+      "lastAttempt": "2026-12-27T00:59:45.568660+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NEL_FEED_APPLE",
+      "youtubeChannelId": "UCHcMzsUck5hwRHE77AOTNSA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/DavidPawsonMinistry",
+      "status": "SCANSIONATO"
+    },
+    "336829720": {
+      "name": "Amaravati Podcast | Latest Dhamma Talks",
+      "lastAttempt": "2026-12-27T00:59:52.553917+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCsgmmAelfZ2kfXZ08xlHpDw",
+      "youtubeSourceUrl": "https://www.youtube.com/c/amaravatibuddhistmonastery",
+      "status": "SCANSIONATO"
+    },
+    "1687888418": {
+      "name": "Between Sundays with The Chandlers",
+      "lastAttempt": "2026-12-27T01:00:05.247527+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCqbrN8fi4TClasZnxk07I4w",
+      "youtubeSourceUrl": "https://www.youtube.com/@PastorMattChandler",
+      "status": "SCANSIONATO"
+    },
+    "1617097042": {
+      "name": "Battle Ready with Father Dan Reehil",
+      "lastAttempt": "2026-12-27T01:00:09.704522+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1798706992": {
+      "name": "Apostle Joshua selman Messages",
+      "lastAttempt": "2026-12-27T01:00:10.289604+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "997551565": {
+      "name": "Noise Of Thunder Radio Show",
+      "lastAttempt": "2026-12-27T01:00:17.629891+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1695840539": {
+      "name": "Alpha Hour With Pastor Elvis",
+      "lastAttempt": "2026-12-27T01:00:17.751460+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCtSyweTUP8dhTWfsybLFdRw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCtSyweTUP8dhTWfsybLFdRw",
+      "status": "SCANSIONATO"
+    },
+    "216763425": {
+      "name": "Rosary Cast - The Gospel as a Meditation",
+      "lastAttempt": "2026-12-27T01:00:34.736606+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1613541654": {
+      "name": "Mother Angelica Live Classics",
+      "lastAttempt": "2026-12-27T01:00:35.246849+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1447749598": {
+      "name": "Pray As You Go - Daily Prayer",
+      "lastAttempt": "2026-12-27T01:00:39.933201+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCwI2Hkksbtk0pAH5MggA2Og",
+      "youtubeSourceUrl": "https://www.youtube.com/@PrayAsYouGo-official",
+      "status": "SCANSIONATO"
+    },
+    "1487384040": {
+      "name": "Daily Gospel Exegesis",
+      "lastAttempt": "2026-12-27T01:00:45.827843+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1787179397": {
+      "name": "The Bible in a Year - Malayalam",
+      "lastAttempt": "2026-12-27T01:00:46.708111+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCBAgwKE_5niYL8i5ud6DSUg",
+      "youtubeSourceUrl": "https://www.youtube.com/@biy-malayalam",
+      "status": "SCANSIONATO"
+    },
+    "1682525796": {
+      "name": "Garabug Tuubaa",
+      "lastAttempt": "2026-12-27T01:01:00.797698+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1719521830": {
+      "name": "Paleo Tomista",
+      "lastAttempt": "2026-12-27T01:01:03.948545+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1501057447": {
+      "name": "No Matter What with Hanna Seymour",
+      "lastAttempt": "2026-12-27T01:01:05.226877+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCyfNfRS-BSOaza6vqvyGLZw",
+      "youtubeSourceUrl": "https://www.youtube.com/@hannaeseymour",
+      "status": "SCANSIONATO"
+    },
+    "1274228164": {
+      "name": "Knowing Faith",
+      "lastAttempt": "2026-12-27T01:01:12.553147+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1655760715": {
+      "name": "Schamanismus, der Podcast – Schamanische Praxis, Spiritualität und Bewusstseinsentwicklung",
+      "lastAttempt": "2026-12-27T01:01:14.300470+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1894630468": {
+      "name": "The Neville Goddard Podcast",
+      "lastAttempt": "2026-12-27T01:01:17.946705+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCuF_PzrX_jN6uTVDZfwHu1w",
+      "youtubeSourceUrl": "https://www.youtube.com/@jamesxandertrip",
+      "status": "SCANSIONATO"
+    },
+    "1048515651": {
+      "name": "Israel Story",
+      "lastAttempt": "2026-12-27T01:01:25.098995+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "599849932": {
+      "name": "The Church of Eleven22",
+      "lastAttempt": "2026-12-27T01:01:36.491702+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1676839311": {
+      "name": "Maniero della Magia",
+      "lastAttempt": "2026-12-27T01:01:37.398366+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1638050913": {
+      "name": "À la découverte de soi - Michel Ambouroue",
+      "lastAttempt": "2026-12-27T01:01:43.879517+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1772419295": {
+      "name": "The Modern Buddhism Podcast",
+      "lastAttempt": "2026-12-27T01:01:44.616911+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1604282057": {
+      "name": "from the universe",
+      "lastAttempt": "2026-12-27T01:01:49.979566+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCnLVQPP-EUHVILszE_wZBdA",
+      "youtubeSourceUrl": "https://www.youtube.com/@podcastfromtheuniverse",
+      "status": "SCANSIONATO"
+    },
+    "1524694607": {
+      "name": "Keutamaan Surat Al Qur'an",
+      "lastAttempt": "2026-12-27T01:01:55.493649+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1745713867": {
+      "name": "Musulmane en Chemin",
+      "lastAttempt": "2026-12-27T01:01:57.985347+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCTinWhBT_knaVdWmgMjk68w",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCTinWhBT_knaVdWmgMjk68w",
+      "status": "SCANSIONATO"
+    },
+    "1467696377": {
+      "name": "JIA CMNV with Stephen Prado",
+      "lastAttempt": "2026-12-27T01:02:04.279181+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1547235063": {
+      "name": "Il Vangelo secondo Matteo",
+      "lastAttempt": "2026-12-27T01:02:05.685844+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCRi5q7jBv9xmI0l8D0TdGbQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@DonLeonardoMariaPompei",
+      "status": "SCANSIONATO"
+    },
+    "1526885135": {
+      "name": "Blurry Creatures",
+      "lastAttempt": "2026-12-27T01:02:15.014930+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCQXtpk2bCrNWYNdc230lOIQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@blurrycreatures",
+      "status": "SCANSIONATO"
+    },
+    "264931305": {
+      "name": "Time To Pray: Common Worship Day and Night Prayer",
+      "lastAttempt": "2026-12-27T01:02:25.476823+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "91473880": {
+      "name": "Truth For Life Daily Program",
+      "lastAttempt": "2026-12-27T01:02:26.202938+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1529341876": {
+      "name": "Unpacking Israeli History",
+      "lastAttempt": "2026-12-27T01:02:28.743649+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCYxHYf2SRKM-2GkxNmN7W8A",
+      "youtubeSourceUrl": "https://www.youtube.com/@UnpackingIsraeliHistory",
+      "status": "SCANSIONATO"
+    },
+    "1470581285": {
+      "name": "القارئ محمد صديق المنشاوي - المصحف المجود -  Mohammed Siddiq Al Minshawi |",
+      "lastAttempt": "2026-12-27T01:02:40.232303+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1046434351": {
+      "name": "Deeper Dhamma Buddhist Society of Western Australia",
+      "lastAttempt": "2026-12-27T01:02:40.775375+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "761135884": {
+      "name": "Running to Win - 25 Minute Edition",
+      "lastAttempt": "2026-12-27T01:02:44.589925+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UC1LXh-9ZXrWTrm3J5AQXG5g",
+      "youtubeSourceUrl": "https://www.youtube.com/@MoodyChurchMedia",
+      "status": "SCANSIONATO"
+    },
+    "1646208872": {
+      "name": "ابن عثيمين - ibnothaimeen",
+      "lastAttempt": "2026-12-27T01:02:57.079878+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1759573191": {
+      "name": "L’altro zio Sam",
+      "lastAttempt": "2026-12-27T01:02:58.637785+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6797742891": {
+      "name": "Codice Europa",
+      "lastAttempt": "2026-12-27T01:03:00.930275+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1350518924": {
+      "name": "FvgTech - Tecnologia, intelligenza artificiale e cultura digitale con Gabriele Gobbo",
+      "lastAttempt": "2026-12-27T01:03:06.401619+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UC2lW_gNxhgtqE8s-WSP5Buw",
+      "youtubeSourceUrl": "https://www.youtube.com/@fvgtech",
+      "status": "SCANSIONATO"
+    },
+    "1213708671": {
+      "name": "CaSE: Conversations about Software Engineering",
+      "lastAttempt": "2026-12-27T01:03:19.412555+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1391337832": {
+      "name": "CISO Series Podcast",
+      "lastAttempt": "2026-12-27T01:03:24.871621+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1719010199": {
+      "name": "Q5 Worldwide Ham Radio",
+      "lastAttempt": "2026-12-27T01:03:26.607730+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1271708161": {
+      "name": "Daniel Jung lädt ein - KI, Forschung, Zukunft 🚀",
+      "lastAttempt": "2026-12-27T01:03:29.237354+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCPtUzxTfdaxAmr4ie9bXZVA",
+      "youtubeSourceUrl": "https://www.youtube.com/c/Mathebydanieljung",
+      "status": "SCANSIONATO"
+    },
+    "1450197741": {
+      "name": "Defense in Depth",
+      "lastAttempt": "2026-12-27T01:03:45.148929+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1591206359": {
+      "name": "ZD Tech : tout comprendre en moins de 3 minutes avec ZDNet",
+      "lastAttempt": "2026-12-27T01:03:46.545743+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCb-u9bQhgYKXWYncoAy3_9Q",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCb-u9bQhgYKXWYncoAy3_9Q",
+      "status": "SCANSIONATO"
+    },
+    "1217098823": {
+      "name": "Equilibrio digitale",
+      "lastAttempt": "2026-12-27T01:04:01.167231+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1602572955": {
+      "name": "Software Unscripted",
+      "lastAttempt": "2026-12-27T01:04:03.002062+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1194284040": {
+      "name": "Faces of Digital Health",
+      "lastAttempt": "2026-12-27T01:04:05.305116+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCEOzIOl_wIKtmoDmgfePhAQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@facesofdigitalhealth",
+      "status": "SCANSIONATO"
+    },
+    "1738540494": {
+      "name": "Hybrid Cloud Show",
+      "lastAttempt": "2026-12-27T01:04:17.970385+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1397056653": {
+      "name": "Engineering Matters",
+      "lastAttempt": "2026-12-27T01:04:21.016695+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1245391611": {
+      "name": "KREWKAST",
+      "lastAttempt": "2026-12-27T01:04:29.460095+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1817108529": {
+      "name": "Exploring Machine Consciousness",
+      "lastAttempt": "2026-12-27T01:04:33.264851+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6845693117": {
+      "name": "Inside Anthropic",
+      "lastAttempt": "2026-12-27T01:04:33.708399+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1782089942": {
+      "name": "L'ingegno",
+      "lastAttempt": "2026-12-27T01:04:37.115468+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1488945593": {
+      "name": "Запуск завтра",
+      "lastAttempt": "2026-12-27T01:04:40.232811+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1583252688": {
+      "name": "Camerosity",
+      "lastAttempt": "2026-12-27T01:04:43.463528+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1769373720": {
+      "name": "Generazione climate change",
+      "lastAttempt": "2026-12-27T01:04:46.975067+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1620752295": {
+      "name": "וויקלי סינק",
+      "lastAttempt": "2026-12-27T01:04:49.635669+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
+      "youtubeChannelId": "UC8We2IKQo4lbongz7uOn2vA",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC8We2IKQo4lbongz7uOn2vA",
+      "status": "SCANSIONATO"
+    },
+    "1526487568": {
+      "name": "This Week in Retro",
+      "lastAttempt": "2026-12-27T01:04:56.324464+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1818133762": {
+      "name": "Cogs of War",
+      "lastAttempt": "2026-12-27T01:04:58.348090+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6819309503": {
+      "name": "Future Proof from Semafor Technology",
+      "lastAttempt": "2026-12-27T01:05:02.534461+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1505530552": {
+      "name": "Boundaryless Conversations Podcast",
+      "lastAttempt": "2026-12-27T01:05:04.116175+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCdiMSd-P6MVwp0vdpYaH6Lw",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UCdiMSd-P6MVwp0vdpYaH6Lw",
+      "status": "SCANSIONATO"
+    },
+    "1654550188": {
+      "name": "Supercrash",
+      "lastAttempt": "2026-12-27T01:05:14.266802+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1357681712": {
+      "name": "Il Truffone | Podcast di Economia",
+      "lastAttempt": "2026-12-27T01:05:19.285880+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "6845998689": {
+      "name": "Fuori di testa - Idee che prendono forma",
+      "lastAttempt": "2026-12-27T01:05:22.460784+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1862434353": {
+      "name": "Moneta: storia dell’invenzione che ha cambiato il mondo",
+      "lastAttempt": "2026-12-27T01:05:22.814830+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1457379809": {
+      "name": "RESTAURANT STRATEGY",
+      "lastAttempt": "2026-12-27T01:05:26.425345+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "730188152": {
+      "name": "Masters in Business",
+      "lastAttempt": "2026-12-27T01:05:31.793268+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1101084642": {
+      "name": "brand eins-Podcast",
+      "lastAttempt": "2026-12-27T01:05:32.529639+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "youtubeChannelId": "UCoRGPQDHo-Wczaksp06ssTQ",
+      "youtubeSourceUrl": "https://www.youtube.com/user/detektorfm",
+      "status": "SCANSIONATO"
+    },
+    "1508684829": {
+      "name": "Rockeando con - El podcast de Woman Rocks",
+      "lastAttempt": "2026-12-27T01:05:45.805102+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1639884311": {
+      "name": "Marktgeflüster",
+      "lastAttempt": "2026-12-27T01:05:47.538380+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCRip3zHwqKydBu1YxnYkLnQ",
+      "youtubeSourceUrl": "https://www.youtube.com/@Marktgefluester",
+      "status": "SCANSIONATO"
+    },
+    "1792712758": {
+      "name": "Future of Work, Future Skills & AI",
+      "lastAttempt": "2026-12-27T01:05:58.501182+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1515070058": {
+      "name": "The Iced Coffee Hour",
+      "lastAttempt": "2026-12-27T01:06:01.116094+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
+      "youtubeChannelId": "UCeBQ24VfikOriqSdKtomh0w",
+      "youtubeSourceUrl": "https://www.youtube.com/c/TheIcedCoffeeHourClips",
+      "status": "SCANSIONATO"
+    },
+    "6788141492": {
+      "name": "کتاب صوتی راوی جنایت | Ravi e Jenayat",
+      "lastAttempt": "2026-12-27T01:06:12.002697+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1553790340": {
+      "name": "15 minuti di finanza",
+      "lastAttempt": "2026-12-27T01:06:13.381676+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1333577622": {
+      "name": "AML Conversations",
+      "lastAttempt": "2026-12-27T01:06:15.590665+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "status": "SENZA_CANALE_VERIFICABILE"
+    },
+    "1895758031": {
+      "name": "Hospitality QB",
+      "lastAttempt": "2026-12-27T01:06:21.128451+00:00",
+      "discoveryRevision": 4,
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     }
   },
