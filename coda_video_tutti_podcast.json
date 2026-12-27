@@ -327541,6 +327541,2786 @@
       },
       "sourceGeneratedAt": "2026-12-27T12:03:20.324491+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760115815",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 216 Cardiac Arrest Update: Beyond the 2025 ACLS Guidelines Part 2 – Medications, Airway, Termination and Post-ROSC Care",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wugZT5mKq3s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 216 Cardiac Arrest Update: Beyond the 2025 ACLS Guidelines Part 2 – Medications, Airway, Termi...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 6115
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754509116",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 71 EMC²: Fever Without a Source, Coaching the EM Mind Part 1, Traumatic Pneumothorax Part 2, PECARN C-spine Rule, Medetomidine Withdrawal, EMS Handover",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QNsAptlP8K4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 71 EMC²: Fever Without a Source, Coaching the EM Mind Part 1, Traumatic Pneumothora...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 5925
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751557556",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 214 Bridging the Gap in Endometriosis Care: Recognition, Risk Stratification, and ED-Initiated Management",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CJdnc-YQlPk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 214 Bridging the Gap in Endometriosis Care: Recognition, Risk Stratification, and ED-Initiated...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3345
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745016363",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 70 MedMal Cases Upper Back Pain, Traumatic Pneumothorax/Hemothorax Decision Making, Risk Stratification of ICH for Consultation, Post-Circumcision Bleeds, IV Contrast Allergy, Emotional Contagion",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HKt_fvBm710",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 70 MedMal Cases Upper Back Pain, Traumatic Pneumothorax/Hemothorax Decision Making,...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3969
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000723602338",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 67 Tick Borne Illness Update, Pediatric ECG Interpretation, Nailbed Repair, Closed Loop Communication, ESRD, Leaders in EM Dr. Catherine Varner",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eJqc2gYmd1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 67 Tick Borne Illness Update, Pediatric ECG Interpretation, Nailbed Repair, Closed ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3621
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717378548",
+      "score": 100,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 66 Pediatric Torticollis, Stable Wide Complex Tachydysrhythmias, Post-intubation Neurocritical Care, Hyponatremia Correction Rates, Paronychia Management, Women in EM Leader Series with Judith Tintinalli",
+        "youtubeUrl": "https://www.youtube.com/watch?v=25055vCudao",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 66 Pediatric Torticollis, Stable Wide Complex Tachydysrhythmias, Post-intubation Ne...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 5485
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000711041289",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 65 Occipital Nerve Block, PoCUS in Pulmonary Embolism, Myelopathy, Team Resuscitation, Incidental Neutropenia, Peer Programs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7gPiM1sEMyA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 65 Occipital Nerve Block, PoCUS in Pulmonary Embolism, Myelopathy, Team Resuscitati...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4094
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704338338",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 64 Whole Blood Transfusions, Calcium Before Diltiazem in Afib, Thoracotomy Pearls, Uterine Casts, OMI Scale & Proportionality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z0LtY4hxde0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 64 Whole Blood Transfusions, Calcium Before Diltiazem in Afib, Thoracotomy Pearls, ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3683
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000686268472",
+      "score": 100,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 62 Optimizing RSI Medication Timing, ED Boarding of Older Patients, Prolonged Tourniquet Use, Rural Peer Support Programs, ECG Reciprocal Changes, Nutrition Tips for Shift Workers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p2kd52ijtNc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 62 Optimizing RSI Medication Timing, ED Boarding of Older Patients, Prolonged Tourn...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 5170
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683037624",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 201 How EM Experts Think Part 2: Data Gathering, Diagnostic and Treatment Decision Making, Test Ordering and Interpretation, Documentation, Emotional Resilience",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6X2hPjIpr08",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 201 How EM Experts Think Part 2: Data Gathering, Diagnostic and Treatment Decision Making, Tes...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 5006
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681458574",
+      "score": 100,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "How EM Experts Think: Strategies for Pre-Shift, Arrival Ritual, Staying Focused, Managing Interruptions, Cognitive Load & Negative Emotions, Resuscitation Mindset, Post-Resuscitation Recovery",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u1ZrIGGhbXY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How EM Experts Think: Strategies for Pre-Shift, Arrival Ritual, Staying Focused, Managing Interru...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4935
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679094700",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 61 TEE in Cardiac Arrest, Nebulized Ketamine, Cellulitis Update, SQ Insulin for DKA, Medicolegal DDx Documentation Tips",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HqAUCYvUv2o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 61 TEE in Cardiac Arrest, Nebulized Ketamine, Cellulitis Update, SQ Insulin for DKA...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3594
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674033474",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 60 Post-Tonsillectomy Hemorrhage, Post-CABG Infections, Bougie Tips, Pelvic Fracture Bleeds, Debriefing: Why, When & How",
+        "youtubeUrl": "https://www.youtube.com/watch?v=19Pqcl-IJjY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 60 Post-Tonsillectomy Hemorrhage, Post-CABG Infections, Bougie Tips, Pelvic Fractur...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3131
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669022571",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 59 Traumatic Coronary Artery Dissection, Proper Use of Insulin, Mesenteric Ischemia, Exercise Associated Hyponatremia, AI for OMI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9D6HEVg3Z-8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 59 Traumatic Coronary Artery Dissection, Proper Use of Insulin, Mesenteric Ischemia...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3527
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000663826803",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 58 – HIV PEP and PrEP, PREOXI Trial,  Blast Crisis, Nitrous Oxide Poisoning, Vasopressors in Trauma",
+        "youtubeUrl": "https://www.youtube.com/watch?v=04Nq2kN_2nc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 58 – HIV PEP and PrEP, PREOXI Trial,  Blast Crisis, Nitrous Oxide Poisoning, Vasopr...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4303
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000659484402",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 57 – HIV Diagnosis, Failed Paradigm of STEMI Criteria, Poisoned Patient Airway Management, Spontaneous Bacterial Peritonitis, DIY Investments",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7Z9wuRdf1pM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 57 – HIV Diagnosis, Failed Paradigm of STEMI Criteria, Poisoned Patient Airway Mana...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3484
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000653353948",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 56 – Nitroglycerin in SCAPE, REBOA, Diverticulitis Imaging, CRAO, Penicillin Allergy, Physician Personality",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ilBTKM9J1Ag",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 56 – Nitroglycerin in SCAPE, REBOA, Diverticulitis Imaging, CRAO, Penicillin Allerg...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3877
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647256331",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 55 – Induction Agents, Gabapentinoids, Neuroprotective Intubation, Approach to Paresthesias, Preventing Burnout",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8nWnu9O8akU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 55 – Induction Agents, Gabapentinoids, Neuroprotective Intubation, Approach to Pare...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3482
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642663906",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 54 Button Battery Ingestion, C. difficile, ECG in Tox, Bed Bugs, Fibrinogen in Trauma, Cold Air for Croup",
+        "youtubeUrl": "https://www.youtube.com/watch?v=X67dj9T4q6Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 54 Button Battery Ingestion, C. difficile, ECG in Tox, Bed Bugs, Fibrinogen in Trau...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3472
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000636918706",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 53 Postpartum Hemorrhage, Serotonin Syndrome, TBI Herniation Syndromes, Ulcerative Colitis, Pediatric C-Spine Immobilization, Global EM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OadwruilWRA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 53 Postpartum Hemorrhage, Serotonin Syndrome, TBI Herniation Syndromes, Ulcerative ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3199
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000631627511",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 52 Infant Vomiting, Orbital Cellulitis, Prehospital TXA in Trauma, Prevention and Treatment of Delirium, Procedural Skills Decay, Altitude Sickness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hHA3nh173hs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 52 Infant Vomiting, Orbital Cellulitis, Prehospital TXA in Trauma, Prevention and T...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3248
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000627639208",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 51 – Methylene Blue in Septic Shock, TMJ Dislocation, Crohn’s Disease, Analgesia for Renal Colic, Inhaled Steroids for Asthma, Hypocalcemia in Bleeding Trauma Patients",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U9knoQ75HwQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 51 – Methylene Blue in Septic Shock, TMJ Dislocation, Crohn’s Disease, Analgesia fo...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2710
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621533273",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 50 Normal Unenhanced CT Renal Colic DDx, Perichondritis, Magnesium in Pediatric Asthma, Steroids for Pneumonia, OMI Cath Lab Activation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cq6goczRu8g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 50 Normal Unenhanced CT Renal Colic DDx, Perichondritis, Magnesium in Pediatric Ast...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3207
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000615891341",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 49 Stroke Management Update, Intussusception, 5 Penetrating Trauma Tips, Skin Foreign Body Hack, CT Radiation Risk, Emergency Fund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FHkD8OAgSDE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 49 Stroke Management Update, Intussusception, 5 Penetrating Trauma Tips, Skin Forei...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2612
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000608449501",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep181 Cerebral Venous Thrombosis, Idiopathic Intracranial Hypertension, Giant Cell Arteritis and Peripartum Headaches",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b5AqUJMFS14",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep181 Cerebral Venous Thrombosis, Idiopathic Intracranial Hypertension, Giant Cell Arteritis and ...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4403
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606377202",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 47 HFNC, Dissection Drugs, ADJUST-UNLIKELY for PE, Antibiotic Course Duration, Skin Glue Hacks, ESP Block, Learner Oversight",
+        "youtubeUrl": "https://www.youtube.com/watch?v=smSIWKKWjPw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 47 HFNC, Dissection Drugs, ADJUST-UNLIKELY for PE, Antibiotic Course Duration, Skin...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3447
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000602143535",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 179 Hand Injuries – Finger Tip Injuries, Jersey Finger, PIP Dislocations, Metacarpal Fractures, Thumb Injuries, Tendon Lacerations",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IQsrrOVEA4M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 179 Hand Injuries – Finger Tip Injuries, Jersey Finger, PIP Dislocations, Metacarpal Fractures...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4472
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000599604471",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 46 – Wilderness Medicine, Bowel Prep Hyponatremia, Non-Convulsive Status Epilepticus, Morel Lavallee Lesions, Pacemaker ECGs, Loans vs Investing",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KF9eKuvbz5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 46 – Wilderness Medicine, Bowel Prep Hyponatremia, Non-Convulsive Status Epilepticu...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2915
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000589118743",
+      "score": 105,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Journal Jam 21 Laceration Management – Does Timing of Closure, Irrigation, Gloves Type, Eversion Matter?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PFIDDKTQ92Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Journal Jam 21 Laceration Management – Does Timing of Closure, Irrigation, Gloves Type, Eversion ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3187
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000587168471",
+      "score": 105,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 44 Fluids in Pancreatitis, Nasal Fractures, Delirium, DOSE VF, Intimate Partner Violence",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0TXGT8ID_58",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 44 Fluids in Pancreatitis, Nasal Fractures, Delirium, DOSE VF, Intimate Partner Vio...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4191
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000582326143",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 43 Pediatric Cannabis Poisoning, Esophageal Perforation, Brugada, Career Transitions in EM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=70nlA4-svhw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 43 Pediatric Cannabis Poisoning, Esophageal Perforation, Brugada, Career Transition...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4045
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000576280987",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 41 – IO Limitations, Missed Ectopic Pregnancy, Bronchiolitis O2 Monitoring, DRE in Cauda Equina Syndrome, Withdrawal of Life Sustaining Care",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TRiKBkNVG5w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 41 – IO Limitations, Missed Ectopic Pregnancy, Bronchiolitis O2 Monitoring, DRE in ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2577
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000570494548",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 40 – GI Balloon Tamponade, SVT and Troponin, Falls in Older Patients, Vertical Vertigo, VAFEI Airway",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Izk4xxI1dNU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 40 – GI Balloon Tamponade, SVT and Troponin, Falls in Older Patients, Vertical Vert...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2585
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000563585242",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 169 Cardiac Arrest Controversies – Chest Compressions, Dual Defibrillation, Medications and Airway",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4Lq0t6qq83s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 169 Cardiac Arrest Controversies – Chest Compressions, Dual Defibrillation, Medications and Ai...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4652
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000560353832",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 38 ACS in Older Patients, Rural Neonatal Resuscitation, Hemophilia, Hiccups, ECG Computer Interpretation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=174kCz168EM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 38 ACS in Older Patients, Rural Neonatal Resuscitation, Hemophilia, Hiccups, ECG Co...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2742
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000557408658",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 37 Introducing QI Corner, Skin Abscess, O2 Sat Monitor Pearls, Infantile Spasms, Atrial Fibrillation Rate Control",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0B4lM5PVIgA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 37 Introducing QI Corner, Skin Abscess, O2 Sat Monitor Pearls, Infantile Spasms, At...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2433
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000552642185",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 36 – Surviving Sepsis, Angle Closure Glaucoma, Bougies, Frostbite, Hot/Altered Patient, Central Cord Syndrome",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L-yDom4qfSo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 36 – Surviving Sepsis, Angle Closure Glaucoma, Bougies, Frostbite, Hot/Altered Pati...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3667
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000545104295",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 163 Acute Heart Failure ED Management – PoCUS, Oxygenation Strategies, Medication Strategies, PPV HAVoC and SCAPE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sTWNrvSelYo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 163 Acute Heart Failure ED Management – PoCUS, Oxygenation Strategies, Medication Strategies, ...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3948
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000543506662",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 34 Carr’s Case, Septic Arthritis vs Transient Synovitis, Managing Tracheostomies, Ethylene Glycol Poisoning, Ketamine for Agitation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tnzxBkwECWw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 34 Carr’s Case, Septic Arthritis vs Transient Synovitis, Managing Tracheostomies, E...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3451
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000539022007",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 33 Polytrauma Tips & Tricks, Toxic Megacolon, ECG in PE, Patch Calls, CT Before LP, Nebulized Ketamine",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JJ3McpviAJw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 33 Polytrauma Tips & Tricks, Toxic Megacolon, ECG in PE, Patch Calls, CT Before LP,...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2495
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000536197022",
+      "score": 105,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 32 Checkpoint Inhibitors, Adult Epiglotitits, HSP, Heat Stroke, Bell’s Palsy and Leukemia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_-aVUnhzDqk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 32 Checkpoint Inhibitors, Adult Epiglotitits, HSP, Heat Stroke, Bell’s Palsy and Le...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2640
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000534601297",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 160 Geriatric Trauma 2 Rib Fractures, Pelvic Fractures, Prognostication, Elder Abuse, Discharge Planning",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ThQk7GKfu-Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 160 Geriatric Trauma 2 Rib Fractures, Pelvic Fractures, Prognostication, Elder Abuse, Discharg...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2683
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532990014",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 159 Geriatric Trauma Part 1: The Under-Triaging Problem, Resuscitation, Airway, Head and C-spine Imaging, Clearing the C-spine",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rpIowNdu72w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 159 Geriatric Trauma Part 1: The Under-Triaging Problem, Resuscitation, Airway, Head and C-spi...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4528
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000531622106",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 31 NG Tubes in SBO, Hyperacute T-Waves, Malignant Otitis Externa, CCTA in NSTEMI and Low-risk Chest Pain, Canadian Syncope Score",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pf7kwgJErPI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 31 NG Tubes in SBO, Hyperacute T-Waves, Malignant Otitis Externa, CCTA in NSTEMI an...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2412
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000528752482",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 30 Scaphoid Fracture, Therapeutic Hypothermia, HEADS-ED, Pelvic Trauma, Kratom, Femoral Lines",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TxZA5NsMh2Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 30 Scaphoid Fracture, Therapeutic Hypothermia, HEADS-ED, Pelvic Trauma, Kratom, Fem...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2236
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000527256503",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Journal Jam 18 The Evidence for TXA – Should Tranexamic Acid Be Routine Therapy in the Bleeding Patient?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v8PI6aKBG2c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Journal Jam 18 The Evidence for TXA – Should Tranexamic Acid Be Routine Therapy in the Bleeding P...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 5124
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000525650842",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 29 Vasopressor Failure, Asplenic Considerations, Bronchiolitis Update, ICD Electrical Storm, Night Shift Tips",
+        "youtubeUrl": "https://www.youtube.com/watch?v=y-VMwNyTmYE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 29 Vasopressor Failure, Asplenic Considerations, Bronchiolitis Update, ICD Electric...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2205
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000514162234",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 27 Colchicine for COVID, Bicarb in Cardiac Arrest, Troponin in CKD, GHB Withdrawal, Iloprost for Frostbite, Patient Complaints",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LmgX0xEzjH4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 27 Colchicine for COVID, Bicarb in Cardiac Arrest, Troponin in CKD, GHB Withdrawal,...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2643
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000510472425",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 26 LAST, Sodium Nitrite Poisoning, Post-intubation Care, Tetracaine for Corneal Abrasion, ST Segment in Occlusion MI, Coping with COVID",
+        "youtubeUrl": "https://www.youtube.com/watch?v=s9G9vMlEVKA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 26 LAST, Sodium Nitrite Poisoning, Post-intubation Care, Tetracaine for Corneal Abr...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3121
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000506735445",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 25 Cerebral Venous Thrombosis, Diphenhydramine Alternatives, Abdominal Compartment Syndrome, Neonatal Constipation, Intubating Metabolic Acidosis",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_4zClBXrUHY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 25 Cerebral Venous Thrombosis, Diphenhydramine Alternatives, Abdominal Compartment ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2072
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000505195371",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 151 AKI Part 2 – ED Management",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nTNSjeOAqI0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 151 AKI Part 2 – ED Management",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2465
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000501820614",
+      "score": 104,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 24 Lateral Canthotomy, Cannabis Poisoning, Hyperthermia, Malignant Otitis Externa, BBB in Occlusion MI, Prone CPR",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NxA0QwAqYqo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 24 Lateral Canthotomy, Cannabis Poisoning, Hyperthermia, Malignant Otitis Externa, ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2566
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000500099183",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 149 Liver Emergencies: Thrombosis and Bleeding, Portal Vein Thrombosis, SBP, Paracentesis Tips and Tricks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YQFci8R5bkc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 149 Liver Emergencies: Thrombosis and Bleeding, Portal Vein Thrombosis, SBP, Paracentesis Tips...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3435
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000498040544",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep 148 Liver Emergencies: Acute Liver Failure, Hepatic Encephalopathy, Hepatorenal Syndrome, Liver Test Interpretation & Drugs to Avoid",
+        "youtubeUrl": "https://www.youtube.com/watch?v=huE4AKVxYwk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep 148 Liver Emergencies: Acute Liver Failure, Hepatic Encephalopathy, Hepatorenal Syndrome, Live...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 4296
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000496274120",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 23 – Clinical Probability Adjusted D-dimer, ARDS Part 2, Pharyngitis Mimics, Barotrauma, Vertigo, CPR Gender-Based Differences",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6Y92y0ev034",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 23 – Clinical Probability Adjusted D-dimer, ARDS Part 2, Pharyngitis Mimics, Barotr...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2927
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000491421317",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 22 Postpartum Hemorrhage, Phenobarbital in Status Epilepticus, Managed Alcohol Programs, Traumatic Cardiac Arrest, Cholangitis, ED Approach to ARDS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5RTIK-MzZq8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 22 Postpartum Hemorrhage, Phenobarbital in Status Epilepticus, Managed Alcohol Prog...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3169
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000487863102",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 21 TXA in GI Bleed, Pediatric DKA, POCUS for Shoulder Dislocations, Lisfranc Injuries, Dexamethasone for COVID Pneumonia, Consultation Tips",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rGrbl2SkGJA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 21 TXA in GI Bleed, Pediatric DKA, POCUS for Shoulder Dislocations, Lisfranc Injuri...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3141
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000481439238",
+      "score": 101,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 20 Imaging Renal Colic, Human Trafficking, Atrial Fibrillation During COVID, Transvenous Pacemaker Placement, COVID Lung POCUS, COVID Derm, Virtual Simulation",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mN2sJaYVneU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 20 Imaging Renal Colic, Human Trafficking, Atrial Fibrillation During COVID, Transv...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3097
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000476633710",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 19 Angioedema, SAH Decision Tool, Breastfeeding Myths, COVID-19 Neurology, Spider Bites, Skin Abscess Management",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uEomNB_nJyI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 19 Angioedema, SAH Decision Tool, Breastfeeding Myths, COVID-19 Neurology, Spider B...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3067
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000475067504",
+      "score": 112,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "Ep142 Neonatal Resuscitation – Airway, Temperature Control, Central Access, Hemodynamics, Glucose Control and Transport",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z_OdIlwGNAs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep142 Neonatal Resuscitation – Airway, Temperature Control, Central Access, Hemodynamics, Glucose...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 5128
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000473718490",
+      "score": 100,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 18 Conservative Management Pneumothorax, Microdosing Buprenorphine, Practical Use of CRITOE, Canadian TIA Score, Pediatric Surviving Sepsis Guidelines, Safety of Peripheral Vasopressors",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qtM4xWxg5dw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 18 Conservative Management Pneumothorax, Microdosing Buprenorphine, Practical Use o...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2630
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000472307669",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 17 Adrenal Crisis, Strep Throat, Posterior MI, DKA Just the Facts, Ovarian Torsion Imaging, HINTS Exam, Canadian CT Head Rule",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YFaga2osag0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 17 Adrenal Crisis, Strep Throat, Posterior MI, DKA Just the Facts, Ovarian Torsion ...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2940
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000470859342",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 16 COVID-19 Oxygenation Strategies, Trauma Care, Addictions Considerations, Cardiovascular Complications and Compassionate Care",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q4pJd1ySf9Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 16 COVID-19 Oxygenation Strategies, Trauma Care, Addictions Considerations, Cardiov...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2195
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000470370454",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "COVID-19 Practical Tips & Human Factors",
+        "youtubeUrl": "https://www.youtube.com/watch?v=31JTPVcnxcI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 15 – COVID-19 Practical Tips, Pediatric COVID and Human Factors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3846
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000466704844",
+      "score": 103,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 13 – One Syringe Adenosine, Pertussis Pearls, Hyperemesis Gravidarum, Tramadol, Hypertension Myths, KOBI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fyav_uWirgE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 13 – One Syringe Adenosine, Pertussis Pearls, Hyperemesis Gravidarum, Tramadol, Hyp...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 2509
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000462567322",
+      "score": 102,
+      "record": {
+        "podcast": "Emergency Medicine Cases",
+        "episode": "EM Quick Hits 12 AFib Early vs Delayed Cardioversion, Snake Bites, Ovarian Torsion Myths, Crystal Meth, Aortic Dissection, Severe Asthma Meds",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rfwwoYuvymU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EM Quick Hits 12 AFib Early vs Delayed Cardioversion, Snake Bites, Ovarian Torsion Myths, Crystal...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "411665520",
+        "youtubeChannelId": "UC-IGjvn4i6_KSa_0itLb9Bg",
+        "youtubeDurationSeconds": 3015
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797838391",
+      "score": 101,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "220. El arte como medicina: tu refugio cuando todo va mal. Con Pablo Ortiz de Zarate y Patricia Fernandez",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4FqQzHbVoVA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "220. El arte como medicina: tu refugio cuando todo va mal.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3844
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788037517",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "213.Belleza suficiente: cómo verte mejor haciendo menos con la dermatóloga Ana Molina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RlYJzrPYmHU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "213.Belleza suficiente: cómo verte mejor haciendo menos.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3100
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777232442",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "206. Fármacos para adelgazar: el sorprendente impacto del GLP1 en otras adicciones con Pedro Sánchez",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WuBB1-R2QTg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "206. Fármacos para adelgazar: el sorprendente impacto de GLP1 en otras adicciones.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3615
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766960569",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "196. Médicos al límite:  por qué la huelga nos  afecta a todos. Con Carmen Truyols",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NjJ6vYxGuFI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "196. Médicos al límite: por qué la huelga nos afecta a todos.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3333
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762278807",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "193. El cine como \"simulador emocional\": ¿por qué nos cura una película?  con Nach Solis",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bIEV0vHEBrU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "193. El cine como \"simulador emocional\": ¿por qué nos cura una película?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 4245
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760722840",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "192. Heridas emocionales: cómo volver a volar cuando la vida se desordena con Elsa Punset",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_CkARtgxEUs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "192. Heridas emocionales: cómo volver a volar cuando la vida se desordena.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3712
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727734065",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "170 - Cómo comunicar ideas complejas para que todos te entiendan.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cHnCuPQZnQs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "170. CÓMO COMUNICAR IDEAS COMPLEJAS Y QUE TODOS TE ENTIENDAN.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 4015
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000691237864",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "154. El futuro de la SALUD PÚBLICA: Infecciones de transmisión sexual, pandemias y otras amenazas invisibles (con Jacobo Mendioroz).",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Vk51YEqOaZY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "154. EL FUTURO DE LA SALUD PÚBLICA: infecciones de transmisión sexual, pandemias y otras amenazas.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2327
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685281561",
+      "score": 105,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "153. EL ARTE DE ENTENDER A LOS DEMÁS: Claves de empatía y cognición social con el psiquiatra Guillermo LaHera.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c9qSqNwOT8M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "153. EL ARTE DE ENTENDER A LOS DEMÁS: Claves de empatía y cognición social con Guillermo LaHera.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3502
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683843243",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "151. SUEÑOS LÚCIDOS: Guía completa para soñar conscientemente con  el psiquiatra Javier García Campayo.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m5_w9O4H7bs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "151. SUEÑOS LÚCIDOS: Guía completa para soñar conscientemente con el Doctor Javier García Campayo.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3518
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674021023",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "147. De NETFLIX a la CONSULTA: LECCIONES DE SALUD MENTAL DE LA SERIE BABY REINDEER (Mi Reno de Peluche) según 3 Psiquiatras.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u0vx9BeSR5I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "147. De NETFLIX a CONSULTA: LECCIONES DE SALUD MENTAL DE LA SERIE BABY REINDEER (MI RENO DE PELUCHE)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3367
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673017426",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "146. MEJORA TU HOGAR: EL IMPACTO EN LA SALUD DE LOS ESPACIOS QUE HABITAMOS con la Arquitecta Ana Ferrer.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5YM8Kp_FI8Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "146. MEJORA TU HOGAR: EL IMPACTO EN LA SALUD DE LOS ESPACIOS QUE HABITAMOS con Ana Ferrer.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3557
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670908522",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "144. EL SECRETO PARA NO ENFERMAR: Así funciona tu SISTEMA INMUNE con el Dr. Esteve.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z58w57fOF3Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "144. EL SECRETO PARA NO ENFERMAR: ASÍ FUNCIONA TU SISTEMA INMUNE CON EL DR. ENRIQUE ESTEVE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3237
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670140950",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "143. CUANDO LA MENTE SE DESCONECTA: Entendiendo el Trauma y la Disociación con  la psiquiatra Dra. Anabel González.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M7rfvC3PRpk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "143. CUANDO LA MENTE SE DESCONECTA: Entendiendo el Trauma y la Disociación con Dra. Anabel González.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3659
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669418058",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "142. FERTILIDAD: todo lo que necesitas saber para cumplir tu sueño de ser madre/padre con Raul Villasevil.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZgSnfwcTmXc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "142. FERTILIDAD: todo lo que necesitas saber para cumplir tu sueño de ser madre/padre.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2992
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000658150836",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "135. LAS CLAVES DE UNA VIDA SALUDABLE: Entrevista al Dr. Miguel Ángel Martínez González sobre los estudios PREDIMED Y UNATI.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kgd1-IPkIzo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "135. LAS CLAVES DE UNA VIDA SALUDABLE: Entrevista al Dr. Miguel Ángel Martínez González sobre los...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3741
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655157520",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "131. NEURODERMATOLOGÍA:  Un enfoque revolucionario  para la salud de la piel.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2L2TeYf3aE8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "131. NEURODERMATOLOGÍA:  Un enfoque revolucionario  para la salud de la p...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3430
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654611063",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "130. Herpes, Papiloma, Molluscos..: Guía práctica para prevenir  y tratar los virus más  frecuentes de la piel.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qNjEZ413cms",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "130. Herpes, Papiloma, Molluscos..: Guía práctica para prevenir  y tratar los virus más  frecuent...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2555
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647829598",
+      "score": 101,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "121. DOLOR: Todo lo que necesitas saber para afrontarlo. Parte I con las doctoras Ana Domingues y Blanca Martinez",
+        "youtubeUrl": "https://www.youtube.com/watch?v=H9YX1dGL6Xw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "121. DOLOR: Todo lo que necesitas saber para entenderlo y afrontarlo. Parte I",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2386
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000646916061",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "120. Los niños también se deprimen: SALUD MENTAL  en la infancia con la psiquiatra Nuria Nuñez.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7sr8rwmH0oI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "120. Los niños también se deprimen: SALUD MENTAL  en la infancia con Nuria Nuñez.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3270
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000637175233",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "111. ¿Estrés en el TRABAJO? Estrategias para afrontar el BURNOUT con el psiquiatra Carlos Cenalmor.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SY7PNrQaOFE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "111. ¿Estrés en el TRABAJO? Estrategias para afrontar el BURNOUT con Carlos Cenalmor.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3202
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000626619334",
+      "score": 102,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "100. Estrategias para MOVERTE más y mejor en tu día a día con Ana Molina y Rosa Molina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xu1flGRUw2Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "100. Estrategias para MOVERTE más y mejor en tu día a día.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3258
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000625930499",
+      "score": 105,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "99. LIDERAZGO EFECTIVO para el éxito profesional y personal con Alberto Pérez Díaz-Heredero.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-8-dIzhyY6s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "99. LIDERAZGO EFECTIVO para el éxito profesional y personal con Alberto Pérez-Heredero.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3893
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000622741512",
+      "score": 101,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "97. El fenómeno \"Barbie\": ¿empoderamiento o cosificación? Análisis de la película Barbie con Ana Molina y Rosa Molina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5RsCU8s_e08",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "97. El fenómeno \"Barbie\": ¿empoderamiento o cosificación?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3182
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000619809476",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "94. Prevenir es curar: la importancia de la medicina preventiva y el humor en la salud con Marius Lekker.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YoHufvP6Jd0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "94. Prevenir es curar: la importancia de la medicina preventiva y el humor en la salud con Marius...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3382
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000618983887",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "93. Cuando la mente rompe con la realidad: Cómo distinguir imaginación de delirio con la psiquiatra Rosa Molina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PyzifUqXeZU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "93. Cuando la mente rompe con la realidad: Cómo distinguir imaginación de delirio.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2734
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000614030039",
+      "score": 103,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "89. ¿Tiene sentido el BOOM de la Dopamina?: desmitificando y aclarando controversias con una psiquiatra y una dermatóloga",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1xAjff6YrSY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "89. ¿Tiene sentido el BOOM de la Dopamina?: desmitificando y aclarando controversias.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3606
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000612005944",
+      "score": 104,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "87. \"Hacktivistas\" de la belleza: cómo crear cambios positivos en la sociedad, con Mar Amate y Mara Jiménez",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nzId8QvKcGs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "87. \"Hacktivistas\" de la belleza: cómo crear cambios positivos en la sociedad, con Mar Amate y Ma...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 4124
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000610196113",
+      "score": 102,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "85. ¿Placer o adicción?: como gestionar la tecnología, sexo, trabajo... con el Dr. Civeira.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bBdiL91I6Kc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "85. ¿Placer o adicción?: enganchados a la tecnología, sexo, trabajo... con el Dr. Civeira.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2635
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000606892200",
+      "score": 101,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "82. Trauma emocional: ¿qué es y cómo superarlo? con la psiquiatra Rosa Molina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-ParJQW6Trs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "82. Trauma emocional: ¿qué es y cómo superarlo?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 2604
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000586760649",
+      "score": 99,
+      "record": {
+        "podcast": "De Piel a Cabeza",
+        "episode": "66. Abordaje 360º del ACNÉ con una dermatóloga y una psiquiatra.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SgWsOfNumH4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "66. Abordaje 360º del ACNÉ.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1554473285",
+        "youtubeChannelId": "UCFSmgTtm5VOUr6kc2CLMIzA",
+        "youtubeDurationSeconds": 3847
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000594387030",
+      "score": 108,
+      "record": {
+        "podcast": "DARE: Panic & Anxiety Relief Podcast",
+        "episode": "How to Overcome Intrusive Thoughts | EP018",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7boBoxM3mpo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Stop Intrusive Thoughts | EP018",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1639358593",
+        "youtubeChannelId": "UCwHkqPt5s-FrG53n4nOUsvA",
+        "youtubeDurationSeconds": 2386
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000577243748",
+      "score": 108,
+      "record": {
+        "podcast": "DARE: Panic & Anxiety Relief Podcast",
+        "episode": "Let’s Talk About Insomnia & Sleep | EP 002",
+        "youtubeUrl": "https://www.youtube.com/watch?v=afOlSm6jZ7Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Let’s Talk About Insomnia & Sleep | DARE Podcast EP 002",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1639358593",
+        "youtubeChannelId": "UCwHkqPt5s-FrG53n4nOUsvA",
+        "youtubeDurationSeconds": 4161
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000575775617",
+      "score": 112,
+      "record": {
+        "podcast": "DARE: Panic & Anxiety Relief Podcast",
+        "episode": "How Patrick Recovered from Anxiety and Panic Attacks | EP 001",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EupzeKIe_sY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Patrick Recovered from Anxiety and Panic Attacks | DARE Podcast EP 001",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1639358593",
+        "youtubeChannelId": "UCwHkqPt5s-FrG53n4nOUsvA",
+        "youtubeDurationSeconds": 5119
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773220135",
+      "score": 99,
+      "record": {
+        "podcast": "UnF*ck Your Brain: Feminist Self-Help for Everyone",
+        "episode": "Why You Don't Ask for What You Want (& How to Start to Change It)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=p2jL52rnI9o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why You Won't Ask for What You Want (Start With a Sandwich)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1229434818",
+        "youtubeChannelId": "UCksNe_YnsMaYyIYvxW2SDFg",
+        "youtubeDurationSeconds": 919
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754789255",
+      "score": 103,
+      "record": {
+        "podcast": "UnF*ck Your Brain: Feminist Self-Help for Everyone",
+        "episode": "Want a Better Financial Life? Don't Marry a Loser: A Conversation with Vivian Tu",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4OHWPsQjRqs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Want a Better Financial Life? Don't Marry a Loser ft. Vivian Tu (Your Rich BFF)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1229434818",
+        "youtubeChannelId": "UCksNe_YnsMaYyIYvxW2SDFg",
+        "youtubeDurationSeconds": 1656
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676025813",
+      "score": 101,
+      "record": {
+        "podcast": "UnF*ck Your Brain: Feminist Self-Help for Everyone",
+        "episode": "Leadership & Self Compassion: An Interview with Jerry Colonna",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eRJ7Hwshrow",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Success Made Him Miserable — Leadership and Self-Compassion with Jerry Colonna",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1229434818",
+        "youtubeChannelId": "UCksNe_YnsMaYyIYvxW2SDFg",
+        "youtubeDurationSeconds": 2430
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700795976",
+      "score": 99,
+      "record": {
+        "podcast": "Longevity Muscle",
+        "episode": "147: Natural Bodybuilding Legend Vicky McCann: UNFILTERED",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VB5g9urEWNA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Natural Bodybuilding LEGEND Vicky McCann: Unfair Politics, Training To Build Muscle & GOATs Ranked",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1586693145",
+        "youtubeChannelId": "UCDjSFOeyQ91aJoxTRqjaNWw",
+        "youtubeDurationSeconds": 4213
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000687545828",
+      "score": 103,
+      "record": {
+        "podcast": "Longevity Muscle",
+        "episode": "143: Phenom Natural Bodybuilder Oscar Moscat \"The Professor\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7Ev62RC1Yus",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"The Natural Phil Heath\" - Phenom Natural Bodybuilder Oscar Moscat AKA Th3_Professor",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1586693145",
+        "youtubeChannelId": "UCDjSFOeyQ91aJoxTRqjaNWw",
+        "youtubeDurationSeconds": 987
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676377525",
+      "score": 100,
+      "record": {
+        "podcast": "Longevity Muscle",
+        "episode": "138: Beyond The Universe: The Dwayne Broadway Story",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ndTneXWSDHk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Beyond The Bulk: Dwayne Broadway's Mr. Universe Diet for Growth & Longevity",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1586693145",
+        "youtubeChannelId": "UCDjSFOeyQ91aJoxTRqjaNWw",
+        "youtubeDurationSeconds": 984
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661564760",
+      "score": 101,
+      "record": {
+        "podcast": "Longevity Muscle",
+        "episode": "130: 5x Natural Bodybuilding Gold Medalist Dean Garratt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aYLrIdDNSD4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dean Garratt's MOST Spectacular Natural Bodybuilding Season (5 Gold Medals!)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1586693145",
+        "youtubeChannelId": "UCDjSFOeyQ91aJoxTRqjaNWw",
+        "youtubeDurationSeconds": 933
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000628735799",
+      "score": 101,
+      "record": {
+        "podcast": "Longevity Muscle",
+        "episode": "102: The Shadow Of Natural Bodybuilding - Clement Yearwood",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fHgEMlOTkkY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Legends of Natural Bodybuilding... It's SHOW TIME ft. Clement Yearwood",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1586693145",
+        "youtubeChannelId": "UCDjSFOeyQ91aJoxTRqjaNWw",
+        "youtubeDurationSeconds": 6614
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000585759793",
+      "score": 100,
+      "record": {
+        "podcast": "Longevity Muscle",
+        "episode": "60: David Kaye - 6x Natural Pro British Champion",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WPjXsTmRfpw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Kaye Opens Up About The Dark Side Of Becoming A 9x Natural CHAMPION",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1586693145",
+        "youtubeChannelId": "UCDjSFOeyQ91aJoxTRqjaNWw",
+        "youtubeDurationSeconds": 1064
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786446048",
+      "score": 101,
+      "record": {
+        "podcast": "Flipping 50 the Stronger Way",
+        "episode": "What Changes for Strength Training After Menopause",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rQLzv5Q0phU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2 vs 3 Strength Training Days After Menopause?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "903871206",
+        "youtubeChannelId": "UCsrH0iucem3JoZdHQ2yvWPA",
+        "youtubeDurationSeconds": 600
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767919536",
+      "score": 100,
+      "record": {
+        "podcast": "Flipping 50 the Stronger Way",
+        "episode": "Rebounding vs Whole Body Vibration After 50 Which? When? Worth It? #FEDFitness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TDjMCi5cd1I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "12 Ways I Use Whole Body Vibration After 60",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "903871206",
+        "youtubeChannelId": "UCsrH0iucem3JoZdHQ2yvWPA",
+        "youtubeDurationSeconds": 1135
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709558694",
+      "score": 100,
+      "record": {
+        "podcast": "Flipping 50 the Stronger Way",
+        "episode": "Cortisol and Exercise in Menopause",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O-A9xXK6XBU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Manage Cortisol and Exercise in Menopause",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "903871206",
+        "youtubeChannelId": "UCsrH0iucem3JoZdHQ2yvWPA",
+        "youtubeDurationSeconds": 4274
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000661572745",
+      "score": 106,
+      "record": {
+        "podcast": "Brains and Gains with Dr. David Maconi",
+        "episode": "Abel Q&A 13 (Ft. Abel Csabai) - Bulking on Fewer Meals, Exercise Frequency, Ab Progression",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rHs0mqsIUpw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Q&A 13 (Ft. Abel Csabai) - Bulking on Fewer Meals, Exercise Frequency, Ab Progression",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1456179226",
+        "youtubeChannelId": "UCW-PI9YMJ6SXPiqXy2FYfLg",
+        "youtubeDurationSeconds": 2777
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000616421128",
+      "score": 103,
+      "record": {
+        "podcast": "Brains and Gains with Dr. David Maconi",
+        "episode": "Alex Leonidas - First Competition, Post-Contest Rebounds, Fake Naturals in Bodybuilding",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yzrwh6JAgZk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alex Leonidas - Competing, Post-Contest Rebounds, Fake Naturals in Bodybuilding",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1456179226",
+        "youtubeChannelId": "UCW-PI9YMJ6SXPiqXy2FYfLg",
+        "youtubeDurationSeconds": 3836
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000596819035",
+      "score": 104,
+      "record": {
+        "podcast": "Brains and Gains with Dr. David Maconi",
+        "episode": "Vigorous Steve - Why He Exposed The Liver King",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bI94fZDiZoE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vigorous Steve - Why He EXPOSED Liver King Lies",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1456179226",
+        "youtubeChannelId": "UCW-PI9YMJ6SXPiqXy2FYfLg",
+        "youtubeDurationSeconds": 3356
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000582006807",
+      "score": 106,
+      "record": {
+        "podcast": "Brains and Gains with Dr. David Maconi",
+        "episode": "Minimalist Training, Our Splits, Going Straight to Bear Mode",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k0qhWr_o5TU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Q&A 9 - Minimalist Training, Our Splits, Going Straight to Bear Mode",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1456179226",
+        "youtubeChannelId": "UCW-PI9YMJ6SXPiqXy2FYfLg",
+        "youtubeDurationSeconds": 2198
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736841232",
+      "score": 106,
+      "record": {
+        "podcast": "Dentro il mistero",
+        "episode": "Cristina Golinucci. Mistero al convento.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E9TNsSM01-A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cristina Golinucci. Mistero in convento.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1823679448",
+        "youtubeChannelId": "UC60cne6i4dsubXTWxWkbUBQ",
+        "youtubeDurationSeconds": 1768
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742372551",
+      "score": 108,
+      "record": {
+        "podcast": "Direful Tales",
+        "episode": "(S8x16) SPECIALE ZODIAC - EP 3 - Sono stato io a ucc1d3r3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bSvzOzD6xYM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ZODIAC - Ep 3 - Sono stato io a ucc1d3r3 - FOTO E VIDEO REALI #truecrime #zodiac",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1544996218",
+        "youtubeChannelId": "UCNBK91hUYkR2WDLwFvflSHQ",
+        "youtubeDurationSeconds": 3716
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740177805",
+      "score": 106,
+      "record": {
+        "podcast": "Direful Tales",
+        "episode": "(S8x14) SPECIALE ZODIAC - EP 1 - E se ci fossero altre vittime?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=P8PDwfqB_eg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ZODIAC - Ep 1 -  E se ci fossero altre v1tt1m3? - Include foto REALI #truecrime #zodiac",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1544996218",
+        "youtubeChannelId": "UCNBK91hUYkR2WDLwFvflSHQ",
+        "youtubeDurationSeconds": 3094
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734370453",
+      "score": 99,
+      "record": {
+        "podcast": "Direful Tales",
+        "episode": "(8x09) SPECIALE HORROR - La Bestia del Gévaudan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tBIW7bADC_4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA BESTIA DEL GÉVAUDAN - #folklore #horror",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1544996218",
+        "youtubeChannelId": "UCNBK91hUYkR2WDLwFvflSHQ",
+        "youtubeDurationSeconds": 1080
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802014146",
+      "score": 103,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "Microsoft down e voli bloccati: dov’è il piano B? | Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZAoAZpUg1Bc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Microsoft down e voli bloccati: dov’è il piano B?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1177
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797968761",
+      "score": 103,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "Internet non è perfetta: bug, AI e il valore dell’errore - Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wSmfEjzh8-4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Internet non è perfetta: bug, AI e il valore dell’errore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1330
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796856983",
+      "score": 103,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "Tesla vola, l’AI ci confonde: chi si prende cura del mondo reale? Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zjyBVbKjA98",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tesla vola, l’AI ci confonde: chi si prende cura del mondo reale?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1788
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000795191982",
+      "score": 102,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "Vietato offendere l’AI: ma chi protegge le persone? Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Mf8VJoSj3dw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vietato offendere l’AI: ma chi protegge le persone?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1586
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793033422",
+      "score": 103,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "AI: un miliardo di morti? Il problema dell’allarmismo - Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uexrIvwcp0o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AI: un miliardo di morti? Il problema dell’allarmismo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1241
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791811271",
+      "score": 103,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "Un agente AI può comprare al posto tuo? Chi decide le regole? Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CwMdE4Jhzfk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Un agente AI può comprare al posto tuo? Chi decide le regole?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1539
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790726383",
+      "score": 102,
+      "record": {
+        "podcast": "Il Caffettino di Mario Moroni",
+        "episode": "Intelligenza artificiale: a chi conviene rallentare? - Caffettino Weekend",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GC99nNLlimE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Intelligenza artificiale: a chi conviene rallentare?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1275152867",
+        "youtubeChannelId": "UCZtJSW0X3_I45ZyU6x4GCGg",
+        "youtubeDurationSeconds": 1657
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796342604",
+      "score": 105,
+      "record": {
+        "podcast": "Don Chisciotte",
+        "episode": "NATO, la deterrenza cambia le regole d’ingaggio: dalle provocazioni russe al rischio dello scontro diretto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cVOzZWLCSc4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "NATO, la deterrenza cambia le regole d’ingaggio: dalle provocazioni russe al rischio dello scontro",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1546749645",
+        "youtubeChannelId": "UC3DsjI9qH2YOLVHNgVLyn2g",
+        "youtubeDurationSeconds": 4116
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768581542",
+      "score": 106,
+      "record": {
+        "podcast": "Don Chisciotte",
+        "episode": "ll Governo piange e chiede flessibilità all'UE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QHTYH95a5rs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Governo piange e chiede flessibilità all'UE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1546749645",
+        "youtubeChannelId": "UC3DsjI9qH2YOLVHNgVLyn2g",
+        "youtubeDurationSeconds": 4141
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804137341",
+      "score": 105,
+      "record": {
+        "podcast": "The Diary Of A CEO with Steven Bartlett",
+        "episode": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan Montgomery",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Uj81Qo15wBc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan \"0day\" Montgomery",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1291423644",
+        "youtubeChannelId": "UCGq-a57w-aPwyi3pW7XLiHw",
+        "youtubeDurationSeconds": 6313
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799333762",
+      "score": 100,
+      "record": {
+        "podcast": "The Diary Of A CEO with Steven Bartlett",
+        "episode": "James Talarico: America's Corrupt System Is Designed To Keep You Poor! | Texas Senate Candidate",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FpIN6tYC5XM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "James Talarico: Here Is How They Designed The System To Keep You Poor!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1291423644",
+        "youtubeChannelId": "UCGq-a57w-aPwyi3pW7XLiHw",
+        "youtubeDurationSeconds": 5808
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786910853",
+      "score": 102,
+      "record": {
+        "podcast": "The Diary Of A CEO with Steven Bartlett",
+        "episode": "David Friedberg: US Decline and Why Socialism Is Coming Next",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OYg6BTjb90E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Friedberg: The US Empire Is Declining And Socialism Is Coming Next!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1291423644",
+        "youtubeChannelId": "UCGq-a57w-aPwyi3pW7XLiHw",
+        "youtubeDurationSeconds": 7491
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778491065",
+      "score": 101,
+      "record": {
+        "podcast": "The Diary Of A CEO with Steven Bartlett",
+        "episode": "Vitamin D Expert: Why Common Supplement Advice Is Wrong",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BbGv7GTbRN8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vitamin D Expert: The Supplement World Is Giving The WRONG Advice! | Dr Stasha Gominak",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1291423644",
+        "youtubeChannelId": "UCGq-a57w-aPwyi3pW7XLiHw",
+        "youtubeDurationSeconds": 7220
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763368319",
+      "score": 100,
+      "record": {
+        "podcast": "The Diary Of A CEO with Steven Bartlett",
+        "episode": "Most Replayed Moment: Neuroscientist’s Proof Of Life After Death! Dr Tara Swart",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yfEQRqFo2bI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Neuroscientist (Dr. Tara Swart): Evidence We Can Communicate After Death!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1291423644",
+        "youtubeChannelId": "UCGq-a57w-aPwyi3pW7XLiHw",
+        "youtubeDurationSeconds": 6255
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741795419",
+      "score": 100,
+      "record": {
+        "podcast": "The Diary Of A CEO with Steven Bartlett",
+        "episode": "Creator of AI: We Have 2 Years Before Everything Changes! These Jobs Won't Exist in 24 Months!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zQ1POHiR8m8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Godfather of AI: We Have 2 Years Before Everything Changes!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1291423644",
+        "youtubeChannelId": "UCGq-a57w-aPwyi3pW7XLiHw",
+        "youtubeDurationSeconds": 5987
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807006616",
+      "score": 104,
+      "record": {
+        "podcast": "PDR - Il Podcast di Daniele Rielli",
+        "episode": "PDR 133 Come le generazioni anziane hanno distrutto l'economia italiana con RICCARDO TREZZI (versione free)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w5mmBhEKjoc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PDR 133 Come le generazioni anziane hanno distrutto l'economia italiana con RICCARDO TREZZI (free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1538698298",
+        "youtubeChannelId": "UCkwrzDcqyKYS4mU7f0Rufrg",
+        "youtubeDurationSeconds": 8102
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799962364",
+      "score": 106,
+      "record": {
+        "podcast": "PDR - Il Podcast di Daniele Rielli",
+        "episode": "PDR 130 AMEDEO BALBI Cos'è successo alle altre civiltà nell'universo? Perchè siamo soli?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VvivLDrQ32M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "(Full) PDR 130 AMEDEO BALBI Cosa è successo alle altre civiltà nell'universo? Perchè siamo soli?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1538698298",
+        "youtubeChannelId": "UCkwrzDcqyKYS4mU7f0Rufrg",
+        "youtubeDurationSeconds": 7239
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777657892",
+      "score": 101,
+      "record": {
+        "podcast": "PDR - Il Podcast di Daniele Rielli",
+        "episode": "PDR 122 L'AVVOCATO DELL'ATOMO:  L'Italia ha bisogno del nucleare?  (Versione Free)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WYKtH3G9GLU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "(Completo, abbonati) PDR 122 L'AVVOCATO DELL'ATOMO: L'Italia ha bisogno del nucleare?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1538698298",
+        "youtubeChannelId": "UCkwrzDcqyKYS4mU7f0Rufrg",
+        "youtubeDurationSeconds": 8231
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000509668845",
+      "score": 110,
+      "record": {
+        "podcast": "PDR - Il Podcast di Daniele Rielli",
+        "episode": "PDR #18 GIANFRANCO PACCHIONI - L'ultimo Sapiens e il riscaldamento climatico",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dtYB3QwkQ5k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PDR #18 GIANFRANCO PACCHIONI - Il riscaldamento climatico esiste davvero?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-27T14:49:23.912297+00:00",
+        "appleCollectionId": "1538698298",
+        "youtubeChannelId": "UCkwrzDcqyKYS4mU7f0Rufrg",
+        "youtubeDurationSeconds": 5248
+      },
+      "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
