@@ -330601,6 +330601,786 @@
       },
       "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809613423",
+      "score": 112,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: #5 2nd Date of the Year, Tinder Dates Holiday Edition + Billionaire Gifts (12/23/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Rypd7Z9M54Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#5 2nd Date of the Year, Tinder Dates Holiday Edition + Billionaire Gifts | FULL SHOW 12/23/26",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 3896
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809077588",
+      "score": 112,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "#5 Second Date Update of 2026: Bachelor Party Of One",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vzBCz_pti6g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "3 Hours of Passion! | #5 Second Date Update of 2026: Rick & Reilly (Bachelor Party of One)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1088
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808686959",
+      "score": 108,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "#6 Second Date Update of 2026: Buttery Smooth",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j61imyKFG5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Popcorn Probs | #6 Second Date Update of 2026: Lindsey & Robert (Too Much Butter) | Brooke & Jeffrey",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1066
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808516155",
+      "score": 112,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: #8 2nd Date of the Year, Jose on The Voice + Brooke’s Gen Z Complaint (12/16/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xB7qB3OHF94",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "#8 2nd Date of the Year, Jose on The Voice + Brooke’s Gen Z Complaint | FULL SHOW 12/16/26",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 4071
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808230677",
+      "score": 110,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "#7 Second Date Update Of 2026 : So Turned On",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6qeVitYuZE4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "He Loves Rejection! | #7 Second Date Update of 2026: Chris & Lisa (So Turned On) | Brooke & Jeffrey",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1136
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808050469",
+      "score": 101,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Closure Call: Secret High School Hookup",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wQWBr0yHQwE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Answers After 7 Years | CLASSIC Closure Call: Secret High School Hookup | Brooke and Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1021
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807676206",
+      "score": 99,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Awkward Tuesday: Don't Raise The Sails",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FdMxoHTTTa4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Blackmail For A Boat? | CLASSIC Awkward Tuesday Phone Call: Don't Raise the Sails | Brooke & Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 968
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806988285",
+      "score": 112,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "#10 Second Date Update of 2026: Two Year Ghost Job",
+        "youtubeUrl": "https://www.youtube.com/watch?v=foxzlUiTG0Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is it too late? | #10 Second Date Update of 2026: Alicia & Liam (2 Year Ghost Job) |Brooke & Jeffrey",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1140
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806594057",
+      "score": 102,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: Under the Table at Ruby's",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7rc7fZmiC7A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "She Got Down & Dirty! | Second Date Update: Nicole & Corey (Under the Table at Ruby's) |",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1073
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806407132",
+      "score": 100,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Awkward Tuesday: Christmas Card Panic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tZO6P8pvaYM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is he moving TOO FAST? | Awkward Tuesday Phone Call: Christmas Card Panic | Brooke and Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1003
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806003755",
+      "score": 106,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: Jeff’s Hanukkah Song, Middle School Drama Date + Funniest Proposal Jitters (12/4/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ggc3IWDRfAQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jeff’s Hanukkah Song, Middle School Drama Date + Funniest Proposal Jitters | FULL SHOW 12/4/26",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 3927
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805292515",
+      "score": 102,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: I Like Your FB MarketFace",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HB7zu4ANguc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Back of the line, pal! | Second Date Update: Fen & Gazelle (I Like Your Facebook MarketFace)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1120
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805083602",
+      "score": 99,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Awkward Tuesday: Copycat Parent",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rQTBjKMIG_g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Threats Over A Dress?? | Awkward Tuesday Phone Call: Copycat Parent | Brooke and Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1042
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804888711",
+      "score": 101,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: What A Tool",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a_k8K1hM3GM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "She hung up on him! | Second Date Update: Jimmy & Kendra (What A Tool) | Brooke and Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1126
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804752507",
+      "score": 106,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: Right Name Wrong Person Date, No Time Experiment + Strangest Goodwill Finds (11/27/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hmwDU7c1IJE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Right Name Wrong Person Date, No Time Experiment + Strangest Goodwill Finds | FULL SHOW 11/27/26",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 3875
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803418676",
+      "score": 106,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: Jeff’s Tech Crash Out Parody, Traumatic Turkey Memories + Surprise Mom Date (11/20/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lrhaH2jgNys",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jeff’s Tech Crash Out Parody, Traumatic Turkey Memories + Surprise Mom Date | FULL SHOW 11/20/26",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 3984
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802743811",
+      "score": 102,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: Go Shorty I'll Pay For Your Birthday",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7tDhMkBX4E8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stuck with the bill! | Second Date Update: Charles & Marienne (Go Shorty I'll Pay For Your Birthday)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1113
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802516367",
+      "score": 100,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Awkward Tuesday: Wedding Cake Conundrum",
+        "youtubeUrl": "https://www.youtube.com/watch?v=teTYb9id_iw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Extort the Bride! | Awkward Tuesday Phone Call: Wedding Cake Conundrum | Brooke and Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1021
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802302441",
+      "score": 100,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: Spouse Serenade",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ibw76Byk3tg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Meet the Widowmaker | Second Date Update: Kristen & Reed (Spouse Serenade) | Brooke and Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1155
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802073620",
+      "score": 106,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: Brooke Breaks You Up, Viral Pet Psychic + Wife Sabotage Secret (11/12/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=u3iY8FgOLAI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brooke Breaks You Up, Viral Pet Psychic + Wife Sabotage Secret | FULL SHOW 11/12/26",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 3289
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800561272",
+      "score": 106,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "FULL SHOW: Jeff’s Starbucks Parody, Missed Kiss Date + Holy Meal Train Prank (11/6/26)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9MWMw1pGQ-g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jeff’s Starbucks Parody, Missed Kiss Date + Holy Meal Train Prank  | FULL SHOW 11/6/26",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 4017
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793676659",
+      "score": 101,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: Seven Foot Date",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eLurEWNbNNE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Height is NOT Right! | In-Studio Second Date Update: Brian & Ariel (Seven Foot Date)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1341
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793476087",
+      "score": 100,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Awkward Tuesday: Honeymoon Phase Ended",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QbCCvHNiM2Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Where's My Stuff?? | In-Studio Awkward Tuesday Phone Call: Honeymoon Phase Ended | Brooke & Jeffrey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1312
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791303090",
+      "score": 101,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: Drive Thru Date",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z4UFjezIX-0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Foam Hearts to GHOSTING? | In-Studio Second Date Update: Cody & Tiz (Drive-Thru Date)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1351
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790046152",
+      "score": 101,
+      "record": {
+        "podcast": "Brooke and Jeffrey: Second Date Update",
+        "episode": "Second Date Update: Tour of the Town",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U7WutwHSqdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "He Chauffeured Her! | In-Studio Second Date Update: Buzz & Marzi (Tour of the Town)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1252638476",
+        "youtubeChannelId": "UCYmx9c2je1hEZL1iguPyvUg",
+        "youtubeDurationSeconds": 1484
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805902115",
+      "score": 101,
+      "record": {
+        "podcast": "Toni and Ryan",
+        "episode": "Microwaves Have Too Many Buttons | Funniest Moments OF NOVEMBER",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t7suCxKpYsk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Microwaves Have Too Many Buttons",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1526634903",
+        "youtubeChannelId": "UCkhy7g4GvHuzhbzTVjc8izQ",
+        "youtubeDurationSeconds": 1403
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807703063",
+      "score": 100,
+      "record": {
+        "podcast": "Il meglio di Roberta Lanfranchi e Claudio Guerrini",
+        "episode": "Showcase RDS con Saif, Fabri Fibra, Angelina Mango, Noemi e Gaia: l'appuntamento con Roberta Lanfranchi e Claudio Guerrini",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vNLI5P_AVlQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Watch the RDS Showcase featuring Angelina Mango, Noemi, Sayf, Gaia and Fabri Fibra",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1574959588",
+        "youtubeChannelId": "UC_AAZ5xh5OOpGTpFFN9pXCw",
+        "youtubeDurationSeconds": 4706
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802760219",
+      "score": 106,
+      "record": {
+        "podcast": "Occasionally Funny",
+        "episode": "This Will Be The Hardest Thing Sam Will Ever Do",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vQlpMt71_Eo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Will Be The Hardest Thing I Ever Do",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1894957498",
+        "youtubeChannelId": "UCBRbly2jda4RrcQEiihtDyQ",
+        "youtubeDurationSeconds": 955
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802526916",
+      "score": 104,
+      "record": {
+        "podcast": "Occasionally Funny",
+        "episode": "Why Do So Many Straight Men Seem To Hate Women?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WTHvZNyDHmo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Do Straight Men Seem To Hate Women?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1894957498",
+        "youtubeChannelId": "UCBRbly2jda4RrcQEiihtDyQ",
+        "youtubeDurationSeconds": 1229
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808993087",
+      "score": 103,
+      "record": {
+        "podcast": "Jimmy Carr: Crowd Work",
+        "episode": "A Fan Escaped Hospital to See Jimmy Carr - And Jimmy Climbs The Stands to Say Hello! - Gold Coast, Australia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JbPCnt3Lulw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Fan Escaped Hospital to See Jimmy Carr - And Jimmy Climbs The Stands to Say Hello!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1895360346",
+        "youtubeChannelId": "UCf9BO33b-MnIxB5y0azrxmg",
+        "youtubeDurationSeconds": 1016
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807774792",
+      "score": 104,
+      "record": {
+        "podcast": "Jimmy Carr: Crowd Work",
+        "episode": "\"It's Nice to Remember People Properly\" - Jimmy's Tribute To Fan Who Died at His Show - Townsville, Australia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MF4lFWpQmUs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"It's Nice to Remember People Properly\" - Jimmy's Tribute To Fan Who Died at His Show",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1895360346",
+        "youtubeChannelId": "UCf9BO33b-MnIxB5y0azrxmg",
+        "youtubeDurationSeconds": 909
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807364810",
+      "score": 103,
+      "record": {
+        "podcast": "Jimmy Carr: Crowd Work",
+        "episode": "The Audience Give a Round of Applause for the Woman Who Was Too Offended to Stay - Adelaide, Australia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4eopP7jos3Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Audience Give a Round of Applause for the Woman Who Was Too Offended to Stay",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1895360346",
+        "youtubeChannelId": "UCf9BO33b-MnIxB5y0azrxmg",
+        "youtubeDurationSeconds": 990
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805190549",
+      "score": 103,
+      "record": {
+        "podcast": "Jimmy Carr: Crowd Work",
+        "episode": "\"Don’t Step On My Punchlines\" - Jimmy Carr Lays Down the Law",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xMHLkAQRS_s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Don’t Step On My Punchlines\" - Jimmy Carr Lays Down the Law - Ballarat, Australia",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1895360346",
+        "youtubeChannelId": "UCf9BO33b-MnIxB5y0azrxmg",
+        "youtubeDurationSeconds": 1097
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802629178",
+      "score": 104,
+      "record": {
+        "podcast": "Jimmy Carr: Crowd Work",
+        "episode": "\"Give Her Something To Take The Edge Off\" - Jimmy Roasts Multiple Audience Members at Once!  - Rotorua, New Zealand",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KcUhlvS_9j4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Give Her Something To Take The Edge Off\" - Jimmy Roasts Multiple Audience Members at Once!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1895360346",
+        "youtubeChannelId": "UCf9BO33b-MnIxB5y0azrxmg",
+        "youtubeDurationSeconds": 1135
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807366717",
+      "score": 104,
+      "record": {
+        "podcast": "Wanging On with Graham Norton and Maria McErlane",
+        "episode": "Graham on the Avengers Cast: \"They can't tell us anything!\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6ualrjEpJc4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Graham Norton on the Avengers Cast: “They Can’t Tell Us Anything!”",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1821737353",
+        "youtubeChannelId": "UCUPFHPcMK9Fr7aoNMgQVr5Q",
+        "youtubeDurationSeconds": 2782
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804776191",
+      "score": 102,
+      "record": {
+        "podcast": "Wanging On with Graham Norton and Maria McErlane",
+        "episode": "Is True Love Real or Do We 'Settle?'",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XeSFQX9Rvd0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Graham Norton: Is True Love Real or Do We All Settle?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1821737353",
+        "youtubeChannelId": "UCUPFHPcMK9Fr7aoNMgQVr5Q",
+        "youtubeDurationSeconds": 2785
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803526502",
+      "score": 104,
+      "record": {
+        "podcast": "Wanging On with Graham Norton and Maria McErlane",
+        "episode": "\"What If I Get Kidnapped?!\" Graham Can't Leave Home Without His Phone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ETtzgu-uuNI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"What If I Get Kidnapped?!\" Graham Norton Can't Leave Home Without His Phone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1821737353",
+        "youtubeChannelId": "UCUPFHPcMK9Fr7aoNMgQVr5Q",
+        "youtubeDurationSeconds": 2495
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802180983",
+      "score": 104,
+      "record": {
+        "podcast": "Wanging On with Graham Norton and Maria McErlane",
+        "episode": "Graham: “The World Is More Hellish Since AI Happened!”",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cToVFXO6M-A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Graham Norton: “The World Is More Hellish Since AI Happened!”",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1821737353",
+        "youtubeChannelId": "UCUPFHPcMK9Fr7aoNMgQVr5Q",
+        "youtubeDurationSeconds": 2717
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800700487",
+      "score": 104,
+      "record": {
+        "podcast": "Wanging On with Graham Norton and Maria McErlane",
+        "episode": "Graham Reveals Why He'd Never Do Celebrity Traitors",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2c4xD7InFdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Graham Norton Reveals Why He'd Never Do Celebrity Traitors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T14:46:57.101887+00:00",
+        "appleCollectionId": "1821737353",
+        "youtubeChannelId": "UCUPFHPcMK9Fr7aoNMgQVr5Q",
+        "youtubeDurationSeconds": 2900
+      },
+      "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
