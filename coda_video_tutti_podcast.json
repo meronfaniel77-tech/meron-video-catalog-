@@ -330321,6 +330321,286 @@
       },
       "sourceGeneratedAt": "2026-12-27T14:49:23.175625+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807606494",
+      "score": 103,
+      "record": {
+        "podcast": "Service95 Book Club With Dua Lipa",
+        "episode": "From The Archives: Dua Lipa & Alana S Portero On Trans Identity, Belonging & Bad Habit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=15YmnhXgQww",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bad Habit: Dua Lipa & Alana S. Portero On Trans Identity & Belonging",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1818337291",
+        "youtubeChannelId": "UCY_3wo8FmYeHkp9zoBPBWJA",
+        "youtubeDurationSeconds": 2187
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805078623",
+      "score": 104,
+      "record": {
+        "podcast": "Service95 Book Club With Dua Lipa",
+        "episode": "Bread Of Angels: Patti Smith On Love, Loss & Gratitude",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OfSrv3fyeqM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bread Of Angels: Dua Lipa & Patti Smith On Love, Loss & Gratitude",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1818337291",
+        "youtubeChannelId": "UCY_3wo8FmYeHkp9zoBPBWJA",
+        "youtubeDurationSeconds": 4112
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000591171416",
+      "score": 102,
+      "record": {
+        "podcast": "Daniel Defoe – Audiolibro Storie di Pirati",
+        "episode": "Audiolibro Storie di Pirati - 02 Capt. Teach alias Barbanera - Daniel Defoe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kHvPfvwXvEg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "📖 Storie di Pirati 02 – Capitan Teach “Barbanera” | Audiolibro Daniel Defoe (ITA)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1661401108",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 3145
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000591171271",
+      "score": 103,
+      "record": {
+        "podcast": "Daniel Defoe – Audiolibro Storie di Pirati",
+        "episode": "Audiolibro Storie di Pirati - 04 Mary Read - Daniel Defoe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FuZ8VvnRIa0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Audiolibro Storie di Pirati 04 – Mary Read | Daniel Defoe | Avventura Marinaresca ITA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1661401108",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 937
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000591171270",
+      "score": 103,
+      "record": {
+        "podcast": "Daniel Defoe – Audiolibro Storie di Pirati",
+        "episode": "Audiolibro Storie di Pirati - 05 Anne Bonny - Daniel Defoe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tYJbA8vGFfs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Audiolibro Storie di Pirati 05 – Anne Bonny | Daniel Defoe | Avventura Marinaresca ITA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1661401108",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 815
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000591171251",
+      "score": 103,
+      "record": {
+        "podcast": "Daniel Defoe – Audiolibro Storie di Pirati",
+        "episode": "Audiolibro Storie di Pirati - 06 Howell Davis - Daniel Defoe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hW-pTZMKKjk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Audiolibro Storie di Pirati 06 – Howell Davis | Daniel Defoe | Avventura Marinaresca ITA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1661401108",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 1804
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000675489505",
+      "score": 104,
+      "record": {
+        "podcast": "Daniel Defoe – Audiolibro Storie di Pirati",
+        "episode": "Audiolibro Storie di Pirati - 07 Bartholomew Roberts - Daniel Defoe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dk9FBza_GvY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "📖 Audiolibro Storie di Pirati 07 – Bartholomew Roberts | Daniel Defoe (Integrale ITA)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1661401108",
+        "youtubeChannelId": "UCpcVVWx3PKxJQD4ZzofSkMQ",
+        "youtubeDurationSeconds": 6940
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805217856",
+      "score": 101,
+      "record": {
+        "podcast": "The Weekly Show with Jon Stewart",
+        "episode": "Pitching a Healthcare Fix with Mark Cuban and Wendell Potter",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U8VpE4A6E0w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Healthcare Fix w/ Mark Cuban & Wendell Potter | The Weekly Show with Jon Stewart",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1583132133",
+        "youtubeChannelId": "UCQlJ7XpBtiMLKNSd4RAJmRQ",
+        "youtubeDurationSeconds": 5140
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800005320",
+      "score": 101,
+      "record": {
+        "podcast": "The Weekly Show with Jon Stewart",
+        "episode": "A Bulwark Against Trump (Finally) with Sarah Longwell",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1bwcS8UgONo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Bulwark Against Trump with Sarah Longwell | The Weekly Show with Jon Stewart",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1583132133",
+        "youtubeChannelId": "UCQlJ7XpBtiMLKNSd4RAJmRQ",
+        "youtubeDurationSeconds": 4968
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648158337",
+      "score": 104,
+      "record": {
+        "podcast": "Small Talk - Konbini",
+        "episode": "GregMMA prétend battre un guépard au MMA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MoJ2ZxIZp8s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GregMMA prétend battre un guépard au MMA 😧 | Small Talk",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1644493181",
+        "youtubeChannelId": "UCsfzsERQ5599Jx_W_AHienw",
+        "youtubeDurationSeconds": 2802
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809265895",
+      "score": 102,
+      "record": {
+        "podcast": "Two Hot Takes",
+        "episode": "301: Plot Twists! Ft. Shayne Topp & Courtney Miller",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2JifIEHsUtk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Plot Twists Reddit Stories! Ft. Shayne Topp & Courtney Miller || Two Hot Takes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1553199104",
+        "youtubeChannelId": "UCvUW0xT38Ho7qyUmBgBZXQA",
+        "youtubeDurationSeconds": 6722
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808034201",
+      "score": 100,
+      "record": {
+        "podcast": "Two Hot Takes",
+        "episode": "300: 10 Hours of Reddit - ALL Updates",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6es1y2F6gSk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "10 Hours of Reddit! ALL UPDATES! || Two Hot Takes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1553199104",
+        "youtubeChannelId": "UCvUW0xT38Ho7qyUmBgBZXQA",
+        "youtubeDurationSeconds": 36326
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804143669",
+      "score": 101,
+      "record": {
+        "podcast": "Two Hot Takes",
+        "episode": "297: Serving Drama Ft. Tommy Bowe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=i9spp6iSp3Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Serving Drama! Reddit Stories Ft. Tommy Bowe || Two Hot Takes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1553199104",
+        "youtubeChannelId": "UCvUW0xT38Ho7qyUmBgBZXQA",
+        "youtubeDurationSeconds": 6549
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799996274",
+      "score": 104,
+      "record": {
+        "podcast": "Two Hot Takes",
+        "episode": "294: Rage Bait! Reddit Stories Ft. Ashby",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gDA2zhH5fhA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rage Bait! Reddit Stories Ft. Ashby || Two Hot Takes Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-28T01:31:17.718541+00:00",
+        "appleCollectionId": "1553199104",
+        "youtubeChannelId": "UCvUW0xT38Ho7qyUmBgBZXQA",
+        "youtubeDurationSeconds": 6698
+      },
+      "sourceGeneratedAt": "2026-12-28T01:31:17.151463+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
