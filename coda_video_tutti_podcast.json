@@ -331381,6 +331381,1146 @@
       },
       "sourceGeneratedAt": "2026-12-28T14:46:56.153950+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784507034",
+      "score": 103,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "La Sindrome dell'Impostore nel 2026 LIVE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bvtEWVR0OkU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La sindrome dell’impostore nel 2026!￼",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3752
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777033457",
+      "score": 99,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "Quanto dura davvero una psicoterapia? LIVE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wV06lo6LJ-A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "12 anni di terapia? Ma quanto dura la psicoterapia?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3382
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768905845",
+      "score": 99,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "L'Intelligenza Artificiale può provare Emozioni?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=irm2_S44uSM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L’intelligenza artificiale prova emozioni?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 4453
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761773681",
+      "score": 106,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "FLOW: Lo stato ottimale dell'esperienza",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LKSP0G4a4V8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il FLOW: lo stato ottimale dell’esperienza ￼",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3634
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758811321",
+      "score": 100,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "Lo Psicologo di Base 2026 (LIVE)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SXmaTDCc8lk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Lo psicologo di base 2026",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 4993
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000727339133",
+      "score": 106,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "Perché devo VINCERE SEMPRE?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v56nzSxOimQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perché devo SEMPRE VINCERE?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 2487
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000724976526",
+      "score": 106,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "\"Tu hai mai guarito qualcuno?\" (La Psicoterapia Funziona Davvero?)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hIu8_bSXLkw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La Psicoterapia Funziona Davvero? (\"Tu Hai mai Guarito Qualcuno?\")",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3327
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718839502",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "Intelligenza Artificiale per la Crescita Personale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=01rdM6EAVTE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Intelligenza Artificiale: nella Psicologia e nella Crescita Personale",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3413
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000708587635",
+      "score": 99,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "TRAPPOLE MENTALI: Neuroscienze e Vita (con il dr. Rosso)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B60m6ZGSP0s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TRAPPOLE MENTALI - Neuroscienze e Vita @ValerioRosso",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 1746
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702994700",
+      "score": 100,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "IA vs IE: \"Non solo più intelligente… ora anche più empatica?\" LIVE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZH42V0n--JQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IA vs IE: \"Non solo più intelligente… ora anche più empatica?\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3304
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000701056896",
+      "score": 102,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "Meditazione e Psicologia: Perché il mio maestro mi ha mandato in terapia?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8dWIChjRYZw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Meditazione e Psicologia: Perché il mio Maestro mi ha mandato dallo Psicologo?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3486
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000692147188",
+      "score": 106,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "TUTTO PASSA... ne siamo davvero sicuri? LIVE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BtjCX8OoCZg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TUTTO PASSA? Ne siamo davvero Sicuri?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3691
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000669265706",
+      "score": 99,
+      "record": {
+        "podcast": "Il Podcast di PsiNel",
+        "episode": "L’intelligenza artificiale può danneggiare il cervello?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WgSjmjdFVoc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'Intelligenza Artificiale Danneggia il Cervello?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "788141885",
+        "youtubeChannelId": "UCsfXsaO28PnYOtwvEdpKKRg",
+        "youtubeDurationSeconds": 3232
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809726286",
+      "score": 100,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "How Much Should You Tip in the U.S.?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kmN3MhFdFWY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2746 - How Much Should You Tip in the U S ?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1254
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809462222",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Let Esther Bruhl Cure Your Pronunciation Woes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OJpvdWVo9Mo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Let Esther Bruhl Cure Your Pronunciation Woes",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1372
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809194015",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Are You Toast? Six Ways to Describe Disaster",
+        "youtubeUrl": "https://www.youtube.com/watch?v=W1p4HjEBeHc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2745 - Are You Toast? Six Ways to Describe Disaster",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 966
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808803647",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Just a Sec! 4 Ways Native Speakers Use \"Just\"",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ym6ZfMhITpI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2743 - Just a Sec! 4 Ways Native Speakers Use \"Just\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 994
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808620951",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "As Long As You Listen Today, You'll Learn These Phrases",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K-VYIunYX9w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2742 - As Long As You Listen Today, You'll Learn These Phrases",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1299
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808356344",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Which or Where? Let's Make Relative Clauses Simple!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fv2d6UF6TN8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Which or Where? Let's Make Relative Clauses Simple!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1166
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807982352",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Want to Get More Bang For Your Buck?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vaFfpvSiers",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2741 - Want to Get More Bang For Your Buck?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1128
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807782417",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "You'll REALLY Get Into This Episode",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CPHOo_z_oes",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2740 - You'll REALLY Get Into This Episode",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1053
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807581707",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Is Being an Influencer a Real Job?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=djq4f0jl6II",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2739 - Is Being an Influencer a Real Job?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1186
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807374084",
+      "score": 100,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Should You Say Speak or Speak Out?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=11BHkLpwd2M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2738 - Should You Say Speak or Speak Out?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1236
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807093679",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Don't Have Common Interests? How to Save the Connection!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Sko1bEu-CZE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Don't Have Common Interests? How to Save the Connection!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1153
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806709851",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Making Friends in English Part 2: How to Move From Small Talk to Friendship",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_b0oGpCNchY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2737 - Making Friends in English Part 2: How to Move From Small Talk to Friendship",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1239
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806502011",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Are You Diving Into English or Just Scratching the Surface?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=naX87iiVNaU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2736 - Are You Diving Into English or Just Scratching the Surface?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1086
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806317564",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Twist, Tear, Peel, or Pop?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N--IdycruDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2735 - Twist, Tear, Peel, or Pop?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1206
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806117267",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Are You Ending Conversations On a Good Note?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iLMgrs8yg_w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2734 - Are You Ending Conversations On a Good Note?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 848
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805826363",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Phrases That Will Help Your English Vocabulary Take Off",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZGx-il9I2BU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Phrases That Will Help Your English Vocabulary Take Off",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1084
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805413275",
+      "score": 100,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Puzzling Prepositions Part 3: In or On?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0Ntcrh-6EkQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2733 - Puzzling Prepositions Part 3   In or On?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 731
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805196828",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "That Is Too Cute! How to Add Extra Energy to Your Reactions",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V6nzhdCgsGQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2732 - That Is Too Cute! How to Add Extra Energy to Your Reactions",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 858
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804995445",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "How to Tell Self Deprecating Stories in English with Martin Johnston",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kUU9b9Mhk2U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2731 - How to Tell Self Deprecating Stories in English with Martin Johnston",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1165
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804798201",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Should You Still Learn English?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rBG1gbXCTw0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2730 - Should You Still Learn English?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 902
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804501404",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Making Friends in English Part 1: How to Talk to Strangers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WcY7gnRjf_A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Making Friends in English Part 1 How to Talk to Strangers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 911
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804133270",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Are You Still Wondering How to Use Yet and Already?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OwEuRwDTzYU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2729 - Are You Still Wondering How to Use Yet and Already?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1050
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803921035",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Speak English Naturally Out of Habit",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0fe73fgY3ZA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2728 - Speak English Naturally Out of Habit",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 808
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803840674",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "You Too! How to Instantly Connect When Someone Says Goodbye",
+        "youtubeUrl": "https://www.youtube.com/watch?v=d-mQYqxfN3k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2727 - You Too! How to Instantly Connect When Someone Says Goodbye",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 854
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803725913",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Why Do I Feel Left Out of English Conversations?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QxZstNoqHKw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Why Do I Feel Left Out of English Conversations?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1002
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803535074",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "What to Say When You Didn’t Get the Joke",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j-FkLxvdihM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2726 - What to Say When You Didn’t Get the Joke",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1011
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803246974",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Eating in an American Restaurant? How Long Can You Stay?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YytPO5prLPE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Eating in an American Restaurant? How Long Can You Stay?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1089
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802868823",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Kiss Your Sarcasm Struggles Goodbye!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UQ1OGWqqLoY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2725 - Kiss Your Sarcasm Struggles Goodbye!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1100
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802639239",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Don’t Crash Out Over English Slang",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FzxpRKPAP04",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2724 - Don’t Crash Out Over English Slang",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 880
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802414145",
+      "score": 100,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Puzzling Prepositions Part 1: On or With?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TN1wEhMQ9Zk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2723 - Puzzling Prepositions Part 1 On or With?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 773
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802189512",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "We Wager You’ll Love This Episode!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yKvXHRR50L0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2722 - We Wager You’ll Love This Episode!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 765
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801382018",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Fancy Schmancy Phrases with Ben Grossblatt from Everybody ESL",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mf9H3sZ8foI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2721 - Fancy Schmancy Phrases with Ben Grossblatt from Everybody ESL",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 849
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801151148",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Are You Spiteful? How to Discuss Revenge in English",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6jR0ZFeAMZM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2720 - Are You Spiteful? How to Discuss Revenge in English",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 966
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800939577",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "How Tanning Culture is Changing in the U.S.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WrSXTKxPYM4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2719 - How Tanning Culture is Changing in the U S",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1050
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800709198",
+      "score": 106,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Dicey English Vocabulary for Precarious Situations",
+        "youtubeUrl": "https://www.youtube.com/watch?v=my49uhAj8co",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2718 - Dicey English Vocabulary for Precarious Situations",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 960
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800373792",
+      "score": 103,
+      "record": {
+        "podcast": "All Ears English Podcast",
+        "episode": "Beware of the Loaded Pause",
+        "youtubeUrl": "https://www.youtube.com/watch?v=caT6m6Y6LAU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AEE - Beware of the Loaded Pause",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "751574016",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1004
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000534629245",
+      "score": 102,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Daily English 228 - A Christmas Feast",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DbhxhwLFKoU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily English 228 - A Christmas Feast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 1038
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000534626947",
+      "score": 102,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Daily English 233 - Asking for a Date",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h3hrxExfjvQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily English 233 - Asking for a Date",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 1064
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532177658",
+      "score": 103,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Cultural English 88 - Yellowstone National Park",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F-Zl_PtMV9k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cultural English 88 - Yellowstone National Park",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 1442
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532184460",
+      "score": 103,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Daily English 589 - Having Skin Problems",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6g0k9ra8fPI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily English 589 - Having Skin Problems",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 1009
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532182782",
+      "score": 103,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Daily English 116 - Traveling During the Busy Season",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Kc4G8RMwCEs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily English 116 - Traveling During the Busy Season",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 981
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532184184",
+      "score": 103,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Daily English 243 - Speaking to a Store Clerk on the Phone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KbC0r3OmPvw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily English 243 - Speaking to a Store Clerk on the Phone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 1042
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000532181285",
+      "score": 102,
+      "record": {
+        "podcast": "Speak English with ESLPod.com",
+        "episode": "Free Lesson: Daily English 229 - Irritating Co-workers",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XGo7UR8agKo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Daily English 229 - Irritating Co-workers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "75908431",
+        "youtubeChannelId": "UCuOZb34VYjJMcVve_8mBS-A",
+        "youtubeDurationSeconds": 943
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621272695",
+      "score": 104,
+      "record": {
+        "podcast": "Il podcast sul vino di Tannico",
+        "episode": "La bassa valle di Arnad-Montjovet in Valle d'Aosta | La Valle d’Aosta",
+        "youtubeUrl": "https://www.youtube.com/watch?v=o6EKB5d9JGM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La bassa valle di Arnad Montjovet in Valle d'Aosta | Tannico",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T03:54:47.974426+00:00",
+        "appleCollectionId": "1628520271",
+        "youtubeChannelId": "UCoOOoye3onVJUUhKZZKfYTQ",
+        "youtubeDurationSeconds": 777
+      },
+      "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
