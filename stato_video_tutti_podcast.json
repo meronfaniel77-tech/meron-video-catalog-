@@ -260,7 +260,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-29T03:48:38.148848+00:00",
+      "lastAttempt": "2026-12-29T13:48:50.578904+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -2890,12 +2890,12 @@
     },
     "1706809831": {
       "name": "Raam Dox : le podcast à la sénégalaise",
-      "lastAttempt": "2026-12-29T03:54:37.244845+00:00",
+      "lastAttempt": "2026-12-29T13:47:44.307432+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCqo24nNIm2BojL5f2TePw6Q",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCqo24nNIm2BojL5f2TePw6Q",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "600128442": {
       "name": "RealLife English: Learn and Speak Confident, Natural English",
@@ -2906,21 +2906,21 @@
     },
     "1550709885": {
       "name": "Japanese with Shun",
-      "lastAttempt": "2026-12-29T03:54:37.244867+00:00",
+      "lastAttempt": "2026-12-29T13:47:47.499773+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCu6sZrHyl4hSS2PvlUo2XZA",
       "youtubeSourceUrl": "https://www.youtube.com/@JapanesewithShun",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1514516283": {
       "name": "Le français avec Fluidité",
-      "lastAttempt": "2026-12-29T03:54:37.244878+00:00",
+      "lastAttempt": "2026-12-29T13:47:55.291475+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCftkAUwCOQM_FhQ4216qFhA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCftkAUwCOQM_FhQ4216qFhA",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1877868508": {
       "name": "Paracadute: unisce prevenzione, crescita personale e salute, il percorso ideale per vivere al meglio",
@@ -2945,12 +2945,12 @@
     },
     "1747466256": {
       "name": "Educati e Incasellati",
-      "lastAttempt": "2026-12-29T03:54:37.244891+00:00",
+      "lastAttempt": "2026-12-29T13:48:03.374265+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCCnqSU06KXxGvPESASofSQA",
       "youtubeSourceUrl": "https://www.youtube.com/@PaoloColetti",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1111594074": {
       "name": "Eine Stunde History - Deutschlandfunk Nova",
@@ -2961,12 +2961,12 @@
     },
     "1561967744": {
       "name": "T'as qui en Histoire ?",
-      "lastAttempt": "2026-12-29T03:54:37.244936+00:00",
+      "lastAttempt": "2026-12-29T13:48:09.001472+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCl6hcWs3PyFV0i_HsBFwvIw",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCl6hcWs3PyFV0i_HsBFwvIw",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1541856876": {
       "name": "Little Talk in Slow French",
@@ -2984,12 +2984,12 @@
     },
     "1525751232": {
       "name": "Educare con calma",
-      "lastAttempt": "2026-12-29T03:54:37.244947+00:00",
+      "lastAttempt": "2026-12-29T13:48:16.156699+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCutMjlXrJXHvP53swsKG4sA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCutMjlXrJXHvP53swsKG4sA",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1654121490": {
       "name": "Favole nel traffico - Fiabe, favole e audiostorie - Podcast per bambini e famiglie",
@@ -3042,12 +3042,12 @@
     },
     "1672081566": {
       "name": "Le Storie del Gatto Blu | Fiabe raccontate ai bambini",
-      "lastAttempt": "2026-12-29T03:54:37.244957+00:00",
+      "lastAttempt": "2026-12-29T13:48:20.423035+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCrjUrTaLVMa1k9k2fMu2lCw",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCrjUrTaLVMa1k9k2fMu2lCw",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1608605965": {
       "name": "Märchen und Geschichten für Kinder",
@@ -3116,21 +3116,21 @@
     },
     "1770136136": {
       "name": "BratBusters Parenting Podcast",
-      "lastAttempt": "2026-12-29T03:54:37.244969+00:00",
+      "lastAttempt": "2026-12-29T13:48:23.235738+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UC-DbgpAevCNrzZKTQ3SCABA",
       "youtubeSourceUrl": "https://www.youtube.com/@BratBustersParenting",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1567336024": {
       "name": "Lingokids: Stories for Kids —Learn life lessons and laugh!",
-      "lastAttempt": "2026-12-29T03:54:37.244978+00:00",
+      "lastAttempt": "2026-12-29T13:48:32.798625+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCTl91e4cxOjpphrLuNXVQ2A",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCTl91e4cxOjpphrLuNXVQ2A",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1892976511": {
       "name": "TROPPA PIZZA",
@@ -3148,12 +3148,12 @@
     },
     "1501057527": {
       "name": "The PedsDocTalk Podcast: Child Health, Development & Parenting—From a Pediatrician Mom",
-      "lastAttempt": "2026-12-29T03:54:37.244990+00:00",
+      "lastAttempt": "2026-12-29T13:48:39.737410+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCx2hGbeaOvy8P5m357V3gBw",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCx2hGbeaOvy8P5m357V3gBw",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1650356774": {
       "name": "Bambini in viaggio",
@@ -3164,12 +3164,12 @@
     },
     "1522865435": {
       "name": "Orizzonti educativi",
-      "lastAttempt": "2026-12-29T03:54:37.245003+00:00",
+      "lastAttempt": "2026-12-29T13:48:47.433051+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC7T1XdEtdE70G2EwCuOA49A",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UC7T1XdEtdE70G2EwCuOA49A",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1885376660": {
       "name": "Ma però",
@@ -3194,7 +3194,7 @@
     },
     "1658434301": {
       "name": "Morale della Favola: storie per bambini, genitori e famiglie",
-      "lastAttempt": "2026-11-07T11:47:18.289387+00:00",
+      "lastAttempt": "2026-12-29T13:52:37.899208+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCkTWOCWAMv9wGExT_-7FAtg",
@@ -3203,7 +3203,7 @@
     },
     "1365837531": {
       "name": "Bliss Stories - Maternité sans filtre",
-      "lastAttempt": "2026-11-07T11:47:20.058998+00:00",
+      "lastAttempt": "2026-12-29T13:52:39.291390+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCQdwmONPexWn5RIvCAS4uuw",
@@ -3212,7 +3212,7 @@
     },
     "1483233279": {
       "name": "Greeking Out from National Geographic Kids",
-      "lastAttempt": "2026-11-07T11:47:24.770134+00:00",
+      "lastAttempt": "2026-12-29T13:52:45.988206+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
@@ -3256,56 +3256,56 @@
     },
     "1741250286": {
       "name": "strane storie di stranimali",
-      "lastAttempt": "2026-11-06T13:02:51.077670+00:00",
+      "lastAttempt": "2026-12-29T13:48:51.259234+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "703720228": {
       "name": "Brains On! Science podcast for kids",
-      "lastAttempt": "2026-11-06T13:02:54.017493+00:00",
+      "lastAttempt": "2026-12-29T13:48:53.562512+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1659380421": {
       "name": "Podcasts pour enfants : Les aventures de Maurice et Lili / histoire du soir / Podcast enfant",
-      "lastAttempt": "2026-11-06T13:02:55.577030+00:00",
+      "lastAttempt": "2026-12-29T13:48:54.941550+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1659379639": {
       "name": "Les contes d'un autre temps",
-      "lastAttempt": "2026-11-06T13:02:58.955159+00:00",
+      "lastAttempt": "2026-12-29T13:48:58.016357+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1597446395": {
       "name": "Les Histoires pas-sages de la Baba Yaga",
-      "lastAttempt": "2026-11-06T13:03:02.233273+00:00",
+      "lastAttempt": "2026-12-29T13:49:02.350684+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1476919006": {
       "name": "AUDIOLIBRI PER BAMBINI",
-      "lastAttempt": "2026-11-06T13:03:07.798143+00:00",
+      "lastAttempt": "2026-12-29T13:49:06.624746+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1716578533": {
       "name": "Il était une fois...",
-      "lastAttempt": "2026-11-06T13:03:09.366673+00:00",
+      "lastAttempt": "2026-12-29T13:49:08.747397+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1725246536": {
       "name": "Quarter Horse Holler Podcast",
-      "lastAttempt": "2026-11-07T11:47:31.121294+00:00",
+      "lastAttempt": "2026-12-29T13:52:53.351301+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC30YEnw_2OPqQnrmawsI7WQ",
@@ -3314,7 +3314,7 @@
     },
     "1551522601": {
       "name": "衡想辭職在紐約 Quitting in New York",
-      "lastAttempt": "2026-11-07T11:47:32.436285+00:00",
+      "lastAttempt": "2026-12-29T13:52:55.030214+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCenX6KEKM35ym7DgxE9Xlog",
@@ -3323,28 +3323,28 @@
     },
     "1557026582": {
       "name": "Nasciamo tutti così",
-      "lastAttempt": "2026-11-06T13:03:18.265700+00:00",
+      "lastAttempt": "2026-12-29T13:49:10.326236+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1520444026": {
       "name": "Sleep Tight Science - A Bedtime Science Podcast For Kids",
-      "lastAttempt": "2026-11-06T13:03:20.718478+00:00",
+      "lastAttempt": "2026-12-29T13:49:13.388914+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1858391231": {
       "name": "RiNascite | Storie di Parto",
-      "lastAttempt": "2026-11-06T13:03:25.738660+00:00",
+      "lastAttempt": "2026-12-29T13:49:19.508584+00:00",
       "discoveryRevision": 4,
-      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "channelProof": "SITO_INACCESSIBILE: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1768603428": {
       "name": "Eden Stories",
-      "lastAttempt": "2026-11-07T11:47:36.825678+00:00",
+      "lastAttempt": "2026-12-29T13:52:59.883103+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC3KC4v5MQePNZynX_zo7FEg",
@@ -3353,49 +3353,49 @@
     },
     "720694301": {
       "name": "Fiabe per Bambini",
-      "lastAttempt": "2026-11-06T13:03:29.696052+00:00",
+      "lastAttempt": "2026-12-29T13:49:20.060825+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6821921750": {
       "name": "Padri moderni: oggi a chi tocca?",
-      "lastAttempt": "2026-11-06T13:03:35.330061+00:00",
+      "lastAttempt": "2026-12-29T13:49:25.009589+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6821555843": {
       "name": "Storie Cagnare",
-      "lastAttempt": "2026-11-06T13:03:37.202970+00:00",
+      "lastAttempt": "2026-12-29T13:49:27.464150+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1896921737": {
       "name": "رادیو ریشه| پادکست فرزندپروری آگاهانه",
-      "lastAttempt": "2026-11-06T13:03:40.385193+00:00",
+      "lastAttempt": "2026-12-29T13:49:30.625217+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1692015121": {
       "name": "Mamma Dilettante",
-      "lastAttempt": "2026-11-06T13:03:43.792815+00:00",
+      "lastAttempt": "2026-12-29T13:49:33.389208+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6818330959": {
       "name": "The Room",
-      "lastAttempt": "2026-11-06T13:03:45.333617+00:00",
+      "lastAttempt": "2026-12-29T13:49:35.493319+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1461092826": {
       "name": "1001 Nights | ألف ليلة وليلة",
-      "lastAttempt": "2026-11-06T13:03:48.351873+00:00",
+      "lastAttempt": "2026-12-29T13:49:38.355323+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "lastError": "YouTube: ERROR: [youtube:tab] @Sowt: This channel does not have a videos tab\n",
@@ -3403,21 +3403,21 @@
     },
     "1649172050": {
       "name": "C'era una volta - Le Favole di Benedetta Rossi",
-      "lastAttempt": "2026-11-06T13:03:52.156642+00:00",
+      "lastAttempt": "2026-12-29T13:49:42.060427+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1584333326": {
       "name": "ХРУМ или Сказочный Детектив",
-      "lastAttempt": "2026-11-06T13:03:54.749904+00:00",
+      "lastAttempt": "2026-12-29T13:49:44.606395+00:00",
       "discoveryRevision": 4,
-      "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
+      "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1573738653": {
       "name": "NOS Jeugdjournaal",
-      "lastAttempt": "2026-11-07T11:47:40.644369+00:00",
+      "lastAttempt": "2026-12-29T13:53:04.677130+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC-bbHiTZGWKbsCjpzUfrk6Q",
@@ -3425,29 +3425,29 @@
       "status": "SCANSIONATO"
     },
     "1879419373": {
-      "name": "Held & Heard: Infant potty training, elimination communication & postpartum motherhood",
-      "lastAttempt": "2026-11-06T13:04:03.492829+00:00",
+      "name": "Potty Train Your Baby | Elimination Communication, Infant Potty Training, Infant Care, Gentle Parenting, SAHM",
+      "lastAttempt": "2026-12-29T13:49:47.575236+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1841606520": {
       "name": "I racconti dell'etologa, il podcast di Chiara Grasso",
-      "lastAttempt": "2026-11-06T13:04:05.433854+00:00",
+      "lastAttempt": "2026-12-29T13:49:52.866769+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1506157924": {
       "name": "Raccontastorie per caso",
-      "lastAttempt": "2026-11-06T13:04:15.961666+00:00",
+      "lastAttempt": "2026-12-29T13:50:04.296767+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1776969830": {
       "name": "Ask An Expert: Horse Care and Riding Advice",
-      "lastAttempt": "2026-11-07T11:47:46.570624+00:00",
+      "lastAttempt": "2026-12-29T13:53:12.118431+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCPOg7LG9pdvDVZqRWbYU2KQ",
@@ -3456,21 +3456,21 @@
     },
     "1568289153": {
       "name": "CheckPod - Der Podcast mit Checker Tobi",
-      "lastAttempt": "2026-11-06T13:04:20.027474+00:00",
+      "lastAttempt": "2026-12-29T13:50:06.232711+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1770078934": {
       "name": "Educare A Bassa Voce",
-      "lastAttempt": "2026-11-06T13:04:25.615701+00:00",
+      "lastAttempt": "2026-12-29T13:50:12.164940+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6794456858": {
       "name": "Ranuncolo on the Road",
-      "lastAttempt": "2026-11-07T11:47:49.888100+00:00",
+      "lastAttempt": "2026-12-29T13:53:16.042851+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCwNg5f-dLFmP9gqUID9uAJQ",
@@ -3479,35 +3479,35 @@
     },
     "1590525188": {
       "name": "Disciplina Dolce - Il Podcast di Elena Cortinovis",
-      "lastAttempt": "2026-11-06T13:04:29.586681+00:00",
+      "lastAttempt": "2026-12-29T13:50:14.184707+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1561689671": {
       "name": "Good Inside with Dr. Becky",
-      "lastAttempt": "2026-11-06T13:04:38.262141+00:00",
+      "lastAttempt": "2026-12-29T13:50:21.358122+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "498489156": {
       "name": "Il Contastorie: fiabe, favole, filastrocche, storie e racconti",
-      "lastAttempt": "2026-11-06T13:04:38.855679+00:00",
+      "lastAttempt": "2026-12-29T13:50:21.942703+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1681413502": {
       "name": "Cani, capirli per educarli",
-      "lastAttempt": "2026-11-06T13:04:41.758574+00:00",
+      "lastAttempt": "2026-12-29T13:50:25.434589+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1565512053": {
       "name": "佳佳老師說故事",
-      "lastAttempt": "2026-11-07T11:47:52.976717+00:00",
+      "lastAttempt": "2026-12-29T13:53:19.316900+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCgoiUg4LrO28_S0tBafdpcg",
@@ -3516,86 +3516,87 @@
     },
     "1891119876": {
       "name": "Il cuscino dei sogni– Storie della Buonanotte per Bambini",
-      "lastAttempt": "2026-11-06T13:04:50.449078+00:00",
+      "lastAttempt": "2026-12-29T13:50:29.430651+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1456136943": {
       "name": "La Matrescence",
-      "lastAttempt": "2026-11-06T13:04:52.313275+00:00",
+      "lastAttempt": "2026-12-29T13:50:33.146117+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1567371093": {
       "name": "Le Favole di B",
-      "lastAttempt": "2026-11-06T13:04:54.625754+00:00",
+      "lastAttempt": "2026-12-29T13:50:35.480727+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1499814714": {
       "name": "Pumuckl - Der Hörspiel-Klassiker",
-      "lastAttempt": "2026-11-06T13:04:58.865972+00:00",
+      "lastAttempt": "2026-12-29T13:50:40.124185+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1481602654": {
       "name": "Mamma Superhero",
-      "lastAttempt": "2026-11-06T13:05:03.494979+00:00",
+      "lastAttempt": "2026-12-29T13:50:43.411504+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1554352965": {
       "name": "Arex&Vastatore - Dinosauri Detective - Terrore Nella Foresta Dei Grandi Sauri",
-      "lastAttempt": "2026-11-06T13:05:08.530032+00:00",
+      "lastAttempt": "2026-12-29T13:50:48.021622+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6792150821": {
       "name": "Tilibou: storie e favole della buonanotte per bambini",
-      "lastAttempt": "2026-11-07T11:47:58.412009+00:00",
+      "lastAttempt": "2026-12-29T13:53:25.309218+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCcqQTFBRYPziFdiVCJKKIwQ",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCcqQTFBRYPziFdiVCJKKIwQ",
-      "status": "SCANSIONATO"
+      "status": "ERRORE",
+      "lastError": "Scansione YouTube/Apple incompleta: [{'podcast': 'Tilibou: storie e favole della buonanotte per bambini', 'phase': 'YouTube', 'error': 'Nessun video ufficiale leggibile. videos: YouTube: ERROR: [youtube:tab] UCcqQTFBRYPziFdiVC"
     },
     "1039511252": {
       "name": "Little Stories for Tiny People: Anytime and bedtime stories for kids",
-      "lastAttempt": "2026-11-06T13:05:13.291941+00:00",
+      "lastAttempt": "2026-12-29T13:50:51.814630+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1627813804": {
       "name": "WeWow",
-      "lastAttempt": "2026-11-06T13:05:15.309430+00:00",
+      "lastAttempt": "2026-12-29T13:50:52.546205+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1535611604": {
       "name": "MeteoHeroes Podcast",
-      "lastAttempt": "2026-11-06T13:05:19.749368+00:00",
+      "lastAttempt": "2026-12-29T13:50:57.183548+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6827469530": {
       "name": "Она и в Африке мама!",
-      "lastAttempt": "2026-11-06T13:05:21.818368+00:00",
+      "lastAttempt": "2026-12-29T13:50:58.552674+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1451046261": {
       "name": "Familie Verstehen: Gewaltfreie Kommunikation für Eltern",
-      "lastAttempt": "2026-11-07T11:48:00.677327+00:00",
+      "lastAttempt": "2026-12-29T13:53:27.162259+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCKQihQ7GjMTbR55bpyr7hvA",
@@ -3604,7 +3605,7 @@
     },
     "1649107031": {
       "name": "Over 40 Fabulous and Pregnant",
-      "lastAttempt": "2026-11-07T11:48:08.316656+00:00",
+      "lastAttempt": "2026-12-29T13:53:35.898210+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCR6KqsbTpZLwqX_bEF-8PzQ",
@@ -3613,28 +3614,28 @@
     },
     "1771666192": {
       "name": "NON È IL CANE",
-      "lastAttempt": "2026-11-06T13:05:33.018652+00:00",
+      "lastAttempt": "2026-12-29T13:51:02.012519+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1810793647": {
       "name": "Cani e Coccole: Educare il tuo cane con amore",
-      "lastAttempt": "2026-11-06T13:05:34.815102+00:00",
+      "lastAttempt": "2026-12-29T13:51:06.615995+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1874130976": {
       "name": "History Snacks",
-      "lastAttempt": "2026-11-06T13:05:37.203869+00:00",
+      "lastAttempt": "2026-12-29T13:51:07.834159+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1797284552": {
       "name": "Der Aware Parenting Podcast",
-      "lastAttempt": "2026-11-07T11:48:14.082324+00:00",
+      "lastAttempt": "2026-12-29T13:53:41.997790+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCHTFzpvrg2yQJdDI3Fgs_jQ",
@@ -3643,77 +3644,77 @@
     },
     "1695887013": {
       "name": "Le royaume des contes : histoires audio pour enfants",
-      "lastAttempt": "2026-11-06T13:05:52.651821+00:00",
+      "lastAttempt": "2026-12-29T13:51:11.479819+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1782501857": {
       "name": "Die Pfefferkörner - Die Fälle als Hörspiel",
-      "lastAttempt": "2026-11-06T13:05:55.511851+00:00",
+      "lastAttempt": "2026-12-29T13:51:16.199390+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1455337111": {
       "name": "Сперва роди",
-      "lastAttempt": "2026-11-06T13:05:59.547393+00:00",
+      "lastAttempt": "2026-12-29T13:51:24.301370+00:00",
       "discoveryRevision": 4,
       "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1789344287": {
       "name": "Pionieri Moderni-Adolescenza da scoprire",
-      "lastAttempt": "2026-11-06T13:06:00.280841+00:00",
+      "lastAttempt": "2026-12-29T13:51:25.462771+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1233834541": {
       "name": "Wow in the World",
-      "lastAttempt": "2026-11-06T13:06:05.091264+00:00",
+      "lastAttempt": "2026-12-29T13:51:29.482279+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "channelProof": "FEED_INACCESSIBILE: The read operation timed out",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1649226647": {
       "name": "Le favole dell'unicorno",
-      "lastAttempt": "2026-11-06T13:06:07.723919+00:00",
+      "lastAttempt": "2026-12-29T13:51:47.833746+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1246443751": {
       "name": "Circle Round",
-      "lastAttempt": "2026-11-06T13:06:10.593590+00:00",
+      "lastAttempt": "2026-12-29T13:51:49.828108+00:00",
       "discoveryRevision": 4,
       "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1512081829": {
       "name": "Le favole della buonanotte",
-      "lastAttempt": "2026-11-06T13:06:13.717443+00:00",
+      "lastAttempt": "2026-12-29T13:51:53.360846+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "719585944": {
       "name": "Story Pirates",
-      "lastAttempt": "2026-11-06T13:06:30.361768+00:00",
+      "lastAttempt": "2026-12-29T13:52:06.808460+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1679514039": {
       "name": "Le fiabe della buonanotte",
-      "lastAttempt": "2026-11-06T13:06:30.919153+00:00",
+      "lastAttempt": "2026-12-29T13:52:07.335812+00:00",
       "discoveryRevision": 4,
       "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1559480667": {
       "name": "豬探長推理故事集",
-      "lastAttempt": "2026-11-07T11:48:15.584245+00:00",
+      "lastAttempt": "2026-12-29T13:53:43.616009+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCQ-SxkS8AZuSi-L9ufd6NBA",
@@ -3722,21 +3723,21 @@
     },
     "1779885807": {
       "name": "L'Elfo Socrate",
-      "lastAttempt": "2026-11-06T13:06:45.966636+00:00",
+      "lastAttempt": "2026-12-29T13:52:18.734837+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1471651202": {
       "name": "Fratelli di Crozza",
-      "lastAttempt": "2026-11-06T13:06:47.465892+00:00",
+      "lastAttempt": "2026-12-29T13:52:19.096657+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1834950653": {
       "name": "Dicono che è bello, al cinema",
-      "lastAttempt": "2026-11-07T11:48:20.345079+00:00",
+      "lastAttempt": "2026-12-29T13:53:46.670333+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCGe1EHmk2SHt9fnpIRchvqg",
@@ -3745,14 +3746,14 @@
     },
     "6796674702": {
       "name": "151eg - Storie di animazione",
-      "lastAttempt": "2026-11-06T13:06:55.514406+00:00",
+      "lastAttempt": "2026-12-29T13:52:22.455746+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1449476403": {
       "name": "CineFacts",
-      "lastAttempt": "2026-11-06T13:06:56.710860+00:00",
+      "lastAttempt": "2026-12-29T13:52:25.333920+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "lastError": "YouTube: ERROR: [youtube:tab] @cinefacts./videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n",
@@ -3760,21 +3761,21 @@
     },
     "1791642043": {
       "name": "Storyline",
-      "lastAttempt": "2026-11-06T13:07:00.888508+00:00",
+      "lastAttempt": "2026-12-29T13:52:29.250762+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6787924613": {
       "name": "Caleel si lamenta",
-      "lastAttempt": "2026-11-06T13:07:04.545536+00:00",
+      "lastAttempt": "2026-12-29T13:52:32.676910+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1538482439": {
       "name": "TRAME STRANE",
-      "lastAttempt": "2026-11-07T11:48:25.325001+00:00",
+      "lastAttempt": "2026-12-29T13:53:52.287370+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCaFXjpAfrDBNmbbjYOejPcA",
@@ -3783,7 +3784,7 @@
     },
     "1608300314": {
       "name": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
-      "lastAttempt": "2026-11-07T11:48:27.837255+00:00",
+      "lastAttempt": "2026-12-29T13:53:54.852973+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
@@ -3792,42 +3793,42 @@
     },
     "1676642379": {
       "name": "Pillole di Cinema",
-      "lastAttempt": "2026-11-06T13:07:12.860898+00:00",
+      "lastAttempt": "2026-12-29T13:52:34.825233+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6786881576": {
       "name": "Dark Matter: The Official Podcast",
-      "lastAttempt": "2026-11-07T11:48:35.894146+00:00",
+      "lastAttempt": "2026-12-29T13:54:03.582626+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1332089061": {
       "name": "Is This Real Life? With Mandy Slutsker",
-      "lastAttempt": "2026-11-07T11:48:36.513569+00:00",
+      "lastAttempt": "2026-12-29T13:54:04.229179+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1654883221": {
       "name": "Malati di Cinema",
-      "lastAttempt": "2026-11-07T11:48:41.293640+00:00",
+      "lastAttempt": "2026-12-29T13:54:09.200863+00:00",
       "discoveryRevision": 4,
-      "channelProof": "SITO_INACCESSIBILE: HTTP Error 429: Too Many Requests",
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1595107384": {
       "name": "No Spoiler",
-      "lastAttempt": "2026-11-07T11:48:42.593817+00:00",
+      "lastAttempt": "2026-12-29T13:54:10.497282+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1708868862": {
       "name": "MUBI Podcast: Voci Italiane Contemporanee",
-      "lastAttempt": "2026-11-07T11:48:46.718459+00:00",
+      "lastAttempt": "2026-12-29T13:54:14.664151+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCb6-VM5UQ4Czj_d3m9EPGfg",
@@ -3836,49 +3837,49 @@
     },
     "1676760002": {
       "name": "Heroes No More",
-      "lastAttempt": "2026-11-07T11:48:53.472518+00:00",
+      "lastAttempt": "2026-12-29T13:54:19.183463+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1507852341": {
       "name": "Bengali Podcast : খোলা চিঠি।। বাংলা।।গল্পঃ।। আড্ডা।।",
-      "lastAttempt": "2026-11-07T11:48:56.461325+00:00",
+      "lastAttempt": "2026-12-29T13:54:21.521330+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1793999230": {
       "name": "How We Made Your Mother",
-      "lastAttempt": "2026-11-07T11:48:57.260167+00:00",
+      "lastAttempt": "2026-12-29T13:54:22.799424+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1768260667": {
       "name": "蜗牛备忘录",
-      "lastAttempt": "2026-11-07T11:49:00.269095+00:00",
+      "lastAttempt": "2026-12-29T13:54:25.898838+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1509528137": {
       "name": "REC: VHS da vedere e rivedere",
-      "lastAttempt": "2026-11-07T11:49:05.146132+00:00",
+      "lastAttempt": "2026-12-29T13:54:29.508403+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6789199424": {
       "name": "DISAGISSIMO",
-      "lastAttempt": "2026-11-07T11:49:08.547574+00:00",
+      "lastAttempt": "2026-12-29T13:54:34.005001+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1560964180": {
       "name": "Nerd Point",
-      "lastAttempt": "2026-11-07T11:49:09.499605+00:00",
+      "lastAttempt": "2026-12-29T13:54:34.925068+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"

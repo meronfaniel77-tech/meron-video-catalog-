@@ -332521,6 +332521,526 @@
       },
       "sourceGeneratedAt": "2026-12-29T03:54:47.379304+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809378214",
+      "score": 110,
+      "record": {
+        "podcast": "Japanese with Shun",
+        "episode": "Ep284 Japanese Weather | Japanese Podcast for Beginners",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GeAg59v9GlM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "【N5-N4】Ep284 Japanese Weather | Japanese Podcast for Beginners",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1550709885",
+        "youtubeChannelId": "UCu6sZrHyl4hSS2PvlUo2XZA",
+        "youtubeDurationSeconds": 900
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805688380",
+      "score": 112,
+      "record": {
+        "podcast": "Japanese with Shun",
+        "episode": "【N5-N4】Ep282 Series called Friends | Japanese Podcast for Beginners",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4wGh8gBvO6o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep282 Series called Friends | Japanese Podcast for Beginners",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1550709885",
+        "youtubeChannelId": "UCu6sZrHyl4hSS2PvlUo2XZA",
+        "youtubeDurationSeconds": 775
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804375520",
+      "score": 108,
+      "record": {
+        "podcast": "Japanese with Shun",
+        "episode": "【N5-N4】Ep281 Time | Japanese Podcast for Beginners",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q9k8WwfWOZE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "【N5-N4】Ep281 Time is important! | Japanese Podcast for Beginners",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1550709885",
+        "youtubeChannelId": "UCu6sZrHyl4hSS2PvlUo2XZA",
+        "youtubeDurationSeconds": 980
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801913222",
+      "score": 106,
+      "record": {
+        "podcast": "Japanese with Shun",
+        "episode": "【Special Episode】Is N4 Enough to Speak Japanese? The Honest Answer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bEbs3sCwdFo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is N4 Enough to Speak Japanese? The Honest Answer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1550709885",
+        "youtubeChannelId": "UCu6sZrHyl4hSS2PvlUo2XZA",
+        "youtubeDurationSeconds": 953
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800323997",
+      "score": 108,
+      "record": {
+        "podcast": "Japanese with Shun",
+        "episode": "【N5-N4】Ep279 Souvenir | Japanese Podcast for Beginners",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6O-1VrtMfk8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "【N5-N4】Ep279 Souvenirs / Japanese Podcast for Beginners",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1550709885",
+        "youtubeChannelId": "UCu6sZrHyl4hSS2PvlUo2XZA",
+        "youtubeDurationSeconds": 724
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000659890048",
+      "score": 101,
+      "record": {
+        "podcast": "Educati e Incasellati",
+        "episode": "Educati e Incasellati 07: funzioni data VAN TIR",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nXWXuGzUg7M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Educati e Incasellati 07: funzioni data VAN TIR | corso Excel da base a meglio dei colleghi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1747466256",
+        "youtubeChannelId": "UCCnqSU06KXxGvPESASofSQA",
+        "youtubeDurationSeconds": 5411
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809008643",
+      "score": 106,
+      "record": {
+        "podcast": "The PedsDocTalk Podcast: Child Health, Development & Parenting—From a Pediatrician Mom",
+        "episode": "Dr. Mona on Painless Pregnancy Podcast - Postpartum Depression and Anxiety: What it Actually Feels Like",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1sgZYd8CdD4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dr. Mona on Painless Pregnancy Podcast- Postpartum Depression & Anxiety: What it Actually Feels Like",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1501057527",
+        "youtubeChannelId": "UCx2hGbeaOvy8P5m357V3gBw",
+        "youtubeDurationSeconds": 2482
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804235039",
+      "score": 108,
+      "record": {
+        "podcast": "Bliss Stories - Maternité sans filtre",
+        "episode": "#6 - GIRLS NIGHT avec Sofia / @sofquipeutt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zUyPZLqFxzI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIRLS NIGHT #6 FT. @sofquipeutt",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1365837531",
+        "youtubeChannelId": "UCQdwmONPexWn5RIvCAS4uuw",
+        "youtubeDurationSeconds": 1670
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801550882",
+      "score": 108,
+      "record": {
+        "podcast": "Bliss Stories - Maternité sans filtre",
+        "episode": "#5 - GIRLS NIGHT avec Ève Delgado / @evetdody",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MBpVgQXNqu8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GIRLS NIGHT #5 FT. ‪ @evetdody",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1365837531",
+        "youtubeChannelId": "UCQdwmONPexWn5RIvCAS4uuw",
+        "youtubeDurationSeconds": 1835
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800940676",
+      "score": 106,
+      "record": {
+        "podcast": "衡想辭職在紐約 Quitting in New York",
+        "episode": "EP125 Netflix大裁員之黃爸爸你到底在幹麻",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KkGR3ySby4E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP125 Netflix大裁員之黃爸爸你到底在幹麻 | 衡想辭職在紐約 Quitting In New York",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1551522601",
+        "youtubeChannelId": "UCenX6KEKM35ym7DgxE9Xlog",
+        "youtubeDurationSeconds": 3087
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805279790",
+      "score": 102,
+      "record": {
+        "podcast": "Ask An Expert: Horse Care and Riding Advice",
+        "episode": "Unique Dressage Exercises to Spice Up Your Training",
+        "youtubeUrl": "https://www.youtube.com/watch?v=T2l4xCx8G9w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Unique Dressage Exercises to Spice Up Your Training, with Hilary Moore Hebert",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1776969830",
+        "youtubeChannelId": "UCPOg7LG9pdvDVZqRWbYU2KQ",
+        "youtubeDurationSeconds": 3691
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702418712",
+      "score": 102,
+      "record": {
+        "podcast": "Familie Verstehen: Gewaltfreie Kommunikation für Eltern",
+        "episode": "Starkes Selbst bei Kindern: Wie du das Selbstbewusstsein, Selbstwertgefühl und Selbstvertrauen deines Kindes stärkst",
+        "youtubeUrl": "https://www.youtube.com/watch?v=unBwHggKmCk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wie du das Selbstbewusstsein, Selbstwertgefühl und Selbstvertrauen deines Kindes stärkst",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1451046261",
+        "youtubeChannelId": "UCKQihQ7GjMTbR55bpyr7hvA",
+        "youtubeDurationSeconds": 1863
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680481770",
+      "score": 104,
+      "record": {
+        "podcast": "Familie Verstehen: Gewaltfreie Kommunikation für Eltern",
+        "episode": "Herausforderung Familie: Wie du mithilfe von Gewaltfreier Kommunikation deine und die Bedürfnisse deiner Kinder erfüllst",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tryr3fGeyuk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Wie du mithilfe von Gewaltfreier Kommunikation deine und die Bedürfnisse deiner Kinder erfüllst",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1451046261",
+        "youtubeChannelId": "UCKQihQ7GjMTbR55bpyr7hvA",
+        "youtubeDurationSeconds": 2233
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000618276422",
+      "score": 106,
+      "record": {
+        "podcast": "Familie Verstehen: Gewaltfreie Kommunikation für Eltern",
+        "episode": "106 L - wie Lügen: Warum dein Kind lügt und wie du darauf reagieren kannst",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8Gmlqkk3wWQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L - wie Lügen: Warum dein Kind lügt und wie du darauf reagieren kannst",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1451046261",
+        "youtubeChannelId": "UCKQihQ7GjMTbR55bpyr7hvA",
+        "youtubeDurationSeconds": 1733
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000616551492",
+      "score": 106,
+      "record": {
+        "podcast": "Familie Verstehen: Gewaltfreie Kommunikation für Eltern",
+        "episode": "105 E - wie Einschulung: Wie du dich und dein Kind auf die Schulzeit vorbereitest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=th9-qozmKco",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "E - wie Einschulung: Wie du dich und dein Kind auf die Schulzeit vorbereitest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1451046261",
+        "youtubeChannelId": "UCKQihQ7GjMTbR55bpyr7hvA",
+        "youtubeDurationSeconds": 2160
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809368642",
+      "score": 101,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "LIBRO vs FILM – Harry Potter e la Pietra Filosofale: tutte le differenze | Speciale di Natale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DpMCVaU752A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Harry Potter: LIBRO vs FILM – Il troll di Halloween e tutte le differenze | CAP. 10",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 688
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807386600",
+      "score": 101,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "6x14 - Golden Globes 2027: Dune 3 snobbato, nomination, sorprese e grandi esclusi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BeOxRMhc3Gs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GOLDEN GLOBES 2027: Dune 3 snobbato e nomination assurde!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 2778
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805972672",
+      "score": 104,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "Zack Snyder torna con 300, Dune 3 contro Avengers: Doomsday | SPINИEWS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=35Mzli_wUaI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Zack Snyder torna con 300 su Netflix! Dune 3 contro Avengers: Doomsday | SPINИEWS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 662
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804888729",
+      "score": 104,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "6x12 - Le uscite di dicembre: Avengers Doomsday, Dune 3, Harry Potter e Club Kid",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SexrxWMhkF0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Le uscite di dicembre: Avengers Doomsday, Dune 3, Harry Potter e Club Kid",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 4103
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802045912",
+      "score": 102,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "Heated Rivalry: 3° stagione e film? John Wick animato | SPINИEWS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Dou93AGxKMU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Heated Rivalry 3 e FILM? John Wick torna in animazione | SPINИEWS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 796
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800536641",
+      "score": 102,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "Stranger Things continua: Other Worlds e la corsa al nuovo 007 | SPINИEWS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RtQornZBwaQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stranger Things continua: arriva OTHER WORLDS! Pattinson e Hoult per 007? | SPINИEWS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 867
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793595353",
+      "score": 103,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "Digger: Tom Cruise Salva Davvero Il Film Di Iñárritu?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=83el-Ol6yww",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DIGGER Recensione: Tom Cruise Salva Il Film Di Iñárritu?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 811
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793071312",
+      "score": 99,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "SPINИEWS | Paramount prende Warner, Game Of Thrones va al cinema e Fast & Furious arriva in TV",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5pl_x7DURQw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Paramount prende Warner: cosa cambia per HBO e DC? | SPINИEWS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 890
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790754015",
+      "score": 106,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "SPINИEWS | World War Z 2 torna dopo 13 anni e Spider-Man supera Star Wars",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M7sxkleW0VY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "World War Z 2 torna dopo 13 anni e Spider-Man supera Star Wars | SPINИEWS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 687
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786329029",
+      "score": 99,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "The Invite | Recensione: il sesso è solo un pretesto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wyPDogI0Cxg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Invite | Recensione: il sesso non è il vero problema",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 627
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779535546",
+      "score": 101,
+      "record": {
+        "podcast": "Spin-Off | Un podcast di Recenserie su serie TV, film e streaming",
+        "episode": "L'Odissea di Beppe Recchia | Il capolavoro trash del 1991",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4hXygr2Pshk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Odissea di Nolan vs Beppe Recchia | Il trash che oggi sarebbe impossibile",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-29T13:54:41.130786+00:00",
+        "appleCollectionId": "1608300314",
+        "youtubeChannelId": "UCxS0A1I2SyOSnZ832AtpzJQ",
+        "youtubeDurationSeconds": 1337
+      },
+      "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
