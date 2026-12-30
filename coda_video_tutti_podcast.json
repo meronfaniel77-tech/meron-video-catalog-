@@ -334061,6 +334061,1006 @@
       },
       "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807813777",
+      "score": 103,
+      "record": {
+        "podcast": "No Small Endeavor with Lee C. Camp",
+        "episode": "The Subtext: Grand Theft Auto and Cambridge's Word of the Year",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L_Atb3OM2Cs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Grand Theft Auto and Cambridge's Word of the Year - The Subtext #grandtheftauto #human",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1513178238",
+        "youtubeChannelId": "UCkfQCfUYu-xZk9ebX-0UL8A",
+        "youtubeDurationSeconds": 2778
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806538461",
+      "score": 102,
+      "record": {
+        "podcast": "No Small Endeavor with Lee C. Camp",
+        "episode": "The Subtext: Jensen Huang's Integrity",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UixFE8XeNEc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang's Integrity - The Subtext #nvidia #jensenhuang",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1513178238",
+        "youtubeChannelId": "UCkfQCfUYu-xZk9ebX-0UL8A",
+        "youtubeDurationSeconds": 2602
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805233438",
+      "score": 106,
+      "record": {
+        "podcast": "No Small Endeavor with Lee C. Camp",
+        "episode": "The Subtext: Capital Punishment with Stacy Rector",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6QdsL_0aABs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Capital Punishment with Stacy Rector - The Subtext",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1513178238",
+        "youtubeChannelId": "UCkfQCfUYu-xZk9ebX-0UL8A",
+        "youtubeDurationSeconds": 2867
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802673657",
+      "score": 100,
+      "record": {
+        "podcast": "No Small Endeavor with Lee C. Camp",
+        "episode": "The Subtext: You Can See Everything",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6sOb9GLWLjI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "You Can See Everything - The Subtext",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1513178238",
+        "youtubeChannelId": "UCkfQCfUYu-xZk9ebX-0UL8A",
+        "youtubeDurationSeconds": 2738
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809342380",
+      "score": 103,
+      "record": {
+        "podcast": "Tara Brach",
+        "episode": "The Golden Buddha 2.0: The Gold Within Our Imperfections",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iviYMqGV8dA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Golden Buddha 2.0: The Gold Within Our Imperfections | Tara Brach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "265264862",
+        "youtubeChannelId": "UCE3E-d8dUieqIbKYIO5-pFg",
+        "youtubeDurationSeconds": 3252
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809188252",
+      "score": 101,
+      "record": {
+        "podcast": "Tara Brach",
+        "episode": "Meditation: Cultivating a Forgiving Heart (20:35 min)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gKoSX3FpqPI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guided Meditation: Cultivating a Forgiving Heart | Tara Brach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "265264862",
+        "youtubeChannelId": "UCE3E-d8dUieqIbKYIO5-pFg",
+        "youtubeDurationSeconds": 1184
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806903763",
+      "score": 102,
+      "record": {
+        "podcast": "Tara Brach",
+        "episode": "Embodied Presence (Part 2) – Working with Pain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lL0CTJ6nsvE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Embodied Presence (Part 2) – Working with Pain | Tara Brach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "265264862",
+        "youtubeChannelId": "UCE3E-d8dUieqIbKYIO5-pFg",
+        "youtubeDurationSeconds": 3135
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804315373",
+      "score": 99,
+      "record": {
+        "podcast": "Tara Brach",
+        "episode": "Authentic Thanks Giving",
+        "youtubeUrl": "https://www.youtube.com/watch?v=l_KfhRqMfr0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Authentic Thanks Giving | Tara Brach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "265264862",
+        "youtubeChannelId": "UCE3E-d8dUieqIbKYIO5-pFg",
+        "youtubeDurationSeconds": 3215
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000784416814",
+      "score": 101,
+      "record": {
+        "podcast": "Tara Brach",
+        "episode": "Meditation: Embodying Acceptance and Care (16:05 min.)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_YX4f7FhCrU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guided Meditation: Embodying Acceptance and Care | Tara Brach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "265264862",
+        "youtubeChannelId": "UCE3E-d8dUieqIbKYIO5-pFg",
+        "youtubeDurationSeconds": 914
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716588838",
+      "score": 101,
+      "record": {
+        "podcast": "Tara Brach",
+        "episode": "Meditation: Resting in Wakeful Presence (18:55 min.)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cBFEOtppoz4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Guided Meditation Resting In Wakeful Presence, with Tara Brach",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "265264862",
+        "youtubeChannelId": "UCE3E-d8dUieqIbKYIO5-pFg",
+        "youtubeDurationSeconds": 1129
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706854396",
+      "score": 110,
+      "record": {
+        "podcast": "LA MENTE RISVEGLIATA - pensa come la foresta",
+        "episode": "PUNTATA 20 | LA MENTE RISVEGLIATA - pensa come la foresta",
+        "youtubeUrl": "https://www.youtube.com/watch?v=2MfvSvkjx6U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 20 - LA MENTE RISVEGLIATA - pensa come la foresta",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1799745097",
+        "youtubeChannelId": "UCkbHOQV08QUHAjd6BQphS7w",
+        "youtubeDurationSeconds": 908
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640507550",
+      "score": 106,
+      "record": {
+        "podcast": "Anima Ribelle Podcast con Ellis De Bona",
+        "episode": "48: Meditazione per scoprire il desiderio più profondo della tua anima",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nIdVmmvOv_M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Meditazione per scoprire il desiderio più profondo della tua anima",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1641656955",
+        "youtubeChannelId": "UCEiWaRcmQLPPg1WqfJ41hiQ",
+        "youtubeDurationSeconds": 615
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805326380",
+      "score": 103,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione |  La moltiplicazione dei pani: abbiamo ancora il coraggio di sperare? | Marco 6,30-44",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cKYoHJROcVA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La moltiplicazione dei pani: abbiamo ancora il coraggio di sperare? | Marco 6,30-44",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2564
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802778156",
+      "score": 103,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | Quando il futuro sembra chiuso: il Dio che sarà con noi | Esodo 3",
+        "youtubeUrl": "https://www.youtube.com/watch?v=34J5NTQtuT4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando il futuro sembra chiuso: il Dio che sarà con noi | Esodo 3",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2337
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801283534",
+      "score": 102,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | Quando Dio tace: imparare a restare nel Sabato Santo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I_JW-ABfPeM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando Dio tace: imparare a restare nel Sabato Santo | Davide Galliani",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2636
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799864188",
+      "score": 103,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Seminario |  Martin Lutero e la Sola Scriptura: il vero significato della Riforma protestante",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4JxcFsHZ-Ok",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Martin Lutero e la Sola Scriptura: il vero significato della Riforma protestante",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 1823
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798169372",
+      "score": 103,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione |  Quando non dobbiamo più giustificare noi stessi | Speciale Riforma 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Zrm2eWJaHuY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando non dobbiamo più giustificare noi stessi | Speciale Riforma 2026",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2734
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790909749",
+      "score": 102,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | Quando Gesù non è come te lo aspettavi | Vangelo di Marco c.8",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0zq89ZkiSzU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando Gesù non è come te lo aspettavi | Vangelo di Marco c.8 spiegato",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2249
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786960693",
+      "score": 103,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | Quando pensiamo di conoscere già Gesù: Marco 6,1-6",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kLJiskhiC1k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quando pensiamo di conoscere già Gesù | Marco 6,1-6",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 1440
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773707518",
+      "score": 101,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | La fede come orientamento nel mistero: una rilettura di Ebrei 11",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jKpxIrY5f8w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La fede come orientamento nel mistero | Ebrei 11",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 3051
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772660055",
+      "score": 102,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | L'indemoniato di Gerasa: quando Cristo ti restituisce a te stesso",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VO6sAK5tb4s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'indemoniato di Gerasa: quando Cristo ti restituisce a te stesso | Marco 5",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2128
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768386376",
+      "score": 102,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus · Predicazione | Oltre l'illusione. Quando il diavolo cita la Bibbia.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5PdEWvrjaz0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oltre l’illusione | Quando il diavolo cita la Bibbia | Davide Galliani",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2383
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718410649",
+      "score": 112,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus #3 | Panoramica della teologia della salvezza nel Nuovo Testamento | Davide Galliani",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yTCVTppXCoA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Panoramica della teologia della salvezza nel Nuovo Testamento | Lectio Galliani EP3",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2392
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716276927",
+      "score": 112,
+      "record": {
+        "podcast": "Riflessioni Teologiche | Teologia per una fede adulta",
+        "episode": "Bonus #2 | Panoramica della teologia della salvezza nell'Antico Testamento | Davide Galliani",
+        "youtubeUrl": "https://www.youtube.com/watch?v=19_--V5cjwY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Panoramica della teologia della salvezza nell'Antico Testamento | Lectio Galliani EP2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1787782009",
+        "youtubeChannelId": "UCusAY9PIwtde-nqovgGVYfw",
+        "youtubeDurationSeconds": 2334
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734204736",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "1035 - Why Porn Is Spiritually Dangerous For Christians",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PXEaz5GHuUQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Porn Is Spiritually Dangerous for Christians",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 687
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733137966",
+      "score": 104,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "1031 - What To Do If Your Child Has Seen Porn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JU7T1dPwOf0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What To Do If Your Child Has Seen Porn | Wellbeing",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 660
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000730977968",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "1023 - This Is Why Jesus Didn't Give In To Lust & Porn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g9cxpRku4h4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "This Is Why Jesus Didn't Give In To Lust & Porn",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 722
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728392599",
+      "score": 102,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "1015 - Broke But Desperate to Quit Porn?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3dSSznnc7ps",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Broke But Desperate to Quit Porn? Watch This",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 1203
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000726507786",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "1007 - Why Avoidant Men Choose Porn Over Intimacy (And How to Help)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BtZDVZ2K2-o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Avoidant Men Choose Porn Over Intimacy (And How to Help)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 705
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722950888",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "994 - Porn and Trauma: The Hidden Connection",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KCyHfdjnkQs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Porn and Trauma: The Hidden Connection",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 756
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000722656778",
+      "score": 104,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "992 - How To Reset Your Brain After A Relapse",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NMU8qy-0Cq4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Reset Your Brain in 24 Hours After a Relapse",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 665
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000721950585",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "990 - From Shame to Salvation: Rebuilding Your Faith After Porn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mnWTrq494vI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Shame to Salvation: Rebuilding Your Faith After Porn",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 678
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000720090685",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "982 - Uncomfortable Truth: Confidence Takes Courage",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WYPODIwIYOg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Uncomfortable Truth: Confidence Takes Courage",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 674
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000718849781",
+      "score": 103,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "978 - Becoming Who You’re Meant to Be in Christ",
+        "youtubeUrl": "https://www.youtube.com/watch?v=63JPTJaBs5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Becoming Who You’re Meant to Be in Christ",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 1383
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000717754834",
+      "score": 103,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "974 - The Role of Friendship in a Man's Journey",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TCeBb9azByY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Role of Friendship in a Man's Journey",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 651
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715596605",
+      "score": 106,
+      "record": {
+        "podcast": "Man Within Podcast",
+        "episode": "966 - How To Discover Your Purpose In Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NCnQlcQCYrg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How To Discover Your Purpose In Life",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1527509233",
+        "youtubeChannelId": "UCEl12fQIioRLTvpaJFHUFMw",
+        "youtubeDurationSeconds": 1414
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792593373",
+      "score": 106,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LwQQ7nBCGSs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How did a few hundred Spanish soldiers topple two empires? – Si Sheppard",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 5844
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772996754",
+      "score": 106,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Ada Palmer – Machiavelli is the most misunderstood thinker of all time",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U1FrhkLQnCI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Machiavelli is the most misunderstood thinker of all time – Ada Palmer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 7701
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769103072",
+      "score": 106,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Reiner Pope – Chip design from the bottom up",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oIk3R-sMX5o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Chip design from the bottom up – Reiner Pope",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 4820
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753675325",
+      "score": 106,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Ada Palmer – Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PAIhVfGbREA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird – Ada Palmer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 7340
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000725163932",
+      "score": 106,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "How Hitler almost starved Britain – Sarah Paine",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SdMgOXfSBQw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sarah Paine – How Hitler almost starved Britain",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 5768
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000575454628",
+      "score": 104,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Will MacAskill - Longtermism, Altruism, History, & Technology",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SMEfl5maB8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Will MacAskill - Longtermism, Effective Altruism, History, & Technology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 3423
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000568843669",
+      "score": 106,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Sam Bankman-Fried - Crypto, Altruism, and Leadership",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5Af0d2DbK5w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sam Bankman-Fried - Crypto, FTX, Altruism, & Leadership",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 2771
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000559667223",
+      "score": 103,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Stephen Grugett (Manifold Markets Founder) - Predictions Markets & Revolutionizing Governance",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XoRXrnHg084",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Manifold Markets Founder - Predictions Markets & Revolutionizing Governance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 3054
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000552080284",
+      "score": 103,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Richard Hanania - Foreign Policy, Fertility, and Wokeness",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QyWs-XomCk0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Richard Hanania - Foreign Policy, Fertility, and Experts",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 3723
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000500544934",
+      "score": 100,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Uncle Bob - The Long Reach of Code",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ldTPVd3vO9Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Uncle Bob - The Long Reach of Code, Automating Programming, and Developing Coding Talent",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 2751
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000498880373",
+      "score": 100,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Scott Young - Ultralearning",
+        "youtubeUrl": "https://www.youtube.com/watch?v=R5sBycV80c8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scott Young - Ultralearning, The MIT Challenge",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 5938
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000489685556",
+      "score": 102,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Robin Hanson - The Long View",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aagyRGKv66g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Robin Hanson - The Long View and The Elephant in the Brain",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 6030
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000489146658",
+      "score": 102,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Jason Crawford - The Roots of Progress",
+        "youtubeUrl": "https://www.youtube.com/watch?v=otyrj5SnS4I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jason Crawford - The Roots of Progress & the History of Technology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 2918
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000476263301",
+      "score": 104,
+      "record": {
+        "podcast": "Dwarkesh Podcast",
+        "episode": "Bryan Caplan - Nurturing Orphaned Ideas",
+        "youtubeUrl": "https://www.youtube.com/watch?v=r4AkTmqvWzM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bryan Caplan - Nurturing Orphaned Ideas, Education, and UBI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T15:26:24.952842+00:00",
+        "appleCollectionId": "1516093381",
+        "youtubeChannelId": "UCXl4i9dYBrFOabk0xGmbkRA",
+        "youtubeDurationSeconds": 3433
+      },
+      "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
