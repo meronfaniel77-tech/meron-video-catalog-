@@ -333041,6 +333041,526 @@
       },
       "sourceGeneratedAt": "2026-12-29T13:54:40.180811+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807657238",
+      "score": 110,
+      "record": {
+        "podcast": "ZuguVerso",
+        "episode": "GTA 6 è un CAPOLAVORO? + GOTY ed ANNUNCI 🎮 ZuguVerso Ep. 134",
+        "youtubeUrl": "https://www.youtube.com/watch?v=U6utofIOulk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GTA 6 è un CAPOLAVORO? (No Spoiler) + GOTY ed ANNUNCI 🎮 ZuguVerso Ep. 134",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1667574723",
+        "youtubeChannelId": "UCD7VT_JX41ueHaPhhl7ZEMA",
+        "youtubeDurationSeconds": 10705
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790451091",
+      "score": 104,
+      "record": {
+        "podcast": "MONDOSERIE. Il podcast",
+        "episode": "Untold / 1: sport, corruzione e megalomania | Documentari",
+        "youtubeUrl": "https://www.youtube.com/watch?v=C59DntPwlio",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Untold / 1: sport, corruzione e megalomania",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1565721920",
+        "youtubeChannelId": "UCwXpMjWOcPbFwdit0QJNnXQ",
+        "youtubeDurationSeconds": 2030
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773368912",
+      "score": 104,
+      "record": {
+        "podcast": "MONDOSERIE. Il podcast",
+        "episode": "The Boys, super-satira superata dalla realtà | Nuovi classici",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_XB9lL_IpQs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Boys, super-satira superata dalla realtà",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1565721920",
+        "youtubeChannelId": "UCwXpMjWOcPbFwdit0QJNnXQ",
+        "youtubeDurationSeconds": 1469
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000705803419",
+      "score": 104,
+      "record": {
+        "podcast": "MONDOSERIE. Il podcast",
+        "episode": "Love, Death & Robots: le migliori puntate, in attesa della stagione 4 | Animazione",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b0Ntz8mWgYk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Love, Death & Robots: le migliori puntate, in attesa della stagione 4",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1565721920",
+        "youtubeChannelId": "UCwXpMjWOcPbFwdit0QJNnXQ",
+        "youtubeDurationSeconds": 1290
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000695743778",
+      "score": 104,
+      "record": {
+        "podcast": "MONDOSERIE. Il podcast",
+        "episode": "Devilman Crybaby, dobbiamo temere i mostri o gli umani? |  Animazione",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QYvp1f5Vyb0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Devilman Crybaby, dobbiamo temere i mostri o gli umani?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1565721920",
+        "youtubeChannelId": "UCwXpMjWOcPbFwdit0QJNnXQ",
+        "youtubeDurationSeconds": 630
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808127397",
+      "score": 104,
+      "record": {
+        "podcast": "House of R",
+        "episode": "‘Dune: Part Three’ Deep Dive",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I_rjtZJ_OhY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "‘Dune: Part Three’ Deep Dive | House of R",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1703286315",
+        "youtubeChannelId": "UCD-gEqpQXkH5ICMSausJ02g",
+        "youtubeDurationSeconds": 8299
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805455105",
+      "score": 104,
+      "record": {
+        "podcast": "House of R",
+        "episode": "‘Blade Runner 2099’ Deep Dive",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wjNGRgttuNw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "‘Blade Runner 2099’ Deep Dive | House of R",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1703286315",
+        "youtubeChannelId": "UCD-gEqpQXkH5ICMSausJ02g",
+        "youtubeDurationSeconds": 9323
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803409204",
+      "score": 102,
+      "record": {
+        "podcast": "House of R",
+        "episode": "‘Fellowship of the Ring’ Revisited Episode 4: Tom Bombadil and Movie Mailbag With Brennan Lee Mulligan and Jessica Smetana | Fellowship of the Pod",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3s1nSu8WLIU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "‘Fellowship of the Ring’ 4 with Brennan Lee Mulligan and Jessica Smetana | Fellowship of the Pod",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1703286315",
+        "youtubeChannelId": "UCD-gEqpQXkH5ICMSausJ02g",
+        "youtubeDurationSeconds": 11788
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742060804",
+      "score": 104,
+      "record": {
+        "podcast": "House of R",
+        "episode": "The Holiday Gift Swap: ‘Avatar: Fire and Ash’ for ‘Interview With the Vampire’ Season 2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wk0ie6eqcjk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Holiday Gift Swap: ‘Avatar: Fire and Ash’ for ‘Interview With the Vampire’ Season 2| House of R",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1703286315",
+        "youtubeChannelId": "UCD-gEqpQXkH5ICMSausJ02g",
+        "youtubeDurationSeconds": 7514
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809714573",
+      "score": 102,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Bass X Machina, recensione della serie Netflix su Bass Reeves | 17x13",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KAJ2Ql-tvng",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bass X Machina review: Steampunk Bass Reeves on Netflix | 17x13",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 4113
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808614087",
+      "score": 101,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "American Hostage, recensione della serie MGM+ con Jon Hamm | 17x12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eIPhYcF4szA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "American Hostage review: Jon Hamm and a radio kidnapping | 17x12",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 5058
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806111346",
+      "score": 101,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "VisionQuest, recensione della serie Marvel su Disney+ | 17x10",
+        "youtubeUrl": "https://www.youtube.com/watch?v=f8dWUoIKINo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "VisionQuest recensione: su Disney+ si salva solo James Spader | 17x10",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 4164
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804778209",
+      "score": 104,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Brothers, la serie Apple TV con McConaughey e Harrelson | 17x09",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ACdpjUFhpkE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Brothers recensione: McConaughey e Harrelson su Apple TV | 17x09",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 2811
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803528136",
+      "score": 103,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Peccato, recensione della serie HBO Max di Emanuela Fanelli | 17x08",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QdJyfZVtf5Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Peccato recensione: Emanuela Fanelli su HBO Max vale Boris? | 17x08",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 4187
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802182348",
+      "score": 101,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Carrie, recensione della serie Prime Video di Mike Flanagan | 17x07",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EWDjtuk2KZI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Carrie recensione: Flanagan rifà Stephen King su Prime Video | 17x07",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 3491
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800702849",
+      "score": 104,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "A Tale of Two Cities con Kit Harington: recensione | 17x06",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YvvuL_KYhkY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Tale of Two Cities recensione: il Dickens di Kit Harington | 17x06",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 2186
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799325362",
+      "score": 102,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Goldrake, recensione del seguito a fumetti di Ufo Robot | 17x05",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5SpfW111Z1Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Goldrake fumetto recensione: il seguito francese di Ufo Robot | 17x05",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 3687
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778485145",
+      "score": 103,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Supergirl: recensione film contro fumetto + Parole Serie | 16x45",
+        "youtubeUrl": "https://www.youtube.com/watch?v=606aHAPgZOI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Supergirl recensione: il film contro il fumetto in sei round | 16x45",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 4314
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777498243",
+      "score": 102,
+      "record": {
+        "podcast": "Sono Cose Serie - Serie tv, fumetti e oltre.",
+        "episode": "Masters of the Universe, recensione del film + Parole Serie | 16x44",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qQ13ypovJ2I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Masters of the Universe recensione: il film è un lungo spot? | 16x44",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "594531493",
+        "youtubeChannelId": "UCp-qShApZNV0vD0kkOzaV3g",
+        "youtubeDurationSeconds": 3384
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809741983",
+      "score": 103,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "PopKop KaPop X (TNG S2E10)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Wy13-ps7FSM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 657: PopKop KaPop X (TNG S2E10)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 5121
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807389762",
+      "score": 106,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "Muddy Pagh Hole (TNG S2E8)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lpYB0Y_BBhA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 654: Muddy Pagh Hole (TNG S2E8)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 4748
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806132711",
+      "score": 103,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "White Yoda (TNG S2E7)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pD1J2p5L9iI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 654: White Yoda (TNG S2E7)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 5147
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804821079",
+      "score": 106,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "Soft Trolley Problem (TNG S2E6)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rvOJp2MjI2Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 653: Soft Trolley Problem (TNG S2E6)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 4205
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803551751",
+      "score": 103,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "Three is None, Six is One (TNG S2E5)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=juPSLSQ1CEU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 652: Three is None, Six is One (TNG S2E5)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 4066
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802204898",
+      "score": 106,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "Purple Light District (TNG S2E4)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lB2CIERg65c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 651: Purple Light District (TNG S2E4)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 4293
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800724473",
+      "score": 100,
+      "record": {
+        "podcast": "The Greatest Generation",
+        "episode": "Me Too, But Good (TNG S2E3)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iqcVIg38GEM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TGG 650: Me Too, But Good (TNG S2E3)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T02:07:04.117990+00:00",
+        "appleCollectionId": "1078225050",
+        "youtubeChannelId": "UCIl-L_h1ghOlGV--tx07Hyw",
+        "youtubeDurationSeconds": 4301
+      },
+      "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
