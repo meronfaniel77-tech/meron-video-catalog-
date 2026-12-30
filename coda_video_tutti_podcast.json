@@ -333561,6 +333561,506 @@
       },
       "sourceGeneratedAt": "2026-12-30T02:07:03.466599+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768506766",
+      "score": 104,
+      "record": {
+        "podcast": "JOE T VANNELLI Podcast  \"Slave To The Rhythm\"",
+        "episode": "JOE T VANNELLI Podcast Ep 821",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4i9mmYdQn-w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOE T VANNELLI Podcast Ep 821",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1846569208",
+        "youtubeChannelId": "UCrSh8D5DkJa0CWSn1s3WLuQ",
+        "youtubeDurationSeconds": 3638
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766605293",
+      "score": 104,
+      "record": {
+        "podcast": "JOE T VANNELLI Podcast  \"Slave To The Rhythm\"",
+        "episode": "JOE T VANNELLI Podcast Ep 819",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zooTurKzvBI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "JOE T VANNELLI Podcast Ep 819",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1846569208",
+        "youtubeChannelId": "UCrSh8D5DkJa0CWSn1s3WLuQ",
+        "youtubeDurationSeconds": 3681
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752481620",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo EDOARDO PRATI Ep. 39",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3yEp3fk_mcY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "now we understand EDOARDO PRATI Ep. 39",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 3102
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746338558",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo MARA SATTEI | Storie dall'arte Ep.39",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jkVNMZ-HcLw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Now we understand MARA SATTEI | Stories from Art Ep. 39",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 1248
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738103846",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo IRENE FACHERIS // Storie dall'arte Ep. 34",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v3SZk3ObqgI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "nowweunderstand IRENE FACHERIS // Stories from art Ep. 34",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 2719
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736576122",
+      "score": 108,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo MAX COLLINI - OFFLAGA DISCO PAX // Storie dall'arte Ep. 33",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eWiGotvugKQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "now we understand MAX COLLINI - OFFLAGA DISCO PAX // Stories from Art Ep. 33",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 2259
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735376311",
+      "score": 104,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo LUCA RAVENNA Ep. 34 Live!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UKYfM6jiUqI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "now we understand LUCA RAVENNA Ep. 34 Live!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 3148
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728043412",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo SICK LUKE Ep. 33",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rZqPwyU5mSg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "now we understand SICK LUKE Ep. 33",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 2104
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716096286",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo ROBERTO SAVIANO Ep. 30",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ohwhMfWnlso",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "nowweunderstand ROBERTO SAVIANO Ep. 30",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 3341
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000704583679",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo MICHELE BRAVI // Storie dall'arte Ep. 14",
+        "youtubeUrl": "https://www.youtube.com/watch?v=De-0SJORzc0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "nowweunderstand MICHELE BRAVI // Stories from art Ep. 14",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 1454
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000681115271",
+      "score": 104,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo NITRO Ep.16 LIVE!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OMsUnvgkqfs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LET'S UNDERSTAND NITRO Ep.16 LIVE!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 2451
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000679737964",
+      "score": 106,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo VITTORIO PETTINATO Ep.14 LIVE!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eDt7BrU7gUk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "nowweunderstand VITTORIO PETTINATO Ep.14 LIVE!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 2448
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674444937",
+      "score": 104,
+      "record": {
+        "podcast": "adessocapiamo",
+        "episode": "adessocapiamo STEFANO NAZZI Ep.1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=m07rVUxlVvg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Now we understand STEFANO NAZZI Ep.1",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1776142885",
+        "youtubeChannelId": "UCAnintp5rTcuGrMFWTFPQeg",
+        "youtubeDurationSeconds": 2073
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000508877432",
+      "score": 103,
+      "record": {
+        "podcast": "Metalitalia Podcast",
+        "episode": "2 - Marilyn Manson, i fatti, la psicologia e le reazioni dei fan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gEz7bgHBYwo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S1E02 - METALITALIA PODCAST - Marilyn Manson, i fatti, la psicologia e le reazioni dei fan.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1551303352",
+        "youtubeChannelId": "UCUdAwdGHsBnGMuKEmHDZ02Q",
+        "youtubeDurationSeconds": 1526
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804853531",
+      "score": 112,
+      "record": {
+        "podcast": "Pizza e Dischi",
+        "episode": "ULTIMO, CREMONINI, ELISA, SANREMO ed EUROVISION: come si prepara una voce per il live | EP16 con Eleonora Bruni",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NxgIyhV5K5U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The VOCAL COACH for ULTIMO, ELISA, CREMONINI, RAMAZZOTTI and many others | EP16 with Eleonora Bruni",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1895600337",
+        "youtubeChannelId": "UCs__tRwVFBP6TyPCEI9wQgA",
+        "youtubeDurationSeconds": 4105
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802263775",
+      "score": 110,
+      "record": {
+        "podcast": "Pizza e Dischi",
+        "episode": "⁠ARTISTI, PLAYLIST E CONTRATTI: il lavoro di una LABEL come MAST (BELIEVE) | EP15 con Paolo Colavolpe",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zwD6N3YSGiI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ARTISTS, PLAYLISTS AND CONTRACTS: The work of a LABEL like MUST (BELIEVE) | EP15 with Paolo Colav...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1895600337",
+        "youtubeChannelId": "UCs__tRwVFBP6TyPCEI9wQgA",
+        "youtubeDurationSeconds": 3989
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801992375",
+      "score": 102,
+      "record": {
+        "podcast": "Rockonteurs with Gary Kemp and Guy Pratt",
+        "episode": "Legendary producer John Leckie chats to the Rockonteurs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xlfmjupa4s8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Legendary record producer John Leckie joins the Rockonteurs podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1530701242",
+        "youtubeChannelId": "UCz902KiwFM9FthzFVd-WUlQ",
+        "youtubeDurationSeconds": 5092
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808569452",
+      "score": 112,
+      "record": {
+        "podcast": "Oliver Heldens presents Heldeep Radio",
+        "episode": "Heldeep Radio #650 [HI-LO live at Dockyard Festival ADE, HILOMATIK stage 2026]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7WtcCFhpL54",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oliver Heldens - Heldeep Radio #650 - HI-LO live at Dockyard Festival ADE, HILOMATIK stage",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1236253646",
+        "youtubeChannelId": "UC-EVnno6x6-aAG6g1ZVoN3A",
+        "youtubeDurationSeconds": 7156
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807317485",
+      "score": 106,
+      "record": {
+        "podcast": "Oliver Heldens presents Heldeep Radio",
+        "episode": "Heldeep Radio #649",
+        "youtubeUrl": "https://www.youtube.com/watch?v=keqW4BrFy00",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oliver Heldens - Heldeep Radio #649",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1236253646",
+        "youtubeChannelId": "UC-EVnno6x6-aAG6g1ZVoN3A",
+        "youtubeDurationSeconds": 3655
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806062329",
+      "score": 106,
+      "record": {
+        "podcast": "Oliver Heldens presents Heldeep Radio",
+        "episode": "Heldeep Radio #648",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w6a1P86mrwo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oliver Heldens - Heldeep Radio #648",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1236253646",
+        "youtubeChannelId": "UC-EVnno6x6-aAG6g1ZVoN3A",
+        "youtubeDurationSeconds": 3744
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804733456",
+      "score": 106,
+      "record": {
+        "podcast": "Oliver Heldens presents Heldeep Radio",
+        "episode": "Heldeep Radio #647",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7bB4cVzvVVM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oliver Heldens - Heldeep Radio #647",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1236253646",
+        "youtubeChannelId": "UC-EVnno6x6-aAG6g1ZVoN3A",
+        "youtubeDurationSeconds": 3635
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803477767",
+      "score": 106,
+      "record": {
+        "podcast": "Oliver Heldens presents Heldeep Radio",
+        "episode": "Heldeep Radio #646",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HLcXHQ8cfRA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oliver Heldens - Heldeep Radio #646",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1236253646",
+        "youtubeChannelId": "UC-EVnno6x6-aAG6g1ZVoN3A",
+        "youtubeDurationSeconds": 3692
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802134105",
+      "score": 106,
+      "record": {
+        "podcast": "Oliver Heldens presents Heldeep Radio",
+        "episode": "Heldeep Radio #645",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QCUy74ethd0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oliver Heldens - Heldeep Radio #645",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1236253646",
+        "youtubeChannelId": "UC-EVnno6x6-aAG6g1ZVoN3A",
+        "youtubeDurationSeconds": 3791
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802324785",
+      "score": 100,
+      "record": {
+        "podcast": "Gianluca Gazzoli",
+        "episode": "Con Giulio Maria Papi e Filippo Carossino capitani della Nazionale di basket in carrozzina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PJTwTBgDi2c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Filippo Carossino e Giulio Maria Papi ospiti a Gazzology",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1630164444",
+        "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
+        "youtubeDurationSeconds": 980
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757470542",
+      "score": 101,
+      "record": {
+        "podcast": "Gianluca Gazzoli",
+        "episode": "In studio Maria Elise Sabbione aka Marymarketingirlie",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SmDkFUDuJ6E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gazzology – Episode of December 15, 2026 / Guest Maria Elise Sabbione - Marymarketingirlie",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T13:06:46.818902+00:00",
+        "appleCollectionId": "1630164444",
+        "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
+        "youtubeDurationSeconds": 3298
+      },
+      "sourceGeneratedAt": "2026-12-30T13:06:46.029358+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
