@@ -335061,6 +335061,1206 @@
       },
       "sourceGeneratedAt": "2026-12-30T15:26:24.352639+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804352717",
+      "score": 110,
+      "record": {
+        "podcast": "Ad Fontes",
+        "episode": "Ep.88: Calvino e le Istituzioni della religione cristiana",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NL3-F8VAaPM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.88: Calvino e le Istituzioni della religione cristiana (Libro III)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1771379628",
+        "youtubeChannelId": "UCUnW1c47HlR7H-80asVDpRw",
+        "youtubeDurationSeconds": 1970
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803172854",
+      "score": 110,
+      "record": {
+        "podcast": "Ad Fontes",
+        "episode": "Ep.87: Calvino e le Istituzioni della Religione Cristiana",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lqivEwMncVw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.87: Calvino e le Istituzioni della Religione Cristiana (Libro 2)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1771379628",
+        "youtubeChannelId": "UCUnW1c47HlR7H-80asVDpRw",
+        "youtubeDurationSeconds": 2261
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801676363",
+      "score": 112,
+      "record": {
+        "podcast": "Ad Fontes",
+        "episode": "Ep.86: Calvino e le Istituzioni della religione cristiana (Primo libro)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bcdNgwNP4as",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep.86: Calvino e le Istituzione delle religione cristiana (Primo libro)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1771379628",
+        "youtubeChannelId": "UCUnW1c47HlR7H-80asVDpRw",
+        "youtubeDurationSeconds": 2033
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801720184",
+      "score": 100,
+      "record": {
+        "podcast": "Machine Gods",
+        "episode": "The 10 Biggest Losers from Jensen Huang’s Fall + The METR Report That Scared Us",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hEV8b5jNbYg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang is out: The 10 biggest losers from the Nvidia fallout",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "6812430636",
+        "youtubeChannelId": "UCgx8lqX3QsHgH0bQq7-EHVg",
+        "youtubeDurationSeconds": 3557
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806542933",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "IA no Agro: Dados, Crédito e Logística para Cortar Custos",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NpisZA3e89s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IA no Agro: Dados, Crédito e Logística para Cortar Custos | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 4841
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801049680",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Como é ser CIO e CISO na gigante chinesa dona do TikTok",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gim80ofztRg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Como é ser CIO e CISO na gigante chinesa dona do TikTok | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6915
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798503646",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Perícia e Computação Forense: Como Trabalha um Perito Criminal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bYWGlqony2Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perícia e Computação Forense: Como Trabalha um Perito Criminal | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 8849
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793639945",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "SRE e Observabilidade: A Jornada Real da UNICRED",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nTL-QFDH4Eg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SRE e Observabilidade: A Jornada Real da UNICRED | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 7896
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792041024",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Como 10.000 agentes de IA quebraram um problema de 1 milhão de dólares",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Aw-OPY2sJk4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Como 10.000 agentes de IA quebraram um problema de 1 milhão de dólares | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 1119
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788660525",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "DevEx: O Desenvolvedor no Centro da Tempestade da IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AH707gNAywk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DevEx: O Desenvolvedor no Centro da Tempestade da IA | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 5618
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000786039076",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "IA no Design: Ferramenta Real ou Armadilha Criativa?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jqEVbCQLS2U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IA no Design: Ferramenta Real ou Armadilha Criativa? | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6420
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000782944241",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Porquê ter MDM e Governança antes de escalar o uso de IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XA-yj-0lYvA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Porquê ter MDM e Governança antes de escalar o uso de IA | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6267
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000780039068",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Como letrar equipes não técnicas e ter ganho real com IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zcB-mg9yiSE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Como letrar equipes não técnicas e ter ganho real com IA | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6217
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778878600",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Como Criar Times de Alta Performance em Tecnologia",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K-n98kqYjT0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Como Criar Times de Alta Performance em Tecnologia | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6033
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776891955",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Governança de Dados no Agro: Do IoT ao Self-Service com IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jE1ZLmkBSEE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Governança de Dados no Agro: Do IoT ao Self-Service com IA | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 4967
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773102858",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "High-Impact IC: 3 Pilares para Sobreviver à Era dos Agentes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5HzKpiCft_A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "High-Impact IC: 3 Pilares para Sobreviver à Era dos Agentes | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 5620
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772020256",
+      "score": 100,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Observabilidade Moderna: Do APM aos Agentes de IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yKnwdYwK_hE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Observabilidade Moderna: Do APM aos Agentes de IA | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 7657
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770960732",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Gestão de Produto com IA: O Upstream Ainda é o Gargalo?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mE7h1etSL7w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Gestão de Produto com IA: O Upstream Ainda é o Gargalo? | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 3745
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769815717",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Pós-Graduação em Cybersegurança e IA: O que o mercado exige",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ygdjAoCY4N8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Pós-Graduação em Cybersegurança e IA: O que o mercado exige | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 4626
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000768758529",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Comunidade Tech: Como Criar e Liderar na Era da IA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=a5_Hssu5fG0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Comunidade Tech: Como Criar e Liderar na Era da IA | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6509
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767564041",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "IA na Operação de TI: Eficiência e Desafios na Prática",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5L6tKi8s5Iw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IA na Operação de TI: Eficiência e Desafios na Prática | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6668
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764369773",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Spec Driven Design com IA: Engenharia de Software na Prática (PARTE 2)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kjRmFPr55-o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Spec Driven Design com IA: Engenharia de Software na Prática (PARTE 2) | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6043
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763238250",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Engenharia de Software com IA: Spec Driven Design na Prática (Hands-on)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bOkWOchoSZE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Engenharia de Software com IA: Spec Driven Design na Prática (Hands-on) | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 9866
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760237021",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Confraria Tech: IA, CTOs e o Futuro do Mercado Digital",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hU1uVzkTLKg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Confraria Tech: IA, CTOs e o Futuro do Mercado Digital | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 7505
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000757246397",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "Mulheres na Tech: Liderança e Inspiração | Especial Mês da Mulher",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jzzYvY_62Lw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mulheres na Tech: Liderança e Inspiração | Especial Mês da Mulher | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 5339
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754636759",
+      "score": 100,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "EUA vs. Irã: A Ética da IA em Campo de Batalha",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SBLAMpXGJ5c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EUA vs. Irã: A Ética da IA em Campo de Batalha. | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6492
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753027894",
+      "score": 104,
+      "record": {
+        "podcast": "PPT Não Compila | Tecnologia, IA e Programação",
+        "episode": "OnStar: Carros conectados e a Revolução de Dados na GM",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kEcRm4Rfr8M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "OnStar: Carros conectados e a Revolução de Dados na GM | PPT Não Compila Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1592357026",
+        "youtubeChannelId": "UCOvTsuQyJq-fpydse7BY2PQ",
+        "youtubeDurationSeconds": 6169
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807049127",
+      "score": 106,
+      "record": {
+        "podcast": "Risorse Artificiali AI Engineering in italiano",
+        "episode": "Image Editing AI: Nano Banana 3 e Ideogram",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oQWP8SrtM8k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Image Editing AI: Nano Banana 3 and Ideogram",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1816213074",
+        "youtubeChannelId": "UCYQgzIby7QHkXBonTWk-2Fg",
+        "youtubeDurationSeconds": 4153
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804548930",
+      "score": 102,
+      "record": {
+        "podcast": "Risorse Artificiali AI Engineering in italiano",
+        "episode": "Full Self-Driving di Tesla in Italia: world model in locale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=23Ul0jd56B8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tesla's Full Self-Driving in Italy: local world model",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1816213074",
+        "youtubeChannelId": "UCYQgzIby7QHkXBonTWk-2Fg",
+        "youtubeDurationSeconds": 4396
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806993995",
+      "score": 104,
+      "record": {
+        "podcast": "Edicola Cloud",
+        "episode": "E[113] AWS e Azure: l'UE vuole spezzare il lock-in - Quanto consuma davvero ChatGPT? - Samsung: 14,5 miliardi per raffreddare l'AI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PAqsET3G2Wk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "E[113] AWS e Azure: l'UE vuole spezzare il lock-in - Quanto consuma davvero ChatGPT? - Samsung: 1...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1734969679",
+        "youtubeChannelId": "UCodVI5zpFtkSqY1yafjZV1Q",
+        "youtubeDurationSeconds": 871
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805727202",
+      "score": 102,
+      "record": {
+        "podcast": "Edicola Cloud",
+        "episode": "E[112] La rete italiana non basta per tutti i data center - Samsung li vuole galleggianti - Amazon sfida i modelli cinesi (e NVIDIA)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DyZhah_Gx3o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "E[112] La rete italiana non basta per tutti i data center - Samsung li vuole galleggianti - Amazo...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1734969679",
+        "youtubeChannelId": "UCodVI5zpFtkSqY1yafjZV1Q",
+        "youtubeDurationSeconds": 1091
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804415663",
+      "score": 102,
+      "record": {
+        "podcast": "Edicola Cloud",
+        "episode": "E[111] Le Big Tech si indebitano per l'AI - Microsoft vuole risolvere i blackout in un'ora - Claude riscrive le API di Claude",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RgQdbjpMEEk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "E[111] Le Big Tech si indebitano per l'AI - Microsoft vuole risolvere i blackout in un'ora - Clau...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1734969679",
+        "youtubeChannelId": "UCodVI5zpFtkSqY1yafjZV1Q",
+        "youtubeDurationSeconds": 1174
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803158519",
+      "score": 103,
+      "record": {
+        "podcast": "Edicola Cloud",
+        "episode": "E[110] Google Cloud: arriva Made with Europe - Trimestrale NVIDIA: 93% dei ricavi dai data center - Microsoft lancia 7 modelli AI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qFBAU8AjwT8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "E[110] Google Cloud: arriva Made with Europe - Trimestrale NVIDIA: 93% dei ricavi dai data center...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1734969679",
+        "youtubeChannelId": "UCodVI5zpFtkSqY1yafjZV1Q",
+        "youtubeDurationSeconds": 1283
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801763566",
+      "score": 103,
+      "record": {
+        "podcast": "Edicola Cloud",
+        "episode": "E[109] Poste: 600 milioni per i data center - TSMC investe in OpenAI e Anthropic - Linux: 948 exploit trovati dall'AI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q5jF0x0B6Ss",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "E[109] Poste: 600 milioni per i data center - TSMC investe in OpenAI e Anthropic - Linux: 948 exp...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1734969679",
+        "youtubeChannelId": "UCodVI5zpFtkSqY1yafjZV1Q",
+        "youtubeDurationSeconds": 990
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808571920",
+      "score": 112,
+      "record": {
+        "podcast": "Lex Fridman Podcast",
+        "episode": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1434243584",
+        "youtubeChannelId": "UCSHZKyawb77ixDdsGog4iWA",
+        "youtubeDurationSeconds": 9229
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805143809",
+      "score": 112,
+      "record": {
+        "podcast": "Lex Fridman Podcast",
+        "episode": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+        "youtubeUrl": "https://www.youtube.com/watch?v=69lmLakvDdE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1434243584",
+        "youtubeChannelId": "UCSHZKyawb77ixDdsGog4iWA",
+        "youtubeDurationSeconds": 13202
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802857471",
+      "score": 108,
+      "record": {
+        "podcast": "Lex Fridman Podcast",
+        "episode": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1434243584",
+        "youtubeChannelId": "UCSHZKyawb77ixDdsGog4iWA",
+        "youtubeDurationSeconds": 12074
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803081079",
+      "score": 99,
+      "record": {
+        "podcast": "Times Tech",
+        "episode": "Can Anthropic’s IPO stop the AI bubble bursting?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=unm8DQqLQPs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can Anthropic’s Record-Breaking IPO Stop the AI Bubble Bursting?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1233991021",
+        "youtubeChannelId": "UCDjOfuKr54UQ5AbZVB4b9Sw",
+        "youtubeDurationSeconds": 1251
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749613703",
+      "score": 104,
+      "record": {
+        "podcast": "Algoritmi",
+        "episode": "OPUS 4.6 e PRISM: vediamoli all’opera",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CdNpzf3l0Yk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CLAUDE OPUS 4.6 e PRISM: vediamoli all’opera",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1658256955",
+        "youtubeChannelId": "UCKssZEARhK7TT_5DEZmtMpw",
+        "youtubeDurationSeconds": 1670
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808197510",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Nvidia’s China problem keeps getting worse",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q3hoZCmV73s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nvidia’s China problem keeps getting worse | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 5429
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807815364",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Do you really want to talk to your computer?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dsQRCjBrAbI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Do you really want to talk to your computer? | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2180
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806941493",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The Muse Charm is not as silly as it looks",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aK2QWXVRG90",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Muse Charm is not as silly as it looks | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 5357
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806538355",
+      "score": 100,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The state of the Whoop dupes in 2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4H7ihrxyYNY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The state of the Whoop dupes in 2026 | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2360
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806354432",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The first phone’s killer app was talking",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aZXOQ4g-Ygg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The first phone’s killer app was talking | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2654
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805674886",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Jensen Huang's testimony does not compute",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tbHjX_0jVLA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang's testimony does not compute | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 6322
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805473642",
+      "score": 100,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The AI industry is begging you to make it stop",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ltO3cLJJcXk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The AI industry is begging you to make it stop | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2219
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805230483",
+      "score": 100,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "You need to buy your own domain",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q0vdr60YA_A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "You need to buy your own domain | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 1903
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805029841",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Newsletters aren't dead, but email might be",
+        "youtubeUrl": "https://www.youtube.com/watch?v=G1ROeJuAEwE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Newsletters aren't dead, but email might be | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2328
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804000256",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Big Tech is ready to spend even bigger to win in 2028",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Dhc46v0rZfQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Big Tech is ready to spend even bigger to win in 2028 | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2047
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803856969",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Jensen Huang is Donald Trump’s Special Boy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3wai0RyIFTk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang is Donald Trump’s Special Boy | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2292
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803609444",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Mike Schur has five minutes to get your attention",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4t1P7ED10OE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Mike Schur has five minutes to get your attention | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2441
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803093263",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The week everything fell apart",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B6RMk8mLs_8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The week everything fell apart | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 6083
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802960494",
+      "score": 100,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The gaming business after GTA VI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4p5iI_a1HTs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The gaming business after GTA VI | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2627
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802728905",
+      "score": 100,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "GTA VI is the love story of our times",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aodQae0bVt0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GTA VI is the love story of our times | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2280
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802525505",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "The impossible process of making a computer chip",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HR4_ABip0qM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The impossible process of making a computer chip | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2805
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801705022",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "What's really at stake in the Jensen Huang saga",
+        "youtubeUrl": "https://www.youtube.com/watch?v=niuBe7Ijc1w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What's really at stake in the Jensen Huang saga | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 7208
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801562813",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Jensen Huang resigns, and our HomeView review",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kVMp5m7-d_o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang resigns, and our HomeView review | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 3408
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000791521447",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Meta and Snap battle for your face",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZWA9h334GoQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Meta and Snap battle for your face | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 1891
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774085679",
+      "score": 104,
+      "record": {
+        "podcast": "The Vergecast",
+        "episode": "Google's new speaker and your smart home questions",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0ZEiIM6I0Qc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Google's new speaker and your smart home questions | The Vergecast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "430333725",
+        "youtubeChannelId": "UCddiUEpeqJcYeBxX1IVBKvQ",
+        "youtubeDurationSeconds": 2040
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806852803",
+      "score": 102,
+      "record": {
+        "podcast": "Latent Space: The AI Engineer Podcast",
+        "episode": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-30T21:36:23.811068+00:00",
+        "appleCollectionId": "1674008350",
+        "youtubeChannelId": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+        "youtubeDurationSeconds": 2185
+      },
+      "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
