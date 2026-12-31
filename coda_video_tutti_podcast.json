@@ -337241,6 +337241,846 @@
       },
       "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752256310",
+      "score": 100,
+      "record": {
+        "podcast": "Business English from All Ears English",
+        "episode": "Get More Bang for Your Buck When You Make Decisions at Work",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vaFfpvSiers",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "2741 - Want to Get More Bang For Your Buck?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1650591741",
+        "youtubeChannelId": "UCajKaiBJSwYcDFbfMICpSpA",
+        "youtubeDurationSeconds": 1128
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809903898",
+      "score": 103,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "134. Scrooge e i tre fantasmi del tuo portafoglio",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uRhkUfx0-rM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Scrooge e i tre fantasmi del tuo portafoglio",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 889
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808800039",
+      "score": 106,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "133. Vanguard FTSE Global All Cap: cosa guardare in un ETF nuovo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FKd1FLoQxPg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Vanguard FTSE Global All Cap: cosa guardare in un ETF nuovo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 1153
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807577943",
+      "score": 99,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "132. Content Creator finanziari e finfluencer: fidarsi, ma di chi?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WDbuJRsEMQ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Content Creator Finanziari",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 1108
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806322640",
+      "score": 103,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "131. Perché ti fidi di chi ti truffa",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9ZTzMxU_Zj8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perchè ti fidi di chi ti truffa",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 840
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804991529",
+      "score": 103,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "130. Buy Now Pay Later: opportunità o trappola?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CkjsWXxPqsQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Buy Now Pay Later, opportunità o trappola?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 968
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803682254",
+      "score": 106,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "129. Jensen Huang e Nvidia, l'uomo che valeva più della sua azienda",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zmFbiP9IkzU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang e Nvidia, l'uomo che valeva più della sua azienda",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 1378
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802408456",
+      "score": 106,
+      "record": {
+        "podcast": "Storie di Capitali",
+        "episode": "128. Enrico Mattei: quando ti dicono di chiudere tutto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PZMDAzzKL_M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Enrico Mattei: quando ti dicono di chiudere tutto",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1788807380",
+        "youtubeChannelId": "UCIMvdBIGKK51JiRo9giujkQ",
+        "youtubeDurationSeconds": 1499
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000709125643",
+      "score": 104,
+      "record": {
+        "podcast": "Il Podcast immobiliare",
+        "episode": "3 COSE che devi ASSOLUTAMENTE controllare in ASTA",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1PZJffJr01A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ASTA IMMOBILIARE: 3 COSE che devi ASSOLUTAMENTE controllare",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1523870200",
+        "youtubeChannelId": "UCL2cbV1Pv6j8rfpPeiPBmog",
+        "youtubeDurationSeconds": 896
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000763389998",
+      "score": 106,
+      "record": {
+        "podcast": "Caffè e Mercati - Investire.biz",
+        "episode": "HO COMPRATO QUESTE due AZIONI: ECCO PERCHÈ",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DeQNPY0AS0A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ABBIAMO COMPRATO QUESTE 4 AZIONI - ECCO PERCHÉ",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1893937319",
+        "youtubeChannelId": "UCZZlp4DXQYwVUIY9jgV_S1w",
+        "youtubeDurationSeconds": 823
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805543156",
+      "score": 99,
+      "record": {
+        "podcast": "Animal Spirits Podcast",
+        "episode": "Remembering Warren Buffett",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c41yLeJxO5Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Remembering Warren Buffett | Animal Spirits",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1310192007",
+        "youtubeChannelId": "UCBRpqrzuuqE8TZcWw75JSdw",
+        "youtubeDurationSeconds": 2834
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790966277",
+      "score": 102,
+      "record": {
+        "podcast": "Affari Miei Podcast",
+        "episode": "Tassi in Aumento: Adesso CROLLA TUTTO?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KJ3rKGBIgbY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FED e BCE Alzano i Tassi: Adesso CROLLA TUTTO?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1301122280",
+        "youtubeChannelId": "UCEkeiWgF8nD8kFWuQ34F8xg",
+        "youtubeDurationSeconds": 983
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714532815",
+      "score": 106,
+      "record": {
+        "podcast": "Affari Miei Podcast",
+        "episode": "ETF ad Accumulo vs Distribuzione: Pro, Contro e Cosa Scegliere",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5XYvmvadPBE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ETF ad Accumulo vs Distribuzione: Pro & Contro - Cosa Scegliere?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1301122280",
+        "youtubeChannelId": "UCEkeiWgF8nD8kFWuQ34F8xg",
+        "youtubeDurationSeconds": 899
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685020901",
+      "score": 100,
+      "record": {
+        "podcast": "Affari Miei Podcast",
+        "episode": "ETF Tematici: BIDONATA Clamorosa?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6TsSYFsjsAA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Investire in ETF Tematici: BIDONATA Clamorosa?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1301122280",
+        "youtubeChannelId": "UCEkeiWgF8nD8kFWuQ34F8xg",
+        "youtubeDurationSeconds": 1101
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807256358",
+      "score": 102,
+      "record": {
+        "podcast": "Patrick Boyle On Finance",
+        "episode": "What Happens If AI Breaks the Math Behind Modern Finance?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Y75duRIVflM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Happens If AI Breaks the Math Behind Bitcoin?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1547740313",
+        "youtubeChannelId": "UCASM0cgfkJxQ1ICmRilfHLw",
+        "youtubeDurationSeconds": 2236
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805665549",
+      "score": 104,
+      "record": {
+        "podcast": "Prof G Markets",
+        "episode": "Paul Kedrosky: The AI Boom Isn’t Over Quite Yet",
+        "youtubeUrl": "https://www.youtube.com/watch?v=snQcW7SmYzE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Paul Kedrosky: The AI Boom Isn’t Over — Yet",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1744631325",
+        "youtubeChannelId": "UCp4CBeq4nzeg9smAvdjPrig",
+        "youtubeDurationSeconds": 3424
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803949221",
+      "score": 100,
+      "record": {
+        "podcast": "Prof G Markets",
+        "episode": "Anthropic’s IPO Is Already Underwater",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gnM5OZUgeww",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anthropic’s IPO Is Already Underwater — What Now?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1744631325",
+        "youtubeChannelId": "UCp4CBeq4nzeg9smAvdjPrig",
+        "youtubeDurationSeconds": 1518
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000810269958",
+      "score": 102,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "Saving and Spending for a Better Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xhTeybPd20g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Saving and Spending for a Better Life | Rational Reminder 442",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 5991
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809218953",
+      "score": 104,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FkxL7_tWBak",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud) | Rational Reminder 441",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 4857
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808020370",
+      "score": 103,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "Fees, Financial Plans, and the DIY Investor Trap (Robb Engen)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DBO43EA9nNQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fees, Financial Plans, and the DIY Investor Trap (Robb Engen) | Rational Reminder 440",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 5883
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806755167",
+      "score": 103,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "How Fidelity Builds its Factor ETFs (Bobby Barnes)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F72UNlRVEPU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | Rational Reminder 439",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 3806
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805436834",
+      "score": 104,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "Inside the Broken System of Academia (Jonathan Berk and Matt Ringgenberg)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rkh6jknI3mc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside the Broken System of Academia (Jonathan Berk and Matt Ringgenberg) | Rational Reminder 438",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 4163
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804174925",
+      "score": 103,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "Is CAPE Overstating US Stock Valuations? (Ben Marshall)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JB2slzabFb0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ben Marshall: Is CAPE Overstating US Stock Valuations? | Rational Reminder 437",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 3930
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802907557",
+      "score": 103,
+      "record": {
+        "podcast": "The Rational Reminder Podcast",
+        "episode": "Does Every Canadian Need a Financial Planner?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bBZNlSmpYgM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Does Every Canadian Need A Financial Planner? | Rational Reminder 436",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1426530582",
+        "youtubeChannelId": "UCOErWFfNOQzXsgE7f5S_ULw",
+        "youtubeDurationSeconds": 7400
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808214645",
+      "score": 99,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "‘Dunesday’ Could Double ‘Barbenheimer’ Success & Howard Lutnick Grilled Over Nvidia Chip Scandal",
+        "youtubeUrl": "https://www.youtube.com/watch?v=11KFrMbz8ic",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dunesday is expected to double Barbenheimer’s success",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1647
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808033782",
+      "score": 99,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "OpenAI's New Model Could Guess Your Passcode & Kourtney Kardashian’s Gummy Brand Sells For $1B",
+        "youtubeUrl": "https://www.youtube.com/watch?v=A_GgMmOWi9Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "OpenAI’s new Astra model could guess your password",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1648
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806955772",
+      "score": 100,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "Dario Amodei Named TIME’s Person of the Year & Sports Betting is More Harmful Than You Think",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OLoBIaOemFI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Dario Amodei named TIME's Person of the Year",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1760
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805254116",
+      "score": 101,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "GOAT Warren Buffett Dies at 96 & US Population Shrinks For The First-Time Ever",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UblY4vDZ8pc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The GOAT Warren Buffett dies at 96",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1714
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804853107",
+      "score": 100,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "Black Friday Shoppers Go Big on Tech & Energy Drinks Are Winning Over Women",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ujeTq_4dCOs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Black Friday shoppers spend big on tech",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1534
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803779296",
+      "score": 102,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "Trump Pressure Brings Jensen Huang Back & Thanksgiving Pies Cost Up to $150?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RgU5JYd5agw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump pressure on Nvidia brings Jensen Huang back",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1703
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803115348",
+      "score": 99,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "Musk Says He’s ‘Not MAGA’ After Spending Millions on GOP Midterms & Outage-Fueled Panic Buying Is Good for Costco",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zvuVfrikXV0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Elon Musk say he’s ‘not MAGA’ after wasting millions on GOP midterms",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1551
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802696701",
+      "score": 101,
+      "record": {
+        "podcast": "Morning Brew Daily",
+        "episode": "Jensen Wants to Come Back, Nvidia Says No & Why Is Everything On The Internet Breaking",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5cH6kIFJRsE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jensen Huang wants to come back as CEO. Nvidia says no",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1480059697",
+        "youtubeChannelId": "UCJGeBpBh9_Q0B_EKPmj14Pg",
+        "youtubeDurationSeconds": 1755
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808012049",
+      "score": 101,
+      "record": {
+        "podcast": "The Oprah Podcast",
+        "episode": "The Defining Test of Our Humanity, Oprah & Yuval Noah Harari on AI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uz2tUS_Vc9k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Humanity at a Tipping Point with Oprah and Yuval Noah Harari",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1782960381",
+        "youtubeChannelId": "UChFnGuCZ_Fb4DhbxRm9N9UQ",
+        "youtubeDurationSeconds": 1675
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000810111426",
+      "score": 112,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "Ep. 132 - Effetti dell’alcol: dal primo bicchiere all’inferno della dipendenza con Roberta Salaorni e Agnese Tedeschi | Pianeta B12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-eDBvikUPWQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🔒(NO ADV) Ep.132 - Effetti dell’alcol: dal primo bicchiere all’inferno della dipendenza |Pianeta B12",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 5398
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807833856",
+      "score": 110,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "Ep.130 - Effetti del Crack: cosa succede dopo la prima dose con Soufian Aghmir e San Patrignano | Pianeta B12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uibIcgXVIPw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 130 - The Effects of Crack: What Happens After the First Dose with Soufian Aghmir and San Pat...",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 6909
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806558165",
+      "score": 112,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "Ep. 129 – Faccia a faccia con il Demonio: la sconvolgente storia di Ania Goledzinowska | Pianeta B12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=g8EMvs5n3D0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "🔒 (NO ADV) Ep.129 – Faccia a faccia con il Demonio: la sconvolgente storia di Ania Goledzinowska",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 7531
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790797588",
+      "score": 103,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "\"Il cancro mi ha cambiato la vita\": la storia di Matteo Porru | Vite che ispirano altre vite",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8Ai9QeEzX5s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "\"Il c4ncro mi ha cambiato la vita\": la storia di Matteo Porru | Vite che ispirano altre vite",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 3478
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790797835",
+      "score": 110,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "Ep.93 - Medicina cinese VS occidentale: chi cura davvero? con Marco Montagnani e Rossella Romano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yEkoPO-KWc0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 93 - Chinese vs. Western Medicine: Who Really Heals? with Marco Montagnani and Rossella Romano",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 3974
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790797708",
+      "score": 112,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "Proviamo gli snack più assurdi da tutto il mondo! | Pianeta B12",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cA3a22u7Gmk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Proviamo gli snack più assurdi da tutto il mondo! | Pianeta B12",
+        "matchRule": "Titolo identico",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 948
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790797950",
+      "score": 108,
+      "record": {
+        "podcast": "PIANETA B12",
+        "episode": "Ep. 87 – Vegani VS Carnivori: IL confronto senza filtri con Cecchi Paone e Stefano Vendrame",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6c_CmxzjMjk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep. 87 – Vegans VS Carnivores: The unfiltered showdown with Cecchi Paone and Stefano Vendrame",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "6814188572",
+        "youtubeChannelId": "UCUCPluyiWzGaMM_S_L2erOw",
+        "youtubeDurationSeconds": 3939
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806568055",
+      "score": 110,
+      "record": {
+        "podcast": "Casa Zagato",
+        "episode": "DISASTRI ALLE POSTE E VIDEOGIOCHI PROBLEMATICI - S4 EP.2",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VYDVHdAtbdM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DISASTRI ALLE POSTE E VIDEOGIOCHI PROBLEMATICI | CASA ZAGATO S4 EP.2",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1858537950",
+        "youtubeChannelId": "UCr_oPGsoqgfCeGpoNFvPZIQ",
+        "youtubeDurationSeconds": 3162
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769101688",
+      "score": 112,
+      "record": {
+        "podcast": "Che segno che fa",
+        "episode": "Luna calante in Scorpione: quali segni sotto esame? | Epstein, Sanremo, Grammy – Puntata feconda EP.02",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JLhWVMbwUF8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Luna calante in Scorpione: segni sotto esame! | Epstein, Sanremo, Grammy – Puntata feconda EP.02",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T15:36:11.051200+00:00",
+        "appleCollectionId": "1896796682",
+        "youtubeChannelId": "UCT0Yh0LJJfyznEHQtcwFaBA",
+        "youtubeDurationSeconds": 4713
+      },
+      "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
