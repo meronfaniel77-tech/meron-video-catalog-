@@ -336261,6 +336261,986 @@
       },
       "sourceGeneratedAt": "2026-12-30T21:36:22.994828+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804576745",
+      "score": 104,
+      "record": {
+        "podcast": "Agentic AI: The Future of Intelligent Systems",
+        "episode": "Episode 102: Harness Engineering for Agentic AI : The Invisible Architecture Behind Intelligent Agents",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V_F36euh7XY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Episode 102: Harness Engineering for Agentic AI : The Invisible Architecture Behind Intelligent A...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1789969824",
+        "youtubeChannelId": "UCYQbb1gES11lOdH_Hy0qY-g",
+        "youtubeDurationSeconds": 2347
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767131160",
+      "score": 101,
+      "record": {
+        "podcast": "Senza Un Briciolo di... TESLA",
+        "episode": "€100 al mese o NIENTE! FSD (guida autonoma) solo per ricchi? feat. Stefano Oggero",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bow5olRZLXc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FSD (guida autonoma) solo per ricchi? feat. @techste94",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1465500120",
+        "youtubeChannelId": "UCBtKwJ_BkRB1sBEBQsreUZw",
+        "youtubeDurationSeconds": 3841
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766943970",
+      "score": 104,
+      "record": {
+        "podcast": "Senza Un Briciolo di... TESLA",
+        "episode": "PARLA L'ESPERTO: usura delle batterie, come caricarle, conviene sostituirle? (Ospite EVSafe)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dwwzu13I0Do",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PARLA L'ESPERTO: usura delle batterie, come caricarle, conviene sostituirle? (Francesco EVSafe.it)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1465500120",
+        "youtubeChannelId": "UCBtKwJ_BkRB1sBEBQsreUZw",
+        "youtubeDurationSeconds": 4366
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000762333322",
+      "score": 103,
+      "record": {
+        "podcast": "Senza Un Briciolo di... TESLA",
+        "episode": "Colonnine, Supercharger e velocità di ricarica! Chi vince?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yHUN1xP0yRs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Colonnine, Supercharger e velocità di ricarica! Chi vince? feat. @electricexperiences",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1465500120",
+        "youtubeChannelId": "UCBtKwJ_BkRB1sBEBQsreUZw",
+        "youtubeDurationSeconds": 4256
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758142404",
+      "score": 101,
+      "record": {
+        "podcast": "Senza Un Briciolo di... TESLA",
+        "episode": "Alessio di Pensa Forte dice la sua sul futuro elettrico!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DXtaCKLI-UM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alessio di @pensaforte  dice la sua sul futuro elettrico!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1465500120",
+        "youtubeChannelId": "UCBtKwJ_BkRB1sBEBQsreUZw",
+        "youtubeDurationSeconds": 4579
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793617594",
+      "score": 101,
+      "record": {
+        "podcast": "David Senra",
+        "episode": "Channeling Rage, Rolling Calls & Building an Entertainment Empire | Ari Emanuel, WME & TKO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QeolP6gwSb4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Building an Empire with Risk, Rage & 200 Phone Calls A Day | Ari Emanuel, WME & TKO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1836497887",
+        "youtubeChannelId": "UCy2FPslt0LLPsIV0iukvHpQ",
+        "youtubeDurationSeconds": 5055
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788108719",
+      "score": 101,
+      "record": {
+        "podcast": "David Senra",
+        "episode": "Zach Dell on Base Power, Energy Abundance & Building a Company for Life",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QFk6g5PQtqs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Building a Power Company for the Next 50 Years | Zach Dell, Base Power",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1836497887",
+        "youtubeChannelId": "UCy2FPslt0LLPsIV0iukvHpQ",
+        "youtubeDurationSeconds": 4580
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783566781",
+      "score": 100,
+      "record": {
+        "podcast": "David Senra",
+        "episode": "Travis Kalanick, Founder of Uber & Atoms",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QVnU5lGlKE8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Excellence Is the Capacity To Take Pain | Travis Kalanick, Founder of Uber",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1836497887",
+        "youtubeChannelId": "UCy2FPslt0LLPsIV0iukvHpQ",
+        "youtubeDurationSeconds": 6535
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747548154",
+      "score": 104,
+      "record": {
+        "podcast": "David Senra",
+        "episode": "Jimmy Iovine, Interscope Records & Beats by Dre",
+        "youtubeUrl": "https://www.youtube.com/watch?v=niqahsc9jfo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Jimmy Iovine: Building Interscope Records & Beats by Dre",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1836497887",
+        "youtubeChannelId": "UCy2FPslt0LLPsIV0iukvHpQ",
+        "youtubeDurationSeconds": 7700
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742180653",
+      "score": 101,
+      "record": {
+        "podcast": "David Senra",
+        "episode": "Patrick O'Shaughnessy, Colossus & Positive Sum",
+        "youtubeUrl": "https://www.youtube.com/watch?v=E8B-P1oGuz4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "My Conversation With Patrick O'Shaughnessy, Founder of Colossus & Positive Sum | David Senra",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1836497887",
+        "youtubeChannelId": "UCy2FPslt0LLPsIV0iukvHpQ",
+        "youtubeDurationSeconds": 7532
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735941190",
+      "score": 104,
+      "record": {
+        "podcast": "David Senra",
+        "episode": "Todd Graves, Raising Cane's",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B5rRIdQKB0A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Todd Graves Built Raising Cane's",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1836497887",
+        "youtubeChannelId": "UCy2FPslt0LLPsIV0iukvHpQ",
+        "youtubeDurationSeconds": 7185
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800286808",
+      "score": 101,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "Come lavoriamo con Claude Code e Codex, con Federica Nardi",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1f7o_ytQNaE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Claude Code and Codex have changed our work with Federica Nardi @basicfede",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 4132
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716577750",
+      "score": 99,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "Commercialisti e Intelligenza Artificiale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KmAbxP7Xo_c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Commercialisti e Intelligenza Artificiale con Paolo Merzek",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 4156
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702934885",
+      "score": 100,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "Cosa mi aspetto dall'AI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_4w3L8NH7zI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cosa mi aspetto dall'AI #podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 1183
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700657280",
+      "score": 103,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "ChatGPT PRO: Un mese dopo, CONSIDERAZIONI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Od5dMhOmpoc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ChatGPT PRO: Un mese dopo, CONSIDERAZIONI #podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 818
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000685958076",
+      "score": 100,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "L'Arsenale dei Prompt",
+        "youtubeUrl": "https://www.youtube.com/watch?v=50qVEIg178w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "L'Arsenale dei Prompt #podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 615
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684776119",
+      "score": 103,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "Tool, AI, Dati, Privacy e GDPR: Tutto quello che devi sapere – Con Avv Giovanna Panucci",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VntlHFDmYd0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tool, AI, Dati, Privacy e GDPR: Tutto quello che devi sapere – Con @avvocatogiovannapanucci",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 3023
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000676514333",
+      "score": 103,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "11/11 - 11° +42🎂 | Coincidenze? non penso proprio...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sO4F7Amld_8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "11/11 - 11° +42🎂 | Coincidenze? non penso proprio... #podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 888
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674658808",
+      "score": 100,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "Trascrivi le Call",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8i5x1NS3iDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trascrivi le Call #podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 824
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000673789512",
+      "score": 106,
+      "record": {
+        "podcast": "Cronache di Intelligenza Artificiale",
+        "episode": "Google NotebookLM: il Gioiello Nascosto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MCmceL3uER8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Google NotebookLM: il Gioiello Nascosto #podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1769896947",
+        "youtubeChannelId": "UChesRpBEPa2V0KEyg3UGkCQ",
+        "youtubeDurationSeconds": 616
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000682765258",
+      "score": 110,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "S2: Ep #49 – Riassunto 2024: performance, trend e opportunità nei mercati",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MpoOSqttC1Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S2: Ep #49 – Riassunto 2024 performance, trend e opportunita",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1189
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000664275731",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "S2: Ep #41 - Il VIX sfiora i 30, che succede? Lo stato attuale dei mercati tra VIX, economia USA e Giappone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dNcIQW3eW6w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S2: Ep #41 - Il VIX sfiora i 30, che succede? Lo stato attuale dei mercati",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 933
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634545613",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "S2: Ep #25 - Attenti al margine! Come gestire profitti e rischi della leva finanziaria offerta dal broker",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EOJb1ArA3Hc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S2: Ep #25 - Attenti al margine! Come gestire i rischi della leva finanziaria offerta dal broker",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1062
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000625042682",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "S2: Ep #22 - L'avversione degli italiani alla vendita e alla pubblicità: i motivi socio-economici dietro questo fenomeno",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sWVvAFDRbFI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S2: Ep #22 - Avversione degli italiani alla vendita: i motivi socio-economici dietro al fenomeno",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1390
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000621985941",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "S2: Ep #20 - Alfabetizzazione finanziaria e investimenti in Italia: analisi del rapporto CONSOB del 2022",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eoUs7drak_c",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S2: Ep #20 - Alfabetizzazione finanziaria e investimenti in Italia: analisi del rapporto CONSOB del",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 922
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000579845857",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "S2: Ep #2 - Le caratteristiche chiave per investire nel lungo termine e negoziare nel breve",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z4dEwgtPrDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "S2: Ep #2 - Le due caratteristiche chiave per investire nel lungo termine e negoziare nel breve",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1357
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000567748779",
+      "score": 104,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #121 - Cos'è il rischio?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N9l8mvaHtV0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #121 - Cos'è il rischio?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 730
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000553094998",
+      "score": 108,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #110 – Che cos'è una American Depositary Receipt (ADR)?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=eZY2UNpBlSc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #110 – Che cos'è un American Depositary Receipt (ADR)?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1053
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000551693117",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #108 – Elementi di finanza comportamentale, come la mente influenza i nostri investimenti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Lf6TRYxesMA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #108 – Elementi di finanza comportamentale, come la mente influenza i nostri investimento",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1464
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000529968391",
+      "score": 104,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #87 - Buy the dip, until you R.I.P.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fxoBTm-BSGw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #87 - Buy the dip, until you R.I.P.",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1276
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000529255817",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #86 - Discounted Cash Flow (DCF): un metodo per definire il margine di sicurezza di un investimento",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IyOAWzZZGpg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #86 - Discounted Cash Flow (DCF): un metodo per definire il margine di sicurezza di un investimen",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 2151
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000491877130",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #51 - Le Banche Centrali controllano i mercati? Capiamo come, rischi e opportunità di investimento",
+        "youtubeUrl": "https://www.youtube.com/watch?v=v6WOQqP0eNw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #51 - Le Banche Centrali controllano i mercati? Capiamo come, rischi e opportunità di investiment",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1683
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000491120567",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #50 - Meglio di azioni o bonds nel 2020-2021? Che ne pensano PIMCO, Invesco, Deutsche Bank e Goldman Sachs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EJZ1n_-AcuI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #50 - Meglio di azioni o bonds nel 2020-2021? Che ne pensano PIMCO, Invesco, Deutsche Bank e Gold",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1123
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000460474664",
+      "score": 112,
+      "record": {
+        "podcast": "Investire Semplicemente",
+        "episode": "Ep #25 - Trading, brokers e conflitto di interessi. Perché dobbiamo stare attenti?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=34oLN7GnfRA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ep #25 - Trading, brokers e conflitti di interessi. Perché dobbiamo stare attenti?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1467783483",
+        "youtubeChannelId": "UCVnhfigV23bagT3OrpaVqlQ",
+        "youtubeDurationSeconds": 1471
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000810195860",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "The Most SHOCKING UFO Revelations Happened THIS Year!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LBPZvHHWv_E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Most SHOCKING UFO Revelations Happened THIS Year! (Ad-Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 4854
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808918898",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "Greatest UFC Fighter Reveals ALIEN Contact Protocol",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3NUOlb33bt4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Greatest UFC Fighter Reveals ALIEN Contact Protocol (Ad-Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 9229
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807158730",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "Epstein’s Secret Science Network Exposed (They Controlled Everything!)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=te2grAAxOm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Epstein’s Secret Science Network Exposed (They Controlled Everything!)  (Ad Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 7717
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805909745",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "A UFO Is Buried Under The House Behind Me In Estonia!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=731lUjHmlm8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A UFO Is Buried Under The House Behind Me In Estonia! (Ad Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 4744
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804928990",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "Top Neuroscientist: My Dead Husband Appeared At My Bedside [EMOTIONAL]",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IaxuULHykZA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Top Neuroscientist: My Dead Husband Appeared At My Bedside [EMOTIONAL] (Ad Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 6453
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803849491",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "Why This Japanese Monk Has a Piece Of The Roswell UFO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iyCJ_GTrz6A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why This Japanese Monk Has a Piece Of The Roswell UFO (Ad Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 5327
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802333607",
+      "score": 104,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "He’s Been Abducted By ALIENS Over 100 Times (And Has Proof!)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Q1eHvPYDERw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "He’s Been Abducted By ALIENS Over 100 Times (And Has Proof!) (Ad Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 10251
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801282021",
+      "score": 105,
+      "record": {
+        "podcast": "American Alchemy with Jesse Michels",
+        "episode": "King's Advisor Reveals What the Royal Family Knows About UFOs",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1E-d_sEph5o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "King's Advisor Reveals What the Royal Family Knows About UFOs (Ad Free)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1771917740",
+        "youtubeChannelId": "UCuG2KzrIMe3qoNcuDVpwnXw",
+        "youtubeDurationSeconds": 5739
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802857283",
+      "score": 106,
+      "record": {
+        "podcast": "Too Big To Fail - Finanza personale a 3 voci",
+        "episode": "Come scegliere un ETF: 3 domande per evitare il basis risk (ep.120)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=chd5f9FYeZE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Choose an ETF: 3 Questions to Avoid Basis Risk (Ep. 120)",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1746169285",
+        "youtubeChannelId": "UCRaSHXXo9tVFUKWm9FofgMQ",
+        "youtubeDurationSeconds": 2682
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000683273646",
+      "score": 104,
+      "record": {
+        "podcast": "Too Big To Fail - Finanza personale a 3 voci",
+        "episode": "EP.30 - Fire e Pensione Anticipata",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FDrkA1P1Tf4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP.30 - Fire and Early Retirement - Bye-bye INPS!",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1746169285",
+        "youtubeChannelId": "UCRaSHXXo9tVFUKWm9FofgMQ",
+        "youtubeDurationSeconds": 3404
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808819968",
+      "score": 106,
+      "record": {
+        "podcast": "A Bit of Optimism",
+        "episode": "How to Lead When You're Not in Charge with Jury Duty Star Anthony Norman",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6wu4ABO06bI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Lead When You're Not in Charge | Jury Duty Star Anthony Norman",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1515385282",
+        "youtubeChannelId": "UCPmfPl-BsCd3wmE8i45LAoA",
+        "youtubeDurationSeconds": 3354
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807597201",
+      "score": 103,
+      "record": {
+        "podcast": "A Bit of Optimism",
+        "episode": "The Power of Play for Connection & Belonging with Scopely Co-CEO Walter Driver",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KlZ6LLovCuE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Power of Play for Connection & Belonging | Video Game Co-CEO Walter Driver",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1515385282",
+        "youtubeChannelId": "UCPmfPl-BsCd3wmE8i45LAoA",
+        "youtubeDurationSeconds": 3517
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805011464",
+      "score": 106,
+      "record": {
+        "podcast": "A Bit of Optimism",
+        "episode": "How to Get Out of Your Own Head with Neuroscientist Dr. Heather Berlin",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RTTKqW7NX5w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How to Get Out of Your Own Head | Neuroscientist Dr. Heather Berlin",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1515385282",
+        "youtubeChannelId": "UCPmfPl-BsCd3wmE8i45LAoA",
+        "youtubeDurationSeconds": 3541
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803745343",
+      "score": 100,
+      "record": {
+        "podcast": "A Bit of Optimism",
+        "episode": "The Real Reason We Put Off Hard Conversations with Communication Expert Jefferson Fisher",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MCsFfS5dU7w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Mindset Shift That Makes Hard Conversations Easier | Communication Expert Jefferson Fisher",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1515385282",
+        "youtubeChannelId": "UCPmfPl-BsCd3wmE8i45LAoA",
+        "youtubeDurationSeconds": 3310
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802428215",
+      "score": 106,
+      "record": {
+        "podcast": "A Bit of Optimism",
+        "episode": "The Secret to Change That Lasts with Transformational Coach Jim Curtis",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j8NTTCvBog0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Secret to Change That Lasts | Transformational Coach Jim Curtis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2026-12-31T13:26:52.957954+00:00",
+        "appleCollectionId": "1515385282",
+        "youtubeChannelId": "UCPmfPl-BsCd3wmE8i45LAoA",
+        "youtubeDurationSeconds": 3293
+      },
+      "sourceGeneratedAt": "2026-12-31T13:26:51.965182+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
