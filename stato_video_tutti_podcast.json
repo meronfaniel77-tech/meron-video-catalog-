@@ -260,7 +260,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2026-12-31T15:29:29.215426+00:00",
+      "lastAttempt": "2027-01-01T01:59:01.024004+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -7877,12 +7877,12 @@
     },
     "1848291926": {
       "name": "A Chi Interessa",
-      "lastAttempt": "2026-12-31T15:36:02.285043+00:00",
+      "lastAttempt": "2027-01-01T01:57:46.749295+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCPZBvPiDLnTiDG6YoFY7gYQ",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCPZBvPiDLnTiDG6YoFY7gYQ",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1652531571": {
       "name": "Vite Scomode",
@@ -7893,21 +7893,21 @@
     },
     "1525992328": {
       "name": "AI CONFINI - di Massimo Polidoro",
-      "lastAttempt": "2026-12-31T15:36:02.285073+00:00",
+      "lastAttempt": "2027-01-01T01:57:48.289551+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCSKSPISyIsexROCyKZLkD9w",
       "youtubeSourceUrl": "https://www.youtube.com/user/MassimoPolidoro",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6794347445": {
       "name": "Maschi",
-      "lastAttempt": "2026-12-31T15:36:02.285089+00:00",
+      "lastAttempt": "2027-01-01T01:57:56.822915+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCGe1EHmk2SHt9fnpIRchvqg",
       "youtubeSourceUrl": "https://www.youtube.com/@IlPostVideo",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1534272032": {
       "name": "Philosophie pour tous",
@@ -7925,30 +7925,30 @@
     },
     "1680497495": {
       "name": "Giallo in Castello",
-      "lastAttempt": "2026-12-31T15:36:02.285104+00:00",
+      "lastAttempt": "2027-01-01T01:58:01.302495+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCDEMFD4-x_vURg5ECS9Xd6Q",
       "youtubeSourceUrl": "https://www.youtube.com/user/turismoer",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1501968107": {
       "name": "The Wild Project",
-      "lastAttempt": "2026-12-31T15:36:02.285117+00:00",
+      "lastAttempt": "2027-01-01T01:58:05.692869+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCBYyJBCtCvgqA4NwtoPMwpQ",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCBYyJBCtCvgqA4NwtoPMwpQ",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1649580473": {
       "name": "Sold a Story",
-      "lastAttempt": "2026-12-31T15:36:02.285131+00:00",
+      "lastAttempt": "2027-01-01T01:58:15.286761+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCGrkXb6aMmlleCv7nE-fDIg",
       "youtubeSourceUrl": "https://www.youtube.com/@soldastory",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1347973549": {
       "name": "Modern Wisdom",
@@ -7959,21 +7959,21 @@
     },
     "1643307527": {
       "name": "On with Kara Swisher",
-      "lastAttempt": "2026-12-31T15:36:02.285141+00:00",
+      "lastAttempt": "2027-01-01T01:58:16.862542+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCMDxbhGcsE7EnknxPEzC_Iw",
       "youtubeSourceUrl": "https://www.youtube.com/@onwithkaraswisher",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1607529422": {
       "name": "DOI - Denominazione di Origine Inventata",
-      "lastAttempt": "2026-12-31T15:36:02.285193+00:00",
+      "lastAttempt": "2027-01-01T01:58:25.794801+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1815015121": {
       "name": "خداحافظ آفریقا",
@@ -7998,21 +7998,21 @@
     },
     "6788711728": {
       "name": "Sette Vite, il podcast di Hoara Borselli",
-      "lastAttempt": "2026-12-31T15:36:02.285216+00:00",
+      "lastAttempt": "2027-01-01T01:58:35.574746+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCGd-8a6NfPplpw14oBApH0Q",
       "youtubeSourceUrl": "https://www.youtube.com/@SetteVitePodcast",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1510056899": {
       "name": "No Stupid Questions",
-      "lastAttempt": "2026-12-31T15:36:02.285230+00:00",
+      "lastAttempt": "2027-01-01T01:58:41.561461+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCXjf7anLJA4NqUv8kPFIJWA",
       "youtubeSourceUrl": "https://www.youtube.com/@freakonomics",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1782960381": {
       "name": "The Oprah Podcast",
@@ -8039,12 +8039,12 @@
     },
     "1542508909": {
       "name": "Crime & Comedy",
-      "lastAttempt": "2026-12-31T15:36:02.285244+00:00",
+      "lastAttempt": "2027-01-01T01:58:49.648412+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCPHKHNSQwpIDrIoL5zZxvLw",
       "youtubeSourceUrl": "https://www.youtube.com/c/CrimeComedy",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1409782375": {
       "name": "Demoni Urbani",
@@ -8069,12 +8069,12 @@
     },
     "1802163963": {
       "name": "Partners in (True) Crime",
-      "lastAttempt": "2026-12-31T15:36:02.285257+00:00",
+      "lastAttempt": "2027-01-01T01:58:57.963601+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UC7VKATRZYqdX0sujDmg2CwA",
       "youtubeSourceUrl": "https://www.youtube.com/@partnersintruecrime",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1800473533": {
       "name": "Midnight's Legends  - Soprannaturale ma vero",
@@ -8113,7 +8113,7 @@
     },
     "1703000388": {
       "name": "Dove nessuno guarda – Il caso Elisa Claps",
-      "lastAttempt": "2026-11-16T13:45:23.568938+00:00",
+      "lastAttempt": "2027-01-01T02:01:14.437375+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCsYN70T0gqR5U_xmWnZKcTQ",
@@ -8122,7 +8122,7 @@
     },
     "1728604174": {
       "name": "Sangue Loro - Il ragazzo mandato a uccidere",
-      "lastAttempt": "2026-11-16T13:45:28.544419+00:00",
+      "lastAttempt": "2027-01-01T02:01:18.641847+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCsYN70T0gqR5U_xmWnZKcTQ",
@@ -8138,7 +8138,7 @@
     },
     "1865730671": {
       "name": "Luminol",
-      "lastAttempt": "2026-11-16T13:45:32.588053+00:00",
+      "lastAttempt": "2027-01-01T02:01:22.848960+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCuQBUErFs5Qx0gULV3ZQthg",
@@ -8161,7 +8161,7 @@
     },
     "1148175292": {
       "name": "In The Dark",
-      "lastAttempt": "2026-11-16T13:45:36.658792+00:00",
+      "lastAttempt": "2027-01-01T02:01:27.230219+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCsD-Qms-AkXDrsU962OicLw",
@@ -8191,7 +8191,7 @@
     },
     "1517954480": {
       "name": "Rotten Mango",
-      "lastAttempt": "2026-11-16T13:45:41.129301+00:00",
+      "lastAttempt": "2027-01-01T02:01:31.853891+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC0JJtK3m8pwy6rVgnBz47Rw",
@@ -8221,7 +8221,7 @@
     },
     "1486608425": {
       "name": "MORD AUF EX",
-      "lastAttempt": "2026-11-16T13:45:50.208904+00:00",
+      "lastAttempt": "2027-01-01T02:01:41.930672+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCcY2BoPprEhKwvDBWuoicXQ",
@@ -8251,7 +8251,7 @@
     },
     "1537575625": {
       "name": "Missing Debbie | Bed of Lies",
-      "lastAttempt": "2026-11-16T13:45:53.393161+00:00",
+      "lastAttempt": "2027-01-01T02:01:44.935035+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UC8We2IKQo4lbongz7uOn2vA",
@@ -8267,7 +8267,7 @@
     },
     "1799597269": {
       "name": "Come Il Crimine Podcast",
-      "lastAttempt": "2026-11-16T13:45:55.104487+00:00",
+      "lastAttempt": "2027-01-01T02:01:46.466547+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCF9N-hXArqIC6fxVXP57e-A",
@@ -8283,7 +8283,7 @@
     },
     "1652721412": {
       "name": "Fantasma - Il caso Unabomber",
-      "lastAttempt": "2026-11-16T13:45:57.652192+00:00",
+      "lastAttempt": "2027-01-01T02:01:49.447484+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
@@ -8355,7 +8355,7 @@
     },
     "1628639926": {
       "name": "Death of an Artist",
-      "lastAttempt": "2026-11-16T13:46:03.487462+00:00",
+      "lastAttempt": "2027-01-01T02:01:54.967325+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCyw1w33TPfPcYqLvUbdIo0w",
@@ -8371,7 +8371,7 @@
     },
     "1773249041": {
       "name": "Cronache dell'ignoto",
-      "lastAttempt": "2026-11-16T13:46:08.734012+00:00",
+      "lastAttempt": "2027-01-01T02:02:00.196861+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC6g0GeDpQfmLRMPGEumaYDA",
@@ -8380,7 +8380,7 @@
     },
     "1759859424": {
       "name": "10 e 25 - La vera storia dietro alla strage di Bologna",
-      "lastAttempt": "2026-11-16T13:46:12.916802+00:00",
+      "lastAttempt": "2027-01-01T02:02:05.317000+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCEAg8-j9kyHjQ3mOr7RSSSA",
@@ -8424,7 +8424,7 @@
     },
     "1831750398": {
       "name": "Crimini Dimenticati True Crime",
-      "lastAttempt": "2026-11-16T13:46:16.845434+00:00",
+      "lastAttempt": "2027-01-01T02:02:09.076404+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UC5EWgDKXPl09x67Ha0QpqOQ",
@@ -8454,49 +8454,51 @@
     },
     "1850474954": {
       "name": "True Spies - Español",
-      "lastAttempt": "2026-11-15T12:51:36.032308+00:00",
+      "lastAttempt": "2027-01-01T01:59:01.555647+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "status": "SCANSIONATO",
+      "youtubeChannelId": "UC1jNN3OlpRd26Bt9RKt4MCQ",
+      "youtubeSourceUrl": "https://www.youtube.com/channel/UC1jNN3OlpRd26Bt9RKt4MCQ"
     },
     "6826240746": {
-      "name": "Morde durch die Jahre - Die 80er | True Crime durch die Jahrzehnte",
-      "lastAttempt": "2026-11-15T12:51:39.629256+00:00",
+      "name": "Morde durch die Jahre – True Crime aus den Achtzigern",
+      "lastAttempt": "2027-01-01T01:59:07.551937+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1549673828": {
       "name": "La Cronaca Nera in pillole",
-      "lastAttempt": "2026-11-15T12:51:41.565564+00:00",
+      "lastAttempt": "2027-01-01T01:59:08.695309+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1751468932": {
       "name": "Two Crime Besties",
-      "lastAttempt": "2026-11-15T12:51:45.424174+00:00",
+      "lastAttempt": "2027-01-01T01:59:12.468173+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1796829479": {
       "name": "Erika&Omar - Senza un perché",
-      "lastAttempt": "2026-11-15T12:51:48.005836+00:00",
+      "lastAttempt": "2027-01-01T01:59:16.072427+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1620155570": {
       "name": "Lady Killers with Lucy Worsley",
-      "lastAttempt": "2026-11-15T12:51:54.521801+00:00",
+      "lastAttempt": "2027-01-01T01:59:28.132883+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1896900192": {
       "name": "Ombre - Il lato oscuro dei soldi",
-      "lastAttempt": "2026-11-16T13:46:19.562453+00:00",
+      "lastAttempt": "2027-01-01T02:02:11.991042+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCtcp08DZAbtMKSRkGFahBDg",
@@ -8505,7 +8507,7 @@
     },
     "1692849734": {
       "name": "Inchiostro Nero",
-      "lastAttempt": "2026-11-16T13:46:24.394262+00:00",
+      "lastAttempt": "2027-01-01T02:02:16.937273+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCgWYgzMqnraaWzHOy6e4ZwQ",
@@ -8514,49 +8516,49 @@
     },
     "1658362786": {
       "name": "Crime story",
-      "lastAttempt": "2026-11-15T12:52:00.860998+00:00",
+      "lastAttempt": "2027-01-01T01:59:28.544148+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1531922010": {
       "name": "Polvere",
-      "lastAttempt": "2026-11-15T12:52:05.055534+00:00",
+      "lastAttempt": "2027-01-01T01:59:32.106291+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1789725226": {
-      "name": "I bambini di Dio",
-      "lastAttempt": "2026-11-15T12:52:10.339688+00:00",
+      "name": "Sarah - Inchiesta su un omicidio",
+      "lastAttempt": "2027-01-01T01:59:37.793428+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "987967575": {
       "name": "20/20",
-      "lastAttempt": "2026-11-15T12:52:10.757376+00:00",
+      "lastAttempt": "2027-01-01T01:59:38.463846+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1814099637": {
       "name": "Demoni",
-      "lastAttempt": "2026-11-15T12:52:17.005847+00:00",
+      "lastAttempt": "2027-01-01T01:59:42.936171+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1837207372": {
       "name": "L'Angolo del Crimine",
-      "lastAttempt": "2026-11-15T12:52:17.317059+00:00",
+      "lastAttempt": "2027-01-01T01:59:44.215679+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "998568017": {
       "name": "Casefile True Crime",
-      "lastAttempt": "2026-11-16T13:46:27.789395+00:00",
+      "lastAttempt": "2027-01-01T02:02:20.335312+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCF73VZS_4MZcVleGJmykISA",
@@ -8565,7 +8567,7 @@
     },
     "1472201014": {
       "name": "ARD Crime Time – Der True Crime Podcast",
-      "lastAttempt": "2026-11-16T13:46:34.900428+00:00",
+      "lastAttempt": "2027-01-01T02:02:27.743259+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UCvwE_EBBDWM552Vd9v8m9Gg",
@@ -8574,118 +8576,118 @@
     },
     "1777411513": {
       "name": "Ombre Su Torino",
-      "lastAttempt": "2026-11-16T13:46:43.325391+00:00",
+      "lastAttempt": "2027-01-01T02:02:36.149452+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCtpdt1HrvHEs2I-9Eq4TzvQ",
       "youtubeSourceUrl": "https://www.youtube.com/@hypercaststudio",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "6813530494": {
       "name": "Noir Italiano",
-      "lastAttempt": "2026-11-15T12:52:33.495828+00:00",
+      "lastAttempt": "2027-01-01T01:59:47.183796+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1718197897": {
       "name": "Ricorda il mio nome - Storie di femminicidi",
-      "lastAttempt": "2026-11-15T12:52:33.685002+00:00",
+      "lastAttempt": "2027-01-01T01:59:50.310074+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1770731694": {
       "name": "重重电波",
-      "lastAttempt": "2026-11-15T12:52:37.387944+00:00",
+      "lastAttempt": "2027-01-01T01:59:53.772098+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1857453075": {
-      "name": "پادکست جنایی کی آس",
-      "lastAttempt": "2026-11-15T12:52:39.812463+00:00",
+      "name": "پادکست جنایی کِی آس",
+      "lastAttempt": "2027-01-01T01:59:56.515169+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1480263708": {
       "name": "Your Own Backyard",
-      "lastAttempt": "2026-11-15T12:52:42.874711+00:00",
+      "lastAttempt": "2027-01-01T01:59:59.651745+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1609053292": {
       "name": "Nessuno - Il mostro di Firenze",
-      "lastAttempt": "2026-11-15T12:52:46.244879+00:00",
+      "lastAttempt": "2027-01-01T02:00:03.173302+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "809264944": {
       "name": "Criminal",
-      "lastAttempt": "2026-11-15T12:52:49.178738+00:00",
+      "lastAttempt": "2027-01-01T02:00:06.172311+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6799001470": {
       "name": "Gli occhi di Chiara – Il caso Garlasco",
-      "lastAttempt": "2026-11-15T12:52:52.451889+00:00",
+      "lastAttempt": "2027-01-01T02:00:09.222717+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1618084297": {
       "name": "Heart Starts Pounding: Horrors, Hauntings and Mysteries",
-      "lastAttempt": "2026-11-16T13:46:49.057880+00:00",
+      "lastAttempt": "2027-01-01T02:02:36.149504+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCR9md7CvNeB9YYGbSPebzwA",
       "youtubeSourceUrl": "https://www.youtube.com/@heartstartspounding",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "965818306": {
       "name": "48 Hours",
-      "lastAttempt": "2026-11-15T12:52:59.540922+00:00",
+      "lastAttempt": "2027-01-01T02:00:13.687783+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1440757388": {
       "name": "Wahre Verbrechen - True Crime Podcast",
-      "lastAttempt": "2026-11-15T12:53:02.283541+00:00",
+      "lastAttempt": "2027-01-01T02:00:15.389296+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1894474941": {
       "name": "L'Amore Esiste ?",
-      "lastAttempt": "2026-11-15T12:53:06.191604+00:00",
+      "lastAttempt": "2027-01-01T02:00:19.303582+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6812035216": {
       "name": "Heist at the Louvre",
-      "lastAttempt": "2026-11-15T12:53:09.031330+00:00",
+      "lastAttempt": "2027-01-01T02:00:23.402302+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "673961966": {
       "name": "Nessun luogo è lontano",
-      "lastAttempt": "2026-11-16T13:46:56.219574+00:00",
+      "lastAttempt": "2027-01-01T02:02:36.149550+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1836438746": {
       "name": "SCANNER",
-      "lastAttempt": "2026-11-15T12:53:16.499288+00:00",
+      "lastAttempt": "2027-01-01T02:00:27.367620+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8710,16 +8712,16 @@
     },
     "1869867257": {
       "name": "Complotti",
-      "lastAttempt": "2026-11-15T12:53:25.385312+00:00",
+      "lastAttempt": "2027-01-01T02:00:27.711635+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1621290418": {
       "name": "News dal pianeta Terra",
-      "lastAttempt": "2026-11-15T12:53:30.879684+00:00",
+      "lastAttempt": "2027-01-01T02:00:32.472332+00:00",
       "discoveryRevision": 4,
-      "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1814548989": {
@@ -8751,7 +8753,7 @@
     },
     "1511917213": {
       "name": "Tg La7",
-      "lastAttempt": "2026-11-15T12:53:41.484216+00:00",
+      "lastAttempt": "2027-01-01T02:00:34.184406+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8776,7 +8778,7 @@
     },
     "1637354322": {
       "name": "Circo Massimo - Lo spettacolo della politica",
-      "lastAttempt": "2026-11-15T12:53:52.167489+00:00",
+      "lastAttempt": "2027-01-01T02:00:40.135778+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8810,42 +8812,42 @@
     },
     "1200361736": {
       "name": "The Daily",
-      "lastAttempt": "2026-11-15T12:54:04.745462+00:00",
+      "lastAttempt": "2027-01-01T02:00:41.207002+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1567020450": {
       "name": "Schiaffo al volo",
-      "lastAttempt": "2026-11-15T12:54:09.157948+00:00",
+      "lastAttempt": "2027-01-01T02:00:43.593819+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1653369528": {
       "name": "Pagine",
-      "lastAttempt": "2026-11-15T12:54:09.736684+00:00",
+      "lastAttempt": "2027-01-01T02:00:46.966859+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1660000454": {
       "name": "Macro",
-      "lastAttempt": "2026-11-15T12:54:12.649411+00:00",
+      "lastAttempt": "2027-01-01T02:00:49.802700+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1625662548": {
       "name": "Stati di tensione",
-      "lastAttempt": "2026-11-15T12:54:17.840338+00:00",
+      "lastAttempt": "2027-01-01T02:00:54.624876+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1584377893": {
       "name": "Morning",
-      "lastAttempt": "2026-11-15T12:54:21.189981+00:00",
+      "lastAttempt": "2027-01-01T02:00:57.962817+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8861,7 +8863,7 @@
     },
     "1796846274": {
       "name": "Limes - Il podcast di Geopolitica",
-      "lastAttempt": "2026-11-15T12:54:27.425949+00:00",
+      "lastAttempt": "2027-01-01T02:01:00.842968+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8877,14 +8879,14 @@
     },
     "1654454285": {
       "name": "Globo",
-      "lastAttempt": "2026-11-15T12:54:33.852760+00:00",
+      "lastAttempt": "2027-01-01T02:01:02.990707+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1834631369": {
       "name": "Imperium Podcast - Geopolitica",
-      "lastAttempt": "2026-11-15T12:54:37.297419+00:00",
+      "lastAttempt": "2027-01-01T02:01:07.270921+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8909,7 +8911,7 @@
     },
     "1380633567": {
       "name": "Poteri forti",
-      "lastAttempt": "2026-11-15T12:54:45.430182+00:00",
+      "lastAttempt": "2027-01-01T02:01:10.201629+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8934,7 +8936,7 @@
     },
     "1627015614": {
       "name": "Veleno",
-      "lastAttempt": "2026-11-15T12:54:55.068986+00:00",
+      "lastAttempt": "2027-01-01T02:01:14.277378+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8950,7 +8952,7 @@
     },
     "1841328094": {
       "name": "In Direzione Contraria",
-      "lastAttempt": "2026-11-16T13:47:05.564286+00:00",
+      "lastAttempt": "2027-01-01T02:02:36.149611+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8966,7 +8968,7 @@
     },
     "1811531541": {
       "name": "Fentanyl. La molecola del diavolo",
-      "lastAttempt": "2026-11-16T13:47:11.029485+00:00",
+      "lastAttempt": "2027-01-01T02:02:38.163343+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -8991,56 +8993,56 @@
     },
     "1611374685": {
       "name": "The Rest Is Politics",
-      "lastAttempt": "2026-11-16T13:47:22.729192+00:00",
+      "lastAttempt": "2027-01-01T02:02:39.802764+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "567990910": {
       "name": "Giornale Radio",
-      "lastAttempt": "2026-11-16T13:47:23.035280+00:00",
+      "lastAttempt": "2027-01-01T02:02:42.596054+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1658096986": {
       "name": "Linea mercati",
-      "lastAttempt": "2026-11-16T13:47:31.250673+00:00",
+      "lastAttempt": "2027-01-01T02:02:50.108128+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1792814565": {
       "name": "L’oblò",
-      "lastAttempt": "2026-11-16T13:47:33.904093+00:00",
+      "lastAttempt": "2027-01-01T02:02:52.275257+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1867799420": {
       "name": "Tecno",
-      "lastAttempt": "2026-11-16T13:47:40.873772+00:00",
+      "lastAttempt": "2027-01-01T02:02:59.405874+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1743030473": {
       "name": "The Rest Is Politics: US",
-      "lastAttempt": "2026-11-16T13:47:42.626717+00:00",
+      "lastAttempt": "2027-01-01T02:02:59.954030+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1521428014": {
       "name": "In Onda",
-      "lastAttempt": "2026-11-16T13:47:44.472920+00:00",
+      "lastAttempt": "2027-01-01T02:03:02.858731+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1708943121": {
       "name": "Nessuno Escluso",
-      "lastAttempt": "2026-11-16T13:47:50.307854+00:00",
+      "lastAttempt": "2027-01-01T02:03:08.840823+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9056,21 +9058,21 @@
     },
     "1642362071": {
       "name": "TG Luna",
-      "lastAttempt": "2026-11-16T13:47:55.573453+00:00",
+      "lastAttempt": "2027-01-01T02:03:09.461713+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "151230264": {
       "name": "Economist Podcasts",
-      "lastAttempt": "2026-11-16T13:48:02.238765+00:00",
+      "lastAttempt": "2027-01-01T02:03:16.695698+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1663863397": {
       "name": "Bloomberg Daybreak: Europe Edition",
-      "lastAttempt": "2026-11-16T13:48:02.607259+00:00",
+      "lastAttempt": "2027-01-01T02:03:17.029664+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9086,7 +9088,7 @@
     },
     "1570119588": {
       "name": "Radio Radio",
-      "lastAttempt": "2026-11-16T13:48:12.845216+00:00",
+      "lastAttempt": "2027-01-01T02:03:20.233705+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9129,7 +9131,7 @@
     },
     "1777224839": {
       "name": "Sotto la pelle dell'America",
-      "lastAttempt": "2026-11-16T13:48:27.377979+00:00",
+      "lastAttempt": "2027-01-01T02:03:23.236176+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9154,7 +9156,7 @@
     },
     "1650534351": {
       "name": "Cripto",
-      "lastAttempt": "2026-11-16T13:48:38.362909+00:00",
+      "lastAttempt": "2027-01-01T02:03:29.119614+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9170,14 +9172,14 @@
     },
     "146324637": {
       "name": "Radio Radicale - Stampa e regime",
-      "lastAttempt": "2026-11-16T13:48:45.561561+00:00",
+      "lastAttempt": "2027-01-01T02:03:30.694369+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1665219519": {
       "name": "Reuters World News",
-      "lastAttempt": "2026-11-16T13:48:46.303907+00:00",
+      "lastAttempt": "2027-01-01T02:03:32.352421+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 401: HTTP Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9193,7 +9195,7 @@
     },
     "1222114325": {
       "name": "Up First from NPR",
-      "lastAttempt": "2026-11-16T13:48:53.990689+00:00",
+      "lastAttempt": "2027-01-01T02:03:35.623518+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9236,56 +9238,58 @@
     },
     "1706061881": {
       "name": "Chiacchiericcio",
-      "lastAttempt": "2026-11-16T13:49:09.198568+00:00",
+      "lastAttempt": "2027-01-01T02:03:40.218454+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1192761536": {
       "name": "Pod Save America",
-      "lastAttempt": "2026-11-16T13:49:12.269421+00:00",
+      "lastAttempt": "2027-01-01T02:03:42.909685+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1687260829": {
       "name": "No es el fin del mundo",
-      "lastAttempt": "2026-11-16T13:49:16.147623+00:00",
+      "lastAttempt": "2027-01-01T02:03:45.894234+00:00",
       "discoveryRevision": 4,
       "channelProof": "PIU_CANALI_YOUTUBE_SUL_SITO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1747699316": {
       "name": "Storia Orale della Diplomazia Italiana",
-      "lastAttempt": "2026-11-16T13:49:24.893248+00:00",
+      "lastAttempt": "2027-01-01T02:03:51.860608+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "494517111": {
       "name": "The Interview",
-      "lastAttempt": "2026-11-16T13:49:27.522719+00:00",
+      "lastAttempt": "2027-01-01T02:03:53.658535+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "6787921499": {
       "name": "NATO DECLASSIFIED",
-      "lastAttempt": "2026-11-16T13:49:28.384401+00:00",
+      "lastAttempt": "2027-01-01T02:03:55.391210+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1795734509": {
       "name": "The Oath and The Office",
-      "lastAttempt": "2026-11-16T13:49:32.435242+00:00",
+      "lastAttempt": "2027-01-01T02:03:58.669182+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "status": "DA_SCANSIONARE",
+      "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+      "youtubeSourceUrl": "https://www.youtube.com/@TheOathandtheOffice"
     },
     "1601195264": {
       "name": "The Coming Storm",
-      "lastAttempt": "2026-11-16T13:49:36.859430+00:00",
+      "lastAttempt": "2027-01-01T02:04:02.433777+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"

@@ -338081,6 +338081,506 @@
       },
       "sourceGeneratedAt": "2026-12-31T15:36:10.123259+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808089104",
+      "score": 110,
+      "record": {
+        "podcast": "The Wild Project",
+        "episode": "The Wild Project #397 - Beatriz de Vicente | Los CRÍMENES más aterradores de todos los tiempos",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FhZzQn93ZDU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Wild Project #397 - Beatriz de Vicente | Películas Snuff, Vampiros en la vida real, Necrofilia",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1501968107",
+        "youtubeChannelId": "UCBYyJBCtCvgqA4NwtoPMwpQ",
+        "youtubeDurationSeconds": 10219
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804561584",
+      "score": 112,
+      "record": {
+        "podcast": "The Wild Project",
+        "episode": "The Wild Project #394 - ESPECIAL GTA 6 | ¿Por qué tanta gente lo está odiando?, ¿GOTY?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hmHT_Z24cMs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Wild Project #394 - ESPECIAL GTA 6 (EN DIRECTO) | ¿Por qué tanta gente lo está odiando?, ¿GOTY?",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1501968107",
+        "youtubeChannelId": "UCBYyJBCtCvgqA4NwtoPMwpQ",
+        "youtubeDurationSeconds": 16164
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807399775",
+      "score": 104,
+      "record": {
+        "podcast": "On with Kara Swisher",
+        "episode": "From Quiet Luxury to MAGA Style, What Clothes Say About Power",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3Whm497f00s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quiet Luxury, MAGA Style: What Clothes Say About Power",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1643307527",
+        "youtubeChannelId": "UCMDxbhGcsE7EnknxPEzC_Iw",
+        "youtubeDurationSeconds": 4084
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806547499",
+      "score": 106,
+      "record": {
+        "podcast": "On with Kara Swisher",
+        "episode": "High Stakes with HRC: Jensen Huang’s Security Clearance, AOC for Senate, and Israel’s Next Prime Minister",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZEDL-ziSyIw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "High Stakes: Jensen Huang’s Security Clearance, AOC for Senate, and Israel’s Next Prime Minister",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1643307527",
+        "youtubeChannelId": "UCMDxbhGcsE7EnknxPEzC_Iw",
+        "youtubeDurationSeconds": 3587
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804835114",
+      "score": 106,
+      "record": {
+        "podcast": "On with Kara Swisher",
+        "episode": "Sharon Horgan on Sex, Divorce and the Comedy of Aging",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c2wOzt174r0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sex, Divorce, and the Comedy of Aging with Sharon Horgan",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1643307527",
+        "youtubeChannelId": "UCMDxbhGcsE7EnknxPEzC_Iw",
+        "youtubeDurationSeconds": 3633
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804457461",
+      "score": 99,
+      "record": {
+        "podcast": "Sette Vite, il podcast di Hoara Borselli",
+        "episode": "PRIMA PARTE Caso Garlasco: a SETTE VITE il podcast di HOARA BORSELLI parla Liborio Cataliotti, avvocato di Andrea Sempio. A tutto campo su prove, indizi, impronta 33, DNA, soliloqui e aggravanti.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NgTQXFbubiQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PART ONE Garlasco Case, Liborio Cataliotti, lawyer for Andrea Sempio, guest on Sette Vite.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "6788711728",
+        "youtubeChannelId": "UCGd-8a6NfPplpw14oBApH0Q",
+        "youtubeDurationSeconds": 3181
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803262863",
+      "score": 100,
+      "record": {
+        "podcast": "Sette Vite, il podcast di Hoara Borselli",
+        "episode": "Garlasco, Olindo e Rosa, Monica Busetto: cosa li lega? L’analisi della criminologa Flaminia Bolzan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0yDmwj2ASgo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Garlasco, Olindo and Rosa, Monica Busetto: what links them? Criminologist Flaminia Bolzan's analysis",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "6788711728",
+        "youtubeChannelId": "UCGd-8a6NfPplpw14oBApH0Q",
+        "youtubeDurationSeconds": 2520
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807222805",
+      "score": 106,
+      "record": {
+        "podcast": "Crime & Comedy",
+        "episode": "Danielle Kerr - Kill Bill (Stevenson) - 234",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FDaK-oEAEx4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Danielle Kerr - Kill Bill (Stevenson) - 234 - NO Ads",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1542508909",
+        "youtubeChannelId": "UCPHKHNSQwpIDrIoL5zZxvLw",
+        "youtubeDurationSeconds": 3213
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805958729",
+      "score": 106,
+      "record": {
+        "podcast": "Crime & Comedy",
+        "episode": "Nicole Johnson - L'Orrore dell'Indifferenza Generale - 233",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JoWZ-tEgWsQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nicole Johnson - L'Orrore dell'Indifferenza Generale - 233 - NO Ads",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1542508909",
+        "youtubeChannelId": "UCPHKHNSQwpIDrIoL5zZxvLw",
+        "youtubeDurationSeconds": 2971
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803378579",
+      "score": 106,
+      "record": {
+        "podcast": "Crime & Comedy",
+        "episode": "Kimberly Kessler - Una, Nessuna, Diciotto! - 231",
+        "youtubeUrl": "https://www.youtube.com/watch?v=GhOGt9r8dWM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Kimberly Kessler - Una, Nessuna, Diciotto! - 231 - No ADS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1542508909",
+        "youtubeChannelId": "UCPHKHNSQwpIDrIoL5zZxvLw",
+        "youtubeDurationSeconds": 6931
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800640413",
+      "score": 101,
+      "record": {
+        "podcast": "True Spies - Español",
+        "episode": "Her Majesty's Secret Service | Historical",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Cq5RzTyF1lA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "True Spies Classic: Her Majesty's Secret Service | Historical",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1850474954",
+        "youtubeChannelId": "UC1jNN3OlpRd26Bt9RKt4MCQ",
+        "youtubeDurationSeconds": 3077
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807933809",
+      "score": 103,
+      "record": {
+        "podcast": "Rotten Mango",
+        "episode": "She Faked Pregnancy w/ Twins, and Ovary Cancer To Get Men To Date Her",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j53IXxM9EuE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nepo Baby Faked Pregnancy w/ Twins & Ovary Cancer To Get Men To Date Her",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1517954480",
+        "youtubeChannelId": "UC0JJtK3m8pwy6rVgnBz47Rw",
+        "youtubeDurationSeconds": 8345
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805532410",
+      "score": 105,
+      "record": {
+        "podcast": "Rotten Mango",
+        "episode": "Chinese Influencer Plays 800+ Cursed Games To Prove Ghosts Aren't Real... Until She Ends Up Dead",
+        "youtubeUrl": "https://www.youtube.com/watch?v=O0XcVyocBm4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Influencer Plays 800+ Cursed Games To Prove Ghosts Aren't Real... Until She Ends Up Dead",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1517954480",
+        "youtubeChannelId": "UC0JJtK3m8pwy6rVgnBz47Rw",
+        "youtubeDurationSeconds": 4002
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804024552",
+      "score": 104,
+      "record": {
+        "podcast": "Rotten Mango",
+        "episode": "Father & Son “Serial Killer Duo”: Inside the Philadelphia House of Horrors",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N4XncsL9R-M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alleged Father & Son “Serial Killer Duo”: Inside the Philadelphia House of Horrors",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1517954480",
+        "youtubeChannelId": "UC0JJtK3m8pwy6rVgnBz47Rw",
+        "youtubeDurationSeconds": 7454
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806333861",
+      "score": 101,
+      "record": {
+        "podcast": "Death of an Artist",
+        "episode": "Alice and Leon Resurrect Their Darlings",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PUB5RvoOCq4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alice and Leon Resurrect Their Darlings | Death of an Artist - Petra Mathers & Michael Mathers",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1628639926",
+        "youtubeChannelId": "UCyw1w33TPfPcYqLvUbdIo0w",
+        "youtubeDurationSeconds": 2141
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785307632",
+      "score": 101,
+      "record": {
+        "podcast": "Cronache dell'ignoto",
+        "episode": "La data della loro mo*te era già scritta, com'è possibile?! Il caso Oliver Tree",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wMgpnxq2cUU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "La data della sua morte era scritta su un taxi 18 mesi prima: il caso Oliver Tree",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1773249041",
+        "youtubeChannelId": "UC6g0GeDpQfmLRMPGEumaYDA",
+        "youtubeDurationSeconds": 2154
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714376694",
+      "score": 104,
+      "record": {
+        "podcast": "Cronache dell'ignoto",
+        "episode": "Il Presunto Serial Killer del New England: 13 Morti Misteriose nel 2025 | DIARI DELL'IGNOTO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1eN8SEUIF9U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Il Serial Killer del New England: 13 Morti Misteriose nel 2025 | DIARI DELL'IGNOTO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1773249041",
+        "youtubeChannelId": "UC6g0GeDpQfmLRMPGEumaYDA",
+        "youtubeDurationSeconds": 2431
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000690064670",
+      "score": 112,
+      "record": {
+        "podcast": "Cronache dell'ignoto",
+        "episode": "EP.17: Riprogrammare la Realtà: Il Potere Occulto del Cervello | Cronache dell'ignoto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EjseKFHsdnY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP.17: Riprogrammare la Realtà: Il Potere Occulto del Cervello | Cronache dell'ignoto - PODCAST",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1773249041",
+        "youtubeChannelId": "UC6g0GeDpQfmLRMPGEumaYDA",
+        "youtubeDurationSeconds": 4115
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000684281264",
+      "score": 106,
+      "record": {
+        "podcast": "Cronache dell'ignoto",
+        "episode": "EP.13: Forse non è come ce lo hanno raccontato",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w9PyoAqeHi8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "EP.13:  Forse non è come ce l'hanno raccontato | Cronache dell'ignoto",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1773249041",
+        "youtubeChannelId": "UC6g0GeDpQfmLRMPGEumaYDA",
+        "youtubeDurationSeconds": 2279
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806435066",
+      "score": 99,
+      "record": {
+        "podcast": "Inchiostro Nero",
+        "episode": "IL DELITTO DELLA DORA. Angela Cavallero.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DAZBrveeS5A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "THE DORA CRIME. Angela Cavallero.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1692849734",
+        "youtubeChannelId": "UCgWYgzMqnraaWzHOy6e4ZwQ",
+        "youtubeDurationSeconds": 2039
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804584086",
+      "score": 99,
+      "record": {
+        "podcast": "Inchiostro Nero",
+        "episode": "IL LUPO DELLA VAL POLCEVERA. Maurizio Minghella.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=0g0EpwxJEeU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "THE WOLF OF VAL POLCEVERA. Maurizio Minghella.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1692849734",
+        "youtubeChannelId": "UCgWYgzMqnraaWzHOy6e4ZwQ",
+        "youtubeDurationSeconds": 2102
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798411664",
+      "score": 99,
+      "record": {
+        "podcast": "Inchiostro Nero",
+        "episode": "LA STRAGE DI PETEANO. Vincenzo Vinciguerra.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zwfmJsH1mPM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "THE PETEANO MASSACRE. Vincenzo Vinciguerra.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1692849734",
+        "youtubeChannelId": "UCgWYgzMqnraaWzHOy6e4ZwQ",
+        "youtubeDurationSeconds": 1834
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000794098133",
+      "score": 104,
+      "record": {
+        "podcast": "Inchiostro Nero",
+        "episode": "Poltergeist | La Cripta #1",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aQt1OEps9Kw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Poltergeist | The Crypt #1",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1692849734",
+        "youtubeChannelId": "UCgWYgzMqnraaWzHOy6e4ZwQ",
+        "youtubeDurationSeconds": 1312
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000640578017",
+      "score": 106,
+      "record": {
+        "podcast": "Inchiostro Nero",
+        "episode": "1. IL DELITTO DI COGNE. La morte di Samuele.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XaxllWJ59xA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL DELITTO DI COGNE. La morte di Samuele.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1692849734",
+        "youtubeChannelId": "UCgWYgzMqnraaWzHOy6e4ZwQ",
+        "youtubeDurationSeconds": 2164
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808361202",
+      "score": 104,
+      "record": {
+        "podcast": "ARD Crime Time – Der True Crime Podcast",
+        "episode": "Der Anschlag von Magdeburg: Ermittlungen, Fehler, Folgen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lU6RpN7Q7_Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Der Anschlag von Magdeburg: Ermittlungen, Fehler, Folgen | Podcast ARD Crime Time | MDR",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T02:04:05.474522+00:00",
+        "appleCollectionId": "1472201014",
+        "youtubeChannelId": "UCvwE_EBBDWM552Vd9v8m9Gg",
+        "youtubeDurationSeconds": 3926
+      },
+      "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
