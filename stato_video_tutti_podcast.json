@@ -260,7 +260,7 @@
     },
     "1694669718": {
       "name": "De Core - Podcast",
-      "lastAttempt": "2027-01-01T01:59:01.024004+00:00",
+      "lastAttempt": "2027-01-01T13:50:57.857031+00:00",
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "ERRORE",
       "discoveryRevision": 4,
@@ -8576,12 +8576,12 @@
     },
     "1777411513": {
       "name": "Ombre Su Torino",
-      "lastAttempt": "2027-01-01T02:02:36.149452+00:00",
+      "lastAttempt": "2027-01-01T13:50:34.413175+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCtpdt1HrvHEs2I-9Eq4TzvQ",
       "youtubeSourceUrl": "https://www.youtube.com/@hypercaststudio",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "6813530494": {
       "name": "Noir Italiano",
@@ -8641,12 +8641,12 @@
     },
     "1618084297": {
       "name": "Heart Starts Pounding: Horrors, Hauntings and Mysteries",
-      "lastAttempt": "2027-01-01T02:02:36.149504+00:00",
+      "lastAttempt": "2027-01-01T13:50:40.748918+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NEL_FEED_APPLE",
       "youtubeChannelId": "UCR9md7CvNeB9YYGbSPebzwA",
       "youtubeSourceUrl": "https://www.youtube.com/@heartstartspounding",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "965818306": {
       "name": "48 Hours",
@@ -8678,12 +8678,12 @@
     },
     "673961966": {
       "name": "Nessun luogo è lontano",
-      "lastAttempt": "2027-01-01T02:02:36.149550+00:00",
+      "lastAttempt": "2027-01-01T13:50:48.407744+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "DA_SCANSIONARE"
+      "status": "SCANSIONATO"
     },
     "1836438746": {
       "name": "SCANNER",
@@ -8694,7 +8694,7 @@
     },
     "1485097768": {
       "name": "Phastidio Podcast",
-      "lastAttempt": "2026-11-17T14:35:55.544056+00:00",
+      "lastAttempt": "2027-01-01T13:51:43.138438+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCr12CMiV7C0aSwuf29z_AJw",
@@ -8703,7 +8703,7 @@
     },
     "6818609651": {
       "name": "Un punto sulla mappa",
-      "lastAttempt": "2026-11-17T14:36:04.993831+00:00",
+      "lastAttempt": "2027-01-01T13:51:50.932127+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8726,7 +8726,7 @@
     },
     "1814548989": {
       "name": "Wilson - Le notizie, spiegate bene",
-      "lastAttempt": "2026-11-17T14:36:12.360441+00:00",
+      "lastAttempt": "2027-01-01T13:51:56.770548+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCGe1EHmk2SHt9fnpIRchvqg",
@@ -8735,7 +8735,7 @@
     },
     "6823568014": {
       "name": "Questioni di privacy",
-      "lastAttempt": "2026-11-17T14:36:19.415550+00:00",
+      "lastAttempt": "2027-01-01T13:52:03.282886+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8744,7 +8744,7 @@
     },
     "716679011": {
       "name": "Il Volo del Mattino",
-      "lastAttempt": "2026-11-17T14:36:25.986510+00:00",
+      "lastAttempt": "2027-01-01T13:52:09.014590+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
@@ -8760,7 +8760,7 @@
     },
     "1479855029": {
       "name": "24 Mattino - Le interviste",
-      "lastAttempt": "2026-11-17T14:36:37.178292+00:00",
+      "lastAttempt": "2027-01-01T13:52:19.054265+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8769,7 +8769,7 @@
     },
     "290928166": {
       "name": "Melog",
-      "lastAttempt": "2026-11-17T14:36:44.198724+00:00",
+      "lastAttempt": "2027-01-01T13:52:25.000937+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8785,7 +8785,7 @@
     },
     "673995033": {
       "name": "24 Mattino - Rassegna stampa",
-      "lastAttempt": "2026-11-17T14:36:50.986014+00:00",
+      "lastAttempt": "2027-01-01T13:52:31.065708+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8794,7 +8794,7 @@
     },
     "1438449989": {
       "name": "FT News Briefing",
-      "lastAttempt": "2026-11-17T14:36:58.093996+00:00",
+      "lastAttempt": "2027-01-01T13:52:37.210084+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCoUxsWakJucWg46KW5RsvPw",
@@ -8803,7 +8803,7 @@
     },
     "1435052305": {
       "name": "Uno, nessuno, 100Milan",
-      "lastAttempt": "2026-11-17T14:37:08.037956+00:00",
+      "lastAttempt": "2027-01-01T13:52:45.709548+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8854,7 +8854,7 @@
     },
     "1554071963": {
       "name": "Catteland",
-      "lastAttempt": "2026-11-17T14:37:15.211352+00:00",
+      "lastAttempt": "2027-01-01T13:52:51.982202+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
@@ -8870,7 +8870,7 @@
     },
     "128515507": {
       "name": "Chiamate Roma Triuno Triuno",
-      "lastAttempt": "2026-11-17T14:37:23.742793+00:00",
+      "lastAttempt": "2027-01-01T13:52:59.330914+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
@@ -8893,7 +8893,7 @@
     },
     "6827890406": {
       "name": "Marketing tracks",
-      "lastAttempt": "2026-11-17T14:37:32.091771+00:00",
+      "lastAttempt": "2027-01-01T13:53:06.541750+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8902,7 +8902,7 @@
     },
     "1584788102": {
       "name": "Matteo Caccia racconta",
-      "lastAttempt": "2026-11-17T14:37:38.393017+00:00",
+      "lastAttempt": "2027-01-01T13:53:12.134112+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8918,7 +8918,7 @@
     },
     "1732121464": {
       "name": "That's America",
-      "lastAttempt": "2026-11-17T14:37:45.244049+00:00",
+      "lastAttempt": "2027-01-01T13:53:18.063379+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8927,7 +8927,7 @@
     },
     "501023973": {
       "name": "Mister Gadget Daily",
-      "lastAttempt": "2026-11-17T14:37:52.159731+00:00",
+      "lastAttempt": "2027-01-01T13:53:23.913668+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UC6801zjI-IUeQXZKmz_uS1w",
@@ -8943,7 +8943,7 @@
     },
     "1440133626": {
       "name": "Today in Focus",
-      "lastAttempt": "2026-11-17T14:38:01.700856+00:00",
+      "lastAttempt": "2027-01-01T13:53:32.108063+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
@@ -8959,7 +8959,7 @@
     },
     "1440282187": {
       "name": "Zuppa di Porro",
-      "lastAttempt": "2026-11-17T14:38:12.115901+00:00",
+      "lastAttempt": "2027-01-01T13:53:41.534103+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCgV4QyKLoIDjNyYWHLma4qw",
@@ -8975,7 +8975,7 @@
     },
     "6815990373": {
       "name": "Medium",
-      "lastAttempt": "2026-11-17T14:38:20.774415+00:00",
+      "lastAttempt": "2027-01-01T13:53:48.706694+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -8984,7 +8984,7 @@
     },
     "6829665074": {
       "name": "Sassolini",
-      "lastAttempt": "2026-11-17T14:38:27.018375+00:00",
+      "lastAttempt": "2027-01-01T13:53:54.416516+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCDMQJYNV2urZ33xjWqRWXxQ",
@@ -9049,7 +9049,7 @@
     },
     "1687174172": {
       "name": "2024 - Speciale Intelligenza Artificiale",
-      "lastAttempt": "2026-11-18T14:12:31.311903+00:00",
+      "lastAttempt": "2027-01-01T13:56:44.916380+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -9079,7 +9079,7 @@
     },
     "1481828326": {
       "name": "ANSA Daily",
-      "lastAttempt": "2026-11-18T14:12:38.272118+00:00",
+      "lastAttempt": "2027-01-01T13:56:50.859377+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_NELLA_PAGINA_UFFICIALE_DEL_PODCAST",
       "youtubeChannelId": "UC7dCZ28JQUZYno7TSlLKNoQ",
@@ -9095,7 +9095,7 @@
     },
     "1700432142": {
       "name": "RONZHEIMER.",
-      "lastAttempt": "2026-11-18T14:12:49.930564+00:00",
+      "lastAttempt": "2027-01-01T13:57:02.555473+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UC4QT_F-kQYGcxccNzU2jUMw",
@@ -9104,7 +9104,7 @@
     },
     "1278866964": {
       "name": "Due di denari",
-      "lastAttempt": "2026-11-18T14:12:58.841943+00:00",
+      "lastAttempt": "2027-01-01T13:57:10.973371+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
@@ -9113,21 +9113,21 @@
     },
     "802899350": {
       "name": "Deejay Training Center",
-      "lastAttempt": "2026-11-18T14:13:04.875778+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990446+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1785212380": {
       "name": "Orazio",
-      "lastAttempt": "2026-11-18T14:13:12.135618+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990473+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCGe1EHmk2SHt9fnpIRchvqg",
       "youtubeSourceUrl": "https://www.youtube.com/@IlPostVideo",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1777224839": {
       "name": "Sotto la pelle dell'America",
@@ -9138,21 +9138,21 @@
     },
     "495637934": {
       "name": "Smart City",
-      "lastAttempt": "2026-11-18T14:13:20.092644+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990490+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1140047128": {
       "name": "Pinocchio",
-      "lastAttempt": "2026-11-18T14:13:26.798651+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990504+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1650534351": {
       "name": "Cripto",
@@ -9163,12 +9163,12 @@
     },
     "1648096075": {
       "name": "Leoni per Agnelli",
-      "lastAttempt": "2026-11-18T14:13:34.186605+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990518+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "146324637": {
       "name": "Radio Radicale - Stampa e regime",
@@ -9186,12 +9186,12 @@
     },
     "1565940244": {
       "name": "La variante Parenzo",
-      "lastAttempt": "2026-11-18T14:13:39.987322+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990560+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuiPzxEpLJLTRu2HXzY3gfA",
       "youtubeSourceUrl": "https://www.youtube.com/channel/UCuiPzxEpLJLTRu2HXzY3gfA",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1222114325": {
       "name": "Up First from NPR",
@@ -9202,39 +9202,39 @@
     },
     "1711630576": {
       "name": "GeopolitiX",
-      "lastAttempt": "2026-11-18T14:13:46.103347+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990574+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCx7EWheHmjCW3vX8K2d09vg",
       "youtubeSourceUrl": "https://www.youtube.com/c/geopop",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1791104321": {
       "name": "BuongiornoMondo",
-      "lastAttempt": "2026-11-18T14:13:51.313410+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990587+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCxrPzaf2B_l6NvnmIRp5EKg",
       "youtubeSourceUrl": "https://www.youtube.com/@La7",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1642348760": {
       "name": "LINEE — Dentro lo Sport",
-      "lastAttempt": "2026-11-18T14:14:00.861571+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990601+00:00",
       "discoveryRevision": 4,
       "channelProof": "STESSO_LINK_YOUTUBE_IN_TRE_EPISODI_DEL_FEED",
       "youtubeChannelId": "UCklsbCWDfsY9vHw7dbJxraQ",
       "youtubeSourceUrl": "https://www.youtube.com/@LineePodcast",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "283303807": {
       "name": "Ciao Belli",
-      "lastAttempt": "2026-11-18T14:14:03.820506+00:00",
+      "lastAttempt": "2027-01-01T13:57:16.990614+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "youtubeChannelId": "UCuNnpwvG5E-hGKM2F-U5YRg",
       "youtubeSourceUrl": "https://www.youtube.com/user/radiodeejay",
-      "status": "SCANSIONATO"
+      "status": "DA_SCANSIONARE"
     },
     "1706061881": {
       "name": "Chiacchiericcio",
@@ -9280,10 +9280,10 @@
     },
     "1795734509": {
       "name": "The Oath and The Office",
-      "lastAttempt": "2027-01-01T02:03:58.669182+00:00",
+      "lastAttempt": "2027-01-01T13:50:54.538743+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
-      "status": "DA_SCANSIONARE",
+      "status": "SCANSIONATO",
       "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
       "youtubeSourceUrl": "https://www.youtube.com/@TheOathandtheOffice"
     },
@@ -9304,50 +9304,50 @@
       "status": "SCANSIONATO"
     },
     "1538754681": {
-      "name": "Monografie",
-      "lastAttempt": "2026-11-16T13:49:44.441779+00:00",
+      "name": "Voci dalla Farnesina",
+      "lastAttempt": "2027-01-01T13:50:58.631526+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1645885248": {
       "name": "The Langley Files: CIA's Podcast",
-      "lastAttempt": "2026-11-16T13:49:45.111134+00:00",
+      "lastAttempt": "2027-01-01T13:50:59.304176+00:00",
       "discoveryRevision": 4,
-      "channelProof": "FEED_INACCESSIBILE: HTTP Error 404: Not Found",
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1369904929": {
       "name": "European Parliament - EPRS Podcasts, What Europe does for you",
-      "lastAttempt": "2026-11-16T13:49:47.875979+00:00",
+      "lastAttempt": "2027-01-01T13:51:02.011966+00:00",
       "discoveryRevision": 4,
-      "channelProof": "FEED_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1110775762": {
       "name": "European Parliament - EPRS Science and Technology podcasts",
-      "lastAttempt": "2026-11-16T13:49:51.141110+00:00",
+      "lastAttempt": "2027-01-01T13:51:07.037022+00:00",
       "discoveryRevision": 4,
-      "channelProof": "FEED_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1086997208": {
       "name": "European Parliament - EPRS Plenary podcasts",
-      "lastAttempt": "2026-11-16T13:49:54.140809+00:00",
+      "lastAttempt": "2027-01-01T13:51:08.774022+00:00",
       "discoveryRevision": 4,
-      "channelProof": "FEED_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1594573645": {
       "name": "Romanzo Quirinale",
-      "lastAttempt": "2026-11-16T13:49:57.247230+00:00",
+      "lastAttempt": "2027-01-01T13:51:11.606889+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1525445350": {
       "name": "Pekingology",
-      "lastAttempt": "2026-11-16T13:50:02.357824+00:00",
+      "lastAttempt": "2027-01-01T13:51:18.905134+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9372,28 +9372,28 @@
     },
     "1245002955": {
       "name": "The DSR Network",
-      "lastAttempt": "2026-11-16T13:50:10.766894+00:00",
+      "lastAttempt": "2027-01-01T13:51:19.484887+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1730468339": {
       "name": "D|facto | weekjournaal",
-      "lastAttempt": "2026-11-16T13:50:12.884135+00:00",
+      "lastAttempt": "2027-01-01T13:51:22.446731+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1467297967": {
       "name": "British Council Language Assistants",
-      "lastAttempt": "2026-11-16T13:50:15.863698+00:00",
+      "lastAttempt": "2027-01-01T13:51:25.625648+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1819446527": {
       "name": "Competenze di fiscalità per gli Enti locali",
-      "lastAttempt": "2026-11-16T13:50:19.010963+00:00",
+      "lastAttempt": "2027-01-01T13:51:28.496983+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9409,21 +9409,21 @@
     },
     "1679751422": {
       "name": "Competenze per la finanza e l'economia locale",
-      "lastAttempt": "2026-11-16T13:50:26.546692+00:00",
+      "lastAttempt": "2027-01-01T13:51:35.769818+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1874451639": {
       "name": "Your Favorite Black Lobbyist",
-      "lastAttempt": "2026-11-16T13:50:30.858344+00:00",
+      "lastAttempt": "2027-01-01T13:51:39.182925+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "728393144": {
       "name": "Europolis: The Global Europe Podcast by ECDPM",
-      "lastAttempt": "2026-11-16T13:50:35.578300+00:00",
+      "lastAttempt": "2027-01-01T13:51:41.578181+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9439,49 +9439,49 @@
     },
     "1468315087": {
       "name": "People in Tax Podcast",
-      "lastAttempt": "2026-11-17T14:38:35.916213+00:00",
+      "lastAttempt": "2027-01-01T13:53:59.438293+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1067649051": {
       "name": "Audio Arguendo",
-      "lastAttempt": "2026-11-17T14:38:37.499448+00:00",
+      "lastAttempt": "2027-01-01T13:54:00.761128+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1450415116": {
       "name": "AUSA’s Army Matters Podcast",
-      "lastAttempt": "2026-11-17T14:38:40.713730+00:00",
+      "lastAttempt": "2027-01-01T13:54:03.762040+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1818389132": {
       "name": "State of Play",
-      "lastAttempt": "2026-11-17T14:38:42.913082+00:00",
+      "lastAttempt": "2027-01-01T13:54:06.258082+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1679768007": {
       "name": "Leadership e gestione della complessità",
-      "lastAttempt": "2026-11-17T14:38:46.106550+00:00",
+      "lastAttempt": "2027-01-01T13:54:09.068248+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1796151138": {
       "name": "Competenze e strumenti di IA",
-      "lastAttempt": "2026-11-17T14:38:52.415448+00:00",
+      "lastAttempt": "2027-01-01T13:54:14.679579+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "498897343": {
       "name": "The Lawfare Podcast",
-      "lastAttempt": "2026-11-17T14:38:55.026908+00:00",
+      "lastAttempt": "2027-01-01T13:54:17.963936+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9497,7 +9497,7 @@
     },
     "1691746364": {
       "name": "Taken with Transportation",
-      "lastAttempt": "2026-11-17T14:39:00.150271+00:00",
+      "lastAttempt": "2027-01-01T13:54:18.539040+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9513,14 +9513,14 @@
     },
     "1577996421": {
       "name": "Entitled",
-      "lastAttempt": "2026-11-17T14:39:06.764018+00:00",
+      "lastAttempt": "2027-01-01T13:54:23.251216+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 404: Not Found",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1496000142": {
       "name": "IIEA Talks",
-      "lastAttempt": "2026-11-17T14:39:08.940876+00:00",
+      "lastAttempt": "2027-01-01T13:54:24.948005+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9536,17 +9536,19 @@
     },
     "1776391188": {
       "name": "BLUF: Artorias Podcast",
-      "lastAttempt": "2026-11-17T14:39:15.483593+00:00",
+      "lastAttempt": "2027-01-01T13:54:29.186138+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1790305658": {
       "name": "The Carbon Removal Scoop",
-      "lastAttempt": "2026-11-17T14:39:18.671982+00:00",
+      "lastAttempt": "2027-01-01T13:54:32.385769+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "status": "SCANSIONATO",
+      "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+      "youtubeSourceUrl": "https://www.youtube.com/@CarbonRemovalScoop"
     },
     "1639783484": {
       "name": "الحل إيه؟ مع د. رباب المهدي",
@@ -9559,52 +9561,54 @@
     },
     "1469168641": {
       "name": "Strict Scrutiny",
-      "lastAttempt": "2026-11-17T14:39:25.589323+00:00",
+      "lastAttempt": "2027-01-01T13:54:39.310070+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1890552134": {
       "name": "America, Actually with Astead Herndon",
-      "lastAttempt": "2026-11-17T14:39:29.106458+00:00",
+      "lastAttempt": "2027-01-01T13:54:41.685959+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1333127700": {
       "name": "The Proceedings Podcast",
-      "lastAttempt": "2026-11-17T14:39:30.329410+00:00",
+      "lastAttempt": "2027-01-01T13:54:42.893428+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1048210550": {
       "name": "U.S. Supreme Court Oral Arguments",
-      "lastAttempt": "2026-11-17T14:39:34.262147+00:00",
+      "lastAttempt": "2027-01-01T13:54:47.288923+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1787264319": {
       "name": "BorgenUdenFilter",
-      "lastAttempt": "2026-11-17T14:39:37.513649+00:00",
+      "lastAttempt": "2027-01-01T13:54:50.149029+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "74849126": {
       "name": "Law Report",
-      "lastAttempt": "2026-11-17T14:39:39.791310+00:00",
+      "lastAttempt": "2027-01-01T13:54:52.723204+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1564065871": {
       "name": "Global Security Briefing",
-      "lastAttempt": "2026-11-17T14:39:45.934306+00:00",
+      "lastAttempt": "2027-01-01T13:54:59.136336+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
-      "status": "SENZA_CANALE_VERIFICABILE"
+      "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
+      "status": "SCANSIONATO",
+      "youtubeChannelId": "UCkPv5___jXTEGQ6VE0a1gdA",
+      "youtubeSourceUrl": "https://www.youtube.com/user/RUSIONLINE"
     },
     "1389951701": {
       "name": "The Impossible State",
@@ -9617,56 +9621,56 @@
     },
     "1711240452": {
       "name": "NatSec Matters",
-      "lastAttempt": "2026-11-17T14:39:54.089336+00:00",
+      "lastAttempt": "2027-01-01T13:55:10.180700+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "456568775": {
       "name": "Any Questions? and Any Answers?",
-      "lastAttempt": "2026-11-17T14:39:56.022168+00:00",
+      "lastAttempt": "2027-01-01T13:55:11.722545+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1542346813": {
       "name": "Экономика на слух",
-      "lastAttempt": "2026-11-17T14:39:58.265218+00:00",
+      "lastAttempt": "2027-01-01T13:55:13.696744+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1242537529": {
       "name": "What Trump Can Teach Us About Con Law",
-      "lastAttempt": "2026-11-17T14:40:04.070839+00:00",
+      "lastAttempt": "2027-01-01T13:55:23.155289+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1611816729": {
       "name": "The DSR Daily",
-      "lastAttempt": "2026-11-17T14:40:05.707279+00:00",
+      "lastAttempt": "2027-01-01T13:55:24.811768+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1533560948": {
       "name": "The Fact Hunter",
-      "lastAttempt": "2026-11-17T14:40:07.945973+00:00",
+      "lastAttempt": "2027-01-01T13:55:27.258921+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1479562988": {
       "name": "Red Lines",
-      "lastAttempt": "2026-11-17T14:40:10.905233+00:00",
+      "lastAttempt": "2027-01-01T13:55:30.024733+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1889690420": {
       "name": "American Power",
-      "lastAttempt": "2026-11-17T14:40:13.963079+00:00",
+      "lastAttempt": "2027-01-01T13:55:32.878137+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9682,49 +9686,49 @@
     },
     "1848760192": {
       "name": "Playbook Canada",
-      "lastAttempt": "2026-11-17T14:40:21.837214+00:00",
+      "lastAttempt": "2027-01-01T13:55:36.254974+00:00",
       "discoveryRevision": 4,
       "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "162722276": {
       "name": "Today in Parliament",
-      "lastAttempt": "2026-11-17T14:40:23.565221+00:00",
+      "lastAttempt": "2027-01-01T13:55:39.225124+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1476872871": {
       "name": "35 West",
-      "lastAttempt": "2026-11-17T14:40:26.139339+00:00",
+      "lastAttempt": "2027-01-01T13:55:42.205040+00:00",
       "discoveryRevision": 4,
       "channelProof": "FEED_NON_HTTPS_O_NON_PUBBLICO",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1629454648": {
       "name": "This Means War",
-      "lastAttempt": "2026-11-17T14:40:29.056454+00:00",
+      "lastAttempt": "2027-01-01T13:55:44.970750+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1681372480": {
       "name": "Edi Rama Podcast",
-      "lastAttempt": "2026-11-17T14:40:34.245202+00:00",
+      "lastAttempt": "2027-01-01T13:55:49.673954+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1746325096": {
       "name": "What's Wrong with Democracy?",
-      "lastAttempt": "2026-11-17T14:40:38.242996+00:00",
+      "lastAttempt": "2027-01-01T13:55:52.806530+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1554098455": {
       "name": "The Land & Climate Podcast",
-      "lastAttempt": "2026-11-17T14:40:40.505140+00:00",
+      "lastAttempt": "2027-01-01T13:55:56.470791+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9740,21 +9744,21 @@
     },
     "1550119748": {
       "name": "L'Europa dei popoli",
-      "lastAttempt": "2026-11-17T14:40:48.145762+00:00",
+      "lastAttempt": "2027-01-01T13:56:03.204582+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1086996218": {
       "name": "European Parliament - EPRS Policy podcasts",
-      "lastAttempt": "2026-11-17T14:40:51.929882+00:00",
+      "lastAttempt": "2027-01-01T13:56:07.313626+00:00",
       "discoveryRevision": 4,
-      "channelProof": "FEED_INACCESSIBILE: HTTP Error 403: Forbidden",
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1673010958": {
       "name": "Los Podcast de la Fundación - FMM",
-      "lastAttempt": "2026-11-17T14:40:52.394007+00:00",
+      "lastAttempt": "2027-01-01T13:56:08.413193+00:00",
       "discoveryRevision": 4,
       "channelProof": "LINK_SUL_SITO_INDICATO_DAL_FEED",
       "lastError": "YouTube: ERROR: [youtube:tab] ivooxaudiokiosko/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)\n",
@@ -9762,21 +9766,21 @@
     },
     "1622204524": {
       "name": "Sig det' løgn",
-      "lastAttempt": "2026-11-17T14:40:59.490931+00:00",
+      "lastAttempt": "2027-01-01T13:56:14.301935+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1661610411": {
       "name": "Canada ouvre-toi!",
-      "lastAttempt": "2026-11-17T14:41:01.533885+00:00",
+      "lastAttempt": "2027-01-01T13:56:15.948061+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1437383375": {
       "name": "Podcast vom Posten - Außenpolitik auf die Ohren!",
-      "lastAttempt": "2026-11-17T14:41:04.562612+00:00",
+      "lastAttempt": "2027-01-01T13:56:20.324527+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9792,21 +9796,21 @@
     },
     "1555008284": {
       "name": "Hear GDPR",
-      "lastAttempt": "2026-11-17T14:41:10.871312+00:00",
+      "lastAttempt": "2027-01-01T13:56:21.556512+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1649126301": {
       "name": "The GeoPolitical",
-      "lastAttempt": "2026-11-17T14:41:12.688458+00:00",
+      "lastAttempt": "2027-01-01T13:56:24.687036+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1104535262": {
       "name": "FDNY Pro",
-      "lastAttempt": "2026-11-17T14:41:15.446501+00:00",
+      "lastAttempt": "2027-01-01T13:56:27.676098+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9849,21 +9853,21 @@
     },
     "1170179745": {
       "name": "Social Media and Politics",
-      "lastAttempt": "2026-11-17T14:41:31.723624+00:00",
+      "lastAttempt": "2027-01-01T13:56:35.130535+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1191681161": {
       "name": "Energy Policy Now",
-      "lastAttempt": "2026-11-17T14:41:34.531044+00:00",
+      "lastAttempt": "2027-01-01T13:56:36.246247+00:00",
       "discoveryRevision": 4,
-      "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
+      "channelProof": "SITO_INACCESSIBILE: HTTP Error 403: Forbidden",
       "status": "SENZA_CANALE_VERIFICABILE"
     },
     "1519689024": {
       "name": "Democracy Paradox",
-      "lastAttempt": "2026-11-17T14:41:42.086052+00:00",
+      "lastAttempt": "2027-01-01T13:56:38.986800+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"
@@ -9879,7 +9883,7 @@
     },
     "265307843": {
       "name": "The Law Show",
-      "lastAttempt": "2026-11-17T14:41:47.424670+00:00",
+      "lastAttempt": "2027-01-01T13:56:41.645598+00:00",
       "discoveryRevision": 4,
       "channelProof": "CANALE_YOUTUBE_NON_VERIFICABILE",
       "status": "SENZA_CANALE_VERIFICABILE"

@@ -338581,6 +338581,2246 @@
       },
       "sourceGeneratedAt": "2027-01-01T02:04:04.534927+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798680221",
+      "score": 104,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Could Facebook Have Stopped January 6? With Frances Haugen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=I8-JEuA2nro",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Could Facebook Have Stopped January 6? Frances Haugen Explains",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4918
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790329312",
+      "score": 103,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Did the Supreme Court Just Save the Election? With Skye Perryman",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZW9GjUxZWoo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Did the Supreme Court Just Save the Election?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4150
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779082524",
+      "score": 102,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "What Trump and the New Right Really Believe | David French",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cwMbBHi1kIc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What the New Right Really Wants — with David French",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 2599
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774167644",
+      "score": 101,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Trump’s DOJ Is Hiding the Epstein Files. Katie Phang Is Suing.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Gb-HhK3al9o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Katie Phang Sues Trump DOJ Over Epstein Files Secrecy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3396
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767735073",
+      "score": 101,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Can Trump Undo Our Citizenship Rights? (with ACLU’s Cecilia Wang)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VvZmMYTUZ68",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump vs. the 14th Amendment: ACLU’s Cecilia Wang on Birthright Citizenship",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4183
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000766598084",
+      "score": 103,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "The Supreme Court’s Assault on Our Rights (with Kate Shaw)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Xy6jPjp3rag",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Supreme Court’s War on Your Rights | Kate Shaw",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4431
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756115826",
+      "score": 101,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Stacey Abrams on the SAVE Act: The New Voter Suppression Threat",
+        "youtubeUrl": "https://www.youtube.com/watch?v=pAM5bdiFId0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stacey Abrams on the SAVE Act: Voter Suppression Disguised as Election Security?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4345
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000751731126",
+      "score": 101,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Trump Loses in Court — But Pressure Remains on the Press and Late Night (with Mike Pesca)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QCC5Q1Wrp8I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump Loses at the Supreme Court — But the Pressure on the Press Is Growing | Mike Pesca",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3550
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750468468",
+      "score": 104,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Title Trump’s FCC Pressures Late Night — Even as Resistance Wins",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IeGY5vz75sI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump’s FCC Pressures Late Night — Even as Resistance Wins",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3914
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746191894",
+      "score": 106,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "DOJ vs. Trump: The Indictment That Never Came (with Glenn Kirschner)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=c3YdArX-Efs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DOJ vs. Trump: The Indictment That Never Came (Glenn Kirschner)",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4437
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745274498",
+      "score": 100,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "ICE Kills Renee Good: Can Minnesota Charge? + Trump’s White-Grievance Politics",
+        "youtubeUrl": "https://www.youtube.com/watch?v=k_T0iR1Uo-U",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ICE Kills in Minneapolis: Can Minnesota Charge? + Trump’s Racial Grievance",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3987
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743407545",
+      "score": 104,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Supreme Court Checks Trump — 2025 Year in Review",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8etM7tGiF_o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Supreme Court Checks Trump | 2025 Constitutional Year in Review",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4136
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000739659196",
+      "score": 104,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "MAGA Is Blaming the Judges (with Sen. Sheldon Whitehouse)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3LWo0V4Gp2E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MAGA’s New Tactics: Blaming the Judges — with Sen. Sheldon Whitehouse",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 4498
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737574278",
+      "score": 102,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Trump Cornered Amid Epstein Panic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IEI3ADnpNVc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Epstein Panic Escalates — Why Trump Is Cornered Now",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3027
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735540120",
+      "score": 106,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "The Case That Could Finally Stop Trump (with Dahlia Lithwick)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fqv2Iy2SywQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Case That Could Finally Stop Trump │ Dahlia Lithwick",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3765
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733116696",
+      "score": 103,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "When Courts Fail and Universities Fight Back",
+        "youtubeUrl": "https://www.youtube.com/watch?v=MrfnfBpIiKs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "When Courts Fail and Universities Fight Back | The Oath and The Office Podcast",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3418
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000728374555",
+      "score": 102,
+      "record": {
+        "podcast": "The Oath and The Office",
+        "episode": "Trump and Bondi are Coming for Free Speech",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Z2FE9LhF2Xs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump and Bondi’s Attack on Free Speech",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1795734509",
+        "youtubeChannelId": "UC0DZoMjYySq6Xy_z680ok2Q",
+        "youtubeDurationSeconds": 3286
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803242616",
+      "score": 106,
+      "record": {
+        "podcast": "FT News Briefing",
+        "episode": "Martin Wolf on the US midterms: Could history help predict the next two years of US politics?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XI5HoAj7ELM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Could history help predict the next two years of US politics? | Martin Wolf on the US midterms",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1438449989",
+        "youtubeChannelId": "UCoUxsWakJucWg46KW5RsvPw",
+        "youtubeDurationSeconds": 2233
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807000186",
+      "score": 103,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Eisenkot ousts Netanyahu: what could change under new Israeli PM - and what won’t? - The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hzvt2hwrJt0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What could change under new Israeli PM Eisenkot - and what won’t? | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 705
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805747610",
+      "score": 103,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Shy and sexless: why the Pride and Prejudice reboot might divide viewers – The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zmeI7ycOcGw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sexless and shy: why Pride and Prejudice reboot will divide viewers | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 640
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804902588",
+      "score": 103,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Is Spain’s swing to the right a warning for Europe? - The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Ot8BRewWwCo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is Spain’s lurch to the right a warning for Europe? | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 617
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804032389",
+      "score": 103,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Does the rise and fall of Raheem Sterling show football is broken? – The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DSGU16DkGm0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Raheem Sterling’s rise and fall: a sign football is broken? | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 606
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803634898",
+      "score": 103,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Cop31 collapses: why did climate talks fall apart? - The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WrEdoXR00-w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why did Cop31 talks fall apart? | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 694
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803515186",
+      "score": 103,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "David Byrne on the great ideas that got away",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BIUM-iwf0n8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "David Byrne on the great ideas that got away | Today in Focus",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 1410
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803170605",
+      "score": 100,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Is Anthropic really worth $1.3 trillion? - The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=prH0mqZzMF8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Anthropic hits $1.3 trillion valuation: is Claude creator worth the hype? | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 666
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802982081",
+      "score": 104,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "Troublesome trio: Trump, Xi and Putin hold historic meeting - The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EPr8IXJ9e-E",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Troublesome trio: Trump, Xi and Putin hold historic meeting",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 623
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802757992",
+      "score": 104,
+      "record": {
+        "podcast": "Today in Focus",
+        "episode": "How Ukraine landed a blow to Putin’s prized bridge – The Latest",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Nq6VcDTkRao",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Ukraine landed a blow to Putin’s prized Crimean bridge | The Latest",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1440133626",
+        "youtubeChannelId": "UCM22zDl9hUpkLBtPsebTwsA",
+        "youtubeDurationSeconds": 727
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000810204651",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "126 | Forest Carbon Accounting at the GHG Protocol - with Brent Sohngen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZVRrCxKcFq4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Forest Carbon Accounting at the GHG Protocol — with Brent Sohngen",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1708
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809864719",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "125 | How Should EU Aviation Reach Net Zero? - with Bjarne Steffen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KSCFN-CRu-0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Should EU Aviation Reach Net Zero? — with Bjarne Steffen",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1541
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809682539",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "124 | Quarterly Catch Up: ETS Review, COP31 and Country Progress",
+        "youtubeUrl": "https://www.youtube.com/watch?v=L_lJdFfMdCI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quarterly Catch Up: ETS Review, COP31, and Country Progress",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1594
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808960580",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "123 | What the IPCC's CCS and CDR Methodology Report Is (and Isn't) For - with Harry Smith",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SuoWpCS3ANI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What the IPCC's CCS and CDR Methodology Report Is (and Isn't) For — with Harry Smith",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1676
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808585061",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "122 | Inside Sweden's €3.6b BioCCS Programme - with Sonia Ruyter",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-XTcxkL7eqI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside Sweden's €3.6b BioCCS Programme — with Sonia Ruyter",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1690
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807934049",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "121 | What‘s the future of the EU CRCF Buyers‘ Club? - with Lucia Causey-Hugecova",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wgWEDhr_JcM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What‘s the future of the EU CRCF Buyers‘ Club? — with Lucia Causey-Hugecova",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1536
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807406542",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "120 | MEP Mohammed Chahim: Bringing Carbon Removals Into the EU ETS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uKDTVHlu26w",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MEP Mohammed Chahim: Bringing Carbon Removals Into the EU ETS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1606
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806534809",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "119 | The EU Empowering Consumers Directive: What can companies claim? - with Jeroen Van Laer and Jana Hošková",
+        "youtubeUrl": "https://www.youtube.com/watch?v=qjGVeWch5HQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The EU Empowering Consumers Directive:What can companies claim?with Jeroen Van Laer and Jana Hošková",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1626
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804952969",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "118 | Does CDR Need Its Own International Organisation? - with Injy Johnstone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=grxvyr6CEoE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Does CDR Need Its Own International Organisation? — with Injy Johnstone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1784
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804091441",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "117 | What five years of buying carbon removal taught Milkywire - with Robert Höglund and Aidan Preston",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vNt9HUPApEI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What five years of buying carbon removal taught Milkywire — with Robert Höglund and Aidan Preston",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1749
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803687991",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "116 | Hot Developments on CBAM, Carbon Pricing, and the UK/EU ETS Linking - with Dan Maleski",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NhsSnBGiSng",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Hot Developments on CBAM, Carbon Pricing, and the UK-EU ETS Linking — with Dan Maleski",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1818
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803025851",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "115 | What the US mid-terms mean for CDR - with Giana Amador",
+        "youtubeUrl": "https://www.youtube.com/watch?v=WnTQi_6TAFY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "“What the US mid-terms mean for CDR” — with Giana Amador",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1884
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802819576",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "114 | Live from Antalya: CDR at COP31 - with Chris Neidl",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cEWAf1UsSdU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Live from Antalya: CDR at COP31 — with Chris Neidl",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1775
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000802149373",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "113 | What 1.5°C Overshoot means for Carbon Removal - with Sabine Fuss",
+        "youtubeUrl": "https://www.youtube.com/watch?v=S3a0Uy4WeXE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What 1.5°C Overshoot means for Carbon Removal — with Sabine Fuss",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1767
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801633566",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "112 | Nature Based Removals 2.0 - with Julia Strong",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gYhZidwzkC8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Nature Based Removals 2.0 — with Julia Strong",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1676
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000801104917",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "111 | Is Now the Best Time to Found a CDR Startup? - with Marian Krüger",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t0UwP8t1iho",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is Now the Best Time to Found a CDR Startup? — with Marian Krüger",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1805
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000800642263",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "110 | Can the IPCC fix how countries count removals? - with Sara Vicca",
+        "youtubeUrl": "https://www.youtube.com/watch?v=INcGyvwrWGI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can the IPCC fix how countries count removals? — with Sara Vicca",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1978
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799720932",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "109 | The GHG Protocol Forestry Controversy Threatening CDR - with Danny Cullenward",
+        "youtubeUrl": "https://www.youtube.com/watch?v=COwg1UwrlvM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The GHG Protocol Forestry Controversy Threatening CDR — with Danny Cullenward",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1913
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000799296926",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "108 | The Next Wave of Carbon Removal Innovation - with Rudy Kahsar",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ph_g-PMbZs0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Next Wave of Carbon Removal Innovation — with Rudy Kahsar",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1888
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000798272982",
+      "score": 100,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "107 | Mining's Untapped Removals Opportunity - with Cara Maesano",
+        "youtubeUrl": "https://www.youtube.com/watch?v=okhc2oXYVsE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Mine Waste to Carbon Removal: Mining's Untapped Opportunity — with Cara Maesano",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1906
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000797343174",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "106 | SHOWDOWN: Europe’s CDR Strategy: BioCCS vs Tech Neutral - with Kaja Voss and Alastair Collier",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IrHIxjc3ERM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SHOWDOWN: Europe’s CDR Strategy: BioCCS vs Tech Neutral  — with Kaja Voss and Alastair Collier",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1731
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000796027330",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "104 | From Equity to Debt: How CDR Gets Bankable - with Julia Reichelstein and Tyler Manchester",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b2Vevg03Zh8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Equity to Debt: How CDR Gets Bankable  — with Julia Reichelstein and Tyler Manchester",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1930
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000795829678",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "103 | Levelling up CDR Advocacy: Carbon Gap's Policy Levers Library - with Alexander Mäkelä",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fxCnHN0sSBs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Levelling up CDR Advocacy: Carbon Gap's Policy Levers Library - with Alexander Mäkelä",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1789
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793535191",
+      "score": 102,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "102 | Inside the UK’s Answer to the GGR Review  - with James Screen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-MnutotA7xE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The UK Government's Answer to the GGR Review  — with James Screen*",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1901
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000793152989",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "101 | Quarterly catch up: ETS Review, Buyers Coalition, and current VCM Dynamics",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tPILizUUU1A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quarterly catch up: ETS Review, Buyers Coalition, and current VCM Dynamics",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1876
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792474095",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "100 | The Minister Betting Big on Biochar - with Minister Chi-ming Peng",
+        "youtubeUrl": "https://www.youtube.com/watch?v=cdssc7dC3hI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Minister Betting Big on Biochar — with Minister Peng Chi-ming",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1976
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000792276508",
+      "score": 99,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "99 | MEP Emma Ytterell: Let EU ETS Operators buy CDR Directly",
+        "youtubeUrl": "https://www.youtube.com/watch?v=95uzS2Y8uis",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MEP Emma Wiesner: Let EU ETS Operators buy CDR Directly",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1867
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000790226498",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "98 | Live From Brussels: The Carbon Removal Policy Summit - with Rodica Avornic",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IsYq9kUHGHQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Live From Brussels: The Carbon Removal Policy Summit — with Rodica Avornic",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1775
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000788541623",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "97 | MEP Peter Liese: the Rapporteur's take on removals in the EU ETS",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IVdYQn74LEw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MEP Peter Liese: the Rapporteur's take on removals in the EU ETS",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1845
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000787079326",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "96 | What is really happening to DAC Hubs? - with Grant Faber",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Txlz29nTFhU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What is really happening to DAC Hubs? — with Grant Faber",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1893
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000785358187",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "95 | What Does CDR Actually Cost in Europe? - with Hansjörg Lerchenmüller and Eadbhard Pernot",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XOWwsyNLLWU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Does CDR Actually Cost in Europe? — with Hansjörg Lerchenmüller and Eadbhard Pernot",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 2475
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000783953395",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "94 | Article 6 Letters of Authorisation Explained - with Lisa DeMarco",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CFW06mpD9Kc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Article 6 Letters of Authorisation Explained — with Lisa DeMarco",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1802
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000781302604",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "93 | Is Enhanced Rock Weathering Ready for Scale? - with Dirk Paessler and Mel Murphy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yvH82D2eUWw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Is Enhanced Rock Weathering Ready for Scale? — with Dirk Paessler and Mel Murphy",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 2624
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000779588818",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "92 | Inside the Framework for Residual Emissions - with Injy Johnstone",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6z0Z1ZHUPDw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside the Framework for Residual Emissions — with Injy Johnstone",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1889
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000778621581",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "91 | The EU ETS Proposal: the Scoop’s Debrief",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rANPxMlkzXM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The EU ETS Proposal: the Scoop’s Debrief",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1739
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000777950357",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "90 | Removals Enter the EU ETS: What Brussels Actually Proposes - with Mette Quinn",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RWtoBkKSTtU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Removals Enter the EU ETS: What Brussels Actually Proposes — with Mette Quinn",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1819
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776981053",
+      "score": 102,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "89 | Inside the Fight to Save $600 Million for DAC - with Vikrum Aiyer",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dAsvxfX0cmg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside the Fight to Save $600M for DAC Hubs — with Vikrum Aiyer",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1976
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000776510957",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "88 | Buffer Pools Aren't Enough: The Case for Contracted Durability - with Luke Pritchard",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wsOp4j9Ai9k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Buffer Pools Aren't Enough: The Case for Contracted Durability — with Luke Pritchard",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1856
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775720979",
+      "score": 101,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "87 | Getting CDR Right in the EU ETS: What's at Stake - with Francesca Battersby and Louis Uzor",
+        "youtubeUrl": "https://www.youtube.com/watch?v=CoJs7YzrXRY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Getting CDR Right in the EU ETS: What's at Stake",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1856
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000775570903",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "86 | Quarterly Catch Up: National CDR Targets, ETS Integration, and Who Pays for Removals",
+        "youtubeUrl": "https://www.youtube.com/watch?v=e8SXL60e_uQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quarterly Catch Up: National CDR Targets, ETS Integration, and Who Pays for Removals",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1848
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000774922329",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "85 | ISO, SBTi, and the LCAW Verdict on Corporate Net Zero - with Kaya Axelsson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gLLkWiJ9WB8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "ISO, SBTi, and the LCAW Verdict on Corporate Net Zero — with Kaya Axelsson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1802
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000773082517",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "83 | Green-Hushing, Safe Harbors, and Who Actually Owns a Carbon Credit - with Dr Ruth Dagan",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xJl3FNvUkDs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Green-Hushing, Safe Harbors, and Who Actually Owns a Carbon Credit — with Dr Ruth Dagan",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1865
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000772694421",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "82 | SBTi 2.0 Net Zero Standard: What It Actually Means for CDR  - with Robert Höglund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wM7zQir8lx8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SBTi 2.0 Net Zero Standard: What It Actually Means for CDR — with Robert Höglund",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1760
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000771650565",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "81 | Taking Stock: The State of CDR - Fireside Chat with Oliver Geden",
+        "youtubeUrl": "https://www.youtube.com/watch?v=q7gxbv5-jA8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Taking Stock: The State of CDR — Fireside Chat with Oliver Geden",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1990
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000770776919",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "80 | The State of CDR 2026: The CDR Policy Scoop Verdict",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dfNNuhG5RMo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The State of CDR 2026: The CDR Policy Scoop Verdict",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1836
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000769398782",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "79 | LULUCF, Carbon Farming and the CRCF Review - with Asger Strange Olesen",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_SMp5I9nj5Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LULUCF, Carbon Farming and the CRCF Review — with Asger Strange Olesen",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1828
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000767939697",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "77 | CBAM and International Credits: What’s Just Changed? - with Dan Maleski",
+        "youtubeUrl": "https://www.youtube.com/watch?v=f1DMX6SwQKs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CBAM and International Credits: What’s Just Changed? — with Dan Maleski",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1743
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000765941016",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "75 | Insurance, Buffers, and the Permanence Trust - with Natalia Dorfman",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xxVt7onZGF0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fixing Permanence: Insurance and the Permanence Trust — with Natalia Dorfman",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1923
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000764588648",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "74 | DIGGING DEEP with Gabrielle Walker: A Life in Climate",
+        "youtubeUrl": "https://www.youtube.com/watch?v=vqGIdkeBv60",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DIGGING DEEP with Gabrielle Walker: A Life in Climate",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 7851
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000761675496",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "72 | A Government AMC for CDR - with Noah Deich",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3q_05pkTHGI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "A Government AMC for CDR — with Noah Deich",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1829
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760995490",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "71 | Australia's CDR Roadmap - with Andrew Lenton",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Eyxfw8BRYAs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Australia's CDR Roadmap — with Andrew Lenton",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1940
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000760356197",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "70 | Quarterly catch up: CBAM, ETS, and AI",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RfL4PSiRuns",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Quarterly catch up: CBAM, ETS, and AI",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1784
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000758193166",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "69 | Frontier: The Private Bet on the Public Good - with Hannah Bebbington Valori",
+        "youtubeUrl": "https://www.youtube.com/watch?v=4sI_TC6kuFA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Frontier: The Private Bet on the Public Good — with Hannah Bebbington Valori",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1821
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000756049608",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "68 | Do long-term strategies deliver credible CDR pathways? - with Harry Smith",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VE1h6vv_W4Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Do long-term strategies deliver credible CDR pathways? - with Harry Smith",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1866
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000754576837",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "67 | Biochar's Washington Playbook - with Maureen Walsh",
+        "youtubeUrl": "https://www.youtube.com/watch?v=V7Tk789jmSQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Biochar's Washington Playbook - with Maureen Walsh",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 2014
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000753136710",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "66 | From Air to Sea: the Canadian Senate takes on marine CDR - with Senator Colin Deacon",
+        "youtubeUrl": "https://www.youtube.com/watch?v=HBx6wpA1fwg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "From Air to Sea: the Canadian Senate takes on marine CDR - with Senator Colin Deacon",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1917
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000752368618",
+      "score": 104,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "65 | How CDR Can Survive Trump? - with Jennifer Wilcox",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fKXXM6vphKE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How CDR Can Survive Trump  - with Professor Jennifer Wilcox",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1867
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750929474",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "64 | Rethinking Corporate Net Zero - with Robert Höglund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=TPwvGp9mRjI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Rethinking Corporate Net Zero - with Robert Höglund",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1782
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000750233658",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "63 | The Pioneer Pushing CDR in California - with Senator Josh Becker",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OFr3ZM9vM2M",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Pioneer Pushing CDR in California - with Senator Josh Becker",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1832
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000748826696",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "62 | Inside Denmark’s €4bn CCS Tender - with Jannick Buhl",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IiSfrJBbKX8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside Denmark’s €4bn CCS Tender - with Jannick Buhl",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1761
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747940793",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "60 | Are Article 6 Credits Going to Count Under CBAM? - with Dan Maleski",
+        "youtubeUrl": "https://www.youtube.com/watch?v=23SZRHu5KVs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Are Article 6 Credits Going to Count Under CBAM? - with Dan Maleski",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1897
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746935502",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "59 | Carbon Markets and CDR: What matters and what’s next? - with Alexia Kelly",
+        "youtubeUrl": "https://www.youtube.com/watch?v=fv5SUWIZIkA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Carbon Markets and CDR: What matters and what’s next? - with Alexia Kelly",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1872
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000746137756",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "58 | Green Industrial Policy and CDR in the Global South - with Amir Lebdioui",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_BnWtUCmvH4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Green Industrial Policy and CDR in the Global South",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1847
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745217090",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "57 | How Switzerland is Pioneering CO2 Infrastructure - with Sophie Wenger",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KcSiujbmhrY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Switzerland is Pioneering CO2 Infrastructure - with Sophie Wenger",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1931
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743414006",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "56 | Special Episode: Behind the Scenes - with Helen Lundebye",
+        "youtubeUrl": "https://www.youtube.com/watch?v=P8vc_vbDY28",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Special Episode: Behind the Scenes - with Helen Lundebye",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1876
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742989342",
+      "score": 100,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "55 | CDR 2026 Policy Outlook",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IwP77WINVBs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CDR 2026 Policy Outlook",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1888
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000742246598",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "54 | CDR’s Defining Policy Moments of 2025",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JJkWoHWq1Fc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CDR’s Defining Policy Moments of 2025",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1931
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000741764659",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "53 | What Do CDR Buyers Really Think? - with Robert Höglund, Lamé Verre, Chris Minter and Adina Braha-Honciuc",
+        "youtubeUrl": "https://www.youtube.com/watch?v=RTFF8wn-flI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What Do CDR Buyers Really Think? - Robert Höglund, Lamé Verre, Chris Minter and Adina Braha-Honciuc",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 3066
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740762902",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "52 | The EU’s 2040 Climate Target: Credits and Credibility - with Lambert Schneider",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DVuhoy-Yiw0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The EU’s 2040 Climate Target: Credits and Credibility - with Lambert Schneider",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1911
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000740135117",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "51 | The Uncertain Future of the EU’s CDR Buyers’ Club - with Robert Höglund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uK3Y3iGcH_k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Uncertain Future of the EU’s CDR Buyers’ Club - with Robert Höglund",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1841
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000738210034",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "50 | What did COP30 deliver for CDR? - with Chris Neidl",
+        "youtubeUrl": "https://www.youtube.com/watch?v=-txClgM3xq8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What did COP30 deliver for CDR? - with Chris Neidl",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1855
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000737842560",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "49 | Can CDR30 help mainstream removals at COP30? - with Chris Sherwood",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kNhbMV-IT5Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Can CDR30 help mainstream removals at COP30? - with Chris Sherwood",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1763
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736696062",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "48 | The Net Zero Standards: ISO vs SBTi - with Mai Bui",
+        "youtubeUrl": "https://www.youtube.com/watch?v=EveDw7tZTx8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Net Zero Standards: ISO vs SBTi - with Mai Bui",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1811
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000736335341",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "47 | Big week in Brussels - EU 2040 target, NDC, CRCF",
+        "youtubeUrl": "https://www.youtube.com/watch?v=6Evvj9nqF4Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Big week in Brussels - EU 2040 target, NDC, CRCF",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1772
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000735315965",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "46 | COP30 - A Breakthrough Moment for Carbon Removal? - with Chris Neidl",
+        "youtubeUrl": "https://www.youtube.com/watch?v=sSA4aGyVi30",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "COP30 - A Breakthrough Moment for Carbon Removal? - with Chris Neidl",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1916
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000734310107",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "45 | The Carbon Paradox: Saving the planet was never meant to be simple - with Renat Heuberger",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7hSFtv91ZXQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Carbon Paradox: Saving the planet was never meant to be simple - with Renat Heuberger",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1850
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733947283",
+      "score": 102,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "44 | What's next for CDR in aviation & shipping - with Robert Höglund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oxLOebcJt9o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "What's next for CDR in aviation & shipping",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1875
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733609120",
+      "score": 106,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "43 | Inside the UK GGR / CDR Review - with Georgia Berry",
+        "youtubeUrl": "https://www.youtube.com/watch?v=uhvi4eLvTDA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Inside the UK GGR / CDR Review - with Georgia Berry",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1716
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732962203",
+      "score": 102,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "42 | SHOWDOWN: Voluntary vs Compliance Markets - with Tito Jankowski",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7gYL89z0rcY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SHOWDOWN: Voluntary vs Compliance Markets",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 2230
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000714091759",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "22 | The world's first durable CDR transaction under the Paris Agreement - with Veronika Elgart",
+        "youtubeUrl": "https://www.youtube.com/watch?v=erDLLhKJpyM",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The world's first durable CDR transaction under the Paris Agreement",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1820
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000703673109",
+      "score": 104,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "16 | CBAM: The carbon removal catalyst? - with Dan Maleski",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oPrF_2MxAt4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CBAM: The Carbon Removal Catalyst?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1816
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000702614070",
+      "score": 102,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "15 | SHOWDOWN: Biochar vs Direct Air Capture - with Martin Freimüller",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SqruxRyRLYg",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SHOWDOWN: Biochar vs Direct Air Capture",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1850
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700199022",
+      "score": 103,
+      "record": {
+        "podcast": "The Carbon Removal Scoop",
+        "episode": "13 | SBTi: Step forward or missed opportunity for CDR? - with Robert Höglund",
+        "youtubeUrl": "https://www.youtube.com/watch?v=iHGvo9dCguw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SBTi: Step Forward or Missed Opportunity for CDR?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1790305658",
+        "youtubeChannelId": "UChAScFIkFbp4E0ZyTummlQg",
+        "youtubeDurationSeconds": 1830
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809702415",
+      "score": 99,
+      "record": {
+        "podcast": "RONZHEIMER.",
+        "episode": "Wie Putin uns vorführt. Mit Nico Lange",
+        "youtubeUrl": "https://www.youtube.com/watch?v=LXC3-4Dx9XA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "How Putin is playing us. With Nico Lange",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1700432142",
+        "youtubeChannelId": "UC4QT_F-kQYGcxccNzU2jUMw",
+        "youtubeDurationSeconds": 2930
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803044423",
+      "score": 100,
+      "record": {
+        "podcast": "RONZHEIMER.",
+        "episode": "Trump, Xi, Putin: Was ihr Plan wirklich bedeutet. Mit Hanna Notte",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Fp9bK2XYq5s",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Trump, Xi, Putin: What Their Plan Really Means. With Hanna Notte",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-01T13:57:17.880447+00:00",
+        "appleCollectionId": "1700432142",
+        "youtubeChannelId": "UC4QT_F-kQYGcxccNzU2jUMw",
+        "youtubeDurationSeconds": 2579
+      },
+      "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
