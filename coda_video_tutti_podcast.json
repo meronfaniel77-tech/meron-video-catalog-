@@ -340821,6 +340821,1206 @@
       },
       "sourceGeneratedAt": "2027-01-01T13:57:16.990628+00:00",
       "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805463298",
+      "score": 104,
+      "record": {
+        "podcast": "Capitalisn't",
+        "episode": "Why France’s Youth Are Right to Be Angry - ft. Olivier Blanchard",
+        "youtubeUrl": "https://www.youtube.com/watch?v=h2m_P2X-Tmk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Why France’s Youth Are Right to Be Angry - ft. Olivier Blanchard | Capitalisn't",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1326698855",
+        "youtubeChannelId": "UCKswq3xl9eEWpRgGf_-pw7w",
+        "youtubeDurationSeconds": 4028
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000803622765",
+      "score": 99,
+      "record": {
+        "podcast": "The Trade Guys",
+        "episode": "On this episode, Bill and Scott discuss new U.S. export controls aimed at restricting China's access to advanced computing power, President Trump's trip to the ASEAN and APEC summits, and the state of U.S.-Canada trade negotiations.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8O7SxDDHmf4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "U.S. Export Controls on Remote Access, Trump at ASEAN and APEC, and U.S.-Canada Trade",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1380336613",
+        "youtubeChannelId": "UCr5jq6MC_VCe1c5ciIZtk_w",
+        "youtubeDurationSeconds": 2002
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000749079464",
+      "score": 102,
+      "record": {
+        "podcast": "Mammamather – Gravidanza e maternità",
+        "episode": "7ª settimana di gravidanza: battito del cuore, sintomi, ecografia e rassicurazioni ostetriche",
+        "youtubeUrl": "https://www.youtube.com/watch?v=NkRHStK-ae4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "7ª settimana di gravidanza: battito del cuore, sintomi, ecografia e lavoro | Podcast Mammamather",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1873526217",
+        "youtubeChannelId": "UCOVUJlTZfEB-gq7SMpKcDTQ",
+        "youtubeDurationSeconds": 1483
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747451884",
+      "score": 103,
+      "record": {
+        "podcast": "Mammamather – Gravidanza e maternità",
+        "episode": "4ª settimana di gravidanza: cosa succede davvero nel tuo corpo | Sintomi, camera gestazionale",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nU6VXxno0WQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "4ª settimana di gravidanza: cosa succede davvero | Camera gestazionale, sintomi iniziali",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1873526217",
+        "youtubeChannelId": "UCOVUJlTZfEB-gq7SMpKcDTQ",
+        "youtubeDurationSeconds": 1033
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747452067",
+      "score": 102,
+      "record": {
+        "podcast": "Mammamather – Gravidanza e maternità",
+        "episode": "Contrazioni preparatorie: come riconoscerle e affrontarle | Guida completa 2025–2026",
+        "youtubeUrl": "https://www.youtube.com/watch?v=72d3yEnId3Q",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Contrazioni preparatorie: come riconoscerle e affrontarle | Guida 2025–2026 | Ostetrica Leandra",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1873526217",
+        "youtubeChannelId": "UCOVUJlTZfEB-gq7SMpKcDTQ",
+        "youtubeDurationSeconds": 754
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000747451966",
+      "score": 102,
+      "record": {
+        "podcast": "Mammamather – Gravidanza e maternità",
+        "episode": "Sonno in gravidanza: come dormire meglio anche con il pancione (posizioni, cuscini e consigli dell’ostetrica)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OzX7qD-4yZ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Sonno in gravidanza: come dormire meglio con il pancione | Posizioni e cuscini consigliati",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1873526217",
+        "youtubeChannelId": "UCOVUJlTZfEB-gq7SMpKcDTQ",
+        "youtubeDurationSeconds": 869
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000745004253",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "QUANDO IL CORPO CAMBIA FASE, MA LA MENTE RESTA INDIETRO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IuB5y44NEQ0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "QUANDO IL CORPO CAMBIA, MA LA MENTE RESTA INDIETRO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1004
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000743161209",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Non sono abbastanza: come costruire la struttura per reggere ciò che desideri | Webinar regalo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DhmRlX_HOww",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "WEBINAR Regalo \"Non sono abbastanza: come costruire la struttura per reggere ciò che desideri\"",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 3824
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000733849227",
+      "score": 101,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Dolore al coccige – Il richiamo delle radici e dell’istinto negato | Metamedicina e messaggi del corpo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kp0zPz4MZOY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "DOLORE AL COCCIGE: il messaggio nascosto del corpo | Metamedicina e istinto negato",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 772
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000732798904",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Occhi e vista: la paura di vedere davvero – Il linguaggio della vista interiore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3InRCyhS51I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Occhi e vista: la paura di vedere davvero. Scopri il linguaggio della vista interiore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1032
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000716314376",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "LIBERTA' CORPO IMMAGINE: liberati dalla prigione del corpo, unisci immagine e salute",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hAuskzI5pg4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Liberati dalla prigione del corpo: immagine e salute",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1585
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000715260054",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Autostima e Alimentazione: smetti di vivere in allerta",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ixfx-2urkg0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Alimentazione e Autostima: smetti di vivere in allerta.",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1115
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000706492662",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Ogni critica è una crepa nello specchio: impara a usare giudizio e critica",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wlEus5qfG2o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ogni critica è una crepa nello specchio: impara ad usare critica e giudizio a tuo beneficio",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1118
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000700729958",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Ti Senti Bloccato? Ecco cosa ti blocca davvero e come libertarti",
+        "youtubeUrl": "https://www.youtube.com/watch?v=N1iQ-x-nkCc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ti senti bloccato? Ecco cosa ti blocca davvero e come liberartene",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1066
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000680669794",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Tiroide: funzioni, disturbi e significato emozionale secondo la Metamedicina",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xkKZx1iJM0I",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Tiroide: funzioni, disturbi e significato psicosomatico secondo la Metamedicina 🌟",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 963
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000674332957",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Non ho bisogno di nessuno: la vera dipendenza emotiva e il suo significato profondo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=w49EYQJROd4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Non ho bisogno di nessuno: dipendenza emotiva il significato profondo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1518
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000672103354",
+      "score": 101,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "FUOCO INTERIORE E COLPA: l'esplosione è servita💥💣",
+        "youtubeUrl": "https://www.youtube.com/watch?v=QkR2HfIWytE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Fuoco Interiore e senso di colpa: l'esplosione è assicurata!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 2375
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000670989338",
+      "score": 102,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "LA COLPA UCCIDE L'AMORE: 3 PASSI PER LASCARLA ANDARE",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B9XdJRSmB8g",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA COLPA UCCIDE L'AMORE: 3 PASSI PER LASCARLO ANDARE",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 2172
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000668892462",
+      "score": 100,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "LA FORZA: che cosa è davvero?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rfGFYHeEMYE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "FORZA: che cosa è davvero?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1713
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000666157421",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "LIBERA IL TUO FUOCO INTERIORE CON ANIMUS 🔥",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8_ZgbDiGlXI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LIBERA IL TUO FUOCO INTERIORE CON ANIMUS 🔥 Podcast edition",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1920
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000657388805",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Combattere o lasciare andare? cosa è giusto fare e quando?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=hj-gMSHM0tY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Combattere o lasciare andare? cosa è giusto fare e quando? te lo spiego velocemente",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 2013
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000657388832",
+      "score": 102,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "LA PAURA DI PERDERE: come una illusione può devastarci la vita!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DoGL74ChTuQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA PAURA DI PERDERE: come una illusione può devastarci la vita! ecco come liberarcene",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 2017
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000655085927",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "CONFLITTO CON IL CIBO: perchè abbiamo perso l’istinto verso il nutrimento giusto per noi?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=KvZ1pyiVl38",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CONFLITTO CON IL CIBO: perchè abbiamo perso l’istinto verso il nutrimento giusto per noi? la verità",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1594
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000654213389",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "SCEGLIERE che problema!_ come fare scelte serenamente senza l'ansia di ...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=t5xr2cVutH4",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SCEGLIERE che problema!? come fare scelte serenamente senza l'ansia di ... Telo spiego",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1491
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000650659978",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "OBBLIGHI_ perchè mi sento sempre obbligato a..._ e come si esce dall'obbligo_",
+        "youtubeUrl": "https://www.youtube.com/watch?v=tMSMAh6rY3k",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "OBBLIGHI: perchè mi sento sempre obbligato a...? e come si esce dall'obbligo? 3 semplici passi",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1764
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000648259085",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Paura di volare nella vita CADERE, DELUDERE NON ESSERE ABBASTANZA ti spiego come superarle_",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ds1-cDdMCGQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Paura di volare nella vita 3: CADERE, DELUDERE NON ESSERE ABBASTANZA ti spiego come superarle?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1863
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000647585132",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "La paura di volare nella vita - Parte 2 COME DIVENTARE ABILI AL VOLO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=5b3DGWeezUc",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA PAURA DI VOLARE parte 2 COME DIVENTARE ABILI AL VOLO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1279
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000643096128",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "AVERE PAURA DI TUTTO, NON FIDARSI DI NIENTE E NESSUNO:COSA SIGNIFICA? ADDIO INTUITO",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3qG-7XiTDrI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "AVERE PAURA DI TUTTO=NON FIDARSI DI NIENTE E NESSUNO=ADDIO INTUITO. Come fare?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1433
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000642377864",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "PIACERSI E AMARSI: IL GRANDE EQUIVOCO! scopri perchè non hai bisogno di piacere per essere amato",
+        "youtubeUrl": "https://www.youtube.com/watch?v=lBIPHr9MGLE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "PIACERSI E AMARSI: che differenza c'è? scopri perchè non hai bisogno di piacere per essere amato",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1576
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000641883441",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Bronchiti: è la la critica che toglie respiro",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xdjOQpsYSSQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Bronchiti: lo sai che è la la critica che toglie respiro? Liberati dalla critica",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1441
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000639056419",
+      "score": 101,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "INFIAMMAZIONI E AGGRESSIONI EMOTIVE: speciale sinusite",
+        "youtubeUrl": "https://www.youtube.com/watch?v=om5Dsp7gxVE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "INFIAMMAZIONI E AGGRESSIONI EMOTIVE: speciale sinusite perchè ? quali le cause emozionali?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1276
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000639056235",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Perchè non c'è abbastanza amore per me? Quando pensi che l'amore sia coperta troppo piccola",
+        "youtubeUrl": "https://www.youtube.com/watch?v=BbqSteL3l28",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Perchè non c'è abbastanza amore per me? Pensi mai che l'amore sia coperta troppo piccola?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1151
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000637459767",
+      "score": 100,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "MENTE O EMOZIONI? a chi credere?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=oVAWRkvShcQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "MENTE O EMOZIONI: a chi credere? di chi fidarsi?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1561
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000634680351",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "SUCCESSO e AUTOSABOTAGGIO: cura le tue ferite e goditi il successo!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=J4f5WXNedtk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SUCCESSO e AUTOSABOTAGGIO: perchè?  cura le tue ferite e goditi il successo",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1417
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105538",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Smetti di voler rendere fieri i tuoi genitori (se vuoi più amore nella tua vita)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8j0YRnplmrs",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Se vuoi più amore nella tua vita, smetti di voler rendere fieri i tuoi genitori",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1039
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105669",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "IL LINGUAGGIO DEI DENTI 2: carie, denti del giudizio, gengive significato profondo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YYOO772v5dY",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL LINGUAGGIO DEI DENTI 2: carie, denti del giudizio, gengive significato profondo di",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 2187
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105725",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Al di à della paura: smetti di guardare la vita da buco della serratura",
+        "youtubeUrl": "https://www.youtube.com/watch?v=27y-kZvHB4o",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA CURIOSITA' al di à della paura: smetti di guardare la vita da buco della serratura",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1686
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105646",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "INDECISIONE CRONICA: da cosa dipende e come uscirne",
+        "youtubeUrl": "https://www.youtube.com/watch?v=3fRLyUn7oCA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "INDECISIONE CRONICA: perchè? da cosa dipende e come uscirne!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1975
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105558",
+      "score": 101,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "SPIRITUALITA' ed EGO SPIRITUALE: non farti fregare!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SQRnPOtFYt0",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "SPIRITUALITA': EGO SPIRITUALE perchè stare attento? non farti fregare!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1342
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105772",
+      "score": 101,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Cattiva circolazione e ritenzione idrica",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OdnbE1BzKTw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Cattiva circolazione e ritenzione idrica messaggi emozionali e soluzioni",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1819
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105779",
+      "score": 104,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Perchè ho scelto un partner control freak?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7ni2NiMfO4Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Partner controllante? Perchè ho scelto un partner control freak?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1530
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105670",
+      "score": 102,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Control freak_ identikit del controllatore",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bNI9SogfLtw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Problemi con il controllo? Sei un Control freak? identikit del controllatore",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1993
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105647",
+      "score": 101,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "CORPO RIGIDO: identikit di personalità",
+        "youtubeUrl": "https://www.youtube.com/watch?v=FpulQf0a4xk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "INGIUSTIZIA? perchè rende il CORPO RIGIDO? identikit di personalità",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1291
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105810",
+      "score": 99,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "CORPO TONICO O FLACCIDO?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=7yXS4Owi2uA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "CORPO TONICO O FLACCIDO? QUESTIONI DI MUSCOLATURA",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1600
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105774",
+      "score": 102,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Stanchezza: perchè mi sento sempre stanco/a?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SbllUI53_nQ",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA STANCHEZZA: perchè mi sento sempre stanco? come ritrovare vitalità e forza",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1660
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105731",
+      "score": 106,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Il gioco delle colpe (2): l'alibi perfetto",
+        "youtubeUrl": "https://www.youtube.com/watch?v=K6dRfV8SXKw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "IL GIOCO DELLE COLPE:  L'ALIBI PERFETTO",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1788
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105776",
+      "score": 102,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "La violenza ha tante forme (e riguarda tutti)",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UQMCvuzK7Bo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "LA VIOLENZA HA TANTE FORME (e riguarda tutti): conosci i ganci energetici",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1896
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105649",
+      "score": 103,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Tu mi fai sentire .... you make me feel...",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UKuP6wIRgXk",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "TU MI FA SENTIRE .... you make me feel...",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1637
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105697",
+      "score": 102,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Capelli, peli, unghie: inestetismi o messaggi importanti?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=79srMRbeT6Y",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Problemi a capelli, peli, unghie: semplici inestetismi o messaggi importanti? scopri il significato!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 2275
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105677",
+      "score": 99,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Ma davvero ogni sintomo è un messaggio?",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ButAPWNhzHo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Ma veramente ogni sintomo è un messaggio???",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1894
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000632105678",
+      "score": 100,
+      "record": {
+        "podcast": "METAMEDICINA E DINTORNI di Alexandra Francesca d'Alessandro",
+        "episode": "Gli eventi sono neutri: il dramma lo costruisci tu",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JptapBkRqBI",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "GLI EVENTI SONO NEUTRI: il dramma lo fai tu",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1712994473",
+        "youtubeChannelId": "UCBbaIvP2XCADWWFw3SicNgQ",
+        "youtubeDurationSeconds": 1767
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808890239",
+      "score": 99,
+      "record": {
+        "podcast": "The Impossible State",
+        "episode": "U.S.-Korea Summit at Mar-a-Lago",
+        "youtubeUrl": "https://www.youtube.com/watch?v=wZB2hTRjmqo",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "U.S.-Korea Summit at Mar-a-Lago | The Impossible State",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1389951701",
+        "youtubeChannelId": "UCr5jq6MC_VCe1c5ciIZtk_w",
+        "youtubeDurationSeconds": 2227
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000805504265",
+      "score": 104,
+      "record": {
+        "podcast": "The Impossible State",
+        "episode": "The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress",
+        "youtubeUrl": "https://www.youtube.com/watch?v=M-8SU7HNc9A",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "North Korean Human Rights and the 120th Congress |  The Impossible State",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1389951701",
+        "youtubeChannelId": "UCr5jq6MC_VCe1c5ciIZtk_w",
+        "youtubeDurationSeconds": 2894
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806236972",
+      "score": 99,
+      "record": {
+        "podcast": "Supreme Court Oral Arguments",
+        "episode": "[25-840] International Partners for Ethical Care, Inc. v. Ferguson",
+        "youtubeUrl": "https://www.youtube.com/watch?v=YDHdPdGPuw8",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Oral Argument on parents suing over gender care: Int'l Partners for Ethical Care v. Ferguson",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1734053538",
+        "youtubeChannelId": "UCuXmeHbNM_2q_z2jPZH6GCA",
+        "youtubeDurationSeconds": 7772
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809806122",
+      "score": 106,
+      "record": {
+        "podcast": "Ones Ready",
+        "episode": "Do It Scared | John Mollura | Ep 571",
+        "youtubeUrl": "https://www.youtube.com/watch?v=nm7hEsF-ytU",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Then Came Mars. | John Mollura | Ep 571",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1484895794",
+        "youtubeChannelId": "UC9aFBBZoBcQk8UUN_pO7nDA",
+        "youtubeDurationSeconds": 3172
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000809532480",
+      "score": 99,
+      "record": {
+        "podcast": "Ones Ready",
+        "episode": "Cuba Next? | Outside the Wire",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IVlEIAOs_34",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "The Cuba Endgame | Outside the Wire",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1484895794",
+        "youtubeChannelId": "UC9aFBBZoBcQk8UUN_pO7nDA",
+        "youtubeDurationSeconds": 1353
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000808404682",
+      "score": 106,
+      "record": {
+        "podcast": "Ones Ready",
+        "episode": "Epstein Act INSANITY, 2A INSANITY, Conscientious Objector INSANITY ⎹ LIVE!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=1IJWJ07D1fE",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Epstein Act INSANITY, 2A INSANITY, Conscientious Objector INSANITY",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1484895794",
+        "youtubeChannelId": "UC9aFBBZoBcQk8UUN_pO7nDA",
+        "youtubeDurationSeconds": 14470
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000807942101",
+      "score": 103,
+      "record": {
+        "podcast": "Ones Ready",
+        "episode": "Stop Doing This It’s Not Helping! ⎹ LIVE!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=bzgv25YL4fw",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stop Doing This It’s Not Helping!",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1484895794",
+        "youtubeChannelId": "UC9aFBBZoBcQk8UUN_pO7nDA",
+        "youtubeDurationSeconds": 4200
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000806829273",
+      "score": 100,
+      "record": {
+        "podcast": "Ones Ready",
+        "episode": "Have You Met The Wizard? ⎹ LIVE!",
+        "youtubeUrl": "https://www.youtube.com/watch?v=xMQap2MHGho",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Have You Met The Wizard?",
+        "matchRule": "Almeno due riferimenti distintivi condivisi",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1484895794",
+        "youtubeChannelId": "UC9aFBBZoBcQk8UUN_pO7nDA",
+        "youtubeDurationSeconds": 4700
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
+    },
+    {
+      "trackId": "1000804960066",
+      "score": 104,
+      "record": {
+        "podcast": "Ones Ready",
+        "episode": "Stop Training for the IFT | Ep 656",
+        "youtubeUrl": "https://www.youtube.com/watch?v=AGLMZ18ZDdA",
+        "verified": false,
+        "automaticMatch": true,
+        "matchMethod": "youtube-altri-podcast-verifica-incrociata-v1",
+        "matchedVideoTitle": "Stop Training for the IFT | Ep 656",
+        "matchRule": "Numero di episodio e ospite/argomento coerenti",
+        "addedAt": "2027-01-02T02:11:57.452565+00:00",
+        "appleCollectionId": "1484895794",
+        "youtubeChannelId": "UC9aFBBZoBcQk8UUN_pO7nDA",
+        "youtubeDurationSeconds": 4785
+      },
+      "sourceGeneratedAt": "2027-01-02T02:11:56.785276+00:00",
+      "source": "scansione-giornaliera"
     }
   ]
 }
